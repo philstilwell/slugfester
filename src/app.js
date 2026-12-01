@@ -1265,8 +1265,8 @@ function sampleConfidence(appearances) {
 
   return {
     tone: "established",
-    label: "Established sample",
-    description: "A broader scorecard sample makes the average more stable."
+    label: "Larger sample",
+    description: "More scorecards provide more observations, but do not establish a representative or reliable ranking."
   };
 }
 
@@ -1676,7 +1676,7 @@ function renderRankings() {
             </div>
           </form>
         </section>
-        <p class="ranking-chart-note">Mini charts show overall scores in five-point ranges from 50 to 100, for interlocutors with 3+ matching 1-on-1 debates. Bar height shows the share of that speaker’s debates (0–100%); numbers above the bars are debate counts.</p>
+        <p class="ranking-chart-note">Mini charts show where each speaker’s overall scores fall (50–100, higher scores to the right). Bar height shows the percentage of their matching one-on-one debates in each range; numbers above bars are counts. Charts appear for 3+ debates. Equal percentages do not imply equal evidence: compare the debate counts. The catalogue is curated, not representative.</p>
         ${
           rankings.length
             ? `<ol class="ranking-list">${rankings.map((person) => renderRankingCard(person, rankingTagMaximum)).join("")}</ol>`
@@ -1733,13 +1733,20 @@ function renderScoreHistogram(
   {
     className = "",
     ariaLabel = "Overall score distribution from 50 to 100",
-    caption = "Bar height shows the number of published scorecards in each range."
+    caption = "Each bar counts published one-on-one debate scorecards in the labeled overall-score range. Taller bars mean more scorecards, not better performance. Higher scores are farther right."
   } = {}
 ) {
   const figureClass = ["profile-score-histogram", className].filter(Boolean).join(" ");
+  const sampleSize = distribution.bands.reduce((total, band) => total + band.count, 0);
+  const sampleNote = sampleSize === 1
+    ? "One scorecard: no between-debate variation can be assessed."
+    : sampleSize <= 3
+      ? "Few scorecards: another debate could substantially change this pattern."
+      : "These selected debates are not a representative sample of all debates.";
 
   return `
     <figure class="${escapeHtml(figureClass)}">
+      <p><strong>${sampleSize} ${sampleSize === 1 ? "scorecard" : "scorecards"}</strong> · ${escapeHtml(sampleNote)}</p>
       <div class="profile-score-chart">
         <span class="profile-score-y-label" aria-hidden="true">Scorecards</span>
         <ol class="profile-score-bars" aria-label="${escapeHtml(ariaLabel)}">
@@ -1786,7 +1793,7 @@ ${renderPersonPortrait(person, {named: true, })}
       ${renderScoreHistogram(distribution, {
         className: "comparison-score-histogram",
         ariaLabel: `${person.name} overall score distribution from 50 to 100`,
-        caption: "Overall scores by five-point range; both graphs use the same vertical scale."
+        caption: "Each bar counts one-on-one debate scorecards in that overall-score range. Higher scores are farther right. Both charts use the same count scale, so more scorecards can produce taller bars."
       })}
     </article>
   `;
@@ -1854,7 +1861,7 @@ function renderRankingMiniHistogram(person) {
     .map((band) => `${band.label}: ${band.count} ${band.count === 1 ? "debate" : "debates"}`).join("; ");
   return `
     <figure class="ranking-mini-chart" data-score-scale="share" data-score-total="${person.appearances}">
-      <figcaption aria-hidden="true">Overall scores <span>0–100% of debates</span></figcaption>
+      <figcaption aria-hidden="true">Overall scores · ${person.appearances} debates <span>Bar height: share of debates (0–100%)</span></figcaption>
       <span class="sr-only" id="ranking-chart-${person.rank}">${escapeHtml(person.name)}’s overall scores across ${person.appearances} matching 1-on-1 debates. ${escapeHtml(summary)}. All other five-point ranges have zero debates. Heights use a shared 0 to 100 percent scale.</span>
       <ol class="profile-score-bars" aria-hidden="true">
         ${distribution.bands.map((band) => {
@@ -3055,7 +3062,7 @@ function renderDebateScoreHistories(histories, maximumBandCount, tone) {
                       {
                         className: "debate-score-histogram",
                         ariaLabel: `${person.name} published 1-on-1 overall score distribution from 50 to 100`,
-                        caption: "Published 1-on-1 overall scores in five-point ranges. Every graph on this page uses the same vertical scale."
+                        caption: "Each bar counts published one-on-one debate scorecards in that overall-score range. Higher scores are farther right; taller bars mean more scorecards. All charts on this page share the same count scale."
                       }
                     )
                   : '<p class="debate-score-empty">No one-on-one scorecards in individual rankings yet.</p>'
