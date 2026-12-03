@@ -17,6 +17,26 @@ export function debateSectionAnchor(index) {
   return `assessed-section-${index + 1}`;
 }
 
+// Reader summaries are reviewed against the published weaknesses, not inferred
+// from score differences or the lowest-scoring individual contribution.
+const biggestGapSummaries = {
+  "dillahunty-ten-bruggencate-reasonable-god-2014": {
+    pro: "Ten Bruggencate did not show that Christian revelation is the only possible basis for knowledge or how people can reliably recognize it.",
+    con: "Dillahunty did not fully explain why past success justifies trusting future predictions without using that same assumption in the explanation."
+  }
+};
+
+export function renderBiggestGapSummary(debate) {
+  const gaps = biggestGapSummaries[debate.id];
+  if (!gaps) return "";
+  return `<aside class="assessment-biggest-gaps" aria-labelledby="biggest-gaps-heading">
+    <h2 id="biggest-gaps-heading">Biggest gaps at a glance</h2>
+    <p>${gaps.pro}</p>
+    <p>${gaps.con}</p>
+    <p class="source-note">One main unresolved weakness from each side’s published assessment, including the higher-scoring case. <a href="#overall-heading">Read the full strengths and weaknesses</a>.</p>
+  </aside>`;
+}
+
 export function assessmentGuide(debate) {
   const sides = ["pro", "con"].map((key) => {
     const moves = (debate.sections || []).flatMap((section, sectionIndex) =>
