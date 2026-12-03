@@ -1,14 +1,14 @@
-import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=a8910e9fea327575";
-import { pageUpdates } from "./data/page-updates.js?v=a8910e9fea327575";
-import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=a8910e9fea327575";
-import { renderAssessmentFaq } from "./data/assessment-faq.js?v=a8910e9fea327575";
-import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=a8910e9fea327575";
-import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=a8910e9fea327575";
-import { topicPreviewText } from "./data/topic-preview.js?v=a8910e9fea327575";
-import { assessmentAiRoles, assessmentGuide, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=a8910e9fea327575";
-import { debateSummaries } from "./data/debate-summaries.js?v=a8910e9fea327575";
-import { avatarsForSpeakerText } from "./data/interlocutors.js?v=a8910e9fea327575";
-import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=a8910e9fea327575";
+import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=f55c134be0ea7726";
+import { pageUpdates } from "./data/page-updates.js?v=f55c134be0ea7726";
+import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=f55c134be0ea7726";
+import { renderAssessmentFaq } from "./data/assessment-faq.js?v=f55c134be0ea7726";
+import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=f55c134be0ea7726";
+import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=f55c134be0ea7726";
+import { topicPreviewText } from "./data/topic-preview.js?v=f55c134be0ea7726";
+import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=f55c134be0ea7726";
+import { debateSummaries } from "./data/debate-summaries.js?v=f55c134be0ea7726";
+import { avatarsForSpeakerText } from "./data/interlocutors.js?v=f55c134be0ea7726";
+import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=f55c134be0ea7726";
 import {
   DEFAULT_IMAGE_ALT,
   DEFAULT_IMAGE_HEIGHT,
@@ -48,7 +48,7 @@ import {
   topicPath,
   topicSeo,
   withPageUpdate
-} from "./seo.js?v=a8910e9fea327575";
+} from "./seo.js?v=f55c134be0ea7726";
 
 const app = document.querySelector("#app");
 let debates = debateSummaries;
@@ -108,7 +108,7 @@ const referencePathRoutePattern = /^\/reference\/(fallacy|bias)\/([a-z0-9-]+)\/?
 
 async function loadDebateAnalytics() {
   if (!debateAnalyticsPromise) {
-    debateAnalyticsPromise = import("./data/debate-analytics.js?v=a8910e9fea327575")
+    debateAnalyticsPromise = import("./data/debate-analytics.js?v=f55c134be0ea7726")
       .then(({ debateAnalytics }) => {
         debates = debateSummaries.map((debate) => ({
           ...debate,
@@ -127,7 +127,7 @@ async function loadDebateAnalytics() {
 
 async function loadSectionScoreExtremes() {
   if (!sectionScoreExtremesPromise) {
-    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=a8910e9fea327575")
+    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=f55c134be0ea7726")
       .then(({ sectionScoreExtremes: loadedSectionScoreExtremes }) => {
         sectionScoreExtremes = loadedSectionScoreExtremes || sectionScoreExtremes;
         return sectionScoreExtremes;
@@ -143,7 +143,7 @@ async function loadSectionScoreExtremes() {
 
 async function loadDebateDetail(id) {
   if (!debateDetailPromises.has(id)) {
-    const promise = import(`./data/debate-details/${id}.js?v=a8910e9fea327575`)
+    const promise = import(`./data/debate-details/${id}.js?v=f55c134be0ea7726`)
       .then(({ debate }) => debate)
       .catch((error) => {
         debateDetailPromises.delete(id);
@@ -158,7 +158,7 @@ async function loadDebateDetail(id) {
 async function loadReferenceAppearances(type, slug) {
   const key = `${type}/${slug}`;
   if (!referenceAppearancePromises.has(key)) {
-    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=a8910e9fea327575`)
+    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=f55c134be0ea7726`)
       .then(({ referenceAppearances }) => {
         referenceAppearanceCache.set(key, referenceAppearances);
         return referenceAppearances;
@@ -1732,8 +1732,8 @@ function renderScoreHistogram(
   distribution,
   {
     className = "",
-    ariaLabel = "Overall score distribution from 50 to 100",
-    caption = "Bar height shows the number of published scorecards in each range."
+    ariaLabel = "Number of debate assessments in each overall-score range, from 50 to 100",
+    caption = "Each debate assessment contributes one overall score. Taller bars mean more assessments with scores in that range; this is not a timeline."
   } = {}
 ) {
   const figureClass = ["profile-score-histogram", className].filter(Boolean).join(" ");
@@ -1741,13 +1741,13 @@ function renderScoreHistogram(
   return `
     <figure class="${escapeHtml(figureClass)}">
       <div class="profile-score-chart">
-        <span class="profile-score-y-label" aria-hidden="true">Scorecards</span>
+        <span class="profile-score-y-label" aria-hidden="true">Assessment count</span>
         <ol class="profile-score-bars" aria-label="${escapeHtml(ariaLabel)}">
           ${distribution.bands
             .map((band) => {
               const height = (band.count / distribution.maximumBandCount) * 100;
               return `
-                <li class="${band.count ? "has-score" : "is-empty"}" data-score-bucket="${escapeHtml(band.label)}" data-score-count="${band.count}" aria-label="${escapeHtml(band.label)}: ${band.count} ${band.count === 1 ? "scorecard" : "scorecards"}">
+                <li class="${band.count ? "has-score" : "is-empty"}" data-score-bucket="${escapeHtml(band.label)}" data-score-count="${band.count}" aria-label="${escapeHtml(band.label)}: ${band.count} ${band.count === 1 ? "assessment" : "assessments"}">
                   <strong class="profile-score-bar-count" aria-hidden="true">${band.count || ""}</strong>
                   <span class="profile-score-bar" aria-hidden="true"><i style="--bar-height: ${height.toFixed(2)}%"></i></span>
                   <span class="profile-score-bucket-label" aria-hidden="true">${escapeHtml(band.label)}</span>
@@ -1757,6 +1757,7 @@ function renderScoreHistogram(
             .join("")}
         </ol>
       </div>
+      <p class="profile-score-x-label">Overall score (out of 100)</p>
       <figcaption>${escapeHtml(caption)}</figcaption>
     </figure>
   `;
@@ -1786,7 +1787,7 @@ ${renderPersonPortrait(person, {named: true, })}
       ${renderScoreHistogram(distribution, {
         className: "comparison-score-histogram",
         ariaLabel: `${person.name} overall score distribution from 50 to 100`,
-        caption: "Overall scores by five-point range; both graphs use the same vertical scale."
+        caption: "Each assessment contributes one score. Taller bars mean more assessments in that score range. Both charts use the same height for the same count."
       })}
     </article>
   `;
@@ -1974,9 +1975,9 @@ function renderProfileDistribution(distribution, appearances, person) {
       <div class="profile-section-heading">
         <div>
           <p class="eyebrow">Score profile</p>
-          <h2 id="profile-distribution-heading">Distribution, not a sequence</h2>
+          <h2 id="profile-distribution-heading">Scores across assessed debates</h2>
         </div>
-        <p>Overall scores are grouped into fixed five-point buckets so every interlocutor uses the same 50–100 scale.</p>
+        <p>This chart counts the speaker’s debate assessments in each score range. For example, 75–79 covers scores from 75 up to, but not including, 80. Team scores are excluded.</p>
       </div>
       <div class="profile-distribution-overview">
         <strong>${escapeHtml(distribution.consistency)}</strong>
@@ -2841,6 +2842,7 @@ function renderAssessmentGuide(debate) {
     <p class="eyebrow">The assessment in brief</p>
     <h2 id="assessment-guide-heading">What decided this assessment?</h2>
     <p class="assessment-guide-summary">${escapeHtml(guide.summary)}</p>
+    ${renderBiggestGapSummary(debate)}
     <p>${escapeHtml(outcome)} <a href="#overall-heading">Read the full overall commentary</a>.</p>
     <div class="assessment-guide-grid">${guide.sides.map((side) => `<article class="assessment-guide-side ${side.key === "pro" ? "teal" : "coral"}">
       <h3>${escapeHtml(side.speaker)}</h3>
@@ -3046,16 +3048,18 @@ function renderDebateScoreHistories(histories, maximumBandCount, tone) {
             <section class="debate-score-profile">
               <div class="debate-score-profile-heading">
                 <h3><a href="${escapeHtml(interlocutorPath(person))}">${escapeHtml(person.name)}</a></h3>
-                <span>${appearances} one-on-one ${appearances === 1 ? "scorecard" : "scorecards"} in individual rankings</span>
+                <span><strong>${appearances}</strong> ${appearances === 1 ? "debate assessment" : "debate assessments"}</span>
               </div>
+              <h4 class="debate-score-chart-title">Scores across assessed debates</h4>
+              <p class="debate-score-sample-note">${appearances === 1 ? "Only one assessed debate: this cannot show a pattern across debates." : appearances > 1 ? "These scores describe the available assessments, not the speaker’s ability in every debate." : "No individual score history is available yet."}</p>
               ${
                 distribution
                   ? renderScoreHistogram(
                       { ...distribution, maximumBandCount },
                       {
                         className: "debate-score-histogram",
-                        ariaLabel: `${person.name} published 1-on-1 overall score distribution from 50 to 100`,
-                        caption: "Published 1-on-1 overall scores in five-point ranges. Every graph on this page uses the same vertical scale."
+                        ariaLabel: `${person.name}: number of debate assessments in each overall-score range, from 50 to 100`,
+                        caption: "Each one-on-one debate assessment contributes one overall score; team scores are excluded. Taller bars mean more assessments in that score range. Both charts use the same height for the same count."
                       }
                     )
                   : '<p class="debate-score-empty">No one-on-one scorecards in individual rankings yet.</p>'
@@ -3587,29 +3591,29 @@ async function route({ focusMain = false } = {}) {
 
   if (backendMatch && !chartSnapshot) {
     chartsPromise ||= Promise.all([
-      import("./data/charts.js?v=a8910e9fea327575"),
-      import("./data/chart-snapshot.js?v=a8910e9fea327575")
+      import("./data/charts.js?v=f55c134be0ea7726"),
+      import("./data/chart-snapshot.js?v=f55c134be0ea7726")
     ]).then(([module, data]) => { chartsModule = module; chartSnapshot = data.chartSnapshot; })
       .catch((error) => { chartsPromise = undefined; throw error; });
     loaders.push(chartsPromise);
   }
 
   if (correctionsMatch && !renderDebateRecommendation) {
-    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=a8910e9fea327575")
+    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=f55c134be0ea7726")
       .then((module) => { renderDebateRecommendation = module.renderDebateRecommendation; })
       .catch((error) => { debateRecommendationPromise = undefined; throw error; });
     loaders.push(debateRecommendationPromise);
   }
 
   if (interlocutorMatch && !biographies) {
-    biographiesPromise ||= import("./data/interlocutor-bios.js?v=a8910e9fea327575")
+    biographiesPromise ||= import("./data/interlocutor-bios.js?v=f55c134be0ea7726")
       .then((module) => { biographies = module; })
       .catch((error) => { biographiesPromise = undefined; throw error; });
     loaders.push(biographiesPromise);
   }
 
   if (insightsMatch && window.location.pathname.includes("/data-and-methods") && !insightsMethodsContent) {
-    insightsMethodsPromise ||= import("./data/insights-methods.js?v=a8910e9fea327575")
+    insightsMethodsPromise ||= import("./data/insights-methods.js?v=f55c134be0ea7726")
       .then((module) => { insightsMethodsContent = module.renderInsightsMethodsContent; })
       .catch((error) => { insightsMethodsPromise = undefined; throw error; });
     loaders.push(insightsMethodsPromise);
@@ -3617,7 +3621,7 @@ async function route({ focusMain = false } = {}) {
 
 
   if (insightsMatch && !insightsContent) {
-    insightsPromise ||= import("./data/insights.js?v=a8910e9fea327575")
+    insightsPromise ||= import("./data/insights.js?v=f55c134be0ea7726")
       .then((module) => { insightsContent = module.renderInsightsContent; initializeWeightExplorer = module.initializeWeightExplorer; })
       .catch((error) => { insightsPromise = undefined; throw error; });
     loaders.push(insightsPromise);
