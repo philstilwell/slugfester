@@ -30,6 +30,8 @@ jobs:
         run: node scripts/build-weight-explorer.mjs --check && node --test tests/weight-explorer.test.mjs
       - name: Verify evidence article and search notifications
         run: node --test tests/evidence-article.test.mjs tests/indexnow.test.mjs
+      - name: Verify documented response-opportunity annotations
+        run: node --test tests/response-opportunity.test.mjs
       - name: Verify the public-only Cloudflare Pages package
         run: node --test tests/build-cloudflare-pages.test.mjs && node scripts/build-cloudflare-pages.mjs
       - run: npm run site:check

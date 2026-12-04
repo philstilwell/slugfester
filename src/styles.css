@@ -6161,6 +6161,43 @@ a {
   margin-top: auto;
 }
 
+.response-opportunity {
+  margin: 0 0 12px;
+  min-width: 0;
+  color: #244b64;
+}
+
+.response-opportunity summary {
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 7px 11px;
+  border: 1px solid #afc8d6;
+  border-radius: 16px;
+  background: #edf5f9;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.45;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.response-opportunity summary:hover {
+  background: #e0eef5;
+}
+
+.response-opportunity summary:focus-visible {
+  outline: 3px solid #244b64;
+  outline-offset: 3px;
+}
+
+.response-opportunity p {
+  margin: 10px 0 0;
+  color: #244b64;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
 .critique {
   position: relative;
   display: inline-flex;
