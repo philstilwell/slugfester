@@ -29,7 +29,26 @@ for (const width of [1440, 390]) {
     await summary.click();
     await expect(badge.locator('p')).toBeVisible();
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
+    const zoomLayout = await page.evaluate(() => {
+      const notes = [...document.querySelectorAll('.response-opportunity')];
+      const pageWidthWithNotes = document.documentElement.scrollWidth;
+      const noteBounds = notes.map(note => {
+        const rect = note.getBoundingClientRect();
+        return { left: rect.left, right: rect.right, overflow: note.scrollWidth - note.clientWidth };
+      });
+      // Compare against the same page without annotations: older page content
+      // can have its own text-zoom limits with different operating-system fonts.
+      notes.forEach(note => { note.hidden = true; });
+      const pageWidthWithoutNotes = document.documentElement.scrollWidth;
+      notes.forEach(note => { note.hidden = false; });
+      return { pageWidthWithNotes, pageWidthWithoutNotes, viewport: document.documentElement.clientWidth, noteBounds };
+    });
+    expect(zoomLayout.pageWidthWithNotes).toBeLessThanOrEqual(zoomLayout.pageWidthWithoutNotes + 1);
+    for (const bounds of zoomLayout.noteBounds) {
+      expect(bounds.left).toBeGreaterThanOrEqual(0);
+      expect(bounds.right).toBeLessThanOrEqual(zoomLayout.viewport + 1);
+      expect(bounds.overflow).toBeLessThanOrEqual(1);
+    }
     await expect(summary).toBeVisible();
   });
 }
