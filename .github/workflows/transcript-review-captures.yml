@@ -1,0 +1,32 @@
+name: Transcript review captures
+on:
+  push:
+    branches: [review/transcript-correction-ui]
+permissions:
+  contents: read
+jobs:
+  review:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock @playwright/test@1.62.1 @axe-core/playwright@4.13.0
+      - run: npx playwright install --with-deps chromium
+      - name: Capture the affected views for inspection
+        run: npx playwright test tests/site-quality/visual-regression.spec.mjs --grep 'visual contract. (debate-scorecard|corrections)$' --update-snapshots=all
+      - uses: actions/upload-artifact@v4
+        with:
+          name: transcript-views-${{ runner.os }}
+          path: |
+            tests/site-quality/visual-regression.spec.mjs-snapshots/corrections-*
+            tests/site-quality/visual-regression.spec.mjs-snapshots/debate-scorecard-*
+          retention-days: 1
+      - name: Exercise the private correction flow
+        run: npx playwright test tests/site-quality/transcript-correction.spec.mjs

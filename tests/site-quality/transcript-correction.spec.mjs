@@ -36,10 +36,12 @@ for (const [width, debateId, side] of [
     expect(await form.evaluate(node => node.checkValidity())).toBe(false);
     const issueType = form.getByLabel("Type of verifiable error");
     await expect(issueType.locator("option")).not.toContainText(["Score or section weighting"]);
-    const policy = page.locator(".correction-report-intro");
+    const policy = page.locator("#report-scorecard-issue .correction-report-intro");
     await expect(policy).toContainText("Slugfester intentionally uses AI assessors");
     await expect(policy).toContainText("humans do not determine scores");
     await expect(policy).toContainText("perceived assessor bias");
+    const heading = policy.getByRole("heading", { name: "Report an error" });
+    expect(await heading.evaluate(node => node.scrollWidth <= node.clientWidth + 1)).toBe(true);
     const bounds = await form.evaluate(node => {
       const viewport = document.documentElement.clientWidth;
       const fields = [...node.querySelectorAll("select, textarea, input:required, button")];
