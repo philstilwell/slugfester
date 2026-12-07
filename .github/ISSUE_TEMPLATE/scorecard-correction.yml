@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping improve Slugfester. A report does not change an assessment automatically; it creates a traceable item that can be checked against the transcript, source data, and site calculations.
+        GitHub issues are public. To contact the administrator privately, use the [correction form](https://slugfester.com/corrections/#report-scorecard-issue). Score challenges require a passage that demonstrates an AI assessor misunderstood the transcript. Human preferences about emphasis, weights or results do not determine scores.
   - type: input
     id: page
     attributes:
@@ -20,11 +20,11 @@ body:
       label: Type of issue
       options:
         - Displayed calculation or average
-        - Score or section weighting
+        - Demonstrable misunderstanding of the transcript
         - Quotation or transcript wording
         - Speaker attribution
         - Source or timestamp link
-        - Fallacy or bias label
+        - Label based on a transcript error
         - Other presentation or accessibility issue
     validations:
       required: true

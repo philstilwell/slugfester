@@ -1,15 +1,15 @@
-import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=1ee04fa19cd0b301";
-import { pageUpdates } from "./data/page-updates.js?v=1ee04fa19cd0b301";
-import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=1ee04fa19cd0b301";
-import { renderResponseOpportunity } from "./data/response-opportunity.js?v=1ee04fa19cd0b301";
-import { renderAssessmentFaq } from "./data/assessment-faq.js?v=1ee04fa19cd0b301";
-import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=1ee04fa19cd0b301";
-import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=1ee04fa19cd0b301";
-import { topicPreviewText } from "./data/topic-preview.js?v=1ee04fa19cd0b301";
-import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=1ee04fa19cd0b301";
-import { debateSummaries } from "./data/debate-summaries.js?v=1ee04fa19cd0b301";
-import { avatarsForSpeakerText } from "./data/interlocutors.js?v=1ee04fa19cd0b301";
-import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=1ee04fa19cd0b301";
+import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=f0ee6345769ce44b";
+import { pageUpdates } from "./data/page-updates.js?v=f0ee6345769ce44b";
+import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=f0ee6345769ce44b";
+import { renderResponseOpportunity } from "./data/response-opportunity.js?v=f0ee6345769ce44b";
+import { renderAssessmentFaq } from "./data/assessment-faq.js?v=f0ee6345769ce44b";
+import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=f0ee6345769ce44b";
+import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=f0ee6345769ce44b";
+import { topicPreviewText } from "./data/topic-preview.js?v=f0ee6345769ce44b";
+import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=f0ee6345769ce44b";
+import { debateSummaries } from "./data/debate-summaries.js?v=f0ee6345769ce44b";
+import { avatarsForSpeakerText } from "./data/interlocutors.js?v=f0ee6345769ce44b";
+import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=f0ee6345769ce44b";
 import {
   DEFAULT_IMAGE_ALT,
   DEFAULT_IMAGE_HEIGHT,
@@ -49,7 +49,7 @@ import {
   topicPath,
   topicSeo,
   withPageUpdate
-} from "./seo.js?v=1ee04fa19cd0b301";
+} from "./seo.js?v=f0ee6345769ce44b";
 
 const app = document.querySelector("#app");
 let debates = debateSummaries;
@@ -109,7 +109,7 @@ const referencePathRoutePattern = /^\/reference\/(fallacy|bias)\/([a-z0-9-]+)\/?
 
 async function loadDebateAnalytics() {
   if (!debateAnalyticsPromise) {
-    debateAnalyticsPromise = import("./data/debate-analytics.js?v=1ee04fa19cd0b301")
+    debateAnalyticsPromise = import("./data/debate-analytics.js?v=f0ee6345769ce44b")
       .then(({ debateAnalytics }) => {
         debates = debateSummaries.map((debate) => ({
           ...debate,
@@ -128,7 +128,7 @@ async function loadDebateAnalytics() {
 
 async function loadSectionScoreExtremes() {
   if (!sectionScoreExtremesPromise) {
-    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=1ee04fa19cd0b301")
+    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=f0ee6345769ce44b")
       .then(({ sectionScoreExtremes: loadedSectionScoreExtremes }) => {
         sectionScoreExtremes = loadedSectionScoreExtremes || sectionScoreExtremes;
         return sectionScoreExtremes;
@@ -144,7 +144,7 @@ async function loadSectionScoreExtremes() {
 
 async function loadDebateDetail(id) {
   if (!debateDetailPromises.has(id)) {
-    const promise = import(`./data/debate-details/${id}.js?v=1ee04fa19cd0b301`)
+    const promise = import(`./data/debate-details/${id}.js?v=f0ee6345769ce44b`)
       .then(({ debate }) => debate)
       .catch((error) => {
         debateDetailPromises.delete(id);
@@ -159,7 +159,7 @@ async function loadDebateDetail(id) {
 async function loadReferenceAppearances(type, slug) {
   const key = `${type}/${slug}`;
   if (!referenceAppearancePromises.has(key)) {
-    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=1ee04fa19cd0b301`)
+    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=f0ee6345769ce44b`)
       .then(({ referenceAppearances }) => {
         referenceAppearanceCache.set(key, referenceAppearances);
         return referenceAppearances;
@@ -2502,9 +2502,10 @@ function renderBackend() {
   });
 }
 
-function correctionReportUrl(debate = null) {
+function correctionReportUrl(debate = null, context = "") {
   const params = new URLSearchParams();
   if (debate?.id) params.set("debate", debate.id);
+  if (context) params.set("context", context);
   const query = params.toString();
   return `${correctionsPath()}${query ? `?${query}` : ""}#report-scorecard-issue`;
 }
@@ -2513,6 +2514,7 @@ function renderCorrections() {
   const params = new URLSearchParams(window.location.search);
   const reportSent = params.get("report") === "sent";
   const selectedDebate = debates.find((debate) => debate.id === params.get("debate"));
+  const feedbackContext = selectedDebate ? (params.get("context") || "").slice(0, 500) : "";
   const reportedPageUrl = selectedDebate
     ? absoluteUrl(debatePath(selectedDebate))
     : "";
@@ -2527,13 +2529,13 @@ function renderCorrections() {
         <div>
           <p class="eyebrow">Accountability</p>
           <h1>Corrections & feedback</h1>
-          <p class="corrections-lede">Report a possible scorecard issue or recommend an online debate for assessment. Submissions go privately to the site administrator; the revision log records selected past corrections.</p>
+          <p class="corrections-lede">Report a demonstrable misunderstanding of the transcript or an objectively verifiable technical issue, or recommend an online debate for assessment. Submissions go privately to the site administrator; the revision log records selected past corrections.</p>
         </div>
         <aside class="corrections-action-card">
-          <span>Found a possible problem?</span>
-          <strong>Send the exact page and evidence.</strong>
+          <span>Did the assessors misunderstand the transcript?</span>
+          <strong>Submit the exact passage and evidence.</strong>
           <p>Specific evidence helps us identify possible issues. There is no guaranteed response or review timeline.</p>
-          <a class="button primary" href="#report-scorecard-issue">Report a possible correction</a>
+          <a class="button primary" href="#report-scorecard-issue">Submit a transcript-based correction</a>
           <a class="button secondary" href="#recommend-a-debate">Recommend a debate</a>
         </aside>
       </section>
@@ -2541,9 +2543,9 @@ function renderCorrections() {
       <section class="correction-report-section" id="report-scorecard-issue" aria-labelledby="correction-report-heading">
         <div class="correction-report-intro">
           <p class="eyebrow">Reader report</p>
-          <h2 id="correction-report-heading">Report a possible scorecard issue</h2>
-          <p>Identify the exact page and explain what appears incorrect. A timestamp, transcript passage, calculation, screenshot link, or other evidence will make the report easier to check.</p>
-          <p><strong>Submitting a report does not guarantee an individual reply or an immediate correction.</strong> All feedback will be considered, but only complaints judged valid will be incorporated into prompts for future reevaluations of the full debate collection. Valid complaints will become general review instructions and safeguards for every assessment and score. The reviewers are independent AI agents called by the administrative AI. <a href="/backend/#assessment-questions">Read the Q&amp;A</a>.</p>
+          <h2 id="correction-report-heading">Report an error</h2>
+          <p>Score challenges are limited to demonstrable misunderstandings, misrepresentations, or misattributions of the transcript. Slugfester intentionally uses AI assessors. Human preferences, perceived assessor bias, choice of emphasis, weighting, and subjective scoring disagreements are not grounds for changing assessments. Human submissions may identify verifiable errors, but humans do not determine scores. A timestamp, transcript passage, calculation, screenshot link, or other evidence will make the report easier to check.</p>
+          <p><strong>Submitting a report does not guarantee an individual reply or an immediate correction.</strong> Only independently verified transcript misunderstandings or objective errors are eligible for correction. Any resulting general safeguards must address verifiable errors, not human preferences or desired scoring outcomes. The reviewers are independent AI agents called by the administrative AI. <a href="/backend/#assessment-questions">Read the Q&amp;A</a>.</p>
           ${selectedDebate ? `<p class="correction-report-context"><strong>Selected scorecard:</strong> Debate ${escapeHtml(selectedDebate.number)} · ${renderDebateTitle(selectedDebate)}</p>` : ""}
         </div>
         <div class="correction-report-card">
@@ -2561,31 +2563,33 @@ function renderCorrections() {
             <label for="reported-page-url">Scorecard page URL</label>
             <input id="reported-page-url" name="page_url" type="url" inputmode="url" autocomplete="url" placeholder="https://slugfester.com/debate/…" maxlength="500" value="${escapeHtml(reportedPageUrl)}" required>
 
-            <label for="scorecard-issue-type">Type of issue</label>
+            <label for="scorecard-issue-type">Type of verifiable error</label>
             <select id="scorecard-issue-type" name="issue_type" required>
               <option value="" selected disabled>Select the closest category</option>
               <option>Displayed calculation or average</option>
-              <option>Score or section weighting</option>
+              <option>Demonstrable misunderstanding of the transcript</option>
               <option>Quotation or transcript wording</option>
               <option>Speaker attribution</option>
               <option>Source or timestamp link</option>
-              <option>Fallacy or bias label</option>
+              <option>Label based on a transcript error</option>
               <option>Other presentation or accessibility issue</option>
             </select>
 
-            <label for="scorecard-observed-problem">What looks wrong?</label>
+            ${feedbackContext ? `<label for="scorecard-argument-context">Selected argument</label>
+            <textarea id="scorecard-argument-context" name="argument_context" rows="4" readonly>${escapeHtml(feedbackContext)}</textarea>` : ""}
+            <label for="scorecard-observed-problem">What specific misunderstanding or objective error occurred?</label>
             <textarea id="scorecard-observed-problem" name="observed_problem" rows="5" maxlength="4000" placeholder="Identify the exact score, passage, label, link, or behavior in question." required></textarea>
 
             <label for="scorecard-supporting-evidence">Supporting evidence</label>
-            <textarea id="scorecard-supporting-evidence" name="supporting_evidence" rows="5" maxlength="4000" placeholder="Include a timestamp, transcript passage, calculation, screenshot link, or source when possible." required></textarea>
+            <textarea id="scorecard-supporting-evidence" name="supporting_evidence" rows="5" maxlength="4000" placeholder="Provide the exact transcript passage and timestamp for score challenges, or reproducible evidence for technical errors." required></textarea>
 
             <label for="scorecard-suggested-correction">Suggested correction <span>(optional)</span></label>
-            <textarea id="scorecard-suggested-correction" name="suggested_correction" rows="3" maxlength="2500" placeholder="Explain what you think the page should show and why."></textarea>
+            <textarea id="scorecard-suggested-correction" name="suggested_correction" rows="3" maxlength="2500" placeholder="Identify the factual correction, not a preferred score."></textarea>
 
             <label for="scorecard-reporter-email">Your email address</label>
             <input id="scorecard-reporter-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
 
-            <button class="button primary" type="submit">Send issue report</button>
+            <button class="button primary" type="submit">Send private correction report</button>
           </form>
           <p class="correction-report-privacy">The report and your email are delivered privately to the site administrator through FormSubmit. Your email is used only for possible follow-up about this report. If a correction is made, it may be summarized in the public revision log.</p>
         </div>
@@ -2802,10 +2806,13 @@ function renderDebateObject(
           </div>
           ${renderMiniScore(debate.sides.pro.name, debate.score.pro, "teal")}
           ${renderMiniScore(debate.sides.con.name, debate.score.con, "coral")}
+          ${preview ? "" : `<div class="scorecard-report">
+            <strong>Did the assessors misunderstand the transcript?</strong>
+            <a class="button secondary" href="${escapeHtml(correctionReportUrl(debate))}" data-document-navigation>Submit a transcript-based correction</a>
+          </div>`}
           <a class="button secondary" href="${escapeHtml(debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">Open YouTube source</a>
           ${(debate.additionalSources || []).map((source) => `<a class="button secondary" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a>`).join("")}
           <a class="assessment-faq-link" href="/backend/#assessment-questions">About these scores · Q&amp;A</a>
-          ${preview ? "" : `<a class="scorecard-correction-link" href="${escapeHtml(correctionReportUrl(debate))}" data-document-navigation>Report a possible scorecard issue</a>`}
         </aside>
       </section>
 
@@ -2822,7 +2829,7 @@ function renderDebateObject(
 
       ${renderDebateScoreProfileGrid(debate)}
 
-      ${debate.sections.map((section, index) => renderSection(section, debate, index)).join("")}
+      ${debate.sections.map((section, index) => renderSection(section, debate, index, preview)).join("")}
       ${renderOverall(debate)}
       ${renderLogicalExtension(debate)}
       ${preview ? "" : renderRelatedDebates(debate)}
@@ -3086,7 +3093,7 @@ function renderQuoteCard(side, quote, tone) {
   `;
 }
 
-function renderSection(section, debate, index = 0) {
+function renderSection(section, debate, index = 0, preview = false) {
   return `
     <section class="debate-section" id="${debateSectionAnchor(index)}">
       <div class="section-title-row">
@@ -3103,8 +3110,8 @@ function renderSection(section, debate, index = 0) {
         ${section.exchanges
           .map(
             (exchange) => `
-              ${renderArgument(exchange.pro, "teal", debate, section, "pro")}
-              ${renderArgument(exchange.con, "coral", debate, section, "con")}
+              ${renderArgument(exchange.pro, "teal", debate, section, "pro", preview)}
+              ${renderArgument(exchange.con, "coral", debate, section, "con", preview)}
             `
           )
           .join("")}
@@ -3122,8 +3129,10 @@ function renderSectionScore(label, score) {
   `;
 }
 
-function renderArgument(argument, tone, debate, section, sideKey) {
+function renderArgument(argument, tone, debate, section, sideKey, preview = false) {
   if (!argument) return "";
+  const speaker = argument.speaker || debate.sides[sideKey].speaker;
+  const context = `${section.title} · ${speaker} (${sideKey}) · ${argument.time} · ${readerArgumentRole(argument.role)} · ${argument.score}/100\n${argument.words}`.slice(0, 500);
 
   return `
     <article class="argument ${tone} side-${sideKey}">
@@ -3139,6 +3148,7 @@ function renderArgument(argument, tone, debate, section, sideKey) {
         ${renderCritique(argument, debate, section, sideKey)}
         ${renderTags(argument.tags, debate, section, sideKey, argument)}
       </div>
+      ${preview ? "" : `<a class="scorecard-correction-link" href="${escapeHtml(correctionReportUrl(debate, context))}" data-document-navigation>Did the assessors misunderstand this argument?</a>`}
     </article>
   `;
 }
@@ -3593,29 +3603,29 @@ async function route({ focusMain = false } = {}) {
 
   if (backendMatch && !chartSnapshot) {
     chartsPromise ||= Promise.all([
-      import("./data/charts.js?v=1ee04fa19cd0b301"),
-      import("./data/chart-snapshot.js?v=1ee04fa19cd0b301")
+      import("./data/charts.js?v=f0ee6345769ce44b"),
+      import("./data/chart-snapshot.js?v=f0ee6345769ce44b")
     ]).then(([module, data]) => { chartsModule = module; chartSnapshot = data.chartSnapshot; })
       .catch((error) => { chartsPromise = undefined; throw error; });
     loaders.push(chartsPromise);
   }
 
   if (correctionsMatch && !renderDebateRecommendation) {
-    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=1ee04fa19cd0b301")
+    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=f0ee6345769ce44b")
       .then((module) => { renderDebateRecommendation = module.renderDebateRecommendation; })
       .catch((error) => { debateRecommendationPromise = undefined; throw error; });
     loaders.push(debateRecommendationPromise);
   }
 
   if (interlocutorMatch && !biographies) {
-    biographiesPromise ||= import("./data/interlocutor-bios.js?v=1ee04fa19cd0b301")
+    biographiesPromise ||= import("./data/interlocutor-bios.js?v=f0ee6345769ce44b")
       .then((module) => { biographies = module; })
       .catch((error) => { biographiesPromise = undefined; throw error; });
     loaders.push(biographiesPromise);
   }
 
   if (insightsMatch && window.location.pathname.includes("/data-and-methods") && !insightsMethodsContent) {
-    insightsMethodsPromise ||= import("./data/insights-methods.js?v=1ee04fa19cd0b301")
+    insightsMethodsPromise ||= import("./data/insights-methods.js?v=f0ee6345769ce44b")
       .then((module) => { insightsMethodsContent = module.renderInsightsMethodsContent; })
       .catch((error) => { insightsMethodsPromise = undefined; throw error; });
     loaders.push(insightsMethodsPromise);
@@ -3623,7 +3633,7 @@ async function route({ focusMain = false } = {}) {
 
 
   if (insightsMatch && !insightsContent) {
-    insightsPromise ||= import("./data/insights.js?v=1ee04fa19cd0b301")
+    insightsPromise ||= import("./data/insights.js?v=f0ee6345769ce44b")
       .then((module) => { insightsContent = module.renderInsightsContent; initializeWeightExplorer = module.initializeWeightExplorer; })
       .catch((error) => { insightsPromise = undefined; throw error; });
     loaders.push(insightsPromise);
