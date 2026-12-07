@@ -758,7 +758,7 @@ addPage(chartsPath(), chartsSeo(), "Explore a manually published snapshot of arg
 addPage(
   correctionsPath(),
   correctionsSeo(),
-  "Report a possible scorecard issue, recommend a debate for assessment, and review the public correction record."
+  "Report a transcript misunderstanding or technical error, recommend a debate for assessment, and review the public correction record."
 );
 
 addPage(

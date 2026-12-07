@@ -789,6 +789,8 @@ a {
 }
 
 .scorecard-correction-link {
+  display: inline-block;
+  padding-block: 8px;
   color: var(--blue);
   font-size: 0.8rem;
   font-weight: 850;
@@ -5213,7 +5215,14 @@ a {
   box-shadow: 0 14px 30px rgba(21, 57, 67, 0.09);
 }
 
+.correction-report-card,
+.correction-report-form,
+.correction-report-form select {
+  min-width: 0;
+}
+
 .correction-report-form {
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   gap: 8px;
 }
@@ -5860,6 +5869,11 @@ a {
   box-shadow: var(--shadow);
 }
 
+.scorecard-report {
+  display: grid;
+  gap: 6px;
+}
+
 .scoreboard > div:first-child {
   padding: 12px;
   background: var(--ink);
@@ -5879,18 +5893,6 @@ a {
   display: block;
   font-size: 2.6rem;
   line-height: 1;
-}
-
-.scoreboard .scorecard-correction-link {
-  justify-self: center;
-  color: var(--muted);
-  font-size: 0.7rem;
-  text-align: center;
-}
-
-.scoreboard .scorecard-correction-link:hover,
-.scoreboard .scorecard-correction-link:focus-visible {
-  color: var(--blue);
 }
 
 .debate-gloves-panel {

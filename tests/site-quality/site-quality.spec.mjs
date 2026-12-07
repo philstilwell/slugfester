@@ -228,11 +228,11 @@ test("the comparison selectors include the boxing-gloves divider", async ({ page
   await expect(divider).toHaveAttribute("alt", "");
 });
 
-test("carries a scorecard into the issue-report form and confirms delivery", async ({ page }) => {
+test("carries a scorecard into the private report form and displays the return confirmation", async ({ page }) => {
   const debatePath = "/debate/craig-oconnor-god-debate-2026/";
   await openRenderedPage(page, debatePath);
 
-  const reportLink = page.getByRole("link", { name: "Report a possible scorecard issue" });
+  const reportLink = page.getByRole("link", { name: "Submit a transcript-based correction" });
   await expect(reportLink).toHaveAttribute(
     "href",
     "/corrections/?debate=craig-oconnor-god-debate-2026#report-scorecard-issue"
@@ -323,5 +323,5 @@ test("core navigation remains available in forced-colors mode", async ({ page })
   await page.emulateMedia({ forcedColors: "active", reducedMotion: "reduce" });
   await openRenderedPage(page, "/corrections/");
   await expect(page.getByRole("link", { name: "Debates", exact: true })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Report a possible correction" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Submit a transcript-based correction" })).toBeVisible();
 });
