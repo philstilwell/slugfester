@@ -4,6 +4,8 @@ Read after the one score pass. Use [the runner](single-debate-runbook.md) for pa
 
 ## 5. Publication reconstruction
 
+Read `docs/assessment-writing-guide.md` before preparing a new contract, checker, or skeleton. New critiques use `Main strength:`, `Main limitation:`, `What remains to be shown:`, and `Why this score:`; new role labels use the reader wording in that guide. Use the shared `hasStructuredCritique` check with `{ labels: Object.values(critiqueLabels) }`, preserving all other prose and source checks. Do not copy historical label lists into new checkers. Frozen runs retain their contracts. Include a plain-language review in the existing pre-submission source-fidelity and score-consistency audit.
+
 Use a fresh isolated publication context that sees only the locked source, resolved judgments, calculated scores, and current display contract. It may not change identity, inventory, adjudication, or scores.
 
 Append one debate object to `src/data/debates.js` that follows the current repository schema. Normally include:
@@ -17,6 +19,8 @@ Append one debate object to `src/data/debates.js` that follows the current repos
 - A valid topic category and unique speaker-free label.
 - A separate human-readable position label and frozen person identity for each side: `sides.<side>.name` is the position, while `sides.<side>.speaker` is the interlocutor. Validate both and reject records where the two fields are identical.
 - For a primary-speaker exception, a reader-facing source note that names the excluded host participation and states that neither side was scored on the excluded intervention or its directly dependent replies.
+
+Read every proposed featured quote without its supporting context: it must still express a complete thought and fairly represent the speaker’s point. Reject mid-sentence fragments and excerpts that omit a meaning-changing challenge, condition, or qualification. The context may identify a referent or explain the setting, but must not finish the quotation’s argument. Verify adjacent source sentences before accepting the excerpt; a word-count or exact-substring pass does not establish completeness. Preserve source words and the active contract’s punctuation rules.
 
 Update `src/data/interlocutors.js` for genuinely new speakers without creating an avatar. Preserve fallback behavior and make later avatar integration straightforward.
 

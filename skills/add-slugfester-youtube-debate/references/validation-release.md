@@ -2,6 +2,8 @@
 
 Read when the candidate is ready for local integration. Use the same maintained browser replay locally and live.
 
+Use the maintained release commands and recovery rules in [efficient-execution.md](efficient-execution.md). Baseline compatibility belongs at intake; do not discover missing local tools/caches or an existing historical-control conflict for the first time after scoring. Keep the actual assessment and all required checks unchanged.
+
 For every public release, also read the target repository's `docs/hosting/cloudflare-pages-publication.md`. It defines the Cloudflare production build, committed-revision check, public deployment marker, and configuration boundaries. GitHub Pages is no longer the production host.
 
 ## 6. Historical-audit compatibility
@@ -65,7 +67,7 @@ npm run assessment:standalone:content-parity:check
 npm run assessment:standalone:rhetorical-tags:check
 ```
 
-The first command authenticates the new debate. The second replays every registry record marked `published-and-frozen`; run it again before push from a clean checkout or export of the actual committed files, without ignored caches or untracked evidence. If the audit requires Git history, provide the authentic repository history read-only; do not copy missing working files into the replay to make it pass.
+The first command authenticates the new debate. The second replays every registry record marked `published-and-frozen`. Before the first commit, run `standalone-release.mjs package --source index --output NEW_DIRECTORY` against the exact staged files; repeat after any staged-tree change. After committing and before pushing, run `standalone-release.mjs package --source HEAD --output NEW_DIRECTORY`. These maintained exports provide authentic history to the read-only auditor without ignored caches or untracked evidence. Do not copy missing working files into a replay to make it pass.
 
 Before commit, compare the candidate with an independent 25-debate production window. Check motion-question consistency, per-card and mean argument depth, summary and other card lengths, section-row density, side-card imbalance, semantic section IDs, critique boilerplate, Overall Commentary depth, AI Extension depth, and AI Contribution nonformulaic prose across both sides. Correct accidental drift; retain evidence-led outliers only with an explicit metric-level audit rationale. Do not accept a thin or templated record merely because its means and overlap counts lie inside the reference range. When multiple standalone additions are being audited, exclude all of those targets from the benchmark.
 

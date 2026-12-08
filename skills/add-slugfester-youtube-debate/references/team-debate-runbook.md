@@ -2,7 +2,11 @@
 
 Use this mode only for a new recording organized as two opposing teams with stable, source-confirmed membership. It overrides the dyadic-only eligibility restriction for that authorized run, not for historical reassessment or a panel. Read the repository's `docs/assessment-standalone-team-debate-v1.md` and `docs/assessment-multi-speaker-approximation-workflow-v1.md` completely. If the new-record profile and its end-to-end validators are not implemented, complete that implementation before claiming the lane is publication-ready.
 
+The maintained new-record lane is `standalone-team-v2`: read `docs/assessment-standalone-team-v2-runner.md` and use `scripts/standalone-team-workflow-v2.mjs`. It already supports source preparation through publication, independent review, and local/live replay. Use `standalone-workflow.mjs` only for its shared reading, authentication, memory handoff, and timing commands. Authenticate an older resumed run's own workflow instead of silently converting it. Complete the [readiness checks](efficient-execution.md) before freezing new worker plans.
+
 Retain the ordinary single-debate runbook except where the repository's team extension explicitly supplies the alternate inventory, judgment, scoring, attribution, and disclosure contracts. Keep the historical multi-speaker census unchanged. Use a dedicated standalone registry profile, never a false dyadic flag or a counterfeit campaign batch.
+
+Before preparing a new publication contract or writing packet, read and hash-pin the repository’s `docs/assessment-writing-guide.md` in the writer’s allowed inputs. Use its clearer headings and role labels with the same length, source-fidelity, speaker-ownership, and score checks. Keep it out of blind judgment packets and retain existing frozen contracts.
 
 The team is the scoring unit; each argument retains its actual speaker. Select repeated inferences once, document excluded repetitions, and score a later teammate's move only for its distinct incremental contribution. Freeze these decisions before independent judgments and require an independent full-source inventory audit. Attribute fallacies and biases to the actual move and speaker, without guilt by association or an extra score penalty.
 
