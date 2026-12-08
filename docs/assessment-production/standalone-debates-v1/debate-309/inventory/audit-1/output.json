@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0-team-inventory-rejection",
+  "protocolId": "assessment-production-multi-speaker-approximation-v1",
+  "status": "rejected-inventory-preserved",
+  "debateNumber": "309",
+  "debateId": "knechtle-law-god-evil-morality-2020",
+  "reviewerRole": "independent-score-blind-inventory-auditor",
+  "assessmentModel": "5.6 Sol",
+  "reasoningEffort": "low",
+  "inventorySha256": "e795f2eb0d4c5773af7d03db88a52201acff2906d6a539657d40991b4fce7516",
+  "sourceLocks": {
+    "transcriptSha256": "a4b1ee9ba2089e701dce22b061567454f2713cb4bb08f16878227a20ff1292aa",
+    "eventsSha256": "e8235067bd1251ef44a5313c50cbf333cd1a8c5d4e229e82ed7bc3441496054a"
+  },
+  "isolation": {
+    "legacyAssessmentsUnavailable": true,
+    "calculatedTotalsUnavailable": true,
+    "winnerLabelsUnavailable": true,
+    "primaryJudgmentsUnavailable": true,
+    "publicationProseUnavailable": true,
+    "otherDebatesUnavailable": true,
+    "contaminationDetected": false
+  },
+  "findings": [
+    {
+      "findingId": "audio-m10-interleaved-opposing-speech",
+      "category": "speaker-ownership",
+      "severity": "material",
+      "rationale": "Move m10 assigns the whole excerpt to Stephen Law and says the analogy is delivered continuously, but the preserved audio review identifies substantive Cliffe Knechtle interruptions around 1892.45–1893.20 and 1899.25–1904.70 seconds. The damaged caption wording combines Cliffe's statement that he has unanswered questions with Law's analogy, so the frozen span and attribution basis do not reliably separate opposing speech or bar those words from Law's evidence.",
+      "relatedMoveIds": [
+        "m10"
+      ],
+      "correctionRequired": true,
+      "resolved": false
+    },
+    {
+      "findingId": "omitted-law-conceptual-god-objection",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "Law's first direct answer to why he rejects the Judeo-Christian God, at events 307–336, argues that the very idea of God contains tensions or apparent contradictions and varies materially across personal, nonpersonal, omnipotent, and qualified conceptions. This is a distinct motion-level reason for nonbelief, not a repetition of the later evidential problem of evil or the flexible-explanation analogy, yet no selected move preserves it.",
+      "relatedMoveIds": [
+        "m04",
+        "m10"
+      ],
+      "correctionRequired": true,
+      "resolved": false
+    },
+    {
+      "findingId": "omitted-law-omnipotence-causal-reply",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "Immediately before m27, Law answers Cliffe's claim that God did not kill the children by arguing that an all-powerful God is in control, knows what is happening, and can prevent it (events 1898–1902). That causal and culpability reply is the actual live premise to which Cliffe's free-will answer responds. Omitting it makes m27's response link to the much broader m15 skip the decisive intermediate objection and weakens the auditable burden-and-response chain.",
+      "relatedMoveIds": [
+        "m15",
+        "m27",
+        "m28"
+      ],
+      "correctionRequired": true,
+      "resolved": false
+    },
+    {
+      "findingId": "omitted-law-fall-original-sin-reply",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "After m29 denies that the fall requires a universe under ten thousand years old, Law immediately narrows his challenge to the need for Adam, Eve, and original sin and rejects that historical commitment (events 1918–1923). This is the opponent's substantive follow-up to the selected fall defense and age denial, not repetition of m30, but the inventory ends the exchange at m29 and leaves the selected affirmative reply without its actual closing answer.",
+      "relatedMoveIds": [
+        "m31",
+        "m30",
+        "m29"
+      ],
+      "correctionRequired": true,
+      "resolved": false
+    },
+    {
+      "findingId": "omitted-law-flourishing-account",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "When pressed to state what informs his conduct, Law gives a positive account centered on helping people flourish and avoiding suffering, while expressly declining commitment to a single comprehensive ethical theory (events 1549–1579). This directly answers the affirmative worldview-and-conduct challenge and is distinct from m22's burden calibration, m25's three-way distinction, and m14's moral-autonomy argument. Its omission understates the con side's affirmative response in the authority and conduct exchange.",
+      "relatedMoveIds": [
+        "m22",
+        "m25",
+        "m14"
+      ],
+      "correctionRequired": true,
+      "resolved": false
+    },
+    {
+      "findingId": "m27-response-link-misses-live-target",
+      "category": "response-link",
+      "severity": "material",
+      "rationale": "Move m27 is linked only to m15, although its source turn answers Law's immediately preceding claim that a powerful, knowing God could prevent the children's deaths. Because that live opposing claim is absent from the inventory, the current respondsToIds field cannot represent the actual local exchange. The response structure must be corrected together with preservation of the omitted causal reply.",
+      "relatedMoveIds": [
+        "m15",
+        "m27"
+      ],
+      "correctionRequired": true,
+      "resolved": false
+    }
+  ],
+  "correctionHistory": [],
+  "verdict": "reject",
+  "approvedForScoring": false,
+  "audit": {
+    "completeTranscriptReviewed": true,
+    "allLoadBearingMovesChecked": true,
+    "speakerOwnershipChecked": true,
+    "opportunityCoverageChecked": true,
+    "formatFitnessChecked": true,
+    "scoreBlind": true
+  }
+}

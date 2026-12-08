@@ -1,0 +1,32 @@
+{
+  "status": "reviewed-immutable-evidence-whitespace-only",
+  "fullCheckExitCode": 2,
+  "diagnostics": [
+    "docs/assessment-production/standalone-debates-v1/control-snapshots/64a66f21d38aec102256ffc4965a25b47d85341fe7e1610974df9f6e3a864bef/assessment-production-workflow.md:48: new blank line at EOF.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/validation/release/local-browser-replay.log:5: new blank line at EOF.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/adjudication/reader.txt:6182: trailing whitespace.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/adjudication/reader.txt:6298: trailing whitespace.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/publication/reader.txt:13841: trailing whitespace.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/publication/reader.txt:13957: trailing whitespace.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/rhetorical-adjudication/reader.txt:4494: trailing whitespace.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/rhetorical-adjudication/reader.txt:6669: trailing whitespace.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/rhetorical/reader.txt:4010: trailing whitespace.",
+    "docs/assessment-production/standalone-debates-v1/debate-309/workflow/rhetorical/reader.txt:6185: trailing whitespace."
+  ],
+  "reason": "Eight trailing-space warnings occur inside hash-pinned reviewer packets; two end-of-file blank lines occur in an exact historical document snapshot and a preserved failed-run log. Changing them would invalidate authenticated evidence. All editable source and publication files pass the unchanged whitespace check.",
+  "editableFilesCommand": [
+    "git",
+    "diff",
+    "--cached",
+    "--check",
+    "--",
+    ".",
+    ":(exclude)docs/assessment-production/standalone-debates-v1/control-snapshots/64a66f21d38aec102256ffc4965a25b47d85341fe7e1610974df9f6e3a864bef/assessment-production-workflow.md",
+    ":(exclude)docs/assessment-production/standalone-debates-v1/debate-309/validation/release/local-browser-replay.log",
+    ":(exclude)docs/assessment-production/standalone-debates-v1/debate-309/workflow/adjudication/reader.txt",
+    ":(exclude)docs/assessment-production/standalone-debates-v1/debate-309/workflow/publication/reader.txt",
+    ":(exclude)docs/assessment-production/standalone-debates-v1/debate-309/workflow/rhetorical-adjudication/reader.txt",
+    ":(exclude)docs/assessment-production/standalone-debates-v1/debate-309/workflow/rhetorical/reader.txt"
+  ],
+  "editableFilesExitCode": 0
+}

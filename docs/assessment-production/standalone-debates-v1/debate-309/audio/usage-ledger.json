@@ -1,0 +1,440 @@
+{
+  "status": "all-planned-calls-successful",
+  "createdAt": "2026-12-08T00:48:59.186657+00:00",
+  "model": "gpt-4o-transcribe-diarize",
+  "approvedCumulativeMaximumUsd": 2,
+  "successfulCalls": 18,
+  "failedOrTransportUncertainCalls": 0,
+  "automaticRetries": 0,
+  "pilotEstimatedUsageCostUsd": 0.052965,
+  "selectedClipEstimatedUsageCostUsd": 0.578565,
+  "knownSuccessfulCallEstimatedUsd": 0.63153,
+  "maximumPossibleEstimatedUsd": 0.63153,
+  "invoiceVerified": false,
+  "pricing": {
+    "inputPerMillionUsd": 2.5,
+    "outputPerMillionUsd": 10,
+    "source": "https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize",
+    "checkedAt": "2026-12-08T00:31:00Z"
+  },
+  "pilot": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/pilot-usage.json",
+    "sha256": "14854c8234ac2e1f0822aa288e6a4969764bb31b5deeeeba99ce97963500cf30",
+    "bytes": 1316
+  },
+  "verificationPlan": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/verification-plan.json",
+    "sha256": "401907eccfab52aae1fd80d4a0783b29c111c4b47cf3cfc0fdd0f1826ae635bf",
+    "bytes": 9616
+  },
+  "results": [
+    {
+      "clipId": "clip-01",
+      "startSeconds": 320.96,
+      "endSeconds": 378.08,
+      "inputSha256": "6f6af6996b3ff81b6e2804ea1185071658ab1285ab02f7bd074fdf6ed9d3f305",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-01.json",
+        "sha256": "f1ce5d7c9e78fb552a1cda89c5aed4e12f3f06f4591c8dfb24f71585fcc0fd3c",
+        "bytes": 2774
+      },
+      "usage": {
+        "input_tokens": 1408,
+        "output_tokens": 1612,
+        "total_tokens": 3020,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 1297,
+          "text_tokens": 111
+        }
+      },
+      "estimatedUsageCostUsd": 0.019639999999999998,
+      "privateRequestSha256": "c54f7821f8bce7bdc6b850e6759c1f0d972dc6844d2762da7248fc942f6ed2c1",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-02",
+      "startSeconds": 572.08,
+      "endSeconds": 608.959,
+      "inputSha256": "1414eb73ea7d374c48bca383c3f3542f704a3b7f316dfef0b4aa4dc5b45f9c9a",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-02.json",
+        "sha256": "4ec61939b18c69de50688bbebb5367db413698e7d88bb4eab0322fc96d4f42c8",
+        "bytes": 4826
+      },
+      "usage": {
+        "input_tokens": 930,
+        "output_tokens": 1222,
+        "total_tokens": 2152,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 856,
+          "text_tokens": 74
+        }
+      },
+      "estimatedUsageCostUsd": 0.014544999999999999,
+      "privateRequestSha256": "93f14e22f110b96f1dffe1d311b24d7432cf26c31929ffe9063e1ca4ff475590",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-03",
+      "startSeconds": 799.92,
+      "endSeconds": 945.04,
+      "inputSha256": "2a57900b8d35f49402141040991cc951b0bae46f9a0c74d4a4e3280ef252c7e9",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-03.json",
+        "sha256": "742dcfddd889dd0f4a0726c7a15f3e56697af3c956d0bab49d09eb0a74d569be",
+        "bytes": 8777
+      },
+      "usage": {
+        "input_tokens": 3126,
+        "output_tokens": 4208,
+        "total_tokens": 7334,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 2904,
+          "text_tokens": 222
+        }
+      },
+      "estimatedUsageCostUsd": 0.049895,
+      "privateRequestSha256": "5d0b0b8a0360e6b9a1d5e387cbba7048742ce8362d876148bf77301ed7880290",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-04",
+      "startSeconds": 1012.8,
+      "endSeconds": 1074.0,
+      "inputSha256": "8ffec403b0243df2d473c0682d2bace65789bd9f3a7fa9e0159f14e143f1e289",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-04.json",
+        "sha256": "2665f326e65d2b8eaf61be8aa8aa0a874a611e9d0380db69153d94756d2c27df",
+        "bytes": 3268
+      },
+      "usage": {
+        "input_tokens": 1449,
+        "output_tokens": 1784,
+        "total_tokens": 3233,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 1335,
+          "text_tokens": 114
+        }
+      },
+      "estimatedUsageCostUsd": 0.021462500000000002,
+      "privateRequestSha256": "af4c94cd8c50bfd70f2ac62080b26b8e004b2d8d1af64161c0284ba42692c56c",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-05",
+      "startSeconds": 1221.52,
+      "endSeconds": 1288.88,
+      "inputSha256": "e4573da487bcb56a102c68f9cd257cecf4f7df9f4061a22dd71891e1f3aa0fab",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-05.json",
+        "sha256": "5b09468a583110e1c6ce31bf2f188909518f7a5ad510e9970a3574b9d048ae3b",
+        "bytes": 6812
+      },
+      "usage": {
+        "input_tokens": 1514,
+        "output_tokens": 2153,
+        "total_tokens": 3667,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 1403,
+          "text_tokens": 111
+        }
+      },
+      "estimatedUsageCostUsd": 0.025315,
+      "privateRequestSha256": "74cbab3e08c1145fd6776ae0de4059bed6496f2a173c5cbc93cb60d12a49b53e",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-06",
+      "startSeconds": 1314.24,
+      "endSeconds": 1345.52,
+      "inputSha256": "ecd8519e257303a5461e9de0ee93cb0624fb1c16b5e0bb957aed6e7e611f57a5",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-06.json",
+        "sha256": "314fb6b15241d7cb570bcfe22a93116ff9a0b0153f0cbc707579a9b4cfad86e2",
+        "bytes": 2338
+      },
+      "usage": {
+        "input_tokens": 861,
+        "output_tokens": 938,
+        "total_tokens": 1799,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 789,
+          "text_tokens": 72
+        }
+      },
+      "estimatedUsageCostUsd": 0.0115325,
+      "privateRequestSha256": "5da91d25a9fd53d8e98c525f15e00002322753f3ffec9396f02bcc8e4cc8e188",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-07",
+      "startSeconds": 1568.0,
+      "endSeconds": 1662.32,
+      "inputSha256": "7a34c4b5f6c423a371d92e30fce47f2099f135e1a124d93a7a0353b4822e9b22",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-07.json",
+        "sha256": "9cf45f43cf2cc447f562a6845379ed8122ee75617fd841b7ebc5439d1c5f8d95",
+        "bytes": 7820
+      },
+      "usage": {
+        "input_tokens": 2050,
+        "output_tokens": 2850,
+        "total_tokens": 4900,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 1902,
+          "text_tokens": 148
+        }
+      },
+      "estimatedUsageCostUsd": 0.033625,
+      "privateRequestSha256": "0258a752206ba6b218a6787c3b543ca9fd4673f3fbb67c1ff968efd896b80af7",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-08",
+      "startSeconds": 1854.72,
+      "endSeconds": 2003.36,
+      "inputSha256": "2a715dac59114d791557964f326449923ca4b44590a70a2b0508dc3d618c7898",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-08.json",
+        "sha256": "0788da31b30667b39bceb0509e7c75e49cd2e7d8ec1ddcae6390e83c41b0e029",
+        "bytes": 20625
+      },
+      "usage": {
+        "input_tokens": 3170,
+        "output_tokens": 4867,
+        "total_tokens": 8037,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 2936,
+          "text_tokens": 234
+        }
+      },
+      "estimatedUsageCostUsd": 0.056595,
+      "privateRequestSha256": "8d11a9ff05e861898e1e3e6f4ddae19dcf641912719f75fc28567a4e5c71f856",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-09",
+      "startSeconds": 2190.48,
+      "endSeconds": 2233.839,
+      "inputSha256": "c45c5cba3be9274eacd993ede3f09b0560622e59ddb3c7fd67c2cbfee98cd39c",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-09.json",
+        "sha256": "a36dc342330445868e1f4817084d58695535e8eb87c4ac67bd064471fb56f636",
+        "bytes": 6377
+      },
+      "usage": {
+        "input_tokens": 1283,
+        "output_tokens": 1533,
+        "total_tokens": 2816,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 1163,
+          "text_tokens": 120
+        }
+      },
+      "estimatedUsageCostUsd": 0.0185375,
+      "privateRequestSha256": "4964a4974e43d4949e9787b7220242a8e723b7eaafb4ed481f8fe20511a7de75",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-10",
+      "startSeconds": 2306.64,
+      "endSeconds": 2356.72,
+      "inputSha256": "cdfc0867a1ceec458a824d08aba679a879659cf2eddd7def0c9e7df8d7fb8299",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-10.json",
+        "sha256": "176153e31b5b16a97c3c1906c1189d3935283c069456ff7a789765a7489e8415",
+        "bytes": 6434
+      },
+      "usage": {
+        "input_tokens": 1342,
+        "output_tokens": 1681,
+        "total_tokens": 3023,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 1228,
+          "text_tokens": 114
+        }
+      },
+      "estimatedUsageCostUsd": 0.020165,
+      "privateRequestSha256": "f4f3d96d6e76f6ead8b722e75e5efbf40c68cde52b97726d91a65b06a1548cf5",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-11",
+      "startSeconds": 2383.44,
+      "endSeconds": 2497.599,
+      "inputSha256": "dc9d5b08c8bbbb30b23946bf0ab9ae764bca7274d4ae5899d78364a01a5f5fd0",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-11.json",
+        "sha256": "066b9b11e13821953dab73ae955753c63607b56b7f085ce51914bf983d4274b9",
+        "bytes": 11193
+      },
+      "usage": {
+        "input_tokens": 3059,
+        "output_tokens": 3560,
+        "total_tokens": 6619,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 2821,
+          "text_tokens": 238
+        }
+      },
+      "estimatedUsageCostUsd": 0.0432475,
+      "privateRequestSha256": "07d5a3c93f4ec1389fa8b2e09e9d9cd1c1d5a8b6acfa1ac16780a700f1b27f29",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-12",
+      "startSeconds": 2535.359,
+      "endSeconds": 2687.119,
+      "inputSha256": "04606f6da6c6ed3254b40bc81d52dee75a4de00776ceba20de2d2fe334ea1c2a",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-12.json",
+        "sha256": "b4a44608f485629fdb3db4faf83df4c9cb200aebf12cf5a03eaec138ccdf550b",
+        "bytes": 10909
+      },
+      "usage": {
+        "input_tokens": 3454,
+        "output_tokens": 4527,
+        "total_tokens": 7981,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 3202,
+          "text_tokens": 252
+        }
+      },
+      "estimatedUsageCostUsd": 0.053904999999999995,
+      "privateRequestSha256": "f4c17e10fe7ad77acf7f959f7ce71ed75964a000a04b55b721bbd98087ae820d",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-13",
+      "startSeconds": 2685.119,
+      "endSeconds": 2838.88,
+      "inputSha256": "a1a7e33d6e0af950b9fa01a291a91e25e5308709f9dcf8c69c3f8b06f67b87cb",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-13.json",
+        "sha256": "9458b11a591eb7e4586b3c7a73e951419752247dc4ff1c00093501519eb59b74",
+        "bytes": 12047
+      },
+      "usage": {
+        "input_tokens": 3772,
+        "output_tokens": 4763,
+        "total_tokens": 8535,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 3468,
+          "text_tokens": 304
+        }
+      },
+      "estimatedUsageCostUsd": 0.05706,
+      "privateRequestSha256": "6401e577f82f751030f3f2cb0f56c201ab545fa51f5e68284da54da4b792e036",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-14",
+      "startSeconds": 2998.4,
+      "endSeconds": 3060.64,
+      "inputSha256": "ac45c9df3ef194665784ef0849d2a30c6909b431bca33d2dfdaa9e32b1ee02e6",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-14.json",
+        "sha256": "eafe02c6d7371f9f9832ce4c7e4f10069ff2534388bafbf18139f03249bae4d0",
+        "bytes": 5275
+      },
+      "usage": {
+        "input_tokens": 1748,
+        "output_tokens": 1977,
+        "total_tokens": 3725,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 1592,
+          "text_tokens": 156
+        }
+      },
+      "estimatedUsageCostUsd": 0.024139999999999998,
+      "privateRequestSha256": "689d2e594d674efa3aa49e528c2557917a5b6d91644e34399e942b7e097af0b6",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-15",
+      "startSeconds": 3249.44,
+      "endSeconds": 3376.319,
+      "inputSha256": "7ffb48c8e3a1b46db33cad0caed1b08d446cf8f4d6d0846763b82ba9c1a20ef9",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-15.json",
+        "sha256": "7577e759b4506fe8709931d94dbfc455cfc122ccd42d1c7e6d0b0fc9f936ad66",
+        "bytes": 8929
+      },
+      "usage": {
+        "input_tokens": 2669,
+        "output_tokens": 3737,
+        "total_tokens": 6406,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 2484,
+          "text_tokens": 185
+        }
+      },
+      "estimatedUsageCostUsd": 0.0440425,
+      "privateRequestSha256": "5f7138dcebfccdb2dbeb7d5003cac59b2561fdb91b29abce2991657d2704cc57",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-16",
+      "startSeconds": 3645.68,
+      "endSeconds": 3760.44,
+      "inputSha256": "f33f4b65f8f1d2c67c69ffabe64be23d542c83728788840c229ebc0670889875",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-16.json",
+        "sha256": "1563e1818b46210f040c110c2c9b0614ed4572b917c82304d35b06c88f1a6cce",
+        "bytes": 9209
+      },
+      "usage": {
+        "input_tokens": 2823,
+        "output_tokens": 3504,
+        "total_tokens": 6327,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 2595,
+          "text_tokens": 228
+        }
+      },
+      "estimatedUsageCostUsd": 0.0420975,
+      "privateRequestSha256": "1ecb2b6cb5d5d1ce82abe521973e606b75847adeafa6bc362278efa0d0c5b311",
+      "automaticRetries": 0
+    },
+    {
+      "clipId": "clip-17",
+      "startSeconds": 3758.44,
+      "endSeconds": 3875.2,
+      "inputSha256": "1eef5aa52a1acef03701e82b5cc9ee1d54866e68dbd7e946a2fe5ed4b956dc7e",
+      "response": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/transcriptions/clip-17.json",
+        "sha256": "e4fe72d0acbb3b0a645c124e7209731d3fb09947ca079ab9d905524b197a353c",
+        "bytes": 13142
+      },
+      "usage": {
+        "input_tokens": 2540,
+        "output_tokens": 3641,
+        "total_tokens": 6181,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 2365,
+          "text_tokens": 175
+        }
+      },
+      "estimatedUsageCostUsd": 0.04276,
+      "privateRequestSha256": "180c272758d4cb9a03976e648f6378edbae7d8c1a1aba61007a717167bbdd3a8",
+      "automaticRetries": 0
+    }
+  ]
+}

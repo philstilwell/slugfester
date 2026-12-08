@@ -1,0 +1,13 @@
+{
+  "status": "passed-controller-isolation-review",
+  "execution": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/judgments/pass-b/execution.json",
+    "sha256": "d57d3898903591641ada6a07ebd51b810b238fb1302c0fcae29cb2252bf38083",
+    "bytes": 19052
+  },
+  "agentPath": "/root/primary_b309",
+  "forkTurns": "none",
+  "toolAccessReviewed": true,
+  "prohibitedInputsAbsent": true,
+  "notes": "Controller inspected all actual tool inputs and the successive candidate diffs. The fresh worker read only its frozen plan and entire allowed reader, then used its own in-memory candidate with maintained checker/handoff tools and controller messages about source/rubric scope. No other primary output, score, winner, other debate, web, credential or paid tool was accessed. Three unsaved editorial candidates are preserved; all original numerical ratings and non-rationale fields were retained, with source-specific explanations corrected in the same initial context before one exact-byte save."
+}

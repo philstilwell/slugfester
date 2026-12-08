@@ -64,6 +64,13 @@ function assertFileRecord(record, label = record.path) {
 
 let repositoryOnlyHashLocksChecked = 0;
 
+// Authenticate the historical workflow document by its exact committed bytes.
+// This allowlist cannot substitute snapshots for source or assessment evidence.
+const versionedWorkflowHashes = new Set([
+  "41a61ee605bc1dfd4f21a5738c709560a98c9598fe16c2b385d013cdbb43a3ee",
+  "64a66f21d38aec102256ffc4965a25b47d85341fe7e1610974df9f6e3a864bef"
+]);
+
 function assertFrozenSourceHash(file, expectedHash, label) {
   assert.match(expectedHash, /^[0-9a-f]{64}$/, `${label}: invalid frozen SHA-256`);
   const isIgnoredCampaignCache = file.startsWith(".assessment-cache/captions/")
@@ -75,7 +82,11 @@ function assertFrozenSourceHash(file, expectedHash, label) {
     return;
   }
   assert.equal(existsSync(path.join(ROOT, file)), true, `${label}: source file is missing${isIgnoredLocalEvidence ? "; use --repository-only in a clean checkout without the local campaign evidence cache" : ""}`);
-  assert.equal(sha256(bytes(file)), expectedHash, `${label}: frozen source changed`);
+  let content = bytes(file);
+  if (sha256(content) !== expectedHash && file === "docs/assessment-production-workflow.md" && versionedWorkflowHashes.has(expectedHash)) {
+    content = bytes(`docs/assessment-production/standalone-debates-v1/control-snapshots/${expectedHash}/assessment-production-workflow.md`);
+  }
+  assert.equal(sha256(content), expectedHash, `${label}: frozen source changed`);
 }
 
 function walk(directory, output = []) {

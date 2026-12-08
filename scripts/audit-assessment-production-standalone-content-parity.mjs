@@ -5,6 +5,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 
 import { debates } from "../src/data/debates.js";
+import { hasStructuredCritique } from "../src/data/critique-format.js";
 import { readVerifiedQuoteRecord } from "./lib/featured-quote-correction.mjs";
 
 const ROOT = process.cwd();
@@ -184,12 +185,6 @@ function referenceRanges(referenceDebates) {
 }
 
 function validateHardContract(debate, ranges) {
-  const labels = [
-    "Strongest feature:",
-    "Principal limitation:",
-    "Live burden:",
-    "Locked score:"
-  ];
   const moves = publishedMoves(debate);
   const argumentWordCounts = moves.map((move) => wordCount(move.words));
   const argumentWordsMean = roundedMean(argumentWordCounts);
@@ -209,16 +204,7 @@ function validateHardContract(debate, ranges) {
       wordCount(move.critique) >= 105 && wordCount(move.critique) <= 130
     );
     assert.ok(move.critique.length >= 880);
-    const parts = move.critique
-      .split(/(?=Principal limitation:|Live burden:|Locked score:)/)
-      .map((part) => part.trim());
-    assert.equal(parts.length, 4);
-    assert.ok(
-      parts.every(
-        (part, index) =>
-          part.startsWith(labels[index]) && /[.!?]$/.test(part)
-      )
-    );
+    assert.ok(hasStructuredCritique(move.critique));
     assert.equal((move.critique.match(/[.!?](?=\s|$)/g) ?? []).length, 4);
     assert.equal(/[\u3400-\u9fff\uac00-\ud7af\ufffd]/u.test(move.critique), false);
   }

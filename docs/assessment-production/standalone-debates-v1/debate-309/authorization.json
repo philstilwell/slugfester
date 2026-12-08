@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0-standalone-team-authorization",
+  "validationProfile": "team-approximation-v1",
+  "workflowProfile": "standalone-team-v2",
+  "status": "source-and-inventory-authorized",
+  "authorizedAt": "2026-12-07T23:58:21.014Z",
+  "userAuthorization": "The user explicitly instructed: “Yes—score Cliffe and Stuart jointly against Law, disclose the group format, and proceed.” The user also approved “Approve up to $2 total” for OpenAI audio verification, beginning with a representative pilot and stopping if projected cumulative cost exceeds that cap. Standing skill authority covers the full audited assessment, routine implementation needed for its team route, commit, push, review checks, merge, and verified live publication.",
+  "controllerModelCondition": {
+    "required": "gpt-6-astra",
+    "reasoningEffort": "xhigh",
+    "actualCurrentTurnConfirmed": true,
+    "authenticatedTurnTimestamp": "2026-12-07T23:50:28.538Z",
+    "workerAvailabilityProbe": {
+      "task": "reviewer_model_probe309",
+      "model": "gpt-5.6-sol",
+      "reasoningEffort": "low",
+      "authenticatedAt": "2026-12-07T23:54:24.054Z",
+      "assessmentAttempt": false
+    }
+  },
+  "identity": {
+    "debateNumber": "309",
+    "debateId": "knechtle-law-god-evil-morality-2020",
+    "title": "Cliffe and Stuart Knechtle vs Stephen Law — God, Evil, and Morality (2020)",
+    "label": "God, Evil, and Morality",
+    "motion": "Is belief in a good God justified?",
+    "pro": {
+      "speakers": [
+        "Cliffe Knechtle",
+        "Stuart Knechtle"
+      ],
+      "position": "Belief in a good God is justified"
+    },
+    "con": {
+      "speakers": [
+        "Stephen Law"
+      ],
+      "position": "The case for a good God is unconvincing"
+    },
+    "eventYear": 2020,
+    "videoId": "3qS58KkzaVA",
+    "canonicalUrl": "https://www.youtube.com/watch?v=3qS58KkzaVA",
+    "sourceTitle": "Atheist Stephen Law: \"Evil, God, Science and Religion\"",
+    "topicCategory": "god-theism-atheism",
+    "dyadic": false,
+    "eventYearBasis": "Original live release dated 2020-11-03 in publisher YouTube metadata; upload finalization dated 2020-11-04."
+  },
+  "sourceScope": {
+    "assessedWindow": {
+      "startMs": 189599,
+      "endMs": 4055359
+    },
+    "excludedIntervals": [
+      {
+        "startMs": 0,
+        "endMs": 189599,
+        "reason": "Welcome, biographical introduction, and book descriptions precede the substantive humanism question."
+      },
+      {
+        "startMs": 3473839,
+        "endMs": 3490559,
+        "reason": "Time check, sleep joke, and agreement to continue for five minutes; no motion argument scored from these logistics."
+      },
+      {
+        "startMs": 4055359,
+        "endMs": 4096799,
+        "reason": "Closing thanks, channel promotion, and off-air conversation after the last substantive reply."
+      }
+    ]
+  },
+  "repositoryBaseline": "02f6291fe2f8b3a90db6eab62f7a220e643c2732",
+  "execution": {
+    "modelSlug": "gpt-5.6-sol",
+    "modelLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryPasses": 2,
+    "isolatedContexts": true
+  },
+  "cost": {
+    "directIncrementalCostUsd": 0,
+    "paidTranscriptionMaximumUsd": 2,
+    "paidEstimateRequiredBeforeCall": true
+  },
+  "gates": {
+    "oneScorePass": true,
+    "allSelectedMovesAudioVerified": true,
+    "independentInventoryAudit": true,
+    "historicalEvidenceImmutable": true,
+    "publicationRequiresCompleteTeamAudit": true
+  },
+  "repair": {
+    "inventoryCorrectionCyclesMaximum": 1,
+    "publicationWritableLeafFieldsMaximum": 2,
+    "attemptsPerPublicationShard": 1
+  },
+  "allowedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-309",
+    ".assessment-cache/captions/3qS58KkzaVA"
+  ]
+}

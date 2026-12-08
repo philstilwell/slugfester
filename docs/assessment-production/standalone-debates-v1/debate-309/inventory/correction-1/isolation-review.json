@@ -1,0 +1,13 @@
+{
+  "status": "passed-controller-isolation-review",
+  "execution": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/inventory/correction-1/execution.json",
+    "sha256": "693a60149996ca777c595e78db283177101b9601cce89bd84d14f3eed4c60176",
+    "bytes": 15214
+  },
+  "agentPath": "/root/inventory_correction309",
+  "forkTurns": "none",
+  "toolAccessReviewed": true,
+  "prohibitedInputsAbsent": true,
+  "notes": "Controller inspected all actual tool calls in the completed worker session: frozen plan and complete reader, reconstruction of already-read source in memory, pinned checker/runner and handoff only. No web, other debate, credentials, paid inference or peer scoring was accessed. One reconstruction reference error was explicitly authorized for correction before validation; the sole held editorial rejection was preserved and the same context made two boundary fixes before saving exactly once. The genuine first audit and original source qualifications were permitted correction inputs; no ratings or scores existed."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed-controller-isolation-review",
+  "execution": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/inventory/execution.json",
+    "sha256": "aaf8917cf4ec3c57725b9f7568c00631863f5cf04749bf2aaf30ef1827763986",
+    "bytes": 32859
+  },
+  "agentPath": "/root/inventory309",
+  "forkTurns": "none",
+  "toolAccessReviewed": true,
+  "prohibitedInputsAbsent": true,
+  "notes": "Controller inspected the actual worker tool calls: plan/complete allowed reader, maintained in-memory checker/handoff, own preserved controller review notes, messages and summaries only. No prior assessments, peer ratings, scores, web, credentials, paid inference, or other debate inputs were accessed. The existing context retained the first unsaved attempt through three preserved editorial corrections and saved once after exact-byte release."
+}

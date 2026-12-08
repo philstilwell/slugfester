@@ -1,0 +1,30 @@
+{
+  "status": "passed-controller-review",
+  "at": "2026-12-08T01:53:08.691133+00:00",
+  "inputs": [
+    {
+      "path": "scripts/standalone-team-workflow-v2.mjs",
+      "bytes": 10783,
+      "sha256": "5464e04bfaf6557f412c23669237edc2c8528100f0f69a037e5c745d5ec21bfb"
+    },
+    {
+      "path": "scripts/lib/standalone-team-v2-rhetorical-plan.mjs",
+      "bytes": 8267,
+      "sha256": "b078ec6fbd6f7c383fb6a9017d5cb28c586050891b5f4c15433d6eb6de1b81ef"
+    },
+    {
+      "path": "tests/standalone-team-workflow-v2.test.mjs",
+      "bytes": 42782,
+      "sha256": "d8f0eb496005d87dacc14eb77405d2daa7ff1bae056539483770ebf5b44cc633"
+    }
+  ],
+  "command": "node --test tests/standalone-team-workflow-v2.test.mjs",
+  "exitCode": 0,
+  "tests": 22,
+  "passed": 22,
+  "failed": 0,
+  "durationMs": 7603.42825,
+  "frozenPlanRecordsChecked": 199,
+  "frozenPlanMismatches": [],
+  "review": "The additive rhetorical planner retains the entire accepted source review and final audio verification, pins original bodies as inputs, and rejects explicit score, worker-identity, or peer-review fields rather than filtering away source qualifications. Both blind readers receive the same documents; the adjudicator receives the anonymous union and the same qualifications. Existing scoring, publication and checker bytes are unchanged. Synthetic tests verify source mutation refusal, all-three-reader retention, blind isolation, and unchanged prior plans."
+}

@@ -1,0 +1,59 @@
+
+> slugfester@0.1.0 site:preflight
+> node scripts/validate-topic-categories.mjs && npm run seo -- --check && node scripts/validate-public-site.mjs && npx playwright test tests/site-quality/site-quality.spec.mjs --grep "reviews the browser data baseline|fits a narrow phone viewport|stays within its browser data budget|remains usable with text enlarged" && npm run site:standalone:check
+
+Validated explicit primary categories for 309 debates across 18 categories.
+
+> slugfester@0.1.0 seo
+> node scripts/generate-seo-pages.mjs --check
+
+Validated 887 SEO files.
+Validated source-grounded introductions and three related suggestions for 309 debates, plus all 10 research introductions and figures.
+Validated source-backed biographies for all 198 published interlocutors.
+Validated substantive initial text for 309 debates and 198 profiles, plus catalogue, topics, rankings and method pages.
+Validated SEO contracts for 547 indexed pages, 18 topic pages, reference evidence and stable update dates.
+Validated 57 ranking mini charts against eligible overall scores, plus eligibility and bucket boundaries.
+Validated 18 category averages against 309 published scorecards, plus weighting and missing-score safeguards.
+Validated creator-only/theism boundaries, stable links, and initial topic content.
+Validated neutral hover/focus and initial topic previews for 309 debates.
+Validated Feedback navigation, screening guidance, required fields, approved delivery, confirmation, and no-JavaScript recommendation form.
+Validated frozen snapshot: 226 debates, 5405 moves, 80 independent comparison groups across all 11 thresholds, overlap/weighting/missing-data fixtures.
+Validated 36 explicitly registered reader-facing source and scope disclosures.
+Validated 547 public routes, 309 debate detail files, 198 generated profiles, and 198 avatar assets.
+npm warn exec The following package was not found and will be installed: playwright@1.65.2
+Error: Cannot find package '@playwright/test' imported from /Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/playwright.config.mjs
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:764:81)
+    at moduleResolve (node:internal/modules/esm/resolve:855:18)
+    at defaultResolve (node:internal/modules/esm/resolve:988:11)
+    at ModuleLoader.#cachedDefaultResolve (node:internal/modules/esm/loader:697:20)
+    at ModuleLoader.#resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:714:38)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolve (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:870:19)
+    at nextStep (node:internal/modules/customization_hooks:189:26)
+    at resolveWithHooks (node:internal/modules/customization_hooks:417:10)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:736:14)
+    at ModuleLoader.#resolve (node:internal/modules/esm/loader:679:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:599:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:162:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:252:17)
+    at new ModuleJob (node:internal/modules/esm/module_job:231:26)
+    at ModuleLoader.#getOrCreateModuleJobAfterResolve (node:internal/modules/esm/loader:568:11)
+    at afterResolve (node:internal/modules/esm/loader:603:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:609:12)
+    at onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:628:32)
+    at TracingChannel.tracePromise (node:diagnostics_channel:362:14)
+    at ModuleLoader.import (node:internal/modules/esm/loader:624:21)
+    at defaultImportModuleDynamicallyForScript (node:internal/modules/esm/utils:228:31)
+    at importModuleDynamicallyCallback (node:internal/modules/esm/utils:274:12)
+    at eval (eval at esmImport (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1151:29), <anonymous>:1:1)
+    at esmImport (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1151:29)
+    at requireOrImport (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1155:18)
+    at loadUserConfig (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1361:52)
+    at loadConfig (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1368:28)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Object.loadConfigFromFile (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/common/index.js:1586:10)
+    at runTests (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/cli/testActions.js:44:18)
+    at _Command.<anonymous> (/Users/philstilwell/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/lib/program.js:55:7) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
