@@ -136,6 +136,7 @@ const absolute = (relative) => path.join(ROOT, relative);
 const bytes = (relative) => readFileSync(absolute(relative));
 const json = (relative) => JSON.parse(readFileSync(absolute(relative), "utf8"));
 const VERSIONED_CONTROL_SNAPSHOTS = new Map([
+  ["scripts/lib/standalone-workflow.mjs\u00003851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415", "docs/assessment-production/standalone-debates-v1/control-snapshots/3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415/standalone-workflow.mjs"],
   ["scripts/audit-assessment-production-standalone-rhetorical-tags.mjs\u000097dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6", "docs/assessment-production/standalone-debates-v1/control-snapshots/97dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6/audit-assessment-production-standalone-rhetorical-tags.mjs"],
   ["scripts/audit-assessment-production-standalone-content-parity.mjs\u0000aae806466005602401fb9536cbeab97cda43cd898ef78d2c200c012b24a2b8eb", "docs/assessment-production/standalone-debates-v1/control-snapshots/aae806466005602401fb9536cbeab97cda43cd898ef78d2c200c012b24a2b8eb/audit-assessment-production-standalone-content-parity.mjs"],
   ["docs/assessment-production-workflow.md\u000041a61ee605bc1dfd4f21a5738c709560a98c9598fe16c2b385d013cdbb43a3ee", "docs/assessment-production/standalone-debates-v1/control-snapshots/41a61ee605bc1dfd4f21a5738c709560a98c9598fe16c2b385d013cdbb43a3ee/assessment-production-workflow.md"],

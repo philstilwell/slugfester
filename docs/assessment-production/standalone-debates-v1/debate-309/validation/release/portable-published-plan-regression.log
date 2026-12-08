@@ -1,0 +1,92 @@
+✔ team search title keeps the topic when the heading shares a family name (3.30275ms)
+✔ ordinary accepted first inventory audit needs no historical failure or exception (209.962834ms)
+✔ real rejection can be preserved but cannot unlock judgments (179.333083ms)
+✔ clean assessment uses identical blind packets, anonymous adjudication, unchanged team scores, and one score write (1756.663708ms)
+✔ source exclusions, model drift, and missing source supplement all fail closed (152.395ms)
+✔ later publication and parity plans keep initial prose separate from final tagged output (158.957583ms)
+✔ rhetorical packet omits score explanation while preserving actual source and speaker (0.13875ms)
+✔ source qualification isolation rejects explicit scores, worker identities and peer tags without deleting source content (0.647708ms)
+▶ new rhetorical plans bind exact original audio and refuse changed qualifications before adjudication
+  ✔ audio (246.968292ms)
+  ✔ accepted-review (259.26075ms)
+  ✔ qualification-document (241.466208ms)
+✔ new rhetorical plans bind exact original audio and refuse changed qualifications before adjudication (748.055375ms)
+✔ new-run routing cannot silently migrate a historical registry record or worker model (145.122292ms)
+✔ one genuine rejection supports one correction and fresh re-audit with complete locked audio and prior evidence (627.709ms)
+✔ correction contract refuses changed original audio-review bytes (374.800792ms)
+▶ re-audit refuses absent, inherited, or incorrectly bound corrected audio review
+  ✔ missing (514.698083ms)
+  ✔ inherited (553.534708ms)
+  ✔ wrong-inventory (509.864083ms)
+✔ re-audit refuses absent, inherited, or incorrectly bound corrected audio review (1578.616583ms)
+✔ a second failed audit stops without an accepted inventory or a third audit route (644.415541ms)
+✔ re-audit cannot reuse a worker from the failed first cycle (548.350208ms)
+✔ correction supplement must be bound to the exact prior inventory (375.452292ms)
+✔ re-audit refuses changed supplemental source evidence after the correction contract freezes (507.722042ms)
+✔ reader scope states coverage directly and preserves every qualification (0.984125ms)
+✔ reader formatting distinguishes process jargon from the substance of an argument (0.541292ms)
+✔ new critique headings validate and render like legacy headings without changing assessment content (2.904375ms)
+✔ reader copy preserves every numeric fact and all quoted critique passages across the catalogue (156.009125ms)
+✔ browser data retains every assessment field apart from the reader-facing notes (164.800959ms)
+✔ bounded source-quality disclosures preserve field and surrounding-text restrictions (0.313167ms)
+✔ reader source note may accurately disclose automated audio verification (0.101042ms)
+✔ source disclosure does not exempt internal metadata or other fields (0.179625ms)
+✔ reviewed quote completion preserves all other publication content and the frozen inputs (2.949083ms)
+✔ quote supplement cannot change an assessed score (0.648041ms)
+✔ quote completion rejects invented wording and the wrong speaker (1.201542ms)
+✔ quote correction refuses a changed original or tampered evidence reference (2.255792ms)
+✔ bracketed shorthand clarification preserves the assessment and the other quote (0.937791ms)
+✔ published Rauser–Malpass data matches only the verified quote correction (1.925ms)
+✔ shorthand clarification requires visible brackets and an explicit explanation (0.421125ms)
+✔ shorthand clarification cannot invent a definition or change the conclusion (0.622542ms)
+✔ source-note copyediting preserves scope, scores and every other field (2.905417ms)
+✔ source-note supplement rejects changed scope, scoring fields, originals and duplicate repairs (0.820167ms)
+✔ lossless packing preserves repeated nested arguments, exclusions, Unicode and order (0.6565ms)
+✔ paired primary plans are identical in evidence, disjoint in outputs and exclude peer/score files (17.750416ms)
+✖ published plan replay is portable while active output paths and evidence stay strict (24.493875ms)
+✔ new publication packets carry hash-pinned writing guidance without rewriting frozen plans (21.616833ms)
+✔ frozen runs reject preparation and score execution; duplicate submissions remain exact (9.221875ms)
+✔ repository paths reject traversal and links outside the checkout (5.587875ms)
+✔ timing distinguishes parallel worker effort, elapsed intervals, waiting and unfinished work (1.206209ms)
+✔ timing rejects unmatched stops and conflicting interval ownership (6.829625ms)
+✔ graph counts preserve duplicate section scores and exact bin boundaries (4.091875ms)
+✔ handoff authenticates reading, keeps candidate unsaved, blocks stale approval and saves exact bytes once (230.291916ms)
+✔ invalid candidate never enters handoff or creates a submission (71.997083ms)
+✔ resumption reports interrupted handoffs and attempted stages without requiring a live socket (14.90925ms)
+✔ public source-eligibility checks accept ordinary and explicitly scoped frozen ledgers (373.821583ms)
+✔ public tag checks reject changed authenticated output and plan bytes for every reviewer (2580.899333ms)
+✔ public publication preparation rejects missing metrics before any output is saved (502.056ms)
+✔ zero accepted tags produce an unchanged publication and can be checked without a prior-output archive (766.457792ms)
+ℹ tests 57
+ℹ suites 0
+ℹ pass 56
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8124.7085
+
+✖ failing tests:
+
+test at tests/standalone-workflow.test.mjs:58:1
+✖ published plan replay is portable while active output paths and evidence stay strict (24.493875ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '/private/var/folders/zh/cq7b6spn0zlbcg3902lllj540000gn/T/sf-workflow-test-iNs0ih/docs/assessment-production/standalone-debates-v1/debate-900/judgments/pass-a/output.json'
+  - '/var/folders/zh/cq7b6spn0zlbcg3902lllj540000gn/T/sf-workflow-test-iNs0ih/docs/assessment-production/standalone-debates-v1/debate-900/judgments/pass-a/output.json'
+  
+      at TestContext.<anonymous> (file:///Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/tests/standalone-workflow.test.mjs:67:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '/private/var/folders/zh/cq7b6spn0zlbcg3902lllj540000gn/T/sf-workflow-test-iNs0ih/docs/assessment-production/standalone-debates-v1/debate-900/judgments/pass-a/output.json',
+    expected: '/var/folders/zh/cq7b6spn0zlbcg3902lllj540000gn/T/sf-workflow-test-iNs0ih/docs/assessment-production/standalone-debates-v1/debate-900/judgments/pass-a/output.json',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
