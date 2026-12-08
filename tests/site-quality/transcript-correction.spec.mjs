@@ -91,3 +91,48 @@ test("the initial Feedback and Q&A pages use the same transcript-only standard",
     await context.close();
   }
 });
+
+for (const path of ['/debate/dillahunty-ten-bruggencate-reasonable-god-2014/', '/corrections/']) {
+  test(`correction question appears on hover or focus and dismisses with Escape: ${path}`, async ({ page }) => {
+    await page.goto(path);
+    const link = page.getByRole('link', { name: 'Submit a transcript-based correction', exact: true });
+    const question = page.locator('#correction-question');
+    await expect(link).toBeVisible();
+    await expect(question).toHaveText('Did the assessors misunderstand the arguments as presented?');
+    await expect(question).toBeHidden();
+    await expect(link).toHaveAccessibleDescription('Did the assessors misunderstand the arguments as presented?');
+    await link.hover();
+    await expect(question).toBeVisible();
+    await question.hover();
+    await expect(question).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(question).toBeHidden();
+    await page.mouse.move(0, 0);
+    await link.focus();
+    await expect(question).toBeVisible();
+    await link.press('Escape');
+    await expect(question).toBeHidden();
+    await expect(link).toBeFocused();
+    await link.press('Tab');
+    await page.keyboard.press('Shift+Tab');
+    await expect(question).toBeVisible();
+    await link.press('Tab');
+    await expect(question).toBeHidden();
+    if (path.startsWith('/debate/')) {
+      for (const width of [1440, 390, 320]) {
+        await page.setViewportSize({ width, height: 900 });
+        const source = page.getByRole('link', { name: 'Open YouTube source', exact: true });
+        const sourceBounds = await source.boundingBox();
+        const correctionBounds = await link.boundingBox();
+        expect(correctionBounds.y).toBeGreaterThanOrEqual(sourceBounds.y + sourceBounds.height);
+        expect(await link.evaluate(el => el.parentElement.previousElementSibling.textContent.trim())).toBe('Open YouTube source');
+        await link.hover();
+        const bounds = await question.boundingBox();
+        expect(bounds.x).toBeGreaterThanOrEqual(0);
+        expect(bounds.x + bounds.width).toBeLessThanOrEqual(width);
+        await page.mouse.move(0, 0);
+      }
+      await expect(link).toHaveAttribute('href', '/corrections/?debate=dillahunty-ten-bruggencate-reasonable-god-2014#report-scorecard-issue');
+    }
+  });
+}

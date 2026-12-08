@@ -1,15 +1,15 @@
-import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=f146119965349b49";
-import { pageUpdates } from "./data/page-updates.js?v=f146119965349b49";
-import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=f146119965349b49";
-import { renderResponseOpportunity } from "./data/response-opportunity.js?v=f146119965349b49";
-import { renderAssessmentFaq } from "./data/assessment-faq.js?v=f146119965349b49";
-import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=f146119965349b49";
-import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=f146119965349b49";
-import { topicPreviewText } from "./data/topic-preview.js?v=f146119965349b49";
-import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=f146119965349b49";
-import { debateSummaries } from "./data/debate-summaries.js?v=f146119965349b49";
-import { avatarsForSpeakerText } from "./data/interlocutors.js?v=f146119965349b49";
-import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=f146119965349b49";
+import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=e8254ae9e109edc9";
+import { pageUpdates } from "./data/page-updates.js?v=e8254ae9e109edc9";
+import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=e8254ae9e109edc9";
+import { renderResponseOpportunity } from "./data/response-opportunity.js?v=e8254ae9e109edc9";
+import { renderAssessmentFaq } from "./data/assessment-faq.js?v=e8254ae9e109edc9";
+import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=e8254ae9e109edc9";
+import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=e8254ae9e109edc9";
+import { topicPreviewText } from "./data/topic-preview.js?v=e8254ae9e109edc9";
+import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=e8254ae9e109edc9";
+import { debateSummaries } from "./data/debate-summaries.js?v=e8254ae9e109edc9";
+import { avatarsForSpeakerText } from "./data/interlocutors.js?v=e8254ae9e109edc9";
+import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=e8254ae9e109edc9";
 import {
   DEFAULT_IMAGE_ALT,
   DEFAULT_IMAGE_HEIGHT,
@@ -49,7 +49,7 @@ import {
   topicPath,
   topicSeo,
   withPageUpdate
-} from "./seo.js?v=f146119965349b49";
+} from "./seo.js?v=e8254ae9e109edc9";
 
 const app = document.querySelector("#app");
 let debates = debateSummaries;
@@ -109,7 +109,7 @@ const referencePathRoutePattern = /^\/reference\/(fallacy|bias)\/([a-z0-9-]+)\/?
 
 async function loadDebateAnalytics() {
   if (!debateAnalyticsPromise) {
-    debateAnalyticsPromise = import("./data/debate-analytics.js?v=f146119965349b49")
+    debateAnalyticsPromise = import("./data/debate-analytics.js?v=e8254ae9e109edc9")
       .then(({ debateAnalytics }) => {
         debates = debateSummaries.map((debate) => ({
           ...debate,
@@ -128,7 +128,7 @@ async function loadDebateAnalytics() {
 
 async function loadSectionScoreExtremes() {
   if (!sectionScoreExtremesPromise) {
-    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=f146119965349b49")
+    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=e8254ae9e109edc9")
       .then(({ sectionScoreExtremes: loadedSectionScoreExtremes }) => {
         sectionScoreExtremes = loadedSectionScoreExtremes || sectionScoreExtremes;
         return sectionScoreExtremes;
@@ -144,7 +144,7 @@ async function loadSectionScoreExtremes() {
 
 async function loadDebateDetail(id) {
   if (!debateDetailPromises.has(id)) {
-    const promise = import(`./data/debate-details/${id}.js?v=f146119965349b49`)
+    const promise = import(`./data/debate-details/${id}.js?v=e8254ae9e109edc9`)
       .then(({ debate }) => debate)
       .catch((error) => {
         debateDetailPromises.delete(id);
@@ -159,7 +159,7 @@ async function loadDebateDetail(id) {
 async function loadReferenceAppearances(type, slug) {
   const key = `${type}/${slug}`;
   if (!referenceAppearancePromises.has(key)) {
-    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=f146119965349b49`)
+    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=e8254ae9e109edc9`)
       .then(({ referenceAppearances }) => {
         referenceAppearanceCache.set(key, referenceAppearances);
         return referenceAppearances;
@@ -2532,10 +2532,12 @@ function renderCorrections() {
           <p class="corrections-lede">Report a demonstrable misunderstanding of the transcript or an objectively verifiable technical issue, or recommend an online debate for assessment. Submissions go privately to the site administrator; the revision log records selected past corrections.</p>
         </div>
         <aside class="corrections-action-card">
-          <span>Did the assessors misunderstand the transcript?</span>
           <strong>Submit the exact passage and evidence.</strong>
           <p>Specific evidence helps us identify possible issues. There is no guaranteed response or review timeline.</p>
-          <a class="button primary" href="#report-scorecard-issue">Submit a transcript-based correction</a>
+          <div class="scorecard-report">
+            <a class="button primary" href="#report-scorecard-issue" aria-describedby="correction-question">Submit a transcript-based correction</a>
+            <span class="correction-question" id="correction-question" role="tooltip">Did the assessors misunderstand the arguments as presented?</span>
+          </div>
           <a class="button secondary" href="#recommend-a-debate">Recommend a debate</a>
         </aside>
       </section>
@@ -2806,11 +2808,11 @@ function renderDebateObject(
           </div>
           ${renderMiniScore(debate.sides.pro.name, debate.score.pro, "teal")}
           ${renderMiniScore(debate.sides.con.name, debate.score.con, "coral")}
-          ${preview ? "" : `<div class="scorecard-report">
-            <strong>Did the assessors misunderstand the transcript?</strong>
-            <a class="button secondary" href="${escapeHtml(correctionReportUrl(debate))}" data-document-navigation>Submit a transcript-based correction</a>
-          </div>`}
           <a class="button secondary" href="${escapeHtml(debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">Open YouTube source</a>
+          ${preview ? "" : `<div class="scorecard-report">
+            <a class="button secondary" href="${escapeHtml(correctionReportUrl(debate))}" aria-describedby="correction-question" data-document-navigation>Submit a transcript-based correction</a>
+            <span class="correction-question" id="correction-question" role="tooltip">Did the assessors misunderstand the arguments as presented?</span>
+          </div>`}
           ${(debate.additionalSources || []).map((source) => `<a class="button secondary" href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a>`).join("")}
           <a class="assessment-faq-link" href="/backend/#assessment-questions">About these scores · Q&amp;A</a>
         </aside>
@@ -3603,29 +3605,29 @@ async function route({ focusMain = false } = {}) {
 
   if (backendMatch && !chartSnapshot) {
     chartsPromise ||= Promise.all([
-      import("./data/charts.js?v=f146119965349b49"),
-      import("./data/chart-snapshot.js?v=f146119965349b49")
+      import("./data/charts.js?v=e8254ae9e109edc9"),
+      import("./data/chart-snapshot.js?v=e8254ae9e109edc9")
     ]).then(([module, data]) => { chartsModule = module; chartSnapshot = data.chartSnapshot; })
       .catch((error) => { chartsPromise = undefined; throw error; });
     loaders.push(chartsPromise);
   }
 
   if (correctionsMatch && !renderDebateRecommendation) {
-    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=f146119965349b49")
+    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=e8254ae9e109edc9")
       .then((module) => { renderDebateRecommendation = module.renderDebateRecommendation; })
       .catch((error) => { debateRecommendationPromise = undefined; throw error; });
     loaders.push(debateRecommendationPromise);
   }
 
   if (interlocutorMatch && !biographies) {
-    biographiesPromise ||= import("./data/interlocutor-bios.js?v=f146119965349b49")
+    biographiesPromise ||= import("./data/interlocutor-bios.js?v=e8254ae9e109edc9")
       .then((module) => { biographies = module; })
       .catch((error) => { biographiesPromise = undefined; throw error; });
     loaders.push(biographiesPromise);
   }
 
   if (insightsMatch && window.location.pathname.includes("/data-and-methods") && !insightsMethodsContent) {
-    insightsMethodsPromise ||= import("./data/insights-methods.js?v=f146119965349b49")
+    insightsMethodsPromise ||= import("./data/insights-methods.js?v=e8254ae9e109edc9")
       .then((module) => { insightsMethodsContent = module.renderInsightsMethodsContent; })
       .catch((error) => { insightsMethodsPromise = undefined; throw error; });
     loaders.push(insightsMethodsPromise);
@@ -3633,7 +3635,7 @@ async function route({ focusMain = false } = {}) {
 
 
   if (insightsMatch && !insightsContent) {
-    insightsPromise ||= import("./data/insights.js?v=f146119965349b49")
+    insightsPromise ||= import("./data/insights.js?v=e8254ae9e109edc9")
       .then((module) => { insightsContent = module.renderInsightsContent; initializeWeightExplorer = module.initializeWeightExplorer; })
       .catch((error) => { insightsPromise = undefined; throw error; });
     loaders.push(insightsPromise);
@@ -3788,6 +3790,22 @@ function setExternalSitesOpen(menu, open) {
 window.addEventListener("resize", () => {
   const menu = document.querySelector(".external-sites");
   if (menu) setExternalSitesOpen(menu, false);
+});
+
+// Keep the correction hint dismissible without moving the pointer or focus.
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    document.querySelectorAll(".scorecard-report").forEach((report) => report.classList.add("tooltip-dismissed"));
+  }
+});
+
+document.addEventListener("pointerover", (event) => {
+  const report = event.target.closest?.(".scorecard-report");
+  if (report && !report.contains(event.relatedTarget)) report.classList.remove("tooltip-dismissed");
+});
+
+document.addEventListener("focusin", (event) => {
+  event.target.closest?.(".scorecard-report")?.classList.remove("tooltip-dismissed");
 });
 
 document.addEventListener("pointerover", (event) => {
