@@ -93,6 +93,43 @@ const expectedBaseline = {
 };
 
 for (const record of registry.debates) {
+  if (record.workflowProfile === "standalone-team-v2") {
+    const { openTeamV2Run } = await import("./lib/standalone-team-v2-core.mjs");
+    const { runTeamV2Stage } = await import("./lib/standalone-team-v2-pipeline.mjs");
+    const run = openTeamV2Run(record.debateNumber, ROOT);
+    // The dedicated audit authenticates both complete blind reviews, their
+    // anonymous candidate union, adjudication, and exact public tags.
+    await runTeamV2Stage(run, "audit", { "repository-only": true });
+    const audit = run.read(run.local("publication/rhetorical-tags/audit.json"));
+    for (const lock of [audit.baseline, ...audit.blindOutputs, audit.completeCandidateUnion, audit.executionReview]) run.check(lock);
+    const baseline = run.read(audit.baseline.path);
+    assert.deepEqual(baseline.referenceWindow.debateNumbers, expectedBaseline.debateNumbers);
+    assert.equal(baseline.referenceWindow.allStandaloneTargetsExcluded, true);
+    const rows = baselineDebates.map(debate => {
+      const cards = moves(debate), tags = cards.flatMap(card => card.tags);
+      return { debateNumber: debate.number, moves: cards.length,
+        fallacies: tags.filter(tag => tag.type === "fallacy").length,
+        biases: tags.filter(tag => tag.type === "bias").length,
+        taggedMoves: cards.filter(card => card.tags.length).length };
+    });
+    assert.deepEqual(baseline.rows, rows);
+    const execution = run.read(audit.executionReview.path);
+    assert.equal(execution.status, "passed-two-blind-reviews-adjudication-and-final-definition-check");
+    assert.equal(execution.model, "gpt-5.6-sol");
+    assert.equal(execution.reasoningEffort, "low");
+    assert.equal(execution.authentication, "ChatGPT subscription");
+    assert.equal(execution.directIncrementalCostUsd, 0);
+    assert.deepEqual(execution.contexts.map(context => context.role), ["pass-a", "pass-b", "adjudication"]);
+    for (const context of execution.contexts) {
+      assert.equal(context.forkTurns, "none");
+      assert.equal(context.savedSubmissions, 1);
+      assert.equal(context.automaticRetries, 0);
+      for (const lock of [context.execution, context.isolationReview, context.output]) run.check(lock);
+    }
+    for (const lock of [execution.catalogSnapshot, execution.sourceQualifications, execution.completeCandidateUnion, execution.baseline]) run.check(lock);
+    console.log(`Standalone team rhetorical-tag review passed: Debate ${record.debateNumber}; ${audit.reviewedMoveIds.length} moves reviewed, ${audit.acceptedTags.length} tags accepted, complete anonymous union authenticated.`);
+    continue;
+  }
   assert.ok(
     record.rhetoricalTagReview,
     `Debate ${record.debateNumber}: missing rhetorical-tag review registry entry`

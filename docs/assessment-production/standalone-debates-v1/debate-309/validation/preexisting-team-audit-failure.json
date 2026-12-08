@@ -1,0 +1,20 @@
+{
+  "status": "preexisting-baseline-failure-preserved",
+  "at": "2026-12-08T00:02:47.615709+00:00",
+  "baselineCommit": "02f6291fe2f8b3a90db6eab62f7a220e643c2732",
+  "command": [
+    "node",
+    "scripts/audit-assessment-production-standalone-v1.mjs",
+    "--audit",
+    "--debate",
+    "254",
+    "--repository-only"
+  ],
+  "exitCode": 1,
+  "failure": "changed bytes docs/assessment-standalone-team-debate-v1.md",
+  "expectedSha256": "d53f52509dbe1c406880874a7cf0c4b1832809c6be2b0b4cd6debe4bb83f433f",
+  "actualSha256": "9e6b4380034be3c80d48a696f55103c8009e331bfcbf5d4116ec3d8761ad4b2d",
+  "introducedByCurrentRun": false,
+  "assessmentResultsChanged": false,
+  "disposition": "Investigating authentic historical-control snapshots; no frozen assessment may be rewritten or bypassed."
+}

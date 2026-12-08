@@ -53,8 +53,11 @@ assert.ok(
 if (requestedDebateNumber && selectedRegistryRecord.validationProfile === "team-approximation-v1") {
   assert(rawArgs.includes("--audit"), "Team debates use their dedicated stage controller; the dyadic controller permits audit routing only");
   assert(rawArgs.every((arg, index) => ["--audit", "--repository-only", "--debate"].includes(arg) || rawArgs[index - 1] === "--debate"));
+  const teamCommand = selectedRegistryRecord.workflowProfile === "standalone-team-v2"
+    ? ["scripts/standalone-team-workflow-v2.mjs", "stage", "--debate", requestedDebateNumber, "--stage", "audit"]
+    : ["scripts/audit-standalone-team-debate.mjs", "--debate", requestedDebateNumber, "--audit"];
   const child = spawnSync(process.execPath, [
-    "scripts/audit-standalone-team-debate.mjs", "--debate", requestedDebateNumber, "--audit",
+    ...teamCommand,
     ...(rawArgs.includes("--repository-only") ? ["--repository-only"] : [])
   ], {cwd: ROOT, stdio: "inherit"});
   assert.equal(child.status, 0, `Team Debate ${requestedDebateNumber}: complete publication audit failed`);
@@ -133,6 +136,17 @@ const absolute = (relative) => path.join(ROOT, relative);
 const bytes = (relative) => readFileSync(absolute(relative));
 const json = (relative) => JSON.parse(readFileSync(absolute(relative), "utf8"));
 const VERSIONED_CONTROL_SNAPSHOTS = new Map([
+  ["scripts/lib/standalone-workflow.mjs\u00003851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415", "docs/assessment-production/standalone-debates-v1/control-snapshots/3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415/standalone-workflow.mjs"],
+  ["scripts/audit-assessment-production-standalone-rhetorical-tags.mjs\u000097dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6", "docs/assessment-production/standalone-debates-v1/control-snapshots/97dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6/audit-assessment-production-standalone-rhetorical-tags.mjs"],
+  ["scripts/audit-assessment-production-standalone-content-parity.mjs\u0000aae806466005602401fb9536cbeab97cda43cd898ef78d2c200c012b24a2b8eb", "docs/assessment-production/standalone-debates-v1/control-snapshots/aae806466005602401fb9536cbeab97cda43cd898ef78d2c200c012b24a2b8eb/audit-assessment-production-standalone-content-parity.mjs"],
+  ["docs/assessment-production-workflow.md\u000041a61ee605bc1dfd4f21a5738c709560a98c9598fe16c2b385d013cdbb43a3ee", "docs/assessment-production/standalone-debates-v1/control-snapshots/41a61ee605bc1dfd4f21a5738c709560a98c9598fe16c2b385d013cdbb43a3ee/assessment-production-workflow.md"],
+  ["scripts/lib/standalone-workflow.mjs\u0000bd13373d22b4a2d74b1d6788c6b25613611be653a212aeaf31ca4bfcadcde333", "docs/assessment-production/standalone-debates-v1/control-snapshots/bd13373d22b4a2d74b1d6788c6b25613611be653a212aeaf31ca4bfcadcde333/standalone-workflow.mjs"],
+  ["scripts/validate-debates.mjs\u0000116c3e17197981a5a440a96445ee1d5e121a94296edcd328e46a7ac83e63b57e", "docs/assessment-production/standalone-debates-v1/control-snapshots/116c3e17197981a5a440a96445ee1d5e121a94296edcd328e46a7ac83e63b57e/validate-debates.mjs"],
+  ["package.json\u0000c19df951c7b5b5ac2008ce4f3f8db482acd9d46bbe3a6470efbde4056fb756ad", "docs/assessment-production/standalone-debates-v1/control-snapshots/c19df951c7b5b5ac2008ce4f3f8db482acd9d46bbe3a6470efbde4056fb756ad/package.json"],
+  ["scripts/standalone/prepare-publication.mjs\u00005871b0dd15298c6c9331ba8d03f26ab0c444b6050492ee8365d463cf054318aa", "docs/assessment-production/standalone-debates-v1/control-snapshots/5871b0dd15298c6c9331ba8d03f26ab0c444b6050492ee8365d463cf054318aa/prepare-publication.mjs"],
+  ["scripts/lib/standalone-publication-check.mjs\u0000fc01125f860240eb66e261e40c541198c6f97dbef36e959f8fd19ee3c5e2acc1", "docs/assessment-production/standalone-debates-v1/control-snapshots/fc01125f860240eb66e261e40c541198c6f97dbef36e959f8fd19ee3c5e2acc1/standalone-publication-check.mjs"],
+  ["scripts/audit-assessment-production-standalone-v1.mjs\u0000758bfd982019b42f9a2bf1d58065144108aedd27a70c334a8757cadfb12f118b", "docs/assessment-production/standalone-debates-v1/control-snapshots/758bfd982019b42f9a2bf1d58065144108aedd27a70c334a8757cadfb12f118b/audit-assessment-production-standalone-v1.mjs"],
+  ["scripts/validate-debates.mjs\u0000435971a7eee92dc79627d5d6e9544f1b149ab0d4a3b9ce73b850494691dcebaa", "docs/assessment-production/standalone-debates-v1/control-snapshots/435971a7eee92dc79627d5d6e9544f1b149ab0d4a3b9ce73b850494691dcebaa/validate-debates.mjs"],
   ["scripts/lib/standalone-publication-check.mjs\u0000fa5d57e9932db7cd0243b015dd68c9556465b194501fdd830ba73b0e20637809", "docs/assessment-production/standalone-debates-v1/control-snapshots/fa5d57e9932db7cd0243b015dd68c9556465b194501fdd830ba73b0e20637809/standalone-publication-check.mjs"],
   ["scripts/audit-assessment-production-standalone-v1.mjs\u0000f21a097d116dd06a79047f27c7d1c577e7a072279b94178c36a33ae965dd8965", "docs/assessment-production/standalone-debates-v1/control-snapshots/f21a097d116dd06a79047f27c7d1c577e7a072279b94178c36a33ae965dd8965/audit-assessment-production-standalone-v1.mjs"],
   [

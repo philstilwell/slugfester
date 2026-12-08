@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0-multi-speaker-independent-inventory-audit",
+  "protocolId": "assessment-production-multi-speaker-approximation-v1",
+  "status": "complete-and-schema-valid",
+  "debateNumber": "309",
+  "debateId": "knechtle-law-god-evil-morality-2020",
+  "reviewerRole": "independent-score-blind-inventory-auditor",
+  "assessmentModel": "5.6 Sol",
+  "reasoningEffort": "low",
+  "inventorySha256": "1d268ab630c64c919f493307c4316bb51881aad0c28a5b001feac79929648764",
+  "sourceLocks": {
+    "transcriptSha256": "a4b1ee9ba2089e701dce22b061567454f2713cb4bb08f16878227a20ff1292aa",
+    "eventsSha256": "e8235067bd1251ef44a5313c50cbf333cd1a8c5d4e229e82ed7bc3441496054a"
+  },
+  "isolation": {
+    "legacyAssessmentsUnavailable": true,
+    "calculatedTotalsUnavailable": true,
+    "winnerLabelsUnavailable": true,
+    "primaryJudgmentsUnavailable": true,
+    "publicationProseUnavailable": true,
+    "otherDebatesUnavailable": true,
+    "contaminationDetected": false
+  },
+  "findings": [
+    {
+      "findingId": "audio-m10-interleaved-opposing-speech",
+      "category": "speaker-ownership",
+      "severity": "material",
+      "rationale": "Resolved: m10 now explicitly attributes the gremlins inference to Law while excluding Cliffe's substantive interruptions and the corrupted unanswered-questions interleaving from Law's evidence.",
+      "relatedMoveIds": [
+        "m10"
+      ],
+      "correctionRequired": false,
+      "resolved": true
+    },
+    {
+      "findingId": "omitted-law-conceptual-god-objection",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "Resolved: new move m33 preserves Law's qualified motion-level concern about tensions in the idea of God, including that its exact force depends on how God is characterized.",
+      "relatedMoveIds": [
+        "m33"
+      ],
+      "correctionRequired": false,
+      "resolved": true
+    },
+    {
+      "findingId": "omitted-law-omnipotence-causal-reply",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "Resolved: m36 preserves Cliffe's denial of direct killing and new move m37 preserves Law's live caregiver, control, knowledge, power, and preventability reply before the free-will answer.",
+      "relatedMoveIds": [
+        "m36",
+        "m37"
+      ],
+      "correctionRequired": false,
+      "resolved": true
+    },
+    {
+      "findingId": "omitted-law-fall-original-sin-reply",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "Resolved: new move m38 separately preserves Law's narrowed Adam, Eve, and original-sin objection after Cliffe denies the young-universe entailment, without overstating it as a developed historical disproof.",
+      "relatedMoveIds": [
+        "m38"
+      ],
+      "correctionRequired": false,
+      "resolved": true
+    },
+    {
+      "findingId": "omitted-law-flourishing-account",
+      "category": "omitted-load-bearing-move",
+      "severity": "material",
+      "rationale": "Resolved: m35 now preserves Cliffe's practical-beliefs challenge and new move m34 preserves Law's positive flourishing-and-suffering account while retaining his refusal of a single comprehensive ethical theory.",
+      "relatedMoveIds": [
+        "m35",
+        "m34"
+      ],
+      "correctionRequired": false,
+      "resolved": true
+    },
+    {
+      "findingId": "m27-response-link-misses-live-target",
+      "category": "response-link",
+      "severity": "material",
+      "rationale": "Resolved: m27 now responds to new move m37, the immediately preceding preventability and responsibility claim, rather than linking only to the broader earlier suffering argument.",
+      "relatedMoveIds": [
+        "m27",
+        "m37"
+      ],
+      "correctionRequired": false,
+      "resolved": true
+    }
+  ],
+  "correctionHistory": [
+    {
+      "priorInventorySha256": "e795f2eb0d4c5773af7d03db88a52201acff2906d6a539657d40991b4fce7516",
+      "summary": "The bounded correction separates opposing speech in m10, restores Law's four omitted load-bearing contributions with the necessary live targets, and repairs m27's response link while preserving all source qualifications.",
+      "resolvedFindingIds": [
+        "audio-m10-interleaved-opposing-speech",
+        "omitted-law-conceptual-god-objection",
+        "omitted-law-omnipotence-causal-reply",
+        "omitted-law-fall-original-sin-reply",
+        "omitted-law-flourishing-account",
+        "m27-response-link-misses-live-target"
+      ]
+    }
+  ],
+  "verdict": "accept",
+  "approvedForScoring": true,
+  "audit": {
+    "completeTranscriptReviewed": true,
+    "allLoadBearingMovesChecked": true,
+    "speakerOwnershipChecked": true,
+    "opportunityCoverageChecked": true,
+    "formatFitnessChecked": true,
+    "scoreBlind": true
+  }
+}

@@ -1,5 +1,5 @@
-import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=f0ee6345769ce44b";
-import { topicCategoryDefinitions } from "./data/topics.js?v=f0ee6345769ce44b";
+import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=f146119965349b49";
+import { topicCategoryDefinitions } from "./data/topics.js?v=f146119965349b49";
 
 export const SITE_URL = "https://slugfester.com";
 export const SITE_NAME = "Slugfester";
@@ -92,6 +92,8 @@ export function debateTitleWithYear(debate) {
 }
 
 function debateTopicTitle(debate) {
+  // Team headings can share a surname, so a partial name match is not a topic.
+  if (debate.assessmentFormat === "team" && debate.label) return debate.label;
   const title = debateDisplayTitle(debate);
   const normalizeNamePunctuation = (value) => value.replace(/[‘’]/g, "'").toLocaleLowerCase();
   const matchingTitle = normalizeNamePunctuation(title);

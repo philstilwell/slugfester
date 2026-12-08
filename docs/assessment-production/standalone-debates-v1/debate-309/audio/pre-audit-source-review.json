@@ -1,0 +1,577 @@
+{
+  "status": "complete-source-audio-review-with-material-inventory-finding",
+  "createdAt": "2026-12-08T00:48:59.187614+00:00",
+  "debateNumber": "309",
+  "debateId": "knechtle-law-god-evil-morality-2020",
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/inventory/inventory.json",
+    "sha256": "e795f2eb0d4c5773af7d03db88a52201acff2906d6a539657d40991b4fce7516",
+    "bytes": 59281
+  },
+  "sourceLock": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/source/source-lock.json",
+    "sha256": "4e1a1799e2a4bdc9c90fe17966fad5dfd5a4ea2f6d3a8472f0598b947d566087",
+    "bytes": 2302
+  },
+  "selectedMoveCount": 32,
+  "reviewedMoveIds": [
+    "m01",
+    "m02",
+    "m04",
+    "m03",
+    "m16",
+    "m05",
+    "m06",
+    "m07",
+    "m08",
+    "m10",
+    "m11",
+    "m23",
+    "m12",
+    "m17",
+    "m09",
+    "m13",
+    "m32",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m24",
+    "m25",
+    "m14",
+    "m26",
+    "m15",
+    "m27",
+    "m28",
+    "m31",
+    "m30",
+    "m29"
+  ],
+  "method": "Controller compared every selected caption passage against speaker-labeled OpenAI audio transcriptions, inspected source-video frames at each selected start/end and extra sequences for ambiguous handoffs, and checked all six complete quotation candidates. This is machine audio transcription plus visual/source review, not claimed direct human listening. Raw service results are preserved; service speaker labels are corrected only with recorded source-video evidence. Caption display intervals are not exact speech-turn timestamps.",
+  "canonicalCaptionsUnchanged": true,
+  "reviewedQuotes": 6,
+  "usage": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/usage-ledger.json",
+    "sha256": "276a7ebe66a91a5e3000e1550ce864c76dfe876fb6ba200c94b1b06599a7beb6",
+    "bytes": 15709
+  },
+  "knownSuccessfulCallEstimatedUsd": 0.63153,
+  "approvedCumulativeMaximumUsd": 2,
+  "audioCallsComplete": true,
+  "approvedForScoring": false,
+  "findings": [
+    {
+      "findingId": "audio-m10-interleaved-opposing-speech",
+      "severity": "material",
+      "correctionRequired": true,
+      "relatedMoveIds": [
+        "m10"
+      ],
+      "rationale": "Law owns the gremlins analogy, but the service identifies substantive Cliffe interruptions around1892.45–1893.2and1899.25–1904.7seconds. The caption phrase I have lots of money answered questions/they've got an unanswered question is a damaged interleaving of Cliffe saying he has unanswered questions and Law continuing the analogy. These words are not a Law premise. The inventory attributionBasis incorrectly calls the delivery continuous; this must be corrected before scoring, with Cliffe's contextual interruption separated or explicitly barred from Law's evidence. Law's magical-being analogy is otherwise complete and clearly his. No quote candidates."
+    }
+  ],
+  "unresolvedMaterialFindingIds": [
+    "audio-m10-interleaved-opposing-speech"
+  ],
+  "requiredDisposition": "The independent auditor must address the actual m10interleaved-opposing-speech finding and all source/coverage questions. A material finding cannot be marked resolved merely to approve scoring. Preserve a genuine rejection, then use the already authorized single bounded inventory correction and fresh re-audit. The controller has not changed the submitted inventory.",
+  "moveReviews": [
+    {
+      "moveId": "m01",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m01.json",
+        "sha256": "f0c66502215248a4d4490f1bfee5df675c19ae1f07ad367fa90694be4ba425f9",
+        "bytes": 2211
+      },
+      "notes": "The service consistently identifies Law throughout the autonomy passage. Start/end frame samples agree with his continuous turn. The selected text states personal responsibility and contrasts both Communist and religious authorities; no substantive rival speech is credited. No eligible quotes are frozen for this move.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m02",
+      "speaker": "Stuart Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m02.json",
+        "sha256": "195f9dcd2cb611d5cf05732f11c52c26a51d1f348f08317047dea187a8d9b718",
+        "bytes": 2071
+      },
+      "notes": "The service identifies Stuart making the privatized-religion and presupposition argument; source frames at581.08and597.959seconds corroborate him speaking. Law's brief Sure at593.03is an acknowledgment omitted from the selected caption text, not a Stuart premise. The next atheism question lies outside the selected wording. No eligible quotes.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m04",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m04.json",
+        "sha256": "0294cbc97f50b3f58152902f3bc9831714bfefb5d45090d95730fcb6d3790fc7",
+        "bytes": 2449
+      },
+      "notes": "Law owns the uninterrupted childhood-mortality inference. The service reproduces the frozen complete quote childhood mortality rates have been horrifically high exactly apart from capitalization/punctuation. It preserves approximately50:50survival and the200000-year claim as Law's assertions, not independently verified facts. Cliffe's reply starts after the selected wording; caption display overlap is not a concession.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [
+        "childhood mortality rates have been horrifically high"
+      ],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m03",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m03.json",
+        "sha256": "212e93728e6544773b4f675b40bf63066d0f862634f74a9a4ca05c3632f0201c",
+        "bytes": 2303
+      },
+      "notes": "Cliffe begins his reply around884.75seconds and delivers the complete evil→good→prior-mind inference. The selected wording ends about933.91seconds, before the subsequent insect comparison. Law's brief Mm-hmm around898seconds is acknowledgment only; no Law reasoning is credited to Cliffe. Source-frame samples corroborate Cliffe. No frozen quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m16",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m16.json",
+        "sha256": "d2ac7d9837ef42baa3310ffe3263111596384743808d31c7f0c0cd6033cf8dc4",
+        "bytes": 2765
+      },
+      "notes": "Law owns the internal-critique reply continuously. Audio recognition at1051.51–1055.56reads pointlessly torturing children for fun is an evil; the original caption says isn't evil. This dropped distinction is a recognition error, not Law denying that torture is evil. His subsequent everyone agrees that it is and the explicitly internal structure independently fix the intended reading. Retain canonical caption bytes but forbid any rating based on the spurious negation. The selected proposition is already correct and requires no changed owner or boundary. No frozen quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "Caption phrase isn't evil is a recognition error; audio reads is an evil. Do not credit or penalize a denial of torture's evil, and do not infer an actual nihilist commitment."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m05",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m05.json",
+        "sha256": "834031d3fe6243e81fb914e34901ae7412f6b656480fc95b9a6d896b0b16d11d",
+        "bytes": 2896
+      },
+      "notes": "Cliffe delivers the suffering-God, emotional connection, and eternal-life answer through about1277.99seconds. Law's initial Yeah and final Hmm/Well are contextual acknowledgments only; the selected excerpt's trailing hmm well belongs to Law and receives no Cliffe credit or inferred concession. The source caption endpoint1280.88overlaps that handoff, while the substantive Cliffe argument is complete before it. Source-frame samples agree with Cliffe's turn. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "Trailing hmm well is Law acknowledgment at the handoff; it is not Cliffe reasoning or a Law concession to the argument."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m06",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m06.json",
+        "sha256": "44a4e788b8d75d3514307ada65e54e260f9f4b2ef7e163636c54431320dccd93",
+        "bytes": 2080
+      },
+      "notes": "Law's response acknowledges the attraction of compensation in an afterlife and distinguishes that attraction from truth. The complete frozen quotation I'm not in the wishful thinking business appears exactly in the audio-derived text apart from source capitalization/punctuation. Stuart's Mm-hmm near1316is outside the selected claim and supplies no premise or concession. The selected thought about finding what is true is complete before Law's next continuation.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [
+        "i'm not in the wishful thinking business"
+      ],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m07",
+      "speaker": "Stuart Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m07.json",
+        "sha256": "a5288fd58e6853bd620d9e42faefad112aa65ee5b4346e10755d17971b5a7fa9",
+        "bytes": 4462
+      },
+      "notes": "Stuart owns the entire accountability/motive argument, including the final judgment-and-hell phrase. The raw service prematurely assigns1516.71–1520.11toCliffe; inspected source frames1517/1519showStuart speaking and Cliffe silent, while1523showsCliffe's subsequent keyhole argument. The frozen source supplement already preserves this correction. Law's brief interjections are contextual only. Caption end1524.64is display overlap; selected words end about1520.11beforeCliffe's distinct next argument. No eligible quotes.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m08",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m08.json",
+        "sha256": "efb4ee2130e96a79ed8b061e3deaa91fad428f8edf9ca327a85cf9c486034b50",
+        "bytes": 4242
+      },
+      "notes": "Law continuously rejects hedonistic license and presents a qualified societal comparison; the frozen caption excerpt stops at his causal disclaimer before Cliffe's distinct question. The pilot and clip07overlap from1568to1570seconds without a coverage gap. All inference-bearing content and speaker ownership agree, while two machine-recognition artifacts are explicitly excluded. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "Do not treat the pilot recognition could snakes walk near1561seconds or the later service recognition religious police as Law's words or reasoning. Canonical captions and context support goodness knows what and religious beliefs; neither corrupted phrase is quotation-eligible or rating evidence.",
+        "Preserve Law's explicit disclaimer that he is not asserting religious belief causes immorality. His claim is framed for Western democracies/advanced nations.",
+        "Cliffe's Nazi/Stalin challenge begins after the selected words, around1654.5seconds. The full source retains that challenge and Law's response; no silence or unanswered-objection inference may be drawn merely from this move's clipped span."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m10",
+      "speaker": "Stephen Law",
+      "status": "requires-inventory-attribution-clarification",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m10.json",
+        "sha256": "9212a033d015273b2f4b1bcb8f8ea08f3d71414dbcba8c6e81d8d0b8b138d2d1",
+        "bytes": 3976
+      },
+      "notes": "Law owns the gremlins analogy, but the service identifies substantive Cliffe interruptions around1892.45–1893.2and1899.25–1904.7seconds. The caption phrase I have lots of money answered questions/they've got an unanswered question is a damaged interleaving of Cliffe saying he has unanswered questions and Law continuing the analogy. These words are not a Law premise. The inventory attributionBasis incorrectly calls the delivery continuous; this must be corrected before scoring, with Cliffe's contextual interruption separated or explicitly barred from Law's evidence. Law's magical-being analogy is otherwise complete and clearly his. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": [
+        {
+          "findingId": "audio-m10-interleaved-opposing-speech",
+          "severity": "material",
+          "correctionRequired": true,
+          "relatedMoveIds": [
+            "m10"
+          ],
+          "rationale": "Law owns the gremlins analogy, but the service identifies substantive Cliffe interruptions around1892.45–1893.2and1899.25–1904.7seconds. The caption phrase I have lots of money answered questions/they've got an unanswered question is a damaged interleaving of Cliffe saying he has unanswered questions and Law continuing the analogy. These words are not a Law premise. The inventory attributionBasis incorrectly calls the delivery continuous; this must be corrected before scoring, with Cliffe's contextual interruption separated or explicitly barred from Law's evidence. Law's magical-being analogy is otherwise complete and clearly his. No quote candidates."
+        }
+      ]
+    },
+    {
+      "moveId": "m11",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m11.json",
+        "sha256": "ea1a2fb7942d07bc10ca8ab772bf6e3546b8539ba398bb2dae00ed8321665c77",
+        "bytes": 2472
+      },
+      "notes": "Cliffe's complete comparative-worldview argument runs through about1991.68seconds. The service exactly reproduces nobody has all the answers to all the difficult questions at1965.33–1967.58, apart from capitalization/punctuation. His question asks for the most plausible, not exhaustive, account of moral value, purpose and hope. Law's acknowledgment starts after the selected argument; the later Jesus-specific reply remains full-source context, with no extra scored claim silently added.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [
+        "nobody has all the answers to all the difficult questions"
+      ],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m23",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m23.json",
+        "sha256": "0810b028a78389ea9d415619bb78eebf8ade318cbb2afad26ccfee2253a57d9f",
+        "bytes": 2349
+      },
+      "notes": "Law's selected explanation begins about2198.78seconds and explicitly says he is not calling the view a conspiracy theory before identifying flexible explanations and mystery appeals. The selected reasoning is Law's; Cliffe's Stephen overlaps the final to you without becoming a Law premise. Cliffe's subsequent denial that he has claimed exhaustive answers is preserved in the full source and may not be treated as absent merely because the selected span ends before it. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m12",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m12.json",
+        "sha256": "b526e5a329a9fc8a10fb688b3787c3b503d40a480a51f7130f9fe924bc78e3d6",
+        "bytes": 3213
+      },
+      "notes": "The service incorrectly labels2311.54–2324.94asStuart, but source frames2313,2315,2317,2320,2323and2326showCliffe speaking and gesturing continuously while Stuart listens with closed mouth. The controller therefore confirms the frozen Cliffe ownership and preserves the incorrect raw label. Law's initial you have the answer is contextual only; the Cliffe argument begins I believe it is more reasonable and expressly disclaims proof. The frozen complete quote the only thing that comes from nothing is nothing appears verbatim in the audio-derived text at2328.87–2334.07apart from capitalization/punctuation. The later question at2347is outside selected wording.",
+      "mandatoryInterpretationRestrictions": [
+        "Correct the service label Stuart to Cliffe for the design/reasonableness passage2311.54–2324.94; do not transfer any team-member credit to Stuart. The initial you have the answer belongs to Law and is contextual only."
+      ],
+      "quoteEligibleExactSpansVerified": [
+        "the only thing that comes from nothing is nothing"
+      ],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m17",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m17.json",
+        "sha256": "734dd96f60d1e066ba5c06617cbe2a4de99d32df10bd25fd1213c22c9c3e6a0f",
+        "bytes": 2958
+      },
+      "notes": "Cliffe owns the Russell consistency argument. The service incorrectly switches to Stuart at2411.59–2415.89; source frames2411.5,2413and2415showCliffe speaking and gesturing while Stuart remains silent. The controller confirms the original Cliffe attribution. Audio recovers Russell was no dummy and he could not live it out, where captions corrupt these as no doubt and live without him. This is a charge of moral inconsistency, not Russell confessing he cannot live without God. Law's preceding caricature is outside the revised span, and his next reply begins after Cliffe's assertion. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "The service label Stuart at2411.59–2415.89is incorrect; the actual speaker is Cliffe.",
+        "Caption live without him is corrupted live it out; do not infer that Russell professed faith or inability to live without God."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m09",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m09.json",
+        "sha256": "47eb9874926e93cbdba496377393c524c63e57030f6a6711a7cb3bb4e491515e",
+        "bytes": 2872
+      },
+      "notes": "Law answers the atheism/relativism charge by arguing that rational moral inquiry presupposes possible progress toward truth, and explicitly says he is not a moral relativist. The service and source frames confirm the owner and the complete selected reasoning. Cliffe's subsequent who defines moral truth challenge begins after the selected words and remains full-source context; no silence inference follows from the shorter caption span. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m13",
+      "speaker": "Stuart Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m13.json",
+        "sha256": "61bd82f675d816c2d85d5abf612858328416b826fedd7f727dc2e6ae2d1232b5",
+        "bytes": 2763
+      },
+      "notes": "Stuart owns the sustained Dostoevsky/Raskolnikov narrative and conscience inference, confirmed by audio labels and source-frame delivery. The selected passage is a literary argument about guilt and moral obligation, not empirical proof or Law's position. Law next asks for clarification and Stuart restates the question before moving into studies; do not invent an unanswered-refutation penalty from this interaction. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m32",
+      "speaker": "Stuart Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m32.json",
+        "sha256": "844ec26302f4615d02c5ba905c3f9ccb8af1e741922e3f8cb0ad036a8bdd9237",
+        "bytes": 2226
+      },
+      "notes": "Stuart owns the claim linking increased moral relativism with students saying they would cheat on the SAT if undetected. Audio and captions agree on its actual conditional scope and attribution. The statement describes his asserted study evidence; no study finding is independently verified by this audio check. Law's attempted continuation before2622.51is contextual and not a Stuart premise. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m18",
+      "speaker": "Stuart Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m18.json",
+        "sha256": "8b673f2c2f81a0e66ea9523618e01c83b3e06ec266d4ce4c054a207593866291",
+        "bytes": 2377
+      },
+      "notes": "The two overlapping clips confirm Stuart's religious-participation claim, including lower crime/suicide, improved emotional health, and life expectancy up by like eight years. Law's brief Yeah acknowledgments are contextual only. The source states Stuart's claimed evidence and rough effect size; this review does not verify the study or expand correlation into causation. The substantive turn hands to Law at about2687.87seconds despite later caption display end. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m19",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m19.json",
+        "sha256": "97ed68e776e246a9cd3291a5c77ecd71bba05febe9034dc95a625b511269b78b",
+        "bytes": 2298
+      },
+      "notes": "Law expressly accepts possible happiness and longevity benefits while distinguishing that point from his earlier country-level comparison. The complete concession and limitation both appear in the audio-derived text. Stuart's brief overlapping fascinating/got-it acknowledgments are contextual only and not Law's evidence or acceptance of an eight-year effect size. His reply ends before Stuart starts the rationality/scientist argument. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m20",
+      "speaker": "Stuart Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m20.json",
+        "sha256": "556635b6cf2a71578703629b0dcff052eaab65677f18f2a8d722467c99a1613a",
+        "bytes": 2748
+      },
+      "notes": "Stuart owns the Gould/Christian-scientist rationality argument. The service reproduces his40percent believer,40percent atheist,20percent agnostic numbers and personal-creator language as claims made in the recording, not independently authenticated survey results. His suggestion that there are great people/evidence on both sides is retained rather than inflated into consensus or proof of God. Law's subsequent agreement that both sides contain intelligent fine individuals remains context for his reply. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m21",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m21.json",
+        "sha256": "e291974f54ba5c9146b7a73ed8302deded995fa20f5b31a193afaf0dc327dba0",
+        "bytes": 2370
+      },
+      "notes": "Law owns the reply that intelligent people can hold beliefs he regards as plainly false, using young-universe believers and PhDs as the selected example. The service confirms the approximate45percent/10000years claims and the intelligence-versus-reasonableness distinction. The review does not authenticate the poll or equate Cliffe's beliefs with young-universe belief; Cliffe later denies that biblical age commitment. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m22",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m22.json",
+        "sha256": "084962705b1cd942a3c804c1c4bb4957dce81e61dbb1e07f3a98cf7054a52151",
+        "bytes": 2559
+      },
+      "notes": "Law owns the complete selected reply rejecting an imposed comprehensive-worldview burden and questioning the naturalism/supernatural definition. The preceding part-of-worldview interjection is outside selected wording. His uncertainty about moral value and mathematics continues after the selected span and is not a new committed naturalistic or antinaturalistic theory. The problematic mathematics recognition is outside this selected evidence; no rating depends on it. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m24",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m24.json",
+        "sha256": "c42b5a132f5a01a398072938c8dc15d63519daeec171b70057a92e85416c2329",
+        "bytes": 2153
+      },
+      "notes": "Audio confirms the frozen attribution caveat: this is a very interesting at the mixed caption's start is Law, while the substantive reliability-and-trust conclusion from3258.54–3265.49isCliffe. Law's prefix is contextual only, with no Cliffe credit. The service supplies the caption-omitted him in put my faith in him, but the selected proposition already correctly identifies trust in Christ/God. Source frames agree with Cliffe's delivery. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "The mixed caption prefix this is a very interesting is Law's interjection, not Cliffe's reasoning."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m25",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m25.json",
+        "sha256": "13de6bfd78191b2b3b23be4b50ccff3f404177dc79cf9baa5253f6b55136e597",
+        "bytes": 2859
+      },
+      "notes": "Law distinguishes conduct without belief, the metaphysical basis of moral value, and moral knowledge. His first category expressly concerns behavior without religious belief, not evidence that God does not exist; the latter inference is prohibited. Stuart's Mm-hmm is acknowledgment only. The service confirms continuous Law ownership across the selected three-way distinction, with caption display overlap into the next argument. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "Good without God in the behavioral comparison is explicitly without belief in God; do not turn it into an assertion that God's nonexistence has been established."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m14",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m14.json",
+        "sha256": "24fbf8549a3fb07f74d095b5a854d67fe673aa6caf9a46c4b4da12c7349c62b5",
+        "bytes": 2645
+      },
+      "notes": "Law owns the complete selected argument that one must assess purported moral authorities rather than mindlessly accept commands. It adds that reasoning to his earlier autonomy principle and ends with the boomerang metaphor. The complete frozen quote we must all ultimately make our own moral judgments appears exactly in the audio-derived text apart from capitalization/punctuation. No opposing substantive words intrude into this selected argument.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [
+        "we must all ultimately make our own moral judgments"
+      ],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m26",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m26.json",
+        "sha256": "04c4b8b476f51f73e54c5a14340d17cd08e35bfbd92e3983b60f05a7c2973408",
+        "bytes": 2472
+      },
+      "notes": "Cliffe's substantive purpose-and-intrinsic-value argument begins around3654.98and finishes3682.58. Audio confirms the full chain from rational creation to purpose to value, and the conclusion that premature child death is evil. The damaged initial handoff is contextual only. Law's substantive that's your explanation reply occurs after the selected wording. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "The caption prefix if you're armed is corrupted overlapping handoff material from Law's if you're arguing and Cliffe's I'm arguing, not an independent Cliffe proposition.",
+        "Law's brief Yeah is acknowledgment only; do not infer concession of the creation-purpose-value bridge."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m15",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m15.json",
+        "sha256": "0fc4341e3bfe15d1e902fceb0483919a2876356b0cc5566a9e48405fb4ce6e82",
+        "bytes": 3616
+      },
+      "notes": "The overlapping clips confirm Law's entire conditional argument: moral values seem objective and that seeming has weight but can mislead; suppose a good God-necessity argument were supplied, which he says has not been supplied; suffering could then rationally support rejecting both propositions. This is not an actual profession of nihilism, a concession that God grounds morality, or indifference to children. His substantive conclusion ends around3802.73beforeCliffe's response. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "Maintain the full hypothetical: Law is not declaring actual nihilism or accepting the claimed God-necessity premise."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m27",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m27.json",
+        "sha256": "3953bd5497d2d1af67e3c9adde33c5e902fe345160be1732ad40da5c42e2a4c3",
+        "bytes": 2610
+      },
+      "notes": "Cliffe supplies the free-will defense at3833.02–3836.32and continues with consequences of human choices. The service wrongly assigns the continuation3837.53–3844.53toStuart; inspected frames3837.5,3839,3840.5,3842,3843.5and3844.5showCliffe speaking and gesturing while Stuart listens. Law talks over part of this continuation. The caption because we have the kids comfortable for what we do is corrupted interleaving, not a claim that dying children deserve blame. Use only the clear free-will-and-human-consequences argument; no quotes are eligible.",
+      "mandatoryInterpretationRestrictions": [
+        "The service's Stuart label3837.53–3844.53is incorrect; Cliffe is speaking.",
+        "The corrupted kids comfortable caption must not support a claim that Cliffe blames the dying children. The clear content is free will and consequences of human choices; overlapping Law words are not Cliffe premises."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m28",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m28.json",
+        "sha256": "6c1922c92c967acb71ad4fc65cbdfd6da467f310e3ec981debbc9e31183f174b",
+        "bytes": 1814
+      },
+      "notes": "Law explicitly replies that the children died of disease and natural disasters rather than because humans were given free will. Audio confirms his sustained3844.78–3851.23rejoinder and the handoff to Cliffe's fall reply. The point concerns natural suffering; it is not a claim that human choices never cause harm. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m31",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m31.json",
+        "sha256": "2e9e09a64a338b7d30381a7d878f367e820155fc8c2c0dca3d3bb4f7d2848ba5",
+        "bytes": 1764
+      },
+      "notes": "Cliffe distinctly says It's called the fall at3851.23–3852.33, followed by the rhetorical emphasis that it was a rather big fall. The source video shows Cliffe delivering this short reply while Stuart listens and Law prepares the next challenge. Its limited content is an asserted explanation, not an additional detailed biblical or scientific argument. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m30",
+      "speaker": "Stephen Law",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m30.json",
+        "sha256": "73e84b2686ed1195d9682f4ec71b2b856003c3901cfb004527a590b7cd403749",
+        "bytes": 1934
+      },
+      "notes": "Law, not either Knechtle, challenges the fall reply as requiring an entire universe less than10000years old at3854.23–3858.78. Cliffe begins No during the final word, but that denial is separately represented bym29. The claim is Law's challenged entailment; it must not be reported as Cliffe's stated cosmology. No quote candidates.",
+      "mandatoryInterpretationRestrictions": [
+        "Do not attribute the young-universe claim to Cliffe; it is Law's challenge, immediately denied in m29."
+      ],
+      "quoteEligibleExactSpansVerified": [],
+      "unresolvedIssues": []
+    },
+    {
+      "moveId": "m29",
+      "speaker": "Cliffe Knechtle",
+      "status": "controller-reviewed-selected-content",
+      "review": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/move-reviews/m29.json",
+        "sha256": "25816b7e304773c4c398dbccbec53137fdbbd84dd0262136f1bdcdd189a19a56",
+        "bytes": 1997
+      },
+      "notes": "Cliffe immediately denies the young-universe entailment and states the complete frozen quotation the bible never tells you the universe is ten thousand years old at3858.78–3862.98. The service renders10000in digits, representing the same spoken words; capitalization/punctuation differ conventionally. Law's later Adam-and-Eve/original-sin challenge is outside this quote and remains context, not part of Cliffe's words. The source frames confirm Cliffe speaking the denial.",
+      "mandatoryInterpretationRestrictions": [],
+      "quoteEligibleExactSpansVerified": [
+        "the bible never tells you the universe is ten thousand years old"
+      ],
+      "unresolvedIssues": []
+    }
+  ]
+}

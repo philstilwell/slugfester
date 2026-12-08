@@ -1,0 +1,13 @@
+{
+  "status": "passed-controller-isolation-review",
+  "execution": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/adjudication/execution.json",
+    "sha256": "01a221a99a83f5c65d277f6e8dc18bf20001ce37c4174f005f83384129c9b0c0",
+    "bytes": 12214
+  },
+  "agentPath": "/root/adjudicator309",
+  "forkTurns": "none",
+  "toolAccessReviewed": true,
+  "prohibitedInputsAbsent": true,
+  "notes": "Actual tool review confirms complete allowed plan/reader access and own in-memory adjudication/handoff only. During an own-candidate pathname recovery the worker listed pre-submission filenames within debate309, which exposed directory names but no primary contents, author identities, option-to-pass mapping, undisputed ratings, totals, winner or other-debate source. It then read only its own preserved candidate to make the authorized single rationale clarification. No web, credentials or paid calls occurred; all50 anonymous choices remained identical before the sole saved submission."
+}

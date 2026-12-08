@@ -1,0 +1,1740 @@
+{
+  "events": [
+    {
+      "startMs": 0,
+      "durationMs": 9000,
+      "text": "speaker move 01 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 10000,
+      "durationMs": 9000,
+      "text": "speaker move 02 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 20000,
+      "durationMs": 9000,
+      "text": "speaker move 03 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 30000,
+      "durationMs": 9000,
+      "text": "speaker move 04 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 40000,
+      "durationMs": 9000,
+      "text": "speaker move 05 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 50000,
+      "durationMs": 9000,
+      "text": "speaker move 06 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 60000,
+      "durationMs": 9000,
+      "text": "speaker move 07 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 70000,
+      "durationMs": 9000,
+      "text": "speaker move 08 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 80000,
+      "durationMs": 9000,
+      "text": "speaker move 09 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 90000,
+      "durationMs": 9000,
+      "text": "speaker move 10 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 100000,
+      "durationMs": 9000,
+      "text": "speaker move 11 gives a complete exact source excerpt for the synthetic contract test"
+    },
+    {
+      "startMs": 110000,
+      "durationMs": 9000,
+      "text": "speaker move 12 gives a complete exact source excerpt for the synthetic contract test"
+    }
+  ],
+  "inventory": {
+    "schemaVersion": "1.0-multi-speaker-score-blind-inventory",
+    "protocolId": "assessment-production-multi-speaker-approximation-v1",
+    "status": "complete-and-frozen",
+    "debateNumber": "test",
+    "debateId": "synthetic-multi-speaker-contract-test",
+    "assessmentModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "sides": {
+      "pro": {
+        "label": "Affirmative team",
+        "speakers": [
+          "Speaker A",
+          "Speaker B"
+        ]
+      },
+      "con": {
+        "label": "Negative side",
+        "speakers": [
+          "Speaker C"
+        ]
+      }
+    },
+    "routes": [
+      {
+        "routeId": "pro-route",
+        "side": "pro",
+        "description": "The affirmative route connects its selected arguments to the synthetic test motion.",
+        "bridges": [
+          {
+            "bridgeId": "p-motion",
+            "tier": "motion",
+            "description": "Complete the affirmative motion burden in the synthetic test."
+          },
+          {
+            "bridgeId": "p-central",
+            "tier": "central",
+            "description": "Advance the affirmative central burden in the synthetic test."
+          },
+          {
+            "bridgeId": "p-sub",
+            "tier": "subsidiary",
+            "description": "Advance an affirmative subsidiary burden in the synthetic test."
+          }
+        ]
+      },
+      {
+        "routeId": "con-route",
+        "side": "con",
+        "description": "The negative route connects its selected arguments to the synthetic test motion.",
+        "bridges": [
+          {
+            "bridgeId": "c-motion",
+            "tier": "motion",
+            "description": "Complete the negative motion burden in the synthetic test."
+          },
+          {
+            "bridgeId": "c-central",
+            "tier": "central",
+            "description": "Advance the negative central burden in the synthetic test."
+          },
+          {
+            "bridgeId": "c-sub",
+            "tier": "subsidiary",
+            "description": "Advance a negative subsidiary burden in the synthetic test."
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "sectionId": "s1",
+        "title": "Synthetic section 1",
+        "weightPercent": 25,
+        "rationale": "This synthetic section exercises side-level weighted score aggregation."
+      },
+      {
+        "sectionId": "s2",
+        "title": "Synthetic section 2",
+        "weightPercent": 25,
+        "rationale": "This synthetic section exercises side-level weighted score aggregation."
+      },
+      {
+        "sectionId": "s3",
+        "title": "Synthetic section 3",
+        "weightPercent": 25,
+        "rationale": "This synthetic section exercises side-level weighted score aggregation."
+      },
+      {
+        "sectionId": "s4",
+        "title": "Synthetic section 4",
+        "weightPercent": 25,
+        "rationale": "This synthetic section exercises side-level weighted score aggregation."
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "m01",
+        "sectionId": "s1",
+        "side": "pro",
+        "speaker": "Speaker A",
+        "moveKind": "constructive",
+        "proposition": "This is the bounded proposition represented by synthetic move m01.",
+        "sourceSpan": {
+          "startEvent": 0,
+          "endEvent": 0,
+          "startMs": 0,
+          "endMs": 9000,
+          "excerpt": "speaker move 01 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 01 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 1,
+        "burdenContact": {
+          "bridgeId": "p-motion",
+          "tier": "motion"
+        },
+        "respondsToIds": [],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m02",
+        "sectionId": "s1",
+        "side": "con",
+        "speaker": "Speaker C",
+        "moveKind": "constructive",
+        "proposition": "This is the bounded proposition represented by synthetic move m02.",
+        "sourceSpan": {
+          "startEvent": 1,
+          "endEvent": 1,
+          "startMs": 10000,
+          "endMs": 19000,
+          "excerpt": "speaker move 02 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 02 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 2,
+        "burdenContact": {
+          "bridgeId": "c-central",
+          "tier": "central"
+        },
+        "respondsToIds": [],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m03",
+        "sectionId": "s1",
+        "side": "pro",
+        "speaker": "Speaker B",
+        "moveKind": "reply",
+        "proposition": "This is the bounded proposition represented by synthetic move m03.",
+        "sourceSpan": {
+          "startEvent": 2,
+          "endEvent": 2,
+          "startMs": 20000,
+          "endMs": 29000,
+          "excerpt": "speaker move 03 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 03 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 3,
+        "burdenContact": {
+          "bridgeId": "p-sub",
+          "tier": "subsidiary"
+        },
+        "respondsToIds": [
+          "m02"
+        ],
+        "adoptsMoveIds": [
+          "m01"
+        ]
+      },
+      {
+        "moveId": "m04",
+        "sectionId": "s2",
+        "side": "con",
+        "speaker": "Speaker C",
+        "moveKind": "constructive",
+        "proposition": "This is the bounded proposition represented by synthetic move m04.",
+        "sourceSpan": {
+          "startEvent": 3,
+          "endEvent": 3,
+          "startMs": 30000,
+          "endMs": 39000,
+          "excerpt": "speaker move 04 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 04 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 1,
+        "burdenContact": {
+          "bridgeId": "c-motion",
+          "tier": "motion"
+        },
+        "respondsToIds": [],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m05",
+        "sectionId": "s2",
+        "side": "pro",
+        "speaker": "Speaker A",
+        "moveKind": "reply",
+        "proposition": "This is the bounded proposition represented by synthetic move m05.",
+        "sourceSpan": {
+          "startEvent": 4,
+          "endEvent": 4,
+          "startMs": 40000,
+          "endMs": 49000,
+          "excerpt": "speaker move 05 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 05 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 2,
+        "burdenContact": {
+          "bridgeId": "p-central",
+          "tier": "central"
+        },
+        "respondsToIds": [
+          "m04"
+        ],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m06",
+        "sectionId": "s2",
+        "side": "con",
+        "speaker": "Speaker C",
+        "moveKind": "reply",
+        "proposition": "This is the bounded proposition represented by synthetic move m06.",
+        "sourceSpan": {
+          "startEvent": 5,
+          "endEvent": 5,
+          "startMs": 50000,
+          "endMs": 59000,
+          "excerpt": "speaker move 06 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 06 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 3,
+        "burdenContact": {
+          "bridgeId": "c-sub",
+          "tier": "subsidiary"
+        },
+        "respondsToIds": [
+          "m05"
+        ],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m07",
+        "sectionId": "s3",
+        "side": "pro",
+        "speaker": "Speaker B",
+        "moveKind": "constructive",
+        "proposition": "This is the bounded proposition represented by synthetic move m07.",
+        "sourceSpan": {
+          "startEvent": 6,
+          "endEvent": 6,
+          "startMs": 60000,
+          "endMs": 69000,
+          "excerpt": "speaker move 07 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 07 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 1,
+        "burdenContact": {
+          "bridgeId": "p-motion",
+          "tier": "motion"
+        },
+        "respondsToIds": [],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m08",
+        "sectionId": "s3",
+        "side": "con",
+        "speaker": "Speaker C",
+        "moveKind": "reply",
+        "proposition": "This is the bounded proposition represented by synthetic move m08.",
+        "sourceSpan": {
+          "startEvent": 7,
+          "endEvent": 7,
+          "startMs": 70000,
+          "endMs": 79000,
+          "excerpt": "speaker move 08 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 08 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 2,
+        "burdenContact": {
+          "bridgeId": "c-central",
+          "tier": "central"
+        },
+        "respondsToIds": [
+          "m07"
+        ],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m09",
+        "sectionId": "s3",
+        "side": "pro",
+        "speaker": "Speaker A",
+        "moveKind": "reply",
+        "proposition": "This is the bounded proposition represented by synthetic move m09.",
+        "sourceSpan": {
+          "startEvent": 8,
+          "endEvent": 8,
+          "startMs": 80000,
+          "endMs": 89000,
+          "excerpt": "speaker move 09 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 09 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 3,
+        "burdenContact": {
+          "bridgeId": "p-sub",
+          "tier": "subsidiary"
+        },
+        "respondsToIds": [
+          "m08"
+        ],
+        "adoptsMoveIds": [
+          "m07"
+        ]
+      },
+      {
+        "moveId": "m10",
+        "sectionId": "s4",
+        "side": "con",
+        "speaker": "Speaker C",
+        "moveKind": "constructive",
+        "proposition": "This is the bounded proposition represented by synthetic move m10.",
+        "sourceSpan": {
+          "startEvent": 9,
+          "endEvent": 9,
+          "startMs": 90000,
+          "endMs": 99000,
+          "excerpt": "speaker move 10 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 10 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 1,
+        "burdenContact": {
+          "bridgeId": "c-motion",
+          "tier": "motion"
+        },
+        "respondsToIds": [],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m11",
+        "sectionId": "s4",
+        "side": "pro",
+        "speaker": "Speaker B",
+        "moveKind": "reply",
+        "proposition": "This is the bounded proposition represented by synthetic move m11.",
+        "sourceSpan": {
+          "startEvent": 10,
+          "endEvent": 10,
+          "startMs": 100000,
+          "endMs": 109000,
+          "excerpt": "speaker move 11 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 11 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 2,
+        "burdenContact": {
+          "bridgeId": "p-central",
+          "tier": "central"
+        },
+        "respondsToIds": [
+          "m10"
+        ],
+        "adoptsMoveIds": []
+      },
+      {
+        "moveId": "m12",
+        "sectionId": "s4",
+        "side": "con",
+        "speaker": "Speaker C",
+        "moveKind": "reply",
+        "proposition": "This is the bounded proposition represented by synthetic move m12.",
+        "sourceSpan": {
+          "startEvent": 11,
+          "endEvent": 11,
+          "startMs": 110000,
+          "endMs": 119000,
+          "excerpt": "speaker move 12 gives a complete exact source excerpt for the synthetic contract test"
+        },
+        "quoteEligibleExactSpans": [
+          "speaker move 12 gives a"
+        ],
+        "attributionConfidence": "high",
+        "attributionBasis": "The synthetic event is assigned directly to its declared test speaker.",
+        "importance": 3,
+        "burdenContact": {
+          "bridgeId": "c-sub",
+          "tier": "subsidiary"
+        },
+        "respondsToIds": [
+          "m11"
+        ],
+        "adoptsMoveIds": []
+      }
+    ],
+    "speakerCoverage": [
+      {
+        "speaker": "Speaker A",
+        "substantiveOpportunityCount": 3,
+        "selectedMoveIds": [
+          "m01",
+          "m05",
+          "m09"
+        ],
+        "omissionReason": null
+      },
+      {
+        "speaker": "Speaker B",
+        "substantiveOpportunityCount": 3,
+        "selectedMoveIds": [
+          "m03",
+          "m07",
+          "m11"
+        ],
+        "omissionReason": null
+      },
+      {
+        "speaker": "Speaker C",
+        "substantiveOpportunityCount": 6,
+        "selectedMoveIds": [
+          "m02",
+          "m04",
+          "m06",
+          "m08",
+          "m10",
+          "m12"
+        ],
+        "omissionReason": null
+      }
+    ],
+    "formatFitness": {
+      "publicFormat": "debate",
+      "twoSidedFit": "clear",
+      "scorecardEligible": true,
+      "winnerEligible": true,
+      "rationale": "The synthetic fixture has two stable sides and no participant changes alignment during the scored exchange.",
+      "speakerRoles": [
+        {
+          "speaker": "Speaker A",
+          "assignedSide": "pro",
+          "role": "advocate",
+          "rationale": "Speaker A consistently advances the affirmative side in the fixture."
+        },
+        {
+          "speaker": "Speaker B",
+          "assignedSide": "pro",
+          "role": "advocate",
+          "rationale": "Speaker B consistently advances the affirmative side in the fixture."
+        },
+        {
+          "speaker": "Speaker C",
+          "assignedSide": "con",
+          "role": "critic",
+          "rationale": "Speaker C consistently advances the negative side in the fixture."
+        }
+      ],
+      "sectionAlignments": [
+        {
+          "sectionId": "s1",
+          "speaker": "Speaker A",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m01"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s1",
+          "speaker": "Speaker B",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m03"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s1",
+          "speaker": "Speaker C",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m02"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s2",
+          "speaker": "Speaker A",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m05"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s2",
+          "speaker": "Speaker B",
+          "alignment": "inactive",
+          "selectedMoveIds": [],
+          "rationale": "The participant has no selected scoring move in this section."
+        },
+        {
+          "sectionId": "s2",
+          "speaker": "Speaker C",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m04",
+            "m06"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s3",
+          "speaker": "Speaker A",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m09"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s3",
+          "speaker": "Speaker B",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m07"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s3",
+          "speaker": "Speaker C",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m08"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s4",
+          "speaker": "Speaker A",
+          "alignment": "inactive",
+          "selectedMoveIds": [],
+          "rationale": "The participant has no selected scoring move in this section."
+        },
+        {
+          "sectionId": "s4",
+          "speaker": "Speaker B",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m11"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        },
+        {
+          "sectionId": "s4",
+          "speaker": "Speaker C",
+          "alignment": "supports-assigned-side",
+          "selectedMoveIds": [
+            "m10",
+            "m12"
+          ],
+          "rationale": "The selected move advances the participant's assigned side in this section."
+        }
+      ]
+    },
+    "audit": {
+      "completeTranscriptReviewed": true,
+      "legacyAssessmentsUnavailable": true,
+      "allSpansSourceExact": true,
+      "speakerOwnershipExplicit": true,
+      "formatFitnessComplete": true,
+      "sectionAlignmentsComplete": true,
+      "calculatedTotalsAbsent": true
+    }
+  },
+  "inventoryAudit": {
+    "schemaVersion": "1.0-multi-speaker-independent-inventory-audit",
+    "protocolId": "assessment-production-multi-speaker-approximation-v1",
+    "status": "complete-and-schema-valid",
+    "debateNumber": "test",
+    "debateId": "synthetic-multi-speaker-contract-test",
+    "reviewerRole": "independent-score-blind-inventory-auditor",
+    "assessmentModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "inventorySha256": "79c8dca071e60a8913b8057648dcac27abd70e59093a3f3034c1072d2d45ada5",
+    "sourceLocks": {
+      "transcriptSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "eventsSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "isolation": {
+      "legacyAssessmentsUnavailable": true,
+      "calculatedTotalsUnavailable": true,
+      "winnerLabelsUnavailable": true,
+      "primaryJudgmentsUnavailable": true,
+      "publicationProseUnavailable": true,
+      "otherDebatesUnavailable": true,
+      "contaminationDetected": false
+    },
+    "findings": [],
+    "correctionHistory": [],
+    "verdict": "accept",
+    "approvedForScoring": true,
+    "audit": {
+      "completeTranscriptReviewed": true,
+      "allLoadBearingMovesChecked": true,
+      "speakerOwnershipChecked": true,
+      "opportunityCoverageChecked": true,
+      "formatFitnessChecked": true,
+      "scoreBlind": true
+    }
+  },
+  "passA": {
+    "schemaVersion": "1.0-multi-speaker-primary-judgment",
+    "protocolId": "assessment-production-multi-speaker-approximation-v1",
+    "status": "complete-and-schema-valid",
+    "pass": "pass-a",
+    "debateNumber": "test",
+    "debateId": "synthetic-multi-speaker-contract-test",
+    "reviewerRole": "isolated-score-blind-primary-judge",
+    "assessmentModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "inventorySha256": "79c8dca071e60a8913b8057648dcac27abd70e59093a3f3034c1072d2d45ada5",
+    "inventoryAuditSha256": "466cd2840bdd80d8b5822aebe3e67f4298a5fccc467b4fcd4357229258f323d4",
+    "isolation": {
+      "legacyAssessmentsUnavailable": true,
+      "calculatedTotalsUnavailable": true,
+      "winnerLabelsUnavailable": true,
+      "otherJudgmentUnavailable": true,
+      "publicationProseUnavailable": true,
+      "otherDebatesUnavailable": true,
+      "contaminationDetected": false
+    },
+    "judgments": [
+      {
+        "moveId": "m01",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 70,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m02",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m03",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m04",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m05",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m06",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m07",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m08",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 70,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m09",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 70,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m10",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 70,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m11",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 70,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m12",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 70,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      }
+    ],
+    "burdenCompletionAdjustment": {
+      "pro": {
+        "value": 0,
+        "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary.",
+        "distinctUnscoredConsequence": null,
+        "relatedMoveIds": []
+      },
+      "con": {
+        "value": 0,
+        "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary.",
+        "distinctUnscoredConsequence": null,
+        "relatedMoveIds": []
+      }
+    },
+    "audit": {
+      "completeLockedInventoryReviewed": true,
+      "allMovesJudgedOnce": true,
+      "ratingsOnlyNoCalculatedScores": true,
+      "scoreBlind": true,
+      "speakerCreditNotTransferred": true
+    }
+  },
+  "passB": {
+    "schemaVersion": "1.0-multi-speaker-primary-judgment",
+    "protocolId": "assessment-production-multi-speaker-approximation-v1",
+    "status": "complete-and-schema-valid",
+    "pass": "pass-b",
+    "debateNumber": "test",
+    "debateId": "synthetic-multi-speaker-contract-test",
+    "reviewerRole": "isolated-score-blind-primary-judge",
+    "assessmentModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "inventorySha256": "79c8dca071e60a8913b8057648dcac27abd70e59093a3f3034c1072d2d45ada5",
+    "inventoryAuditSha256": "466cd2840bdd80d8b5822aebe3e67f4298a5fccc467b4fcd4357229258f323d4",
+    "isolation": {
+      "legacyAssessmentsUnavailable": true,
+      "calculatedTotalsUnavailable": true,
+      "winnerLabelsUnavailable": true,
+      "otherJudgmentUnavailable": true,
+      "publicationProseUnavailable": true,
+      "otherDebatesUnavailable": true,
+      "contaminationDetected": false
+    },
+    "judgments": [
+      {
+        "moveId": "m01",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m02",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m03",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m04",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m05",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 85,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m06",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 76,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m07",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 77,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 82,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m08",
+        "assessmentConfidence": "medium",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 78,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 82,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m09",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 79,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 82,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m10",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 80,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 82,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m11",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 81,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 82,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      },
+      {
+        "moveId": "m12",
+        "assessmentConfidence": "high",
+        "dimensions": {
+          "logicalCoherence": {
+            "value": 82,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "evidenceWarrant": {
+            "value": 71,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "responsiveness": {
+            "value": 72,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "relevanceBurden": {
+            "value": 73,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "precisionClarity": {
+            "value": 74,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          },
+          "calibrationCharity": {
+            "value": 75,
+            "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+          }
+        }
+      }
+    ],
+    "burdenCompletionAdjustment": {
+      "pro": {
+        "value": 3,
+        "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary.",
+        "distinctUnscoredConsequence": "The synthetic pro side completes one debate-wide burden not already captured by a move rating.",
+        "relatedMoveIds": [
+          "m05"
+        ]
+      },
+      "con": {
+        "value": 0,
+        "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary.",
+        "distinctUnscoredConsequence": null,
+        "relatedMoveIds": []
+      }
+    },
+    "audit": {
+      "completeLockedInventoryReviewed": true,
+      "allMovesJudgedOnce": true,
+      "ratingsOnlyNoCalculatedScores": true,
+      "scoreBlind": true,
+      "speakerCreditNotTransferred": true
+    }
+  },
+  "adjudication": {
+    "schemaVersion": "1.0-multi-speaker-dispute-adjudication",
+    "protocolId": "assessment-production-multi-speaker-approximation-v1",
+    "status": "complete-and-schema-valid",
+    "debateNumber": "test",
+    "debateId": "synthetic-multi-speaker-contract-test",
+    "reviewerRole": "isolated-dispute-only-adjudicator",
+    "assessmentModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "isolation": {
+      "passIdentitiesUnavailable": true,
+      "calculatedTotalsUnavailable": true,
+      "winnerLabelsUnavailable": true,
+      "publicationProseUnavailable": true,
+      "otherDebatesUnavailable": true,
+      "contaminationDetected": false
+    },
+    "resolutions": [
+      {
+        "disputeId": "m05:logicalCoherence",
+        "selectedOption": "option-a",
+        "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+      },
+      {
+        "disputeId": "m08:assessmentConfidence",
+        "selectedOption": "option-a",
+        "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+      },
+      {
+        "disputeId": "burdenCompletionAdjustment:pro",
+        "selectedOption": "option-a",
+        "rationale": "The synthetic rationale is deliberately long enough to exercise the contract's minimum explanatory boundary."
+      }
+    ]
+  },
+  "audio": {
+    "schemaVersion": "1.0-multi-speaker-audio-verification",
+    "protocolId": "assessment-production-multi-speaker-approximation-v1",
+    "status": "complete-and-schema-valid",
+    "debateNumber": "test",
+    "debateId": "synthetic-multi-speaker-contract-test",
+    "inventorySha256": "79c8dca071e60a8913b8057648dcac27abd70e59093a3f3034c1072d2d45ada5",
+    "verifications": [
+      {
+        "moveId": "m01",
+        "speaker": "Speaker A",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 01 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m02",
+        "speaker": "Speaker C",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 02 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m03",
+        "speaker": "Speaker B",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 03 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m04",
+        "speaker": "Speaker C",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 04 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m05",
+        "speaker": "Speaker A",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 05 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m06",
+        "speaker": "Speaker C",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 06 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m07",
+        "speaker": "Speaker B",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 07 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m08",
+        "speaker": "Speaker C",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 08 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m09",
+        "speaker": "Speaker A",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 09 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m10",
+        "speaker": "Speaker C",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 10 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m11",
+        "speaker": "Speaker B",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 11 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      },
+      {
+        "moveId": "m12",
+        "speaker": "Speaker C",
+        "speakerVerified": true,
+        "startBoundaryVerified": true,
+        "endBoundaryVerified": true,
+        "crossTalkResolved": true,
+        "quoteEligibleExactSpansVerified": [
+          "speaker move 12 gives a"
+        ],
+        "result": "confirmed",
+        "notes": "The synthetic audio fixture confirms the speaker and both move boundaries."
+      }
+    ],
+    "correctionsApplied": [],
+    "audit": {
+      "allSelectedMovesVerified": true,
+      "allSpeakerHandoffsVerified": true,
+      "allCrossTalkResolved": true,
+      "allQuoteEligibleSpansVerified": true,
+      "unresolvedAttributions": 0
+    }
+  }
+}

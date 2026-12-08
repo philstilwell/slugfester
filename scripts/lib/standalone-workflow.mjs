@@ -178,7 +178,18 @@ export function loadPlan(run, relative) {
   const plan=readJson(inside(run.root,relative));
   assert.equal(plan.schemaVersion,'2.0-isolated-worker-execution-plan');
   assert.equal(plan.debateNumber,run.entry.debateNumber); assert.equal(plan.debateId,run.entry.debateId);
-  for(const rec of [...plan.allowedInputs,...plan.sourceInputs,...plan.toolInputs,plan.packet]) verify(run.root,rec);
+  for(const rec of [...plan.allowedInputs,...plan.sourceInputs,plan.packet]) verify(run.root,rec);
+  const published = run.entry.status === 'published-and-frozen';
+  for(const rec of plan.toolInputs) {
+    // Completed plans retain the exact tool bytes actually used by reviewers.
+    // Only this versioned control has a historical fallback, never evidence.
+    const historical = published && rec.path === 'scripts/lib/standalone-workflow.mjs' &&
+      rec.sha256 === '3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415';
+    if(historical && record(run.root,rec.path).sha256 !== rec.sha256) {
+      const snapshot = `docs/assessment-production/standalone-debates-v1/control-snapshots/${rec.sha256}/standalone-workflow.mjs`;
+      assert.deepEqual({...record(run.root,snapshot),path:rec.path},rec,'Changed historical tool snapshot');
+    } else verify(run.root,rec);
+  }
   const packet=readJson(inside(run.root,plan.packet.path));
   const restored=unpackDocuments(packet);
   assert.deepEqual(restored.map(d=>d.path),plan.sourceInputs.map(r=>r.path));
@@ -188,7 +199,14 @@ export function loadPlan(run, relative) {
   }
   assert.equal(fs.readFileSync(inside(run.root,plan.allowedInputs[0].path),'utf8'),readerText(packet));
   assert(plan.portableOutputPath.startsWith(run.base+'/'));
-  assert.equal(plan.outputPath,inside(run.root,plan.portableOutputPath));
+  const localOutput = inside(run.root,plan.portableOutputPath);
+  if(published) {
+    // The old absolute path is provenance, not an output destination in a
+    // read-only replay. All evidence above is read from this checkout.
+    assert(path.isAbsolute(plan.outputPath) && path.normalize(plan.outputPath) === plan.outputPath);
+    assert(plan.outputPath.endsWith(path.sep + plan.portableOutputPath),'Recorded output differs from portable path');
+    assert.deepEqual(plan.allowedOutputPaths,[plan.outputPath]);
+  } else assert.equal(plan.outputPath,localOutput);
   return plan;
 }
 

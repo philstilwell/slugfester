@@ -1,0 +1,298 @@
+{
+  "status": "frozen-before-paid-verification",
+  "createdAt": "2026-12-08T00:34:50.898951+00:00",
+  "model": "gpt-4o-transcribe-diarize",
+  "automaticRetries": 0,
+  "attemptsPerInput": 1,
+  "approval": {
+    "maximumCumulativeUsd": 2,
+    "basis": "User explicitly approved up to $2 total for this debate."
+  },
+  "projectedTotalUsd": 0.8875223230499998,
+  "priorSuccessfulCostUsd": 0.052965,
+  "projectedUsdPerSourceSecond": 0.0005296499999999999,
+  "observedCostSafetyFactor": 1.25,
+  "perRequestReserveUsd": 0.2,
+  "runner": {
+    "path": "scripts/run-frozen-audio-plan.py",
+    "sha256": "d96f15b5f5492bddfbdd941d2ccf9fdcc83f812040fcf8977def8aa9ffa37483",
+    "bytes": 6350
+  },
+  "cli": {
+    "path": "/Users/philstilwell/.codex/skills/transcribe/scripts/transcribe_diarize.py",
+    "sha256": "d623b1fed1491b7ca4b7b5b393089165e3581a83d90d5a57868241f1b2a5d951",
+    "bytes": 8684
+  },
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/inventory/inventory.json",
+    "sha256": "e795f2eb0d4c5773af7d03db88a52201acff2906d6a539657d40991b4fce7516",
+    "bytes": 59281
+  },
+  "references": [
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/stephen-law.wav",
+      "sha256": "de3839afc49879801972a4e5aeb25d823f4bdd2a5586424cfeea51c8e393c069",
+      "bytes": 256078,
+      "speaker": "Stephen Law",
+      "durationSeconds": 8
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/cliffe-knechtle.wav",
+      "sha256": "eb8a91ee2a24de9dd2d66eff8e9515596a937c4acaaf7aa160b2e2f83c478c23",
+      "bytes": 256078,
+      "speaker": "Cliffe Knechtle",
+      "durationSeconds": 8
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/stuart-knechtle.wav",
+      "sha256": "e41dc6ad704dca5af2ae9df65236ebb0d8d0ff96ab8d0cd7907220ab308dd57f",
+      "bytes": 256078,
+      "speaker": "Stuart Knechtle",
+      "durationSeconds": 8
+    }
+  ],
+  "clips": [
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-01.wav",
+      "sha256": "6f6af6996b3ff81b6e2804ea1185071658ab1285ab02f7bd074fdf6ed9d3f305",
+      "bytes": 1827918,
+      "clipId": "clip-01",
+      "startSeconds": 320.96,
+      "endSeconds": 378.08,
+      "durationSeconds": 57.12,
+      "moveIds": [
+        "m01"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-02.wav",
+      "sha256": "1414eb73ea7d374c48bca383c3f3542f704a3b7f316dfef0b4aa4dc5b45f9c9a",
+      "bytes": 1180206,
+      "clipId": "clip-02",
+      "startSeconds": 572.08,
+      "endSeconds": 608.959,
+      "durationSeconds": 36.879,
+      "moveIds": [
+        "m02"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-03.wav",
+      "sha256": "2a57900b8d35f49402141040991cc951b0bae46f9a0c74d4a4e3280ef252c7e9",
+      "bytes": 4643918,
+      "clipId": "clip-03",
+      "startSeconds": 799.92,
+      "endSeconds": 945.04,
+      "durationSeconds": 145.12,
+      "moveIds": [
+        "m04",
+        "m03"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-04.wav",
+      "sha256": "8ffec403b0243df2d473c0682d2bace65789bd9f3a7fa9e0159f14e143f1e289",
+      "bytes": 1958478,
+      "clipId": "clip-04",
+      "startSeconds": 1012.8,
+      "endSeconds": 1074.0,
+      "durationSeconds": 61.2,
+      "moveIds": [
+        "m16"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-05.wav",
+      "sha256": "e4573da487bcb56a102c68f9cd257cecf4f7df9f4061a22dd71891e1f3aa0fab",
+      "bytes": 2155598,
+      "clipId": "clip-05",
+      "startSeconds": 1221.52,
+      "endSeconds": 1288.88,
+      "durationSeconds": 67.36,
+      "moveIds": [
+        "m05"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-06.wav",
+      "sha256": "ecd8519e257303a5461e9de0ee93cb0624fb1c16b5e0bb957aed6e7e611f57a5",
+      "bytes": 1001038,
+      "clipId": "clip-06",
+      "startSeconds": 1314.24,
+      "endSeconds": 1345.52,
+      "durationSeconds": 31.28,
+      "moveIds": [
+        "m06"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-07.wav",
+      "sha256": "7a34c4b5f6c423a371d92e30fce47f2099f135e1a124d93a7a0353b4822e9b22",
+      "bytes": 3018318,
+      "clipId": "clip-07",
+      "startSeconds": 1568.0,
+      "endSeconds": 1662.32,
+      "durationSeconds": 94.32,
+      "moveIds": [
+        "m08"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-08.wav",
+      "sha256": "2a715dac59114d791557964f326449923ca4b44590a70a2b0508dc3d618c7898",
+      "bytes": 4756558,
+      "clipId": "clip-08",
+      "startSeconds": 1854.72,
+      "endSeconds": 2003.36,
+      "durationSeconds": 148.64,
+      "moveIds": [
+        "m10",
+        "m11"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-09.wav",
+      "sha256": "c45c5cba3be9274eacd993ede3f09b0560622e59ddb3c7fd67c2cbfee98cd39c",
+      "bytes": 1387566,
+      "clipId": "clip-09",
+      "startSeconds": 2190.48,
+      "endSeconds": 2233.839,
+      "durationSeconds": 43.359,
+      "moveIds": [
+        "m23"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-10.wav",
+      "sha256": "cdfc0867a1ceec458a824d08aba679a879659cf2eddd7def0c9e7df8d7fb8299",
+      "bytes": 1602638,
+      "clipId": "clip-10",
+      "startSeconds": 2306.64,
+      "endSeconds": 2356.72,
+      "durationSeconds": 50.08,
+      "moveIds": [
+        "m12"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-11.wav",
+      "sha256": "dc9d5b08c8bbbb30b23946bf0ab9ae764bca7274d4ae5899d78364a01a5f5fd0",
+      "bytes": 3653166,
+      "clipId": "clip-11",
+      "startSeconds": 2383.44,
+      "endSeconds": 2497.599,
+      "durationSeconds": 114.159,
+      "moveIds": [
+        "m17",
+        "m09"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-12.wav",
+      "sha256": "04606f6da6c6ed3254b40bc81d52dee75a4de00776ceba20de2d2fe334ea1c2a",
+      "bytes": 4856398,
+      "clipId": "clip-12",
+      "startSeconds": 2535.359,
+      "endSeconds": 2687.119,
+      "durationSeconds": 151.76,
+      "moveIds": [
+        "m13",
+        "m32",
+        "m18"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-13.wav",
+      "sha256": "a1a7e33d6e0af950b9fa01a291a91e25e5308709f9dcf8c69c3f8b06f67b87cb",
+      "bytes": 4920430,
+      "clipId": "clip-13",
+      "startSeconds": 2685.119,
+      "endSeconds": 2838.88,
+      "durationSeconds": 153.761,
+      "moveIds": [
+        "m18",
+        "m19",
+        "m20",
+        "m21"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-14.wav",
+      "sha256": "ac45c9df3ef194665784ef0849d2a30c6909b431bca33d2dfdaa9e32b1ee02e6",
+      "bytes": 1991758,
+      "clipId": "clip-14",
+      "startSeconds": 2998.4,
+      "endSeconds": 3060.64,
+      "durationSeconds": 62.24,
+      "moveIds": [
+        "m22"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-15.wav",
+      "sha256": "7ffb48c8e3a1b46db33cad0caed1b08d446cf8f4d6d0846763b82ba9c1a20ef9",
+      "bytes": 4060206,
+      "clipId": "clip-15",
+      "startSeconds": 3249.44,
+      "endSeconds": 3376.319,
+      "durationSeconds": 126.879,
+      "moveIds": [
+        "m24",
+        "m25",
+        "m14"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-16.wav",
+      "sha256": "f33f4b65f8f1d2c67c69ffabe64be23d542c83728788840c229ebc0670889875",
+      "bytes": 3672398,
+      "clipId": "clip-16",
+      "startSeconds": 3645.68,
+      "endSeconds": 3760.44,
+      "durationSeconds": 114.76,
+      "moveIds": [
+        "m26",
+        "m15"
+      ]
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/clip-17.wav",
+      "sha256": "1eef5aa52a1acef03701e82b5cc9ee1d54866e68dbd7e946a2fe5ed4b956dc7e",
+      "bytes": 3736398,
+      "clipId": "clip-17",
+      "startSeconds": 3758.44,
+      "endSeconds": 3875.2,
+      "durationSeconds": 116.76,
+      "moveIds": [
+        "m15",
+        "m27",
+        "m28",
+        "m31",
+        "m30",
+        "m29"
+      ]
+    }
+  ],
+  "outputDirectory": "/private/tmp/slugfester-intake-3qS58KkzaVA/selected-audio/results",
+  "pricing": {
+    "inputPerMillionUsd": 2.5,
+    "outputPerMillionUsd": 10,
+    "source": "https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize",
+    "checkedAt": "2026-12-08T00:31:00Z"
+  },
+  "reusedPilot": {
+    "startSeconds": 1430,
+    "endSeconds": 1570,
+    "coveredMoveIds": [
+      "m07"
+    ],
+    "response": {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/response.json",
+      "sha256": "cbe4c07ecf95a1e9e5eb9c24b67a80c9b833ad0e237ac4d2964bc89092d85228",
+      "bytes": 14507
+    }
+  },
+  "projectionBasis": "Actual pilot token cost per source second, multiplied by1.4 to allow reference overhead and verbose output; total includes successful pilot. Stop before next request if revised projection exceeds cumulative cap.",
+  "privateExecutionPlanSha256": "5f1eccfe043df3d6a7e39353413261752e87d369f335f9718407375a9ba1104f",
+  "rawMediaPolicy": "Private media and absolute execution paths are provenance only; durable per-move source reviews and response records support repository-only replay."
+}

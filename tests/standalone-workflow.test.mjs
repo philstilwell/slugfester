@@ -55,6 +55,25 @@ test('paired primary plans are identical in evidence, disjoint in outputs and ex
   assert.throws(()=>loadPlan(f.run,result.plans[0].path),/Changed input/);
 });
 
+test('published plan replay is portable while active output paths and evidence stay strict',async t=>{
+  const f=fixture(t),planPath=prepare(f.run,'primary').plans[0].path;
+  const exported=fs.mkdtempSync(path.join(os.tmpdir(),'sf-published-export-'));
+  t.after(()=>fs.rmSync(exported,{recursive:true,force:true}));
+  fs.cpSync(f.root,exported,{recursive:true});
+  assert.throws(()=>loadPlan(openRun(exported,'900'),planPath));
+  const registry=JSON.parse(fs.readFileSync(path.join(exported,REGISTRY)));
+  registry.debates[0].status='published-and-frozen';fs.writeFileSync(path.join(exported,REGISTRY),json(registry));
+  const run=openRun(exported,'900'),plan=loadPlan(run,planPath);
+  assert.equal(plan.outputPath,path.join(fs.realpathSync(f.root),plan.portableOutputPath));
+  await assert.rejects(holdCandidate(run,planPath,Buffer.from('{"valid":true}')),/immutable/);
+  const altered={...plan,outputPath:'/different/output.json',allowedOutputPaths:['/different/output.json']};
+  fs.writeFileSync(path.join(exported,planPath),json(altered));
+  assert.throws(()=>loadPlan(run,planPath),/portable path/);
+  fs.writeFileSync(path.join(exported,planPath),json(plan));
+  fs.appendFileSync(path.join(exported,plan.sourceInputs[0].path),'changed');
+  assert.throws(()=>loadPlan(run,planPath),/Changed input/);
+});
+
 test('new publication packets carry hash-pinned writing guidance without rewriting frozen plans',t=>{
   const f=fixture(t);
   const guide='docs/assessment-writing-guide.md';

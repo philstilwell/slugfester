@@ -1,0 +1,13 @@
+{
+  "status": "passed-controller-isolation-review",
+  "execution": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/judgments/pass-a/execution.json",
+    "sha256": "93768a8375d4c40b714a1d527711d809e2b2a17102f191433c0fabca8260afc5",
+    "bytes": 14618
+  },
+  "agentPath": "/root/primary_a309",
+  "forkTurns": "none",
+  "toolAccessReviewed": true,
+  "prohibitedInputsAbsent": true,
+  "notes": "Controller inspected actual tool access and output diffs. The worker read only its frozen plan/complete allowed reader, maintained tools, its own controller review, and an expressly authorized extraction of its own prior declarative tool-call source to recover exact bytes after missing runtime encoders. Both transport-failed compositions and the genuine rejected held candidate are preserved; neither supplied new evidence. No peer judgments, scores, winner, other debates, web, credentials or paid tools were accessed. The same initial context independently proposed bounded source/rubric corrections before its sole save; root supplied no target scores or other-pass information."
+}

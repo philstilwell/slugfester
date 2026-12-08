@@ -1,0 +1,13 @@
+{
+  "status": "approved-exact-byte-transport-recovery",
+  "at": "2026-12-08T03:40:12.996974+00:00",
+  "candidateSha256": "8fee1673f68d5c6b63ef7773bc08d0e4d868ca575791ffb3a127be4f44f8e039",
+  "candidateBytes": 59669,
+  "cause": "Writer attempted to send minified JSON through a terminal in canonical input mode, which overflowed the terminal input buffer before the holder received end-of-input. Worker stopped that process; no holder metadata or output exists.",
+  "recovery": "Same writer reconstructs identical already-reviewed object from preserved own shards and user-approved exception and supplies bytes through a child process pipe, with no terminal input, no candidate file and no changes.",
+  "newProseAttempt": false,
+  "newSavedSubmission": false,
+  "sourceChanges": 0,
+  "scoreChanges": 0,
+  "additionalCostUsd": 0
+}

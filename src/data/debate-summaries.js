@@ -14770,5 +14770,65 @@ export const debateSummaries = [
         "title": "Closing scope and cumulative force"
       }
     ]
+  },
+  {
+    "id": "knechtle-law-god-evil-morality-2020",
+    "number": "309",
+    "title": "Cliffe and Stuart Knechtle vs Stephen Law — God, Evil, and Morality",
+    "year": 2020,
+    "label": "God, Evil, and Morality",
+    "date": "2020-11-03",
+    "duration": "1:08:15",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3qS58KkzaVA",
+    "motion": "Is belief in a good God justified?",
+    "summary": "Law wins by isolating evidential burdens and answering the Knechtles’ moral and free-will replies more precisely, while their cumulative Christian case retains limited explanatory force.",
+    "topicCategory": "god-theism-atheism",
+    "sides": {
+      "pro": {
+        "name": "Belief in a good God is justified",
+        "speaker": "Cliffe Knechtle & Stuart Knechtle",
+        "speakers": [
+          "Cliffe Knechtle",
+          "Stuart Knechtle"
+        ],
+        "color": "teal"
+      },
+      "con": {
+        "name": "The case for a good God is unconvincing",
+        "speaker": "Stephen Law",
+        "speakers": [
+          "Stephen Law"
+        ],
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 66,
+      "con": 86,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Moral foundations"
+      },
+      {
+        "title": "Evil, suffering, and hope"
+      },
+      {
+        "title": "Conduct and relativism"
+      },
+      {
+        "title": "Social and intellectual evidence"
+      },
+      {
+        "title": "Explanatory burdens"
+      },
+      {
+        "title": "Authority and conscience"
+      },
+      {
+        "title": "Closing replies on value and natural evil"
+      }
+    ]
   }
 ];

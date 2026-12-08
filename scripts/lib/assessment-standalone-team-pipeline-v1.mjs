@@ -8,13 +8,27 @@ import {validateOwnershipSource,validateOwnershipJudgmentMerge} from './assessme
 import {validateTeamProseProvenance,validateTeamTagProvenance,validateTeamEditorialAndRendering} from './assessment-team-publication-audit-v1.mjs';
 import {clarityInputs,correctedClarityLedger,validateClarityScore,validateClarityExecution} from './assessment-team-clarity-correction-v1.mjs';
 export const TEAM_ADAPTER_VERSION='1.0-standalone-team-site-ledger-adapter';
+// Historical control bytes remain authenticated after shared controls evolve.
+// Evidence records never use this fallback; only these exact path/hash pairs do.
+const VERSIONED_TEAM_CONTROL_SNAPSHOTS=new Map([
+  ['docs/assessment-standalone-team-debate-v1.md\u0000d53f52509dbe1c406880874a7cf0c4b1832809c6be2b0b4cd6debe4bb83f433f','docs/assessment-production/standalone-debates-v1/control-snapshots/d53f52509dbe1c406880874a7cf0c4b1832809c6be2b0b4cd6debe4bb83f433f/assessment-standalone-team-debate-v1.md'],
+  ['scripts/lib/assessment-team-tags-v1.mjs\u00002e825b621f515e218282cbb9b62ed50951d1bf9411fe0eb158631149b23c6e13','docs/assessment-production/standalone-debates-v1/control-snapshots/2e825b621f515e218282cbb9b62ed50951d1bf9411fe0eb158631149b23c6e13/assessment-team-tags-v1.mjs']
+]);
 export function openTeamRun(number,root=process.cwd()){
   const resolve=relative=>{assert(!path.isAbsolute(relative)&&!relative.split('/').includes('..'));return path.join(root,relative);};
   const read=relative=>JSON.parse(readFileSync(resolve(relative),'utf8'));
   const registry=read('docs/assessment-production/standalone-debates-v1/registry.json');
   const record=registry.debates.find(r=>r.debateNumber===number);
   assert(record?.validationProfile===TEAM_PROFILE);assert.equal(record.root,`docs/assessment-production/standalone-debates-v1/debate-${number}`);
-  const check=lock=>{const actual=fileRecord(resolve(lock.path));assert.equal(actual.sha256,lock.sha256,`changed bytes ${lock.path}`);if(lock.bytes!==undefined)assert.equal(actual.bytes,lock.bytes);};
+  const check=lock=>{
+    let actual=fileRecord(resolve(lock.path));
+    if(actual.sha256!==lock.sha256){
+      const snapshot=VERSIONED_TEAM_CONTROL_SNAPSHOTS.get(`${lock.path}\u0000${lock.sha256}`);
+      if(snapshot)actual=fileRecord(resolve(snapshot));
+    }
+    assert.equal(actual.sha256,lock.sha256,`changed bytes ${lock.path}`);
+    if(lock.bytes!==undefined)assert.equal(actual.bytes,lock.bytes);
+  };
   const baseLocal=suffix=>`${record.root}/${suffix}`;
   let revision=null;
   if(record.assessmentRevision){check(record.assessmentRevision);revision=read(record.assessmentRevision.path);assert.equal(revision.debateId,record.debateId);assert.equal(revision.status,'frozen-authorized-ownership-revision');

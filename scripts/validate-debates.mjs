@@ -2,6 +2,7 @@ import { hasStructuredCritique } from "../src/data/critique-format.js";
 import { hasInternalDebateMetadata } from "./lib/publication-source-language.mjs";
 import { topicCategoryIds } from "../src/data/topics.js";
 import { TEAM_ADAPTER_VERSION, validateTeamSiteLedgerAdapter, validateTeamStagingCandidate } from "./lib/assessment-standalone-team-pipeline-v1.mjs";
+import { TEAM_V2_ADAPTER_VERSION, validateTeamV2SiteLedgerAdapter, validateTeamV2StagingCandidate } from "./lib/standalone-team-v2-pipeline.mjs";
 import { MULTI_SPEAKER_RUBRIC } from "./lib/assessment-production-multi-speaker-approximation-v1.mjs";
 import { debates } from "../src/data/debates.js";
 import { getReferenceDefinition, referenceFromUrl } from "../src/data/references.js";
@@ -240,7 +241,8 @@ export function isAdjudicatedConsensusLedgerAdapterVersion(schemaVersion) {
     schemaVersion === POST_CANARY_BATCH_13_SITE_LEDGER_ADAPTER_VERSION ||
     schemaVersion === CALIBRATION_PROMOTION_SITE_LEDGER_ADAPTER_VERSION ||
     schemaVersion === STANDALONE_SITE_LEDGER_ADAPTER_VERSION ||
-    schemaVersion === TEAM_ADAPTER_VERSION
+    schemaVersion === TEAM_ADAPTER_VERSION ||
+    schemaVersion === TEAM_V2_ADAPTER_VERSION
   );
 }
 
@@ -268,7 +270,7 @@ function usesStandaloneLedgerAdapter(debate) {
   );
   if (!existsSync(ledgerUrl)) return false;
   try {
-    return [STANDALONE_SITE_LEDGER_ADAPTER_VERSION, TEAM_ADAPTER_VERSION].includes(
+    return [STANDALONE_SITE_LEDGER_ADAPTER_VERSION, TEAM_ADAPTER_VERSION, TEAM_V2_ADAPTER_VERSION].includes(
       JSON.parse(readFileSync(ledgerUrl, "utf8")).schemaVersion
     );
   } catch {
@@ -1730,7 +1732,12 @@ export function validateStandaloneLedgerAdapterRoute({
 
 function validateReassessmentLedger(debate, path) {
   if (debate.number === teamStagingNumber) {
-    try { validateTeamStagingCandidate(debate); }
+    try {
+      const registry = JSON.parse(readFileSync(new URL(`../${STANDALONE_ROOT}/registry.json`, import.meta.url), "utf8"));
+      const record = registry.debates.find(item => item.debateNumber === debate.number);
+      const validate = record?.workflowProfile === "standalone-team-v2" ? validateTeamV2StagingCandidate : validateTeamStagingCandidate;
+      validate(debate);
+    }
     catch (error) { addError([...path, "assessmentRubric"], `Team pre-render staging check failed: ${error.message}`); }
     return;
   }
@@ -2139,14 +2146,19 @@ function validateReassessmentLedger(debate, path) {
     return;
   }
 
-  if (ledger.schemaVersion === TEAM_ADAPTER_VERSION) {
+  if ([TEAM_ADAPTER_VERSION, TEAM_V2_ADAPTER_VERSION].includes(ledger.schemaVersion)) {
     try {
       const registry = JSON.parse(readFileSync(new URL(`../${STANDALONE_ROOT}/registry.json`, import.meta.url), "utf8"));
       const record = registry.debates.find(item => item.debateNumber === debate.number);
       if (record?.validationProfile !== "team-approximation-v1" || record.status !== "published-and-frozen" || record.debateId !== debate.id || record.videoId !== new URL(debate.youtubeUrl).searchParams.get("v") || record.productionLedger?.path !== `docs/assessment-ledgers/${debate.id}.json` || record.productionLedger?.sha256 !== sha256(ledgerText)) {
         throw new Error("Team ledger does not match its frozen standalone registry route");
       }
-      validateTeamSiteLedgerAdapter({adapter: ledger, candidate: debate, repositoryOnly: true});
+      const isTeamV2 = record.workflowProfile === "standalone-team-v2";
+      if (ledger.schemaVersion !== (isTeamV2 ? TEAM_V2_ADAPTER_VERSION : TEAM_ADAPTER_VERSION)) {
+        throw new Error("Team ledger version does not match its frozen workflow profile");
+      }
+      const validate = isTeamV2 ? validateTeamV2SiteLedgerAdapter : validateTeamSiteLedgerAdapter;
+      validate({adapter: ledger, candidate: debate, repositoryOnly: true});
     } catch (error) {
       addError([...path, "assessmentRubric"], `Team ledger validation failed: ${error.message}`);
     }

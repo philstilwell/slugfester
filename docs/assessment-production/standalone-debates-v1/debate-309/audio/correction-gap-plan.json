@@ -1,0 +1,86 @@
+{
+  "status": "frozen-before-paid-verification",
+  "model": "gpt-4o-transcribe-diarize",
+  "automaticRetries": 0,
+  "attemptsPerInput": 1,
+  "approval": {
+    "maximumCumulativeUsd": 2,
+    "basis": "User explicitly approved up to $2 total for this debate."
+  },
+  "projectedUsdPerSourceSecond": 0.0005296499999999999,
+  "observedCostSafetyFactor": 1.25,
+  "perRequestReserveUsd": 0.2,
+  "runner": {
+    "path": "/Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/scripts/run-frozen-audio-plan.py",
+    "sha256": "d96f15b5f5492bddfbdd941d2ccf9fdcc83f812040fcf8977def8aa9ffa37483",
+    "bytes": 6350
+  },
+  "cli": {
+    "path": "/Users/philstilwell/.codex/skills/transcribe/scripts/transcribe_diarize.py",
+    "sha256": "d623b1fed1491b7ca4b7b5b393089165e3581a83d90d5a57868241f1b2a5d951",
+    "bytes": 8684
+  },
+  "inventory": {
+    "path": "/Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/docs/assessment-production/standalone-debates-v1/debate-309/inventory/inventory.json",
+    "sha256": "e795f2eb0d4c5773af7d03db88a52201acff2906d6a539657d40991b4fce7516",
+    "bytes": 59281
+  },
+  "references": [
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/stephen-law.wav",
+      "sha256": "de3839afc49879801972a4e5aeb25d823f4bdd2a5586424cfeea51c8e393c069",
+      "bytes": 256078,
+      "speaker": "Stephen Law",
+      "durationSeconds": 8
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/cliffe-knechtle.wav",
+      "sha256": "eb8a91ee2a24de9dd2d66eff8e9515596a937c4acaaf7aa160b2e2f83c478c23",
+      "bytes": 256078,
+      "speaker": "Cliffe Knechtle",
+      "durationSeconds": 8
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/stuart-knechtle.wav",
+      "sha256": "e41dc6ad704dca5af2ae9df65236ebb0d8d0ff96ab8d0cd7907220ab308dd57f",
+      "bytes": 256078,
+      "speaker": "Stuart Knechtle",
+      "durationSeconds": 8
+    }
+  ],
+  "pricing": {
+    "inputPerMillionUsd": 2.5,
+    "outputPerMillionUsd": 10,
+    "source": "https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize",
+    "checkedAt": "2026-12-08T00:31:00Z"
+  },
+  "projectionBasis": "Actual pilot token cost per source second, multiplied by1.4 to allow reference overhead and verbose output; total includes successful pilot. Stop before next request if revised projection exceeds cumulative cap.",
+  "createdAt": "2026-12-08T01:09:48.560563+00:00",
+  "purpose": "Verify the newly selected Cliffe live target of Law\u2019s flourishing reply, including the gap3061\u20133080sec not covered by earlier inputs.",
+  "sourceFindingBasis": {
+    "path": "/Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/docs/assessment-production/standalone-debates-v1/debate-309/inventory/audit-1/output.json",
+    "sha256": "64e3ee2b9e738136a688edc707503312798e720fb88f6181e9a2fb8f30952f1d",
+    "bytes": 5807
+  },
+  "priorSuccessfulCostUsd": 0.7148725,
+  "projectedTotalUsd": 0.730762,
+  "clips": [
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/correction-gap-audio/gap-01.wav",
+      "sha256": "6c0570e4d0c77eab2a6700a99e7d7f6c39b457a93ce006c71cdaf782ed57cd86",
+      "bytes": 960078,
+      "clipId": "gap-01",
+      "startSeconds": 3056,
+      "endSeconds": 3086,
+      "durationSeconds": 30,
+      "findingId": "omitted-law-flourishing-account",
+      "moveId": "m35"
+    }
+  ],
+  "outputDirectory": "/private/tmp/slugfester-intake-3qS58KkzaVA/correction-gap-audio/results",
+  "sourceCandidate": {
+    "path": "/Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/docs/assessment-production/standalone-debates-v1/debate-309/inventory/correction-1/pre-submission-review-1/rejected-held-candidate.json",
+    "sha256": "5ad7f93297a4c9912737a34e70b155fe4b765e3abd31e04e4624ea00054a3f39",
+    "bytes": 82466
+  }
+}

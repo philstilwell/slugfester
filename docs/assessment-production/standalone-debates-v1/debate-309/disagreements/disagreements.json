@@ -1,0 +1,923 @@
+{
+  "schemaVersion": "1.0-multi-speaker-disagreement-extraction",
+  "protocolId": "assessment-production-multi-speaker-approximation-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "309",
+  "debateId": "knechtle-law-god-evil-morality-2020",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "m01:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "m01",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 3
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "Law’s comparisons with political and religious authorities support the limited claim that people remain responsible for assessing purported authorities; the move does not require or establish that every form of deference fails."
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "The authority examples illustrate offloading, but this opening move largely asserts that responsibility cannot be transferred; the later m14 move supplies that missing warrant separately."
+        }
+      }
+    },
+    {
+      "disputeId": "m02:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m02",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m05:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "m05",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 8
+      },
+      "options": {
+        "option-a": {
+          "value": 67,
+          "rationale": "a suffering God and promised restoration can provide existential connection, but consolation does not logically explain or justify the permitted suffering"
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "A suffering and restoring God forms a coherent consolatory response, but it does not explain why the prior suffering was permitted."
+        }
+      }
+    },
+    {
+      "disputeId": "m05:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "m05",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 8
+      },
+      "options": {
+        "option-a": {
+          "value": 48,
+          "rationale": "the warrant is Christian testimony about Christ and eternal life rather than public evidence defended in this exchange"
+        },
+        "option-b": {
+          "value": 57,
+          "rationale": "The move relies on Christian theological assertions about Christ and eternal life without supplying historical or independent evidence for them."
+        }
+      }
+    },
+    {
+      "disputeId": "m05:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "m05",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 8
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "it responds to suffering by offering solidarity and ultimate hope, while leaving Law's probability challenge substantially unanswered"
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "It responds to the human significance of m04's suffering but only partially meets its probabilistic challenge."
+        }
+      }
+    },
+    {
+      "disputeId": "m05:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "m05",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 8
+      },
+      "options": {
+        "option-a": {
+          "value": 74,
+          "rationale": "the distinct claims of divine suffering, personal connection, and final restoration are understandable despite compressed transitions"
+        },
+        "option-b": {
+          "value": 80,
+          "rationale": "The cross, personal connection, and promised end of suffering are understandable, although reassurance and evidential justification are not separated."
+        }
+      }
+    },
+    {
+      "disputeId": "m05:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "m05",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 14,
+        "moveScoreDelta": 8
+      },
+      "options": {
+        "option-a": {
+          "value": 58,
+          "rationale": "the rhetoric contrasts hope with primordial slime and assumes Christian claims, giving insufficient treatment to the evidential objection"
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "Cliffe presents Christian hope confidently and contrasts it with a bleak alternative, with limited treatment of competing religious or secular hopes."
+        }
+      }
+    },
+    {
+      "disputeId": "m12:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "m12",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 68,
+          "rationale": "nothing produces nothing supports rejecting creation from literal nothing, but it does not select an eternal mind over other unexplained origins"
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "The nothing-produces-nothing premise is coherent against literal nothing, but it does not establish God as the only alternative."
+        }
+      }
+    },
+    {
+      "disputeId": "m12:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "m12",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 13,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 48,
+          "rationale": "order and design are asserted, and hydrogen is a compressed rival with no developed cosmological evidence"
+        },
+        "option-b": {
+          "value": 61,
+          "rationale": "Order and design are invoked without developed evidence, while hydrogen is not presented as a complete naturalistic origin account."
+        }
+      }
+    },
+    {
+      "disputeId": "m12:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "m12",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "it offers an affirmative comparison against m10 rather than merely demanding that Law solve every mystery"
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "It answers m10 and extends m11 by offering a concrete comparative explanation rather than claiming exhaustive knowledge."
+        }
+      }
+    },
+    {
+      "disputeId": "m12:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "m12",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 80,
+          "rationale": "the move advances the central explanation bridge, yet the unsupported alternatives prevent burden completion"
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "The move materially advances the central explanation bridge but leaves the nature and origin of the proposed mind untreated."
+        }
+      }
+    },
+    {
+      "disputeId": "m12:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "m12",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 8,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 74,
+          "rationale": "Cliffe repeatedly marks the conclusion as more reasonable and not proven, while beginning and hydrogen remain underspecified"
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "The modality of more reasonable is clear, though the compressed comparison between God, nothing, and hydrogen is incomplete."
+        }
+      }
+    },
+    {
+      "disputeId": "m12:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "m12",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 20,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 69,
+          "rationale": "the proof disclaimer is well calibrated, but the comparison understates possible non-theistic alternatives"
+        },
+        "option-b": {
+          "value": 89,
+          "rationale": "Cliffe repeatedly says he cannot prove the conclusion and has unanswered questions, appropriately limiting confidence."
+        }
+      }
+    },
+    {
+      "disputeId": "m12:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m12",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m17:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m17",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m13:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "m13",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 63,
+          "rationale": "guilt after murder is compatible with objective obligation but does not by itself establish transcendence or divine grounding"
+        },
+        "option-b": {
+          "value": 67,
+          "rationale": "The narrative illustrates conflict between rationalized expediency and conscience, but guilt alone does not entail objective moral absolutes."
+        }
+      }
+    },
+    {
+      "disputeId": "m13:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "m13",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 43,
+          "rationale": "the literary narrative illustrates conscience rather than providing independent evidence that moral absolutes exist"
+        },
+        "option-b": {
+          "value": 52,
+          "rationale": "Raskolnikov is a literary example rather than representative evidence about actual conscience or divine grounding."
+        }
+      }
+    },
+    {
+      "disputeId": "m13:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "m13",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 67,
+          "rationale": "it raises a genuine conscience question, but only indirectly addresses Law's autonomy and nonrelativism"
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "It presents a genuine challenge about obligation versus feeling, though it does not directly rebut a developed Law claim in the selected target."
+        }
+      }
+    },
+    {
+      "disputeId": "m13:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "m13",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 61,
+          "rationale": "the incremental literary premise supports the subsidiary responsibility bridge while remaining peripheral to the motion"
+        },
+        "option-b": {
+          "value": 67,
+          "rationale": "The move advances the subsidiary conscience bridge but remains indirect evidence for belief in a good God."
+        }
+      }
+    },
+    {
+      "disputeId": "m13:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "m13",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "Stuart's narrative makes the intended guilt-to-obligation inference recoverable, though it blends feelings and facts"
+        },
+        "option-b": {
+          "value": 75,
+          "rationale": "The murder, guilt, surrender, and proposed moral lesson are traceable despite the extended narrative."
+        }
+      }
+    },
+    {
+      "disputeId": "m13:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "m13",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 55,
+          "rationale": "the move treats the character's suffering as support for absolutes without adequately considering psychological alternatives"
+        },
+        "option-b": {
+          "value": 65,
+          "rationale": "Stuart largely adopts Dostoevsky's intended lesson without considering natural psychological explanations for guilt."
+        }
+      }
+    },
+    {
+      "disputeId": "m13:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m13",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m32:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "m32",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 7
+      },
+      "options": {
+        "option-a": {
+          "value": 55,
+          "rationale": "a correlation between relativist attitudes and cheating intentions would not by itself show that atheism or nonbelief causes misconduct"
+        },
+        "option-b": {
+          "value": 60,
+          "rationale": "The reported association could support a behavioral concern, but it does not establish that relativism causes cheating or theism prevents it."
+        }
+      }
+    },
+    {
+      "disputeId": "m32:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "m32",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 7
+      },
+      "options": {
+        "option-a": {
+          "value": 35,
+          "rationale": "the asserted studies, trend, and student response lack sourcing, design details, and controls in the locked record"
+        },
+        "option-b": {
+          "value": 44,
+          "rationale": "No study, sample, definition of relativism, or comparison group is identified, making the empirical claim difficult to verify."
+        }
+      }
+    },
+    {
+      "disputeId": "m32:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "m32",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 11,
+        "moveScoreDelta": 7
+      },
+      "options": {
+        "option-a": {
+          "value": 64,
+          "rationale": "it responds to m09 with an empirical challenge, but does not address Law's conceptual argument against relativism"
+        },
+        "option-b": {
+          "value": 75,
+          "rationale": "It follows the relativism exchange but only weakly answers Law's conceptual rejection of relativism."
+        }
+      }
+    },
+    {
+      "disputeId": "m32:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "m32",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 7
+      },
+      "options": {
+        "option-a": {
+          "value": 57,
+          "rationale": "the claim is related to accountability yet remains a narrow and weakly warranted incremental contribution"
+        },
+        "option-b": {
+          "value": 58,
+          "rationale": "The move extends accountability with an empirical allegation while remaining peripheral to the motion-level question."
+        }
+      }
+    },
+    {
+      "disputeId": "m32:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "m32",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 7
+      },
+      "options": {
+        "option-a": {
+          "value": 67,
+          "rationale": "the conditional claim about cheating if undetected is clear, while higher growth of relativism is vague"
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "The conditional cheating claim is intelligible, but higher growth and the population studied are unclear."
+        }
+      }
+    },
+    {
+      "disputeId": "m32:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "m32",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 11,
+        "moveScoreDelta": 7
+      },
+      "options": {
+        "option-a": {
+          "value": 45,
+          "rationale": "the move generalizes from reported student answers and gives little attention to rival explanations or sampling"
+        },
+        "option-b": {
+          "value": 56,
+          "rationale": "Stuart presents the alleged trend confidently without discussing selection effects, causation, or alternative explanations."
+        }
+      }
+    },
+    {
+      "disputeId": "m32:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m32",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m18:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m18",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m20:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m20",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m24:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m24",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m26:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m26",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "m36:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "m36",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 71,
+          "rationale": "distinguishing direct killing from permission is conceptually relevant, but it does not remove responsibility for an omnipotent preventer"
+        },
+        "option-b": {
+          "value": 61,
+          "rationale": "Separating direct killing from permission is logically possible, but responsibility can remain when a powerful agent knowingly permits preventable harm."
+        }
+      }
+    },
+    {
+      "disputeId": "m36:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "m36",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 52,
+          "rationale": "the move is a bare causal denial with no supporting account of permission, agency, or constraint"
+        },
+        "option-b": {
+          "value": 47,
+          "rationale": "The move is a bare denial and supplies no account of divine permission, control, or why intervention was unavailable."
+        }
+      }
+    },
+    {
+      "disputeId": "m36:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "m36",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "it directly targets the killing language in m15 and creates the premise Law immediately challenges"
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "It answers the immediate causal wording around m15 but leaves the preventability premise open for m37."
+        }
+      }
+    },
+    {
+      "disputeId": "m36:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "m36",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "the reply contributes a limited subsidiary responsibility distinction rather than a complete theodicy"
+        },
+        "option-b": {
+          "value": 63,
+          "rationale": "The reply creates a live target yet only weakly advances the responsibility bridge against evidential evil."
+        }
+      }
+    },
+    {
+      "disputeId": "m36:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "m36",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 83,
+          "rationale": "the short claim that God did not kill the children is clear and not inflated beyond its source"
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "The short denial is clear and source-verified, with later contextual love language excluded."
+        }
+      }
+    },
+    {
+      "disputeId": "m36:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "m36",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 2,
+        "moveScoreDelta": 6
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "Cliffe makes a narrow denial rather than blaming children, but does not acknowledge the stronger preventability objection"
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "Cliffe does not invent a developed theodicy here, though the word obviously understates the permission-based concern."
+        }
+      }
+    },
+    {
+      "disputeId": "m36:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m36",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "m37:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m37",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "m28:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m28",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "m31:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "m31",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 45,
+          "rationale": "naming the fall supplies a label but no articulated mechanism linking an original event to disease and disasters"
+        },
+        "option-b": {
+          "value": 50,
+          "rationale": "Naming the fall supplies a possible label but no causal chain from an original human event to disease or disaster."
+        }
+      }
+    },
+    {
+      "disputeId": "m31:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "m31",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 25,
+          "rationale": "the one-sentence assertion offers no historical, theological, or causal warrant in the selected move"
+        },
+        "option-b": {
+          "value": 35,
+          "rationale": "No biblical, historical, scientific, or philosophical warrant is offered within the selected move."
+        }
+      }
+    },
+    {
+      "disputeId": "m31:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "m31",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 60,
+          "rationale": "it nominally answers m28's natural-evil challenge but leaves every decisive premise undeveloped"
+        },
+        "option-b": {
+          "value": 67,
+          "rationale": "It responds to m28's natural-evil challenge only by asserting an explanation rather than answering its mechanism."
+        }
+      }
+    },
+    {
+      "disputeId": "m31:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "m31",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 48,
+          "rationale": "the fall is relevant to the subsidiary affirmative reply yet contributes very little without explanation"
+        },
+        "option-b": {
+          "value": 55,
+          "rationale": "The move is relevant to the responsibility bridge but does little to discharge the burden created by natural suffering."
+        }
+      }
+    },
+    {
+      "disputeId": "m31:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "m31",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 21,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 67,
+          "rationale": "the referent is understandable from context, although the claim's extreme brevity prevents precise evaluation"
+        },
+        "option-b": {
+          "value": 88,
+          "rationale": "The fall is named clearly as the proposed explanation, but no version of the doctrine or causal connection to natural suffering is specified."
+        }
+      }
+    },
+    {
+      "disputeId": "m31:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "m31",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 20,
+        "moveScoreDelta": 10
+      },
+      "options": {
+        "option-a": {
+          "value": 42,
+          "rationale": "presenting the fall as the answer without qualification or development is poorly calibrated to the challenge"
+        },
+        "option-b": {
+          "value": 62,
+          "rationale": "Cliffe does not overstate a detailed case, but the unsupported assertion leaves major alternatives and objections untouched."
+        }
+      }
+    },
+    {
+      "disputeId": "m31:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m31",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "m38:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "m38",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 38,
+    "disputesExtracted": 50,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  }
+}

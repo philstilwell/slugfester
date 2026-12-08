@@ -1,0 +1,31 @@
+{
+  "status": "read-only-published-plan-portability-repair",
+  "priorCommittedAudit": {
+    "status": "failed-preserved",
+    "commit": "1581739765f333f7a1d60722dab0e1e47f6d86de",
+    "command": [
+      "node",
+      "scripts/audit-assessment-production-standalone-v1.mjs",
+      "--audit",
+      "--repository-only"
+    ],
+    "committedFilesOnly": true,
+    "untrackedFilesCopied": 0,
+    "localEvidenceCachesPresent": false,
+    "authenticGitHistoryProvidedReadOnly": true,
+    "elapsedSeconds": 34.019,
+    "exitCode": 1,
+    "log": {
+      "path": "/Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/debate-309-release/committed-registry-audit.log",
+      "sha256": "1427f936b64955d6eb8967621011bf393be5b9bf3b6adfde3a47162bddf89016",
+      "bytes": 28683
+    },
+    "export": "/private/tmp/slugfester309-committed-cm6_e4q0"
+  },
+  "change": "Published plans validate the recorded absolute destination against their portable repository path, then authenticate and read all evidence in the current checkout. Active runs still require their exact output destination and published handoffs remain forbidden.",
+  "frozenExecutedControl": "Original standalone-workflow.mjs bytes3851edd5 are archived and authenticated only as a completed published plan tool input. No evidence hash fallback was added.",
+  "assessmentChanges": 0,
+  "scoreChanges": 0,
+  "newPaidCalls": 0,
+  "priorFailedExportRemoved": true
+}

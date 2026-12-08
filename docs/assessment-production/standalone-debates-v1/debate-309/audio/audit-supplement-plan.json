@@ -1,0 +1,102 @@
+{
+  "status": "frozen-before-paid-verification",
+  "model": "gpt-4o-transcribe-diarize",
+  "automaticRetries": 0,
+  "attemptsPerInput": 1,
+  "approval": {
+    "maximumCumulativeUsd": 2,
+    "basis": "User explicitly approved up to $2 total for this debate."
+  },
+  "projectedUsdPerSourceSecond": 0.0005296499999999999,
+  "observedCostSafetyFactor": 1.25,
+  "perRequestReserveUsd": 0.2,
+  "runner": {
+    "path": "scripts/run-frozen-audio-plan.py",
+    "sha256": "d96f15b5f5492bddfbdd941d2ccf9fdcc83f812040fcf8977def8aa9ffa37483",
+    "bytes": 6350
+  },
+  "cli": {
+    "path": "/Users/philstilwell/.codex/skills/transcribe/scripts/transcribe_diarize.py",
+    "sha256": "d623b1fed1491b7ca4b7b5b393089165e3581a83d90d5a57868241f1b2a5d951",
+    "bytes": 8684
+  },
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/inventory/inventory.json",
+    "sha256": "e795f2eb0d4c5773af7d03db88a52201acff2906d6a539657d40991b4fce7516",
+    "bytes": 59281
+  },
+  "references": [
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/stephen-law.wav",
+      "sha256": "de3839afc49879801972a4e5aeb25d823f4bdd2a5586424cfeea51c8e393c069",
+      "bytes": 256078,
+      "speaker": "Stephen Law",
+      "durationSeconds": 8
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/cliffe-knechtle.wav",
+      "sha256": "eb8a91ee2a24de9dd2d66eff8e9515596a937c4acaaf7aa160b2e2f83c478c23",
+      "bytes": 256078,
+      "speaker": "Cliffe Knechtle",
+      "durationSeconds": 8
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audio-pilot/stuart-knechtle.wav",
+      "sha256": "e41dc6ad704dca5af2ae9df65236ebb0d8d0ff96ab8d0cd7907220ab308dd57f",
+      "bytes": 256078,
+      "speaker": "Stuart Knechtle",
+      "durationSeconds": 8
+    }
+  ],
+  "pricing": {
+    "inputPerMillionUsd": 2.5,
+    "outputPerMillionUsd": 10,
+    "source": "https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize",
+    "checkedAt": "2026-12-08T00:31:00Z"
+  },
+  "projectionBasis": "Actual pilot token cost per source second, multiplied by1.4 to allow reference overhead and verbose output; total includes successful pilot. Stop before next request if revised projection exceeds cumulative cap.",
+  "createdAt": "2026-12-08T00:55:59.674112+00:00",
+  "purpose": "Verify only additional source passages required by the genuine independent first inventory audit before the single bounded correction. Existing successful clips are reused for other findings.",
+  "sourceFindingBasis": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/inventory/audit-1/output.json",
+    "sha256": "64e3ee2b9e738136a688edc707503312798e720fb88f6181e9a2fb8f30952f1d",
+    "bytes": 5807
+  },
+  "priorSuccessfulCostUsd": 0.63153,
+  "projectedTotalUsd": 0.7533495,
+  "clips": [
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audit-supplement-audio/audit-01.wav",
+      "sha256": "703731284a482bf15bb59844cb03ba4568ddf94add4a4a98d79ab5dfcc658dd7",
+      "bytes": 2944078,
+      "clipId": "audit-01",
+      "startSeconds": 624,
+      "endSeconds": 716,
+      "durationSeconds": 92,
+      "findingId": "omitted-law-conceptual-god-objection"
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audit-supplement-audio/audit-02.wav",
+      "sha256": "f463f3697f8ef42c24dbda13e3453e62fdd46aa58ee64358722d70188dc7f5b1",
+      "bytes": 3456078,
+      "clipId": "audit-02",
+      "startSeconds": 3080,
+      "endSeconds": 3188,
+      "durationSeconds": 108,
+      "findingId": "omitted-law-flourishing-account"
+    },
+    {
+      "path": "/private/tmp/slugfester-intake-3qS58KkzaVA/audit-supplement-audio/audit-03.wav",
+      "sha256": "a4b8d39c6c43c4017ab60ff31ca7d568d4082ad86e0b4a93de2cc06b957d1832",
+      "bytes": 960078,
+      "clipId": "audit-03",
+      "startSeconds": 3860,
+      "endSeconds": 3890,
+      "durationSeconds": 30,
+      "findingId": "omitted-law-fall-original-sin-reply"
+    }
+  ],
+  "outputDirectory": "/private/tmp/slugfester-intake-3qS58KkzaVA/audit-supplement-audio/results",
+  "privateExecutionPlanSha256": "d4a33b4fe96dab4505628e5f2e53ead48bd14d1d832619c2c1a067965483b1d4",
+  "rawMediaPolicy": "Absolute private execution paths are provenance only; durable responses and source reviews are preserved separately."
+}

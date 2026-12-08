@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "2.0-isolated-worker-execution-plan",
+  "status": "frozen-before-execution",
+  "phase": "publication",
+  "debateNumber": "309",
+  "debateId": "knechtle-law-god-evil-morality-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "modelLabel": "5.6 Sol",
+    "reasoningEffort": "low"
+  },
+  "forkTurns": "none",
+  "allowedInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-309/workflow/publication/reader.txt",
+      "sha256": "b1c1c3a2f7637ef5adb22b58eb1ae5a7ef99ed635c64e29be43df7960e72f9ac",
+      "bytes": 681979
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-309/publication/build-packet.json",
+      "sha256": "34cfd7b206d152ac415118c27d2f9ace5c352e32ac737c45d859e5b816ba09c7",
+      "bytes": 681139
+    },
+    {
+      "path": "docs/assessment-writing-guide.md",
+      "sha256": "e15436fa171d9367fbdde5e404b653ad30d164179187d5e9a0afae87e512f26f",
+      "bytes": 7360
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-309/source/indexed-transcript.txt",
+      "sha256": "e3d68f3ac807968efca4869d4ffe08b04e7109f4339635b6254cca724f1603a9",
+      "bytes": 117615
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-309/source/assessment-source-notes.md",
+      "sha256": "9380010603ea51b4a5040ecee631a04f55fbdc951fc681041d70ca44b767c58b",
+      "bytes": 4510
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-309/source/supplement-locks.json",
+      "sha256": "e3f4bb424e6ccf6a7280e07da08189138531148ac0b4a16337d4c640b4e8814a",
+      "bytes": 338
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-309/audio/pilot-source-review.json",
+      "sha256": "f900be61407591b4526fb2399a485adf8fa9032243daadc32ea482715513b483",
+      "bytes": 2097
+    }
+  ],
+  "toolInputs": [
+    {
+      "path": "scripts/standalone-workflow.mjs",
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc",
+      "bytes": 5880
+    },
+    {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "sha256": "3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415",
+      "bytes": 18847
+    },
+    {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f",
+      "bytes": 6020
+    },
+    {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e",
+      "bytes": 6247
+    },
+    {
+      "path": "scripts/check-standalone-team-v2.mjs",
+      "sha256": "923242eff1ca73ee6b67090008953cf2661e9ec6b5b2ab5afe3397f748a8ea70",
+      "bytes": 1059
+    },
+    {
+      "path": "scripts/lib/standalone-team-v2-core.mjs",
+      "sha256": "d88ebe37a9187f001aa7aa2e4eb47ec680066946667d71f9f5b7c52e8fd9f7d7",
+      "bytes": 14894
+    },
+    {
+      "path": "scripts/lib/standalone-team-v2-pipeline.mjs",
+      "sha256": "281a45b284dd4f965ce2c7dc9a4bd3149ae66efe5e7278c7797bd5e40983a524",
+      "bytes": 24525
+    },
+    {
+      "path": "scripts/lib/standalone-team-v2-publication.mjs",
+      "sha256": "4c202033c4745b1a14ad1f9708ab3cd5877a5757995bff872274eff8d48a193b",
+      "bytes": 21777
+    },
+    {
+      "path": "scripts/lib/standalone-team-v2-parity-plan.mjs",
+      "sha256": "75beae98ab891b3127da9b4fd917f91600fe8594e69999a86b198ffcf9e478de",
+      "bytes": 4594
+    },
+    {
+      "path": "scripts/lib/assessment-production-multi-speaker-approximation-v1.mjs",
+      "sha256": "31d12ae6941868002f27739426b445f911dae480f1fad33fa47944d65437ebda",
+      "bytes": 63654
+    },
+    {
+      "path": "scripts/lib/assessment-standalone-team-debate-v1.mjs",
+      "sha256": "511501004b2cfc108a0d73d9a2e0a05ff41b6febf804ed23b888f0e92025999a",
+      "bytes": 5094
+    },
+    {
+      "path": "scripts/lib/assessment-standalone-team-publication-v1.mjs",
+      "sha256": "789e05b26d358afa2a4404ec5a8c9b7dc521bdd574c2ceb30abfd6a7f94642af",
+      "bytes": 3190
+    },
+    {
+      "path": "scripts/lib/assessment-team-prose-v1.mjs",
+      "sha256": "f64f7c48e5a6529773aa409b9b4ea1c3598b55baa5a635f66f1f7a31186147cc",
+      "bytes": 4390
+    },
+    {
+      "path": "scripts/lib/assessment-team-tags-v1.mjs",
+      "sha256": "7a0ca02d4865c540abd0a07ef489e625895ee4211772ad5c504bab847aae0fc0",
+      "bytes": 4985
+    },
+    {
+      "path": "scripts/lib/assessment-team-publication-audit-v1.mjs",
+      "sha256": "a5374582e6d17c57aad19ba82f8cf115dd2ecf5b54d6c1b88e192dec407fdbc7",
+      "bytes": 13981
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7",
+      "bytes": 13277
+    },
+    {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d",
+      "bytes": 44028
+    },
+    {
+      "path": "src/data/references.js",
+      "sha256": "b814bb04cf46e6423acd0981b70380a37c22273a1e9fbb14991ec9704920b57b",
+      "bytes": 4467
+    },
+    {
+      "path": "src/data/critique-format.js",
+      "sha256": "83717137c6a5e64b84de6a78fb11116f5e3c21855e326321ea6f3532841df5eb",
+      "bytes": 4618
+    }
+  ],
+  "packet": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-309/workflow/publication/packet.json",
+    "sha256": "7a0e9973c8b03efab4db4040b3a7e46b9cffe9bb104c4efd7a3d62674986dcee",
+    "bytes": 747777
+  },
+  "fullReadRequiredForAllAllowedInputs": true,
+  "toolSourceReadRequired": false,
+  "portableOutputPath": "docs/assessment-production/standalone-debates-v1/debate-309/publication/initial/output.json",
+  "outputPath": "/Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/docs/assessment-production/standalone-debates-v1/debate-309/publication/initial/output.json",
+  "allowedOutputPaths": [
+    "/Users/philstilwell/.codex/worktrees/slugfester-law-knechtles/SLUGFESTER.com/docs/assessment-production/standalone-debates-v1/debate-309/publication/initial/output.json"
+  ],
+  "checker": [
+    "/opt/homebrew/Cellar/node/25.9.0_3/bin/node",
+    "scripts/check-standalone-team-v2.mjs",
+    "--debate",
+    "309",
+    "--phase",
+    "publication"
+  ],
+  "attempts": 1,
+  "retries": 0,
+  "directIncrementalCostUsd": 0,
+  "instructions": "Read the full plan and reader, complete source and frozen publication packet. Fill only the WRITE strings under the current writing guide. Do not change judgments, scores, ownership, structure, quotes or tags. Keep candidate bytes in memory; authenticate reading and use the maintained handoff. Controller source/editorial release alone saves exact bytes. No self-approval or autonomous retry.",
+  "isolation": "Fresh fork-none subscription context; controller reviews tool access.",
+  "packetMetrics": {
+    "completeDocuments": 6,
+    "sharedBlocks": 210,
+    "losslessRoundTrip": true,
+    "originalBytes": 813059,
+    "readerBytes": 681979
+  }
+}
