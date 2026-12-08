@@ -13,7 +13,7 @@ import { readerCritiqueText, readerArgumentRole, critiqueLabels } from '../../sr
 export function distribution(values) {
   assert(values.length && values.every(v=>Number.isFinite(v)&&v>=0&&v<=100));
   const buckets=[];
-  for(let low=Math.floor(Math.min(...values)/2)*2;low<=Math.max(...values);low+=2)
+  for(let low=Math.min(46,Math.floor(Math.min(...values)/2)*2);low<=Math.max(...values);low+=2)
     buckets.push({range:`${low}–${low+1}`,count:values.filter(v=>v>=low&&v<low+2).length});
   return {sectionSideScores:values.length,minimum:Math.min(...values),maximum:Math.max(...values),buckets};
 }

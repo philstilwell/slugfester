@@ -122,7 +122,10 @@ test('timing rejects unmatched stops and conflicting interval ownership',t=>{
 });
 
 test('graph counts preserve duplicate section scores and exact bin boundaries',()=>{
-  const d=distribution([54,54,55,56,100]);assert.equal(d.sectionSideScores,5);assert.equal(d.buckets[0].count,3);assert.equal(d.buckets.at(-1).count,1);
+  const d=distribution([54,54,55,56,100]);assert.equal(d.sectionSideScores,5);
+  assert.deepEqual(d.buckets[0],{range:'46–47',count:0});assert.equal(d.minimum,54);
+  assert.equal(d.buckets.find(b=>b.range==='54–55').count,3);assert.equal(d.buckets.at(-1).count,1);
+  assert.deepEqual(distribution([44,46,47]).buckets,[{range:'44–45',count:1},{range:'46–47',count:2}]);
   assert.throws(()=>distribution([NaN]));assert.throws(()=>distribution([101]));
 });
 
