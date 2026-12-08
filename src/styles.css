@@ -5875,8 +5875,30 @@ a {
 }
 
 .scorecard-report {
+  position: relative;
   display: grid;
-  gap: 6px;
+}
+
+.correction-question {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  z-index: 30;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  color: #fff;
+  background: #13201f;
+  box-shadow: var(--shadow);
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.4;
+  visibility: hidden;
+}
+
+.scorecard-report:not(.tooltip-dismissed):hover .correction-question,
+.scorecard-report:not(.tooltip-dismissed):focus-within .correction-question {
+  visibility: visible;
 }
 
 .scoreboard > div:first-child {
