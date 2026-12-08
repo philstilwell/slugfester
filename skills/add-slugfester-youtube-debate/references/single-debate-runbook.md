@@ -11,7 +11,7 @@ Use the registry as the identity/path authority. `status` reports existing artif
 
 ## 1. Prepare inputs once
 
-First freeze the phase's contract and checker from the current repository schema. Source and packet preparation remains subject to [source controls](source-assessment.md) and [publication controls](publication-review.md). This is setup, not a new assessment context. Do not copy debate-specific source statements, counts, exclusions, or overrides into a shared tool.
+First freeze the phase's contract and checker from the current repository schema. For a new publication contract, read `docs/assessment-writing-guide.md`, require its clearer critique headings in the checker, and retain the existing length, exact-score, source, and editorial checks. The runner includes and hash-pins this guide in newly prepared publication packets only; it does not rewrite existing plans or blind scoring packets. Source and packet preparation remains subject to [source controls](source-assessment.md) and [publication controls](publication-review.md). This is setup, not a new assessment context. Do not copy debate-specific source statements, counts, exclusions, or overrides into a shared tool.
 
 The runner recognizes these phase folders and checker interfaces:
 

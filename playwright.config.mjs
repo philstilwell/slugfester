@@ -15,9 +15,10 @@ export default defineConfig({
     viewport: { width: 1440, height: 1000 }
   },
   webServer: {
-    command: "python3 -m http.server 4181 --bind 127.0.0.1",
+    command: "python3 scripts/serve-site.py --port 4181",
     url: "http://127.0.0.1:4181/",
-    reuseExistingServer: true,
+    // Never test an unrelated checkout left running on the same port.
+    reuseExistingServer: false,
     stdout: "ignore",
     stderr: "pipe"
   }
