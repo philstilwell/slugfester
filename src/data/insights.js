@@ -1,7 +1,7 @@
 import { researchEdition, researchInsights as coreResearchInsights } from "./research-edition.js?v=20261022-ai-reviewer-clarity";
 import { researchExtensions } from "./research-extensions.js?v=20261022-ai-reviewer-clarity";
-import { renderWeightExplorer } from "./weight-explorer.js?v=e8254ae9e109edc9";
-export { initializeWeightExplorer } from "./weight-explorer.js?v=e8254ae9e109edc9";
+import { renderWeightExplorer } from "./weight-explorer.js?v=5e88b5f54dae2eb1";
+export { initializeWeightExplorer } from "./weight-explorer.js?v=5e88b5f54dae2eb1";
 const researchInsights = [...coreResearchInsights, ...researchExtensions];
 export { researchEdition, researchInsights };
 import { assessmentAiRoles, assessmentAiIndependence } from "./reader-guides.js?v=20261022-ai-reviewer-clarity";
