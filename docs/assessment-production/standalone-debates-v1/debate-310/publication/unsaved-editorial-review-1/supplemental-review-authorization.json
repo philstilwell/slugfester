@@ -1,0 +1,115 @@
+{
+  "status": "authorized-same-context-unsaved-source-and-novelty-correction",
+  "authorizedAt": "2026-12-10T06:22:48.810Z",
+  "priorAuthorization": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/publication/unsaved-editorial-review-1/recovery-authorization.json",
+    "sha256": "621896206f00ba914c8c762dd7a10cdc997bc05b7b777a501aca10aa6c1b3da6",
+    "bytes": 6835
+  },
+  "candidate": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/publication/unsaved-editorial-review-1/reviewed-unsubmitted-candidate.json",
+    "sha256": "d2135ff58b6e3b2d2037ca8ee0605b61773a296f6433b70213addadb4576aa33",
+    "bytes": 40138
+  },
+  "findings": [
+    {
+      "field": "moves.17.words",
+      "finding": "The source accepts a null study and argues it does not automatically negate positive studies; calling it a failed study that does not disprove God obscures that specific response."
+    },
+    {
+      "field": "moves.18.words",
+      "finding": "Closing qualification refers to not having needed study information available, not specifically failure to remember the contrary study; studys also lacks its apostrophe."
+    },
+    {
+      "field": "moves.22.words",
+      "finding": "Better state is unsupported. Frozen evidence supports only continued existence or changed location conditional on an afterlife, not improved welfare."
+    },
+    {
+      "field": "logicalExtension.con.finalArgument.premises.0",
+      "finding": "Does not itself possess consciousness etc. can assert absence of the properties; the intended inference is that necessity alone does not establish them."
+    },
+    {
+      "field": "logicalExtension.con.newArguments.0",
+      "finding": "Burden Splits by Attribute currently repeats Richardson’s already-selected stage-five objection rather than adding a genuinely distinct inference. Supply a substantive new contribution beyond that recorded point and align its novelty map."
+    }
+  ],
+  "additionalWritableShards": [
+    {
+      "shard": 14,
+      "fields": [
+        "moves.17.words",
+        "moves.18.words"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    },
+    {
+      "shard": 15,
+      "fields": [
+        "moves.22.words",
+        "logicalExtension.con.finalArgument.premises.0"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    },
+    {
+      "shard": 16,
+      "fields": [
+        "logicalExtension.con.newArguments.0.title",
+        "logicalExtension.con.newArguments.0.text"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    },
+    {
+      "shard": 17,
+      "fields": [
+        "noveltyMap.2.title",
+        "noveltyMap.2.distinctInferentialContribution"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    },
+    {
+      "shard": 18,
+      "fields": [
+        "editorialReview.sourceFidelity",
+        "editorialReview.completeQuotes"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    },
+    {
+      "shard": 19,
+      "fields": [
+        "editorialReview.scoreConsistency",
+        "editorialReview.nonformulaicCritiques"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    },
+    {
+      "shard": 20,
+      "fields": [
+        "editorialReview.aiContributionNonformulaic",
+        "editorialReview.aiPunctuation"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    },
+    {
+      "shard": 21,
+      "fields": [
+        "editorialReview.referenceComparison",
+        "editorialReview.plainLanguage"
+      ],
+      "maximumWritableFields": 2,
+      "submissionAttempts": 1
+    }
+  ],
+  "editorialReviewUpdatePurpose": "Accurately describe reviews actually performed after the repairs; no unsupported assurances.",
+  "allOtherFieldsMustRemainUnchanged": true,
+  "newContextPermitted": false,
+  "newPaidCallPermitted": false,
+  "sourceAndScoreChangesPermitted": false
+}

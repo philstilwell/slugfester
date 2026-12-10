@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "authorizedAt": "2026-12-10T05:24:04.820417+00:00",
+  "userAuthorization": "The user answered “Yes—use the disclosed two-speaker assessment” to the recording-specific question: “The two hosts add their own arguments between rounds, and Sechler briefly responds to one. Should I assess only Sechler and Richardson’s formal rounds, direct exchange and closings, treat the hosts as unscored context, exclude audience Q&A, and disclose that scope? This needs a specific scope decision because the hosts go beyond moderation.” Standing addition-workflow authority covers isolated assessment, bounded publication repairs, complete featured quotations, commit/push/PR/green merge and verified live publication without common approvals.",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false,
+    "controllerModelCondition": {
+      "required": "gpt-6-astra",
+      "reasoningEffort": "xhigh",
+      "actualCurrentTurnConfirmed": true,
+      "verification": "Codex read_thread metadata for the active chat reports model gpt-6-astra and reasoningEffort xhigh; checked before assessment.",
+      "threadId": "01a0f359-eb70-7da1-8b88-83ebe51a754a"
+    }
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repositoryBaseline": {
+    "head": "1bbaa9191b2bcdf4384914be0b987c09cc286f11",
+    "originMain": "1bbaa9191b2bcdf4384914be0b987c09cc286f11",
+    "branch": "codex/debate-sechler-richardson",
+    "cleanBeforeBranch": true,
+    "workingCopyRoot": "/Users/philstilwell/.codex/worktrees/slugfester-sechler-richardson/SLUGFESTER.com",
+    "preservationNote": "Clean isolated checkout at fetched origin/main. Original user checkout and unrelated work preserved."
+  },
+  "identity": {
+    "debateNumber": "310",
+    "debateId": "sechler-richardson-god-existence-2021",
+    "title": "Zac Sechler vs Randolf Richardson — Does God Exist? (2021)",
+    "label": "Contingency, fine-tuning, and prayer",
+    "motion": "Does God exist?",
+    "pro": {
+      "speaker": "Zac Sechler",
+      "position": "God exists"
+    },
+    "con": {
+      "speaker": "Randolf Richardson",
+      "position": "God’s existence is unproven"
+    },
+    "eventYear": 2021,
+    "videoId": "3BuE1K_GDWI",
+    "canonicalUrl": "https://www.youtube.com/watch?v=3BuE1K_GDWI",
+    "sourceTitle": "Does God Exist? Adherent Apologetics vs. Randolf Richardson",
+    "topicCategory": "god-theism-atheism",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-approved-moderator-context-v1",
+      "explicitDebateSpecificApproval": true,
+      "videoId": "3BuE1K_GDWI",
+      "userApproval": "The user answered “Yes—use the disclosed two-speaker assessment” to the recording-specific question: “The two hosts add their own arguments between rounds, and Sechler briefly responds to one. Should I assess only Sechler and Richardson’s formal rounds, direct exchange and closings, treat the hosts as unscored context, exclude audience Q&A, and disclose that scope? This needs a specific scope decision because the hosts go beyond moderation.”",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Oz",
+        "Jeff"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 568880,
+        "endMs": 6471840,
+        "durationMs": 5902960
+      },
+      "requiredReaderDisclosure": "By explicit editorial approval, this assessment scores only Zac Sechler and Randolf Richardson’s formal openings, rebuttals, direct exchange and closing statements, approximately 9:28–1:47:41, with programme breaks excluded. Hosts Oz and Jeff contribute arguments as unscored context; the debaters’ own replies remain eligible, but no host argument is credited to either side. Unequal prompting is considered when evaluating opportunities to respond. Introductions, promotion, audience Q&A, host verdicts and the outro supply no credit, penalty or inference of a failure to reply. Sechler argues for a necessary, maximally great God through contingency, fine-tuning and prayer evidence. Richardson withholds belief and challenges those inferences; he is not assigned a burden to prove that no gods exist.",
+      "scopeInterpretation": "General monotheism is the affirmative burden; Sechler expressly separates it from establishing Christianity. Richardson adopts nonbelief, not a positive universal denial. Full source availability is for coverage audit and never licenses scoring excluded Q&A or host verdicts."
+    }
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0.00425,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-310",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/sechler-richardson-god-existence-2021.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/sechler-richardson-god-existence-2021.js",
+    "src/data/interlocutor-bios.js",
+    "generated site output for this addition"
+  ]
+}

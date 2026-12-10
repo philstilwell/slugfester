@@ -1,0 +1,62 @@
+
+> slugfester@0.1.0 site:preflight
+> node scripts/validate-topic-categories.mjs && npm run seo -- --check && node scripts/validate-public-site.mjs && npx playwright test tests/site-quality/site-quality.spec.mjs --grep "reviews the browser data baseline|fits a narrow phone viewport|stays within its browser data budget|remains usable with text enlarged" && npm run site:standalone:check
+
+Validated explicit primary categories for 310 debates across 18 categories.
+
+> slugfester@0.1.0 seo
+> node scripts/generate-seo-pages.mjs --check
+
+Validated 890 SEO files.
+Validated source-grounded introductions and three related suggestions for 310 debates, plus all 10 research introductions and figures.
+Validated source-backed biographies for all 199 published interlocutors.
+Validated substantive initial text for 310 debates and 199 profiles, plus catalogue, topics, rankings and method pages.
+Validated SEO contracts for 549 indexed pages, 18 topic pages, reference evidence and stable update dates.
+Validated 58 ranking mini charts against eligible overall scores, plus eligibility and bucket boundaries.
+Validated 18 category averages against 310 published scorecards, plus weighting and missing-score safeguards.
+Validated creator-only/theism boundaries, stable links, and initial topic content.
+Validated neutral hover/focus and initial topic previews for 310 debates.
+Validated Feedback navigation, screening guidance, required fields, approved delivery, confirmation, and no-JavaScript recommendation form.
+Validated frozen snapshot: 226 debates, 5405 moves, 80 independent comparison groups across all 11 thresholds, overlap/weighting/missing-data fixtures.
+Validated 37 explicitly registered reader-facing source and scope disclosures.
+Validated 549 public routes, 310 debate detail files, 199 generated profiles, and 199 avatar assets.
+
+Running 18 tests using 1 worker
+
+(node:11226) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /
+[2/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /rankings/?compare-a=Alex+O%27Connor&compare-b=William+Lane+Craig
+[3/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /interlocutor/alex-carter/
+[4/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /debate/craig-oconnor-god-debate-2026/
+[5/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /backend/
+[6/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /insights/
+[7/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /insights/data-and-methods/
+[8/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /insights/debate-evidence/
+[9/18] tests/site-quality/site-quality.spec.mjs:47:3 › fits a narrow phone viewport: /corrections/
+[10/18] tests/site-quality/site-quality.spec.mjs:71:1 › reviews the browser data baseline after ten added debates
+[11/18] tests/site-quality/site-quality.spec.mjs:91:3 › stays within its browser data budget: /
+[12/18] tests/site-quality/site-quality.spec.mjs:91:3 › stays within its browser data budget: /rankings/
+[13/18] tests/site-quality/site-quality.spec.mjs:91:3 › stays within its browser data budget: /debate/craig-oconnor-god-debate-2026/
+[14/18] tests/site-quality/site-quality.spec.mjs:91:3 › stays within its browser data budget: /reference/fallacy/equivocation/
+[15/18] tests/site-quality/site-quality.spec.mjs:311:3 › remains usable with text enlarged to 200 percent: /
+[16/18] tests/site-quality/site-quality.spec.mjs:311:3 › remains usable with text enlarged to 200 percent: /rankings/
+[17/18] tests/site-quality/site-quality.spec.mjs:311:3 › remains usable with text enlarged to 200 percent: /interlocutor/alex-o-connor/
+[18/18] tests/site-quality/site-quality.spec.mjs:311:3 › remains usable with text enlarged to 200 percent: /corrections/
+  18 passed (13.5s)
+
+> slugfester@0.1.0 site:standalone:check
+> npx playwright test tests/site-quality/standalone-publication.spec.mjs tests/site-quality/standalone-team-publication.spec.mjs
+
+
+Running 2 tests using 1 worker
+
+(node:11535) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/2] tests/site-quality/standalone-publication.spec.mjs:7:1 › checks standalone publication before deployment, including static scope and every graph bucket
+[2/2] tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion
+  2 passed (34.0s)

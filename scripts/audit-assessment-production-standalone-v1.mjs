@@ -7,6 +7,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 import { debates } from "../src/data/debates.js";
+import { hasStructuredCritique, critiqueLabels as readerCritiqueLabels } from "../src/data/critique-format.js";
 import { openTeamRun } from "./lib/assessment-standalone-team-pipeline-v1.mjs";
 import { validateEditorScopedSource } from "./lib/assessment-editor-scoped-source.mjs";
 import { reviewedFeaturedQuoteCandidate } from "./lib/featured-quote-correction.mjs";
@@ -136,6 +137,7 @@ const absolute = (relative) => path.join(ROOT, relative);
 const bytes = (relative) => readFileSync(absolute(relative));
 const json = (relative) => JSON.parse(readFileSync(absolute(relative), "utf8"));
 const VERSIONED_CONTROL_SNAPSHOTS = new Map([
+  ["scripts/audit-assessment-production-standalone-v1.mjs\u0000d21537e999a13779867b5959a37b00e7ae8855fc03a54b51e6a21c3099db4ba6", "docs/assessment-production/standalone-debates-v1/control-snapshots/d21537e999a13779867b5959a37b00e7ae8855fc03a54b51e6a21c3099db4ba6/audit-assessment-production-standalone-v1.mjs"],
   ["scripts/lib/standalone-workflow.mjs\u00003851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415", "docs/assessment-production/standalone-debates-v1/control-snapshots/3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415/standalone-workflow.mjs"],
   ["scripts/audit-assessment-production-standalone-rhetorical-tags.mjs\u000097dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6", "docs/assessment-production/standalone-debates-v1/control-snapshots/97dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6/audit-assessment-production-standalone-rhetorical-tags.mjs"],
   ["scripts/audit-assessment-production-standalone-content-parity.mjs\u0000aae806466005602401fb9536cbeab97cda43cd898ef78d2c200c012b24a2b8eb", "docs/assessment-production/standalone-debates-v1/control-snapshots/aae806466005602401fb9536cbeab97cda43cd898ef78d2c200c012b24a2b8eb/audit-assessment-production-standalone-content-parity.mjs"],
@@ -416,12 +418,6 @@ const validatePublicationIdentity = (candidate, authorization) => {
       )
     )
   );
-  const critiqueLabels = [
-    "Strongest feature:",
-    "Principal limitation:",
-    "Live burden:",
-    "Locked score:"
-  ];
   for (const critique of critiques) {
     assert.equal(
       publicationWordCount(critique) >= 105 &&
@@ -434,17 +430,10 @@ const validatePublicationIdentity = (candidate, authorization) => {
       true,
       "publication critique must contain at least 880 characters"
     );
-    const parts = critique
-      .split(/(?=Principal limitation:|Live burden:|Locked score:)/)
-      .map((part) => part.trim());
-    assert.equal(parts.length, 4, "publication critique must contain four labeled sentences");
     assert.equal(
-      parts.every(
-        (part, index) =>
-          part.startsWith(critiqueLabels[index]) && /[.!?]$/.test(part)
-      ),
+      hasStructuredCritique(critique),
       true,
-      "publication critique labels or terminal punctuation are invalid"
+      "publication critique must contain four consistently labeled sentences with terminal punctuation"
     );
     assert.equal(
       (critique.match(/[.!?](?=\s|$)/g) ?? []).length,
@@ -457,11 +446,11 @@ const validatePublicationIdentity = (candidate, authorization) => {
       "publication critique contains unexpected script or replacement characters"
     );
   }
-  const critiqueComponents = critiques.flatMap((critique) =>
-    critique.split(
-      /(?=Principal limitation:|Live burden:|Locked score:)/
-    )
-  );
+  const critiqueComponentBoundary = new RegExp(`(?=${[
+    ...Object.keys(readerCritiqueLabels).slice(1),
+    ...Object.values(readerCritiqueLabels).slice(1)
+  ].join("|")})`);
+  const critiqueComponents = critiques.flatMap((critique) => critique.split(critiqueComponentBoundary));
   assert.equal(
     new Set(critiqueComponents).size >= Math.ceil(critiqueComponents.length * 0.8),
     true,

@@ -1,0 +1,22 @@
+{
+  "status": "passed-completed-isolation-review",
+  "agent": "/root/primary310a",
+  "plan": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/judgments/pass-a/execution-plan.json",
+    "sha256": "680f9484168aa5d9142254ad6350c6c0ae68cac8afc01afc87f68de8b731f001",
+    "bytes": 8532
+  },
+  "execution": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/judgments/pass-a/execution.json",
+    "sha256": "60f2419f7fed6020f602621612c7fa83e08cc64ab3349665ab19231000786918",
+    "bytes": 14268
+  },
+  "readingEvidence": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/judgments/pass-a/reading-release.json",
+    "sha256": "e56488cd41c0b09163ecbbcac76fec5897f0ba0cc06eab6e2f0760ba2b1baae3",
+    "bytes": 10696
+  },
+  "actualToolAccess": "Controller inspected tool calls. Initial access was confined to plan, full allowed reader, memory authoring, pinned stdin checker, handoff and controller communication. One explicitly authorized same-context unsaved source correction followed. Pass B additionally read its own preserved candidate and controller correction records; pass A reused memory. No peer, external evidence, other debate, totals, credentials or paid call. Preserved correction records disclose the affected fields and unchanged-field verification; neither context was replaced.",
+  "protocolIsolationNotOperatingSystemSandbox": true,
+  "violations": []
+}

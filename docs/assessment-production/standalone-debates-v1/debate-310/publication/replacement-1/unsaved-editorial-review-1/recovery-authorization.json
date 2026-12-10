@@ -1,0 +1,97 @@
+{
+  "status": "authorized-same-context-unsaved-editorial-correction",
+  "originalPlan": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/publication/replacement-1/execution-plan.json",
+    "sha256": "042d606c96ad7a99c8cf5297cb15e16c037fdd0165bd073ee950b2da99581215",
+    "bytes": 10398
+  },
+  "readingEvidence": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/publication/replacement-1/reading-release.json",
+    "sha256": "e389494b0c9d05f80c94b48d040a102824dd46a5822f0df7d45f140d3ab76113",
+    "bytes": 18233
+  },
+  "candidateSha256": "d3ddd3ddc635b4b209dd34a690bde8b13c15946baf0d5b72113285a70de3cb9b",
+  "savedSubmissionCount": 0,
+  "worker": "/root/writer310replacement",
+  "newContextsAuthorized": 0,
+  "additionalApiCostUsd": 0,
+  "shards": [
+    {
+      "id": 1,
+      "allowedFields": [
+        "moves.0.critique",
+        "moves.1.critique"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 2,
+      "allowedFields": [
+        "moves.2.critique",
+        "moves.3.critique"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 3,
+      "allowedFields": [
+        "moves.4.critique",
+        "moves.6.critique"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 4,
+      "allowedFields": [
+        "moves.7.critique",
+        "moves.8.critique"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 5,
+      "allowedFields": [
+        "moves.15.critique",
+        "moves.19.critique"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 6,
+      "allowedFields": [
+        "moves.22.critique",
+        "moves.25.critique"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 7,
+      "allowedFields": [
+        "moves.8.words",
+        "moves.12.words"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 8,
+      "allowedFields": [
+        "moves.13.words",
+        "editorialReview.sourceFidelity"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": 9,
+      "allowedFields": [
+        "editorialReview.plainLanguage"
+      ],
+      "attempts": 1
+    }
+  ],
+  "requirements": [
+    "Keep every other leaf unchanged.",
+    "Preserve 105–130 words, >=880 characters and four labelled sentences in each critique; achieve readable source-specific prose, not padding.",
+    "Keep candidate in memory. Same context only. One attempt per at-most-two-field shard. Controller will preserve and retire transport state before new hold.",
+    "Report each shard and changed fields; hold revised full candidate through maintained handoff. Do not save or self-release."
+  ]
+}

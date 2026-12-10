@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "310",
+  "debateId": "sechler-richardson-god-existence-2021",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-310/inventory/inventory.json",
+      "sha256": "8ddf69c0fc833f5a73ce0700415c16d54022645562b4c7833165439bb7cef1e8",
+      "bytes": 107817
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-310/score-pass/output.json",
+      "sha256": "e3bb18152be154554da5cce5cfeb1572526e1e786fa9317a88b011ccf7abaa29",
+      "bytes": 13597
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-310/publication/skeleton.json",
+      "sha256": "bf44ec01bcac412e77c5a17a43824613805ffc32c29ee5ca6d6fc486c90e3c70",
+      "bytes": 10939
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-310/publication/reference-metrics.json",
+      "sha256": "5c4157a548728dce7489c118ed88c52b7864efe232fcb6c6c9f9631d156008e9",
+      "bytes": 232347
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

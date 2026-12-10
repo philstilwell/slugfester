@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0-targeted-source-audio-plan",
+  "createdAt": "2026-12-10T05:24:04.820417+00:00",
+  "debateNumber": "310",
+  "videoId": "3BuE1K_GDWI",
+  "sourceAudio": {
+    "path": ".assessment-cache/intake-3BuE1K_GDWI/source.m4a",
+    "sha256": "84ecd60863c0f461500fa340187f2089bd6a94cfa3278c99953f9d55eb9ae6a9",
+    "bytes": 143451305
+  },
+  "model": "gpt-4o-mini-transcribe",
+  "responseFormat": "json",
+  "language": "en",
+  "automaticRetries": 0,
+  "attemptsPerClip": 1,
+  "fullMediaTranscriptionPlanned": false,
+  "estimatedRateUsdPerMinute": 0.003,
+  "pricingSource": "https://platform.openai.com/pricing/",
+  "estimateDisclosedBeforeCall": true,
+  "estimatedTotalUsd": 0.00425,
+  "cumulativeCapUsd": 1,
+  "pilotFirst": true,
+  "clips": [
+    {
+      "id": "closing-study-qualification",
+      "startSeconds": 6025,
+      "endSeconds": 6065,
+      "durationSeconds": 40,
+      "reason": "Resolve whether Sechler says he does or does not think his studies are great in the closing; preserve the actual qualification."
+    },
+    {
+      "id": "death-and-afterlife-reply",
+      "startSeconds": 5495,
+      "endSeconds": 5540,
+      "durationSeconds": 45,
+      "reason": "Recover garbled words in Sechler’s final reply about death/afterlife after the flood objection; do not score recognition corruption."
+    }
+  ]
+}

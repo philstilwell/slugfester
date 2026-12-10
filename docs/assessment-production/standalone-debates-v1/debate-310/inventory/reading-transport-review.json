@@ -1,0 +1,22 @@
+{
+  "status": "resolved-before-authoring",
+  "recordedAt": "2026-12-10T05:34:45.793625+00:00",
+  "agent": "/root/inventory310",
+  "sameFreshContextPreserved": true,
+  "model": "gpt-5.6-sol",
+  "reasoningEffort": "low",
+  "initialFindings": [
+    "Worker read the full maintained reader but initially omitted the execution-plan JSON itself.",
+    "The first 200 reader lines appeared nested under a custom read key; the pinned authenticator could not extract that content."
+  ],
+  "resolution": [
+    "Worker read the entire execution-plan JSON and confirmed its actual draft-parts.json destination.",
+    "Worker re-emitted reader lines 1\u2013200 as plain tool-visible output.",
+    "Maintained authentication passed for both inputs before authoring release."
+  ],
+  "changedSourceOrTools": false,
+  "newAssessmentContext": false,
+  "savedCandidateBeforeRelease": false,
+  "paidRetry": false,
+  "diagnosticEvidence": "Original failed authentication tool outputs and worker read calls remain in local controller/worker session histories; raw sessions are not committed."
+}

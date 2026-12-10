@@ -25,9 +25,12 @@ if a.phase=='blind':
             for side in ['pro','con']:
                 if side not in row:continue
                 card=row[side];m=byid[card['ledgerMoveId']];assert m['side']==side and m['sectionId']==section['sectionId']
-                assert 'Locked score:' in card['critique']
-                critique=card['critique'].split('Locked score:',1)[0].strip()
-                assert not re.search(r'\b(?:locked score|overall score|winner)\b',critique,re.I)
+                # Historical and current writing contracts use different final
+                # headings; neither score explanation belongs in blind review.
+                score_sections=list(re.finditer(r'\b(?:Locked score|Why this score):',card['critique']))
+                assert len(score_sections)==1, 'Expected exactly one score explanation'
+                critique=card['critique'][:score_sections[0].start()].strip()
+                assert not re.search(r'\b(?:locked score|why this score|overall score|winner)\b',critique,re.I)
                 moves.append({**m,'description':card['words'],'critique':critique,'sectionTitle':section['title']})
     assert len(moves)==len(byid) and len({m['moveId'] for m in moves})==len(byid)
     source={'schemaVersion':'1.0-source-grounded-rhetorical-source-packet','debateNumber':a.debate,'debateId':entry['debateId'],'motion':inv['motion'],'sourceRestrictions':(base/'source/assessment-source-notes.md').read_text(),'moves':moves,'evidenceBoundary':'Follow the identical frozen assessed window and source restrictions in the inventory/source notes. Neither speaker receives credit, penalty or an absence-based inference from any excluded material. Follow all specific restrictions recorded in sourceRestrictions. Moderator and audience premises are unscored context, not automatically primary-speaker commitments. Scores, tag frequencies and existing tags are unavailable. Only defects already reflected in the frozen critique may receive catalog labels.'}
