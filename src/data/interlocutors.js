@@ -1005,6 +1005,11 @@ export const interlocutorAvatars = [
     name: "Michael Nugent",
     src: `${avatarBasePath}/michael-nugent.webp`,
     aliases: ["Michael Nugent"]
+  },
+  {
+    name: "Randolf Richardson",
+    src: `${avatarBasePath}/randolf-richardson.webp`,
+    aliases: ["Randolf Richardson"]
   }
 ];
 
