@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0-standalone-audio-verification",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete",
+  "debateNumber": "310",
+  "debateId": "sechler-richardson-god-existence-2021",
+  "completedAt": "2026-12-10T05:50:12.565874+00:00",
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-310/inventory/inventory.json",
+    "sha256": "8ddf69c0fc833f5a73ce0700415c16d54022645562b4c7833165439bb7cef1e8",
+    "bytes": 107817
+  },
+  "triggeredMoveIds": [
+    "conditional-afterlife-reply"
+  ],
+  "checks": [
+    {
+      "moveId": "conditional-afterlife-reply",
+      "status": "completed-attribution-with-restricted-meaning",
+      "originalConfidence": "medium",
+      "speaker": "Zac Sechler",
+      "speakerBasis": "Named primary-speaker exchange, first-person handoff after Richardson’s innocent-death question, and the automated audio text consistently place the brief afterlife/change-of-location reply in Sechler’s final turn. No diarization or direct human listening is claimed.",
+      "sourceSpanMs": {
+        "startMs": 5523120,
+        "endMs": 5547840
+      },
+      "clipIds": [
+        "death-and-afterlife-reply"
+      ],
+      "successfulCallRecords": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-310/audio/death-and-afterlife-reply-result.json",
+          "sha256": "38ae0a484da7e4c0b358dce1b2a071e8f4558d82bdcd4eb8a5c3c8dc3367c8d7",
+          "bytes": 697
+        }
+      ],
+      "finding": "Reused the successful one-time source audio check rather than repeating a paid call. The reply invokes an afterlife and treats death as a change of location; its transition is still imperfectly recognized. The selected claim is restricted to the conditional force of that afterlife premise, not a claim that the recording clearly contains the word if. Do not infer a completed justification of innocent deaths, independently proven afterlife, definite denial of death, or a contradiction from the garbled transition. Confidence remains medium and exact quotations remain unavailable for this move.",
+      "retainedWordingUncertainty": "The exact conditional/assertoric syntax before the afterlife phrase remains unresolved and supplies no credit, penalty or inferred concession.",
+      "unresolvedMaterialAttribution": false,
+      "selectedMeaningRestrictedToCorroboratedGist": true,
+      "exactSyntaxResolved": false,
+      "exactCanonicalSourceChanged": false,
+      "directHumanListening": false,
+      "clipCoverageNote": "The clip covers 5495–5540 seconds and includes the question, reply and winding-down words. The selected canonical caption tail lingers to 5547.840 seconds; that lingering duration is not represented as additional independently transcribed audio."
+    }
+  ],
+  "supplementarySourceVerification": {
+    "sourceReview": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-310/audio/source-verification-review.json",
+      "sha256": "3bdc9ab9fe060bae0a356caaab9465fe35bcd42b7388dd08439f1212aecf940a",
+      "bytes": 3643
+    },
+    "method": "Two short automated audio-to-text checks completed once each during source preparation. The matching successful check was reviewed after inventory lock for its sole trigger. No additional paid call, retry, human listening, or canonical transcript correction.",
+    "paidAttempts": 2,
+    "paidRetries": 0,
+    "durationSeconds": 85
+  },
+  "cost": {
+    "currency": "USD",
+    "model": "gpt-4o-mini-transcribe",
+    "rateUsdPerMinute": 0.003,
+    "knownSuccessfulCallCostUsd": 0.00425,
+    "directCostUsd": 0.00425,
+    "maximumPossibleTotalCostUsd": 0.00425,
+    "authorizedCumulativeCeilingUsd": 1,
+    "invoiceVerified": false,
+    "basis": "Duration-based estimate for two successful calls totaling 85 seconds; token usage retained in the call-result records. No failed or transport-uncertain paid calls.",
+    "additionalPaidCostAfterInventoryUsd": 0
+  },
+  "audit": {
+    "requiredAttributionChecks": 1,
+    "completedAttributionChecks": 1,
+    "unresolvedAttributionChecks": 0,
+    "belowHighAttributionMoveIds": [
+      "conditional-afterlife-reply"
+    ],
+    "canonicalCaptionsUnchanged": true,
+    "residualSyntaxUncertaintyRestrictedFromScoring": true
+  }
+}

@@ -9,7 +9,9 @@ export async function replayPublication(page, cfg) {
   page.on('requestfailed',r=>resources.push({url:r.url(),failure:r.failure()}));
   page.on('response',r=>{if(r.status()>=400)resources.push({url:r.url(),status:r.status()});});
   const route='/debate/'+d.id+'/';
-  const go=async path=>{const response=await page.goto(cfg.origin+path);ok(response.status()===200,'route status '+path);await page.waitForLoadState('networkidle');};
+  // Linked reference pages may render their text before portraits finish loading.
+  // Let the current navigation settle before leaving it; retain every failure.
+  const go=async path=>{await page.waitForLoadState('networkidle');const response=await page.goto(cfg.origin+path);ok(response.status()===200,'route status '+path);await page.waitForLoadState('networkidle');};
   const shot=async name=>{if(cfg.screenshots===false)return;const path=cfg.screenshotDirectory+'/'+cfg.prefix+'-'+name+'.png';await page.screenshot({path});screenshots.push(path);};
   const overflow=async label=>{await page.waitForLoadState('networkidle');const value=await page.evaluate(()=>({viewport:innerWidth,width:document.documentElement.scrollWidth,broken:[...document.images].filter(i=>i.complete&&i.naturalWidth===0).map(i=>i.src)}));ok(value.width<=value.viewport+1,label+' horizontal overflow');same(value.broken,[],label+' broken images');return value;};
   const visible=async locator=>{await locator.waitFor({state:'visible'});await page.waitForFunction(el=>{const s=getComputedStyle(el);return s.visibility!=='hidden'&&Number(s.opacity)>0.95;},await locator.elementHandle());};

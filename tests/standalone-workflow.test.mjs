@@ -200,6 +200,24 @@ function passedMechanical(result) {
   return JSON.parse(JSON.parse(result.stdout).output);
 }
 
+for (const label of ['Locked score:', 'Why this score:']) {
+  test(`blind rhetorical extraction removes ${label} and retains source quantities`, t => {
+    const f=fixture(t), folder=`${f.base}/publication/rhetorical-tag-review-1`;
+    f.put('scripts/standalone/prepare-rhetorical.py',fs.readFileSync(path.join(repository,'scripts/standalone/prepare-rhetorical.py'),'utf8'));
+    f.put('src/data/references.js','Synthetic catalog source.');
+    f.put(`${folder}/catalog.json`,{source:record(f.root,'src/data/references.js'),definitions:[]});
+    f.put(`${f.base}/inventory/inventory.json`,{motion:'Fixture?',moves:[{moveId:'first',side:'pro',sectionId:'fixture',sourceSpan:{excerpt:'The sample contains 42 observations.'}}]});
+    const prefix='Main strength: The sample contains 42 observations. Main limitation: The comparison is incomplete. What remains to be shown: Establish a causal link.';
+    f.put(`${f.base}/publication/output.json`,{candidate:{sections:[{sectionId:'fixture',title:'Fixture',exchanges:[{pro:{ledgerMoveId:'first',words:'A source claim.',critique:`${prefix} ${label} This receives 77/100.`,tags:[]}}]}]}});
+    const result=spawnSync('python3',['scripts/standalone/prepare-rhetorical.py','--debate','900','--phase','blind'],{cwd:f.root,encoding:'utf8'});
+    assert.equal(result.status,0,result.stderr);
+    const packet=JSON.parse(fs.readFileSync(path.join(f.root,folder,'source-packet.json'),'utf8'));
+    assert.equal(packet.moves[0].critique,prefix);
+    assert.equal(packet.moves[0].sourceSpan.excerpt,'The sample contains 42 observations.');
+    assert(!JSON.stringify(packet).includes('77/100'));
+  });
+}
+
 function tagFixture(t,{zeroAccepted=false}={}) {
   const f=mechanicalFixture(t,'279'),folder=`${f.base}/publication/rhetorical-tag-review-1`;
   for(const p of ['publication/output.json','score-pass/output.json',

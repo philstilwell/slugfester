@@ -14830,5 +14830,49 @@ export const debateSummaries = [
         "title": "Closing replies on value and natural evil"
       }
     ]
+  },
+  {
+    "id": "sechler-richardson-god-existence-2021",
+    "number": "310",
+    "title": "Zac Sechler vs Randolf Richardson — Does God Exist?",
+    "year": 2021,
+    "label": "Contingency, fine-tuning, and prayer",
+    "date": "2026-12-10",
+    "duration": "1 hr 25 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3BuE1K_GDWI",
+    "motion": "Does God exist?",
+    "summary": "Sechler narrowly prevailed through focused clarifications, while Richardson exposed important gaps connecting necessity, fine-tuning, prayer evidence, and monotheism.",
+    "topicCategory": "god-theism-atheism",
+    "sides": {
+      "pro": {
+        "name": "God exists",
+        "speaker": "Zac Sechler",
+        "color": "teal"
+      },
+      "con": {
+        "name": "God’s existence is unproven",
+        "speaker": "Randolf Richardson",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 75,
+      "con": 74,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Contingency and the necessary foundation"
+      },
+      {
+        "title": "Fine-tuning and explanatory alternatives"
+      },
+      {
+        "title": "Prayer evidence, miracles, and divine agency"
+      },
+      {
+        "title": "Monotheism, perfection, and the scope of the conclusion"
+      }
+    ]
   }
 ];

@@ -1,0 +1,23 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: publication critique must contain four labeled sentences
+
+1 !== 4
+
+    at validatePublicationIdentity (file:///Users/philstilwell/.codex/worktrees/slugfester-sechler-richardson/SLUGFESTER.com/scripts/audit-assessment-production-standalone-v1.mjs:440:12)
+    at buildProductionAdapter (file:///Users/philstilwell/.codex/worktrees/slugfester-sechler-richardson/SLUGFESTER.com/scripts/audit-assessment-production-standalone-v1.mjs:1058:3)
+    at file:///Users/philstilwell/.codex/worktrees/slugfester-sechler-richardson/SLUGFESTER.com/scripts/audit-assessment-production-standalone-v1.mjs:1824:37
+    at ModuleJob.run (node:internal/modules/esm/module_job:437:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:639:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 4,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v25.9.0
