@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
   "workflowVersion": "Slugfester Reassessment Workflow v2.1",
-  "auditAsOf": "2026-12-10",
-  "corpusDebates": 310,
-  "locallySavedTranscripts": 310,
+  "auditAsOf": "2026-12-15",
+  "corpusDebates": 311,
+  "locallySavedTranscripts": 311,
   "unavailableTranscripts": 0,
-  "acquisitionRate": 1.0,
+  "acquisitionRate": 1,
   "storagePolicy": "Full transcripts and timestamped events remain in ignored local cache. This committed audit retains paths, metadata, and hashes but no full transcript text.",
   "paidFallbackPolicy": "If public captions are absent or materially inadequate, estimate paid transcription cost and obtain approval before invoking an API.",
   "entries": [
@@ -6921,6 +6921,36 @@
         "model": "gpt-4o-mini-transcribe",
         "targetedClips": 2,
         "reviewPath": "docs/assessment-production/standalone-debates-v1/debate-310/audio/audio-verification.json",
+        "canonicalCaptionsUnchanged": true,
+        "humanListening": false
+      }
+    },
+    {
+      "videoId": "bQ7NGPsGndc",
+      "track": {
+        "languageCode": "en",
+        "name": "English (auto-generated)",
+        "kind": "asr",
+        "isTranslatable": true
+      },
+      "extractionMethod": "YouTube public Innertube Android player captions; srv3 XML normalized locally",
+      "wordCount": 34925,
+      "eventCount": 4833,
+      "retrievedAt": "2026-12-15T18:19:58.561Z",
+      "transcriptSha256": "a2eeed77d4ee2490bb159a804adf3c7505159d8f011d49376f7efab13df8f04d",
+      "normalizedEventsSha256": "9560cb214673e92abcde461b7148a07bdd6a9c35ab69fca8580a871b1236db07",
+      "debateNumber": "311",
+      "debateId": "clifton-green-free-will-illusion-2022",
+      "status": "available",
+      "transcriptStorage": ".assessment-cache/captions/bQ7NGPsGndc/transcript.txt",
+      "eventsStorage": ".assessment-cache/captions/bQ7NGPsGndc/events.json",
+      "audioSourceUrl": null,
+      "model": null,
+      "scope": "Scott Clifton and Emerson Green are both non-religious. Clifton questions whether our choices give us enough control to deserve blame. Green argues that a choice can be free even when it has causes. We assess their direct discussion (about 1:29–2:03:00), two exchanges they resume between questions (2:16:54–2:22:09 and 2:28:18–2:31:30), and their closing remarks (2:36:35–2:40:08). We exclude introductions, interruptions, audience questions and answers, and the sign-off. YouTube’s automatic captions can mishear words and do not label speakers. We used the full English caption track to follow the discussion. We checked four short audio excerpts to distinguish the speakers and clarify overlapping replies. We excluded one unclear phrase in Green’s coyote example. The featured quotes preserve the caption wording. The argument descriptions summarize what the speakers said.",
+      "supplementalAudioVerification": {
+        "model": "gpt-4o-transcribe-diarize",
+        "targetedClips": 4,
+        "reviewPath": "docs/assessment-production/standalone-debates-v1/debate-311/audio/audio-verification.json",
         "canonicalCaptionsUnchanged": true,
         "humanListening": false
       }

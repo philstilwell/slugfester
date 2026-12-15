@@ -1,0 +1,818 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "311",
+  "debateId": "clifton-green-free-will-illusion-2022",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/bQ7NGPsGndc/captions.srv3.xml",
+      "sha256": "604ffd2479ac017fac51457dcccfabd3b3d2d59a8aaf30703742ece4cf3e0d24",
+      "bytes": 1221156
+    },
+    "events": {
+      "path": ".assessment-cache/captions/bQ7NGPsGndc/events.json",
+      "sha256": "9560cb214673e92abcde461b7148a07bdd6a9c35ab69fca8580a871b1236db07",
+      "bytes": 498245
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/bQ7NGPsGndc/transcript.txt",
+      "sha256": "a2eeed77d4ee2490bb159a804adf3c7505159d8f011d49376f7efab13df8f04d",
+      "bytes": 200409
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/bQ7NGPsGndc/manifest.json",
+      "sha256": "91cb5039dadab94b9e126c8bb8091c210b543763e18a916d91d66e36cb30b8ce",
+      "bytes": 976
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-bQ7NGPsGndc/full-indexed-transcript.txt",
+      "sha256": "a937b68d60f141aba9ef85222a55ccf2c049f2ba414bea545b6fb71273cd8176",
+      "bytes": 298437
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/authorization.json",
+      "sha256": "984f5b07060c1eab1bb12c16ad593797b32359e8244a710f05c1e980a00bd094",
+      "bytes": 4486
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/source/source-lock.json",
+      "sha256": "068821c74ea9260bfaf119a86fa4316efad6bcb9f32a2fe127d71744c36415f6",
+      "bytes": 7862
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/source/assessment-source-notes.md",
+      "sha256": "f1fe6771d2a2083a4b38cc8d214f01a9dd97c2355a0df3d8dd333e5e3d40c545",
+      "bytes": 3270
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/source/reader-scope-disclosure.json",
+      "sha256": "f7ac31d6e2f5f9ab52b5d33e131c90d855e9a9a1b4648ed0f4c6983df9015ede",
+      "bytes": 6156
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/source/caption-integrity-review.json",
+      "sha256": "04412bb83bc2739e5a938d9421f88a27515ae639bd463518920c33d70aa45f2a",
+      "bytes": 1323
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/authorization.json",
+      "sha256": "984f5b07060c1eab1bb12c16ad593797b32359e8244a710f05c1e980a00bd094",
+      "bytes": 4486
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/manifest.json",
+      "sha256": "540fad33e482bef012be86f98a69aad30f4eda53aeadb68da8089ef6950ea968",
+      "bytes": 8899
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/source/source-lock.json",
+      "sha256": "068821c74ea9260bfaf119a86fa4316efad6bcb9f32a2fe127d71744c36415f6",
+      "bytes": 7862
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/inventory/inventory.json",
+      "sha256": "a88a0012d5dd4a93b6fbf6e0640a2c34fb5a8c23151c13b883d120d172680ca6",
+      "bytes": 129241
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/judgments/judgment-packet.json",
+      "sha256": "3efc2ef572f7439f574edbfe3b421a8143f45b3fd65defaf313ab6e2f27e0d3b",
+      "bytes": 4900
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/judgments/execution.json",
+      "sha256": "0f6a96ed262bdfae8830062de6db68bef041710041db7f0e06b5953f452c23af",
+      "bytes": 3313
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/judgments/pass-a/output.json",
+      "sha256": "053429b4fc93788692ab02a6321cb22c80f18ce5bf1ad0d141ebfdd380dd5db9",
+      "bytes": 33519
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/judgments/pass-b/output.json",
+      "sha256": "58ff0a5e74d6aa131b0e1c56d821301ccf800fd22ed6befcaf16a5e050539700",
+      "bytes": 43286
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/disagreements/disagreements.json",
+      "sha256": "2ac1fbed164414bae98eb3e0b23177c7180495f8ff5623cece845012c7aa1a52",
+      "bytes": 11087
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/audio-verification.json",
+      "sha256": "ed13844cbbe8a20e1ace95b379cdecf99dc1f976c840cfcc9ee286b96f8e8e4f",
+      "bytes": 6826
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/adjudication/packet.json",
+      "sha256": "959da4fe92a20e68caf07fa3c6be7f799b8d7b0a4804ef7b99ab6412f02acf95",
+      "bytes": 29943
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/adjudication/output.json",
+      "sha256": "c7b34c8ea71bf5861b82474649ada71c830ccce63bb1228781be24bcc514ec93",
+      "bytes": 4028
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/final-ledger/final-ledger.json",
+      "sha256": "8602721d91ee7e7da5a4495523ef3494ad61fcc1bb9d1cbcd7b28230cbbe562f",
+      "bytes": 273459
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/score-pass/input.json",
+      "sha256": "e6c727c5fefb3133e429640d773121f7a9fabf73377f6b6cc871fd2733431bfa",
+      "bytes": 956
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/score-pass/output.json",
+      "sha256": "2f1566ab7bc2795615938b26b2d59fba0215320a20bc3b899ec0053ccf2dd7be",
+      "bytes": 19337
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/score-pass/attestation.json",
+      "sha256": "045425c241556379314a3656fdfb57da72fa05d8e274c1bb9b9af6ac20238af4",
+      "bytes": 824
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/publication/output.json",
+      "sha256": "8a68e582b0260008224ae456cedc2d57d28d7094a325a0446d8da2dedc2b18d4",
+      "bytes": 68370
+    },
+    "events": {
+      "path": ".assessment-cache/captions/bQ7NGPsGndc/events.json",
+      "sha256": "9560cb214673e92abcde461b7148a07bdd6a9c35ab69fca8580a871b1236db07",
+      "bytes": 498245
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/bQ7NGPsGndc/transcript.txt",
+      "sha256": "a2eeed77d4ee2490bb159a804adf3c7505159d8f011d49376f7efab13df8f04d",
+      "bytes": 200409
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/publication/correction-rhetorical-tags.json",
+      "sha256": "3804eb28e9b18e61982fea5ba97e2fa2abbf43e9d4b8c54ba15b2c749d42a203",
+      "bytes": 3752
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "8e85efb8d05730135825886d71ce628eac73f8542319e274e78b0cb2b9a17ba3",
+      "bytes": 19978
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "ff6f7674cff83b75259bebae4f14ce093713a09eb15a3d7c88cd81b22d76c553",
+      "bytes": 5763
+    },
+    "postRhetoricalTagRendering": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/rendering/post-rhetorical-tag-audit.json",
+      "sha256": "fd9ce9d97b528b26ec77650e2b9c42fe1c8f5f97dcec113e2fcb4dfb79da5f72",
+      "bytes": 603
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "311",
+    "debateId": "clifton-green-free-will-illusion-2022",
+    "sections": [
+      {
+        "sectionId": "freedom-volition-and-ordinary-usage",
+        "title": "Freedom, volition, and ordinary usage",
+        "weightPercent": 22,
+        "sides": {
+          "pro": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "pro-determinism-and-randomness-both-fail",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 84,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 91
+                },
+                "score": 83
+              },
+              {
+                "moveId": "pro-volition-keeps-utility-without-retribution",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 93,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 87
+                },
+                "score": 89
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "con-natural-social-construction-and-choice-conditions",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 88,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 84
+                },
+                "score": 85
+              },
+              {
+                "moveId": "con-skeptic-extra-sense-lacks-practical-difference",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 90,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 79
+                },
+                "score": 83
+              },
+              {
+                "moveId": "con-closing-common-sense-default",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 92,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 88
+                },
+                "score": 88
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "responsibility-desert-and-ultimate-luck",
+        "title": "Responsibility, desert, and ultimate luck",
+        "weightPercent": 18,
+        "sides": {
+          "pro": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "pro-character-blame-does-not-require-ultimate-fault",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 91,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 89
+                },
+                "score": 87
+              },
+              {
+                "moveId": "pro-retribution-is-harm-for-desert-alone",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 93,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 86
+                },
+                "score": 89
+              },
+              {
+                "moveId": "pro-ultimate-luck-limits-desert",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 92,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 88
+                },
+                "score": 88
+              },
+              {
+                "moveId": "pro-final-difference-is-morally-salient",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 86,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 92
+                },
+                "score": 83
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "con-proximate-intentional-causation-is-responsibility",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 90,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 82
+                },
+                "score": 85
+              },
+              {
+                "moveId": "con-common-sense-desert-is-not-wordplay",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 66,
+                  "responsiveness": 85,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 77
+                },
+                "score": 78
+              },
+              {
+                "moveId": "con-ultimate-luck-conceded-proximate-freedom-retained",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 95,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 94
+                },
+                "score": 91
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "control-exceptions-and-ordinary-circumstances",
+        "title": "Control, exceptions, and ordinary circumstances",
+        "weightPercent": 16,
+        "sides": {
+          "pro": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "pro-tumor-and-upbringing-change-the-same-brain",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 92,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 82
+                },
+                "score": 85
+              },
+              {
+                "moveId": "pro-causal-formation-is-not-rare-exception",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 91,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 78
+                },
+                "score": 83
+              }
+            ]
+          },
+          "con": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "con-ordinary-circumstances-qualification",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 83,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 77,
+                  "calibrationCharity": 91
+                },
+                "score": 74
+              },
+              {
+                "moveId": "con-everyday-account-need-not-be-exceptionless",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 90,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 83
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "suffering-assumptions-and-qualifications",
+        "title": "Suffering assumptions and qualifications",
+        "weightPercent": 10,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "pro-retribution-adds-unnecessary-suffering",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 77,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 90
+                },
+                "score": 76
+              },
+              {
+                "moveId": "pro-suffering-generalization-has-exceptions",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 87,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 95
+                },
+                "score": 79
+              }
+            ]
+          },
+          "con": {
+            "score": 69,
+            "moves": [
+              {
+                "moveId": "con-brief-objection-to-suffering-generalization",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 68,
+                  "evidenceWarrant": 55,
+                  "responsiveness": 68,
+                  "relevanceBurden": 71,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 89
+                },
+                "score": 69
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "hatred-revenge-and-forward-looking-practice",
+        "title": "Hatred, revenge, and forward-looking practice",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "pro-hating-state-does-not-entail-hating-agent",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 91,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 89
+                },
+                "score": 84
+              },
+              {
+                "moveId": "pro-tornado-hatred-symmetry-question",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 84,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 89
+                },
+                "score": 80
+              },
+              {
+                "moveId": "pro-revenge-desire-is-not-moral-necessity",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 94,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 94
+                },
+                "score": 90
+              },
+              {
+                "moveId": "pro-normal-reaction-does-not-equal-justification",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 92,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 90
+                },
+                "score": 85
+              }
+            ]
+          },
+          "con": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "con-actions-express-the-person",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 83,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 73
+                },
+                "score": 77
+              },
+              {
+                "moveId": "con-hatred-tracks-intentional-agency",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 91,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 82
+                },
+                "score": 82
+              },
+              {
+                "moveId": "con-coyote-vengeance-is-motivation-not-justification",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 74,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 73,
+                  "relevanceBurden": 72,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 91
+                },
+                "score": 74
+              },
+              {
+                "moveId": "con-final-hatred-has-social-role",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 66,
+                  "responsiveness": 89,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 75
+                },
+                "score": 79
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "deliberation-agency-and-empowerment",
+        "title": "Deliberation, agency, and empowerment",
+        "weightPercent": 10,
+        "sides": {
+          "pro": {
+            "score": 89,
+            "moves": [
+              {
+                "moveId": "pro-limited-agency-does-not-justify-revenge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 94,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 94
+                },
+                "score": 89
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "con-compatible-freedom-is-empowering",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 86,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 84
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "social-value-reform-and-final-positions",
+        "title": "Social value, reform, and final positions",
+        "weightPercent": 10,
+        "sides": {
+          "pro": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "pro-same-social-structure-without-free-will",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 83,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 89
+                },
+                "score": 80
+              },
+              {
+                "moveId": "pro-character-responsibility-preserves-social-protection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 94,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 87
+                },
+                "score": 89
+              },
+              {
+                "moveId": "pro-no-desert-society-would-be-more-humane",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 90,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 79
+                },
+                "score": 84
+              },
+              {
+                "moveId": "pro-closing-default-conceded-moral-defeater-asserted",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 92,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 95
+                },
+                "score": 87
+              }
+            ]
+          },
+          "con": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "con-free-will-has-useful-functions",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 76,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 68
+                },
+                "score": 73
+              },
+              {
+                "moveId": "con-medicalized-alternative-is-dystopian",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 85,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 70
+                },
+                "score": 75
+              },
+              {
+                "moveId": "con-reform-does-not-require-abandoning-free-will",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 95,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 89
+                },
+                "score": 90
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 85.02,
+        "burdenCompletionAdjustment": 0,
+        "score": 85
+      },
+      "con": {
+        "weightedSectionMean": 81.12,
+        "burdenCompletionAdjustment": 0,
+        "score": 81
+      }
+    },
+    "winner": "pro",
+    "winningMargin": 4,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0.25,
+      "maximumDistance": 1,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 36,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

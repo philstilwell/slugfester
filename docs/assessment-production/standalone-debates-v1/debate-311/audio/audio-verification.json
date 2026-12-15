@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0-standalone-audio-verification",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete",
+  "debateNumber": "311",
+  "debateId": "clifton-green-free-will-illusion-2022",
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-311/inventory/inventory.json",
+    "sha256": "a88a0012d5dd4a93b6fbf6e0640a2c34fb5a8c23151c13b883d120d172680ca6",
+    "bytes": 129241
+  },
+  "triggeredMoveIds": [
+    "con-brief-objection-to-suffering-generalization",
+    "pro-suffering-generalization-has-exceptions",
+    "con-hatred-tracks-intentional-agency",
+    "con-coyote-vengeance-is-motivation-not-justification",
+    "pro-normal-reaction-does-not-equal-justification"
+  ],
+  "checks": [
+    {
+      "moveId": "con-brief-objection-to-suffering-generalization",
+      "clip": "check-1",
+      "finding": "At 1:45:39 Green allows some cases and voices disagreement. His short interjection ends as Clifton starts to qualify his own assumption. No subsequent concession about negligible exceptions belongs to Green.",
+      "status": "verified",
+      "speaker": "Emerson Green",
+      "attributionConfirmed": true,
+      "automatedReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/check-1-result.json",
+        "sha256": "0270f8885c81e6295e4e70b4e7f06ee90f0af605f0072874583376ff61c1cc42",
+        "bytes": 839
+      }
+    },
+    {
+      "moveId": "pro-suffering-generalization-has-exceptions",
+      "clip": "check-1",
+      "finding": "Clifton answers that his generalization may not hold across the board. He admits exceptions and tentatively regards them as negligible. Green briefly acknowledges him during this reply. The overlapping words do not establish an empirical rate.",
+      "status": "verified",
+      "speaker": "Scott Clifton",
+      "attributionConfirmed": true,
+      "automatedReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/check-1-result.json",
+        "sha256": "0270f8885c81e6295e4e70b4e7f06ee90f0af605f0072874583376ff61c1cc42",
+        "bytes": 839
+      }
+    },
+    {
+      "moveId": "con-hatred-tracks-intentional-agency",
+      "clip": "check-2",
+      "finding": "Green completes his contrast between people and tornadoes with the first two words of event 3327. Clifton takes over with uncertainty about the distinction. The two voices are distinct and the later doubt belongs only to Clifton.",
+      "status": "verified",
+      "speaker": "Emerson Green",
+      "attributionConfirmed": true,
+      "automatedReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/check-2-result.json",
+        "sha256": "1dee3ee6ad3f42c7a74b45f4c2ef78b876be319b642863396b64f323a25bac2c",
+        "bytes": 842
+      }
+    },
+    {
+      "moveId": "con-coyote-vengeance-is-motivation-not-justification",
+      "clip": "check-3",
+      "finding": "The recorded voices and speaker-labeled transcription agree that Green describes his motive and Clifton asks why. The automated transcript reproduces a negation at the overlap about avenging a friend, where direct AI listening heard a different reading. The precise words remain uncertain. Exclude that clause from all scoring, quotations and argument reconstruction. Earlier unambiguous statements establish Green’s anger over his cat and his distinction between a motive and a consequentialist justification.",
+      "status": "verified",
+      "speaker": "Emerson Green",
+      "attributionConfirmed": true,
+      "automatedReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/check-3-result.json",
+        "sha256": "3b0f4533de18fd6b3f7109c1218f9b04b093b7a49fe853a92eec179cbb24eec5",
+        "bytes": 840
+      }
+    },
+    {
+      "moveId": "pro-normal-reaction-does-not-equal-justification",
+      "clip": "check-4",
+      "finding": "Clifton accepts that the reaction is normal and denies that this makes it normative. Green suggests an evolved benefit, then Clifton asks whether that inference commits a naturalistic fallacy. Green’s joking handoff and the ensuing audience question supply no evidence for either side.",
+      "status": "verified",
+      "speaker": "Scott Clifton",
+      "attributionConfirmed": true,
+      "automatedReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/check-4-result.json",
+        "sha256": "dcac863ff9018f84aa705fd6878a0bd90488bf515ef14e51168a8ece4cc7b60e",
+        "bytes": 838
+      }
+    }
+  ],
+  "sourceVerification": {
+    "method": "Four targeted automated speaker-labeled transcriptions of source clips with named references, compared with direct AI audio review. One shared clip covers two adjacent turns. No human listening or full-recording audio verification claimed.",
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/source/source-lock.json",
+      "sha256": "068821c74ea9260bfaf119a86fa4316efad6bcb9f32a2fe127d71744c36415f6",
+      "bytes": 7862
+    },
+    "plan": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/verification-plan.json",
+      "sha256": "2f26fe4619d767e38411d569d2ba1a2fb80b8152486789317b9c0c6f882cca6e",
+      "bytes": 4676
+    },
+    "pilot": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/pilot-review.json",
+      "sha256": "c4fa009f6b3f6ff194da799c2bcc30e936150112792fd6f06cc8569610eaba1d",
+      "bytes": 1153
+    },
+    "direct": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/audio/direct-clip-review.json",
+      "sha256": "fe0ade79e0975e5c7f7bf0323e00cabd6585adfaddedd8465f1d831e047a21b0",
+      "bytes": 2686
+    },
+    "limitations": "The isolated overlapping coyote phrase remains uncertain and excluded. The speaker and motive are clear earlier. An audience prompt audible after the last checked exchange is excluded in full."
+  },
+  "cost": {
+    "currency": "USD",
+    "directCostUsd": 0.080228,
+    "knownSuccessfulCallCostUsd": 0.080228,
+    "maximumPossibleTotalCostUsd": 0.080228,
+    "paidAttempts": 4,
+    "paidRetries": 0,
+    "basis": "Reported audio and text input tokens and output tokens at published rates. No failed or uncertain requests."
+  },
+  "audit": {
+    "requiredAttributionChecks": 5,
+    "completedAttributionChecks": 5,
+    "unresolvedAttributionChecks": 0,
+    "belowHighAttributionMoveIds": [
+      "con-brief-objection-to-suffering-generalization",
+      "pro-suffering-generalization-has-exceptions",
+      "con-hatred-tracks-intentional-agency",
+      "con-coyote-vengeance-is-motivation-not-justification",
+      "pro-normal-reaction-does-not-equal-justification"
+    ],
+    "canonicalCaptionsUnchanged": true
+  }
+}

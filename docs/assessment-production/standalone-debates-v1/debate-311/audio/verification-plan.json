@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.0-targeted-audio-verification",
+  "debateNumber": "311",
+  "debateId": "clifton-green-free-will-illusion-2022",
+  "videoId": "bQ7NGPsGndc",
+  "createdAt": "2026-12-15T18:53:10.521Z",
+  "source": {
+    "path": ".assessment-cache/intake-bQ7NGPsGndc/source.m4a",
+    "sha256": "7842a8067ff871f60020a012bd2f6a9855aea70f744ea68d2e1451c66da4bc82",
+    "bytes": 156444488
+  },
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-311/inventory/inventory.json",
+    "sha256": "a88a0012d5dd4a93b6fbf6e0640a2c34fb5a8c23151c13b883d120d172680ca6",
+    "bytes": 129241
+  },
+  "triggeredMoveIds": [
+    "con-brief-objection-to-suffering-generalization",
+    "pro-suffering-generalization-has-exceptions",
+    "con-hatred-tracks-intentional-agency",
+    "con-coyote-vengeance-is-motivation-not-justification",
+    "pro-normal-reaction-does-not-equal-justification"
+  ],
+  "model": "gpt-4o-transcribe-diarize",
+  "responseFormat": "diarized_json",
+  "language": "en",
+  "fullMediaTranscriptionPlanned": false,
+  "fullMediaTranscriptionCostUsd": 0,
+  "previousCostUsd": 0,
+  "planningRateUsdPerMinute": 0.006,
+  "pricingSource": "https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize",
+  "planningRateSource": "scripts/prepare-assessment-production-post-canary-batch-08-audio-verification.mjs",
+  "unitPricingUsdPerMillion": {
+    "audioInput": 6,
+    "textInput": 2.5,
+    "output": 10
+  },
+  "referenceSecondsPerRequest": 16,
+  "refs": [
+    {
+      "path": "output/transcribe/bQ7NGPsGndc/clifton-96.mp3",
+      "sha256": "dd92c01527acf281223c8851a93e52dd90c8ec2863b39dcb61662314be859c4d",
+      "bytes": 65232
+    },
+    {
+      "path": "output/transcribe/bQ7NGPsGndc/green-416.mp3",
+      "sha256": "26777278a304e2cea7524e5a0e40aa4fc56df7c16f1dd156828b4e4ed555bed8",
+      "bytes": 65232
+    }
+  ],
+  "referenceIdentification": "Scott Clifton 96–104 seconds and Emerson Green 416–424 seconds from uninterrupted early statements in this recording. No synthetic speech.",
+  "estimatedTotalUsd": 0.0252,
+  "cumulativeCapUsd": 1,
+  "pilotFirst": true,
+  "attemptsPerClip": 1,
+  "automaticRetries": 0,
+  "clips": [
+    {
+      "moveIds": [
+        "con-brief-objection-to-suffering-generalization",
+        "pro-suffering-generalization-has-exceptions"
+      ],
+      "id": "check-1",
+      "startSeconds": 6327,
+      "endSeconds": 6366,
+      "durationSeconds": 39,
+      "reasons": [
+        "Verify the ownership boundary between Green's events 3180–3182 objection and Clifton's events 3183–3188 qualification.",
+        "Verify that Clifton, not Green, owns the events 3183–3188 concession and negligible-exceptions qualification."
+      ],
+      "file": {
+        "path": "output/transcribe/bQ7NGPsGndc/check-1.mp3",
+        "sha256": "df8c36567d9c118d814ff173da01c49450162b9208d5b647b11bcb958cb59dcf",
+        "bytes": 313200
+      }
+    },
+    {
+      "moveIds": [
+        "con-hatred-tracks-intentional-agency"
+      ],
+      "id": "check-2",
+      "startSeconds": 6596,
+      "endSeconds": 6653,
+      "durationSeconds": 57,
+      "reasons": [
+        "Verify the mixed boundary within event 3327: only the words 'laying out' should complete Green's preceding phrase, and any following words belong to the next speaker."
+      ],
+      "file": {
+        "path": "output/transcribe/bQ7NGPsGndc/check-2.mp3",
+        "sha256": "d6ae8bc3130f42ad5f4904fb8b80bc20ccf275562cbdc215e0819d35b9276c9c",
+        "bytes": 457200
+      }
+    },
+    {
+      "moveIds": [
+        "con-coyote-vengeance-is-motivation-not-justification"
+      ],
+      "id": "check-3",
+      "startSeconds": 6708,
+      "endSeconds": 6761,
+      "durationSeconds": 53,
+      "reasons": [
+        "Verify the handoff at event 3375 and the wording/negation at 3376–3377; the claim relies only on Green's secure surrounding motive statements."
+      ],
+      "file": {
+        "path": "output/transcribe/bQ7NGPsGndc/check-3.mp3",
+        "sha256": "a8e6069aa3a97727552d3000cde41e02c71ca89ab3ff8cc6a898918002c8ca3b",
+        "bytes": 425232
+      }
+    },
+    {
+      "moveIds": [
+        "pro-normal-reaction-does-not-equal-justification"
+      ],
+      "id": "check-4",
+      "startSeconds": 9060,
+      "endSeconds": 9099,
+      "durationSeconds": 39,
+      "reasons": [
+        "Verify the voice split at events 4531–4534 and the meaning of Clifton's incomplete captioned concession; no exact quote is proposed."
+      ],
+      "file": {
+        "path": "output/transcribe/bQ7NGPsGndc/check-4.mp3",
+        "sha256": "7020626b2a75848180929833d527a9293df984c82045fed91daf2adc315f49da",
+        "bytes": 313200
+      }
+    }
+  ]
+}
