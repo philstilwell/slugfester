@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "311",
+  "debateId": "clifton-green-free-will-illusion-2022",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "con-free-will-has-useful-functions:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "con-free-will-has-useful-functions",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "Green marks this as a developing view but speaks broadly about skeptics."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "Green presents this as a recent change of mind and acknowledges substantive disagreement, but initially generalizes about skeptics' attitudes."
+        }
+      }
+    },
+    {
+      "disputeId": "con-free-will-has-useful-functions:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-free-will-has-useful-functions",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "pro-retribution-adds-unnecessary-suffering:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-retribution-adds-unnecessary-suffering",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "con-brief-objection-to-suffering-generalization:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "con-brief-objection-to-suffering-generalization",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "It registers the precise weakness in Clifton's broad premise."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "It signals direct disagreement with the live premise, but does not answer the reasons Clifton offered for it."
+        }
+      }
+    },
+    {
+      "disputeId": "con-brief-objection-to-suffering-generalization:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-brief-objection-to-suffering-generalization",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "low"
+      }
+    },
+    {
+      "disputeId": "con-coyote-vengeance-is-motivation-not-justification:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "con-coyote-vengeance-is-motivation-not-justification",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 0,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 83,
+          "rationale": "It reveals divergence but does not answer Clifton's request for moral necessity."
+        },
+        "option-b": {
+          "value": 73,
+          "rationale": "It acknowledges Clifton's demand for justification but largely steps away from answering it."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "The debate-wide question is whether Clifton completed the control, desert, practical-harm, and forward-looking bridges beyond the consequences already reflected in the judged moves. His remaining limits, concessions, and practical case are already captured move by move, so no separate adjustment is eligible.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-illusion-control",
+              "pro-desert-burden",
+              "pro-practical-harm",
+              "pro-forward-looking-alternative"
+            ],
+            "completionCriterion": "Whether the retained exchange completes Pro's four locked bridges without reusing move-level strengths or defects.",
+            "relatedMoveIds": [
+              "pro-volition-keeps-utility-without-retribution",
+              "pro-ultimate-luck-limits-desert",
+              "pro-no-desert-society-would-be-more-humane",
+              "pro-closing-default-conceded-moral-defeater-asserted"
+            ],
+            "distinctConsequence": "No distinct unscored debate-wide consequence remains after the individual moves and final qualified position are assessed.",
+            "alreadyCapturedBy": [
+              "pro-volition-keeps-utility-without-retribution",
+              "pro-ultimate-luck-limits-desert",
+              "pro-no-desert-society-would-be-more-humane",
+              "pro-closing-default-conceded-moral-defeater-asserted"
+            ],
+            "counterfactual": "Without those already scored moves, Pro's burden completion would materially differ; with them scored, an adjustment would duplicate their consequences."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Pro's burden-wide strengths and residual gaps are already represented in the locked move ratings; no distinct uncaptured completion consequence warrants an adjustment.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No separate Pro burden-completion criterion remains outside the locked moves and their dimension ratings.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct debate-wide consequence is added beyond consequences already evaluated within the locked move judgments.",
+            "alreadyCapturedBy": [
+              "locked move dimension ratings"
+            ],
+            "counterfactual": "Changing the adjustment would duplicate strengths or limitations already captured in the move-level ratings."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "The debate-wide question is whether Green completed the compatible-freedom, ordinary-concept, responsibility, and practical-value bridges beyond the consequences already reflected in the judged moves. His qualifications and closing synthesis are already captured move by move, so no separate adjustment is eligible.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-compatible-freedom",
+              "con-ordinary-concept",
+              "con-responsibility-function",
+              "con-practical-value"
+            ],
+            "completionCriterion": "Whether the retained exchange completes Con's four locked bridges without reusing move-level strengths or defects.",
+            "relatedMoveIds": [
+              "con-natural-social-construction-and-choice-conditions",
+              "con-ultimate-luck-conceded-proximate-freedom-retained",
+              "con-reform-does-not-require-abandoning-free-will",
+              "con-closing-common-sense-default"
+            ],
+            "distinctConsequence": "No distinct unscored debate-wide consequence remains after the individual moves and closing synthesis are assessed.",
+            "alreadyCapturedBy": [
+              "con-natural-social-construction-and-choice-conditions",
+              "con-ultimate-luck-conceded-proximate-freedom-retained",
+              "con-reform-does-not-require-abandoning-free-will",
+              "con-closing-common-sense-default"
+            ],
+            "counterfactual": "Without those already scored moves, Con's burden completion would materially differ; with them scored, an adjustment would duplicate their consequences."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Con's burden-wide strengths and residual gaps are already represented in the locked move ratings; no distinct uncaptured completion consequence warrants an adjustment.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No separate Con burden-completion criterion remains outside the locked moves and their dimension ratings.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct debate-wide consequence is added beyond consequences already evaluated within the locked move judgments.",
+            "alreadyCapturedBy": [
+              "locked move dimension ratings"
+            ],
+            "counterfactual": "Changing the adjustment would duplicate strengths or limitations already captured in the move-level ratings."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 36,
+    "disputesExtracted": 8,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/inventory/inventory.json",
+      "sha256": "a88a0012d5dd4a93b6fbf6e0640a2c34fb5a8c23151c13b883d120d172680ca6"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/judgments/pass-a/output.json",
+      "sha256": "053429b4fc93788692ab02a6321cb22c80f18ce5bf1ad0d141ebfdd380dd5db9"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-311/judgments/pass-b/output.json",
+      "sha256": "58ff0a5e74d6aa131b0e1c56d821301ccf800fd22ed6befcaf16a5e050539700"
+    }
+  }
+}

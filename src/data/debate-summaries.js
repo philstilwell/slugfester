@@ -14874,5 +14874,58 @@ export const debateSummaries = [
         "title": "Monotheism, perfection, and the scope of the conclusion"
       }
     ]
+  },
+  {
+    "id": "clifton-green-free-will-illusion-2022",
+    "number": "311",
+    "title": "Scott Clifton vs Emerson Green — Is Free Will an Illusion?",
+    "year": 2022,
+    "label": "Free will, responsibility, and revenge",
+    "date": "2026-12-15",
+    "duration": "2 hr 12 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bQ7NGPsGndc",
+    "motion": "Is free will an illusion?",
+    "summary": "Clifton narrowly prevailed by separating practical agency from ultimate desert, while Green mounted a strong defense of ordinary compatible freedom and reform.",
+    "topicCategory": "free-will-determinism",
+    "sides": {
+      "pro": {
+        "name": "Free will skepticism",
+        "speaker": "Scott Clifton",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Free will is compatible with determinism",
+        "speaker": "Emerson Green",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 85,
+      "con": 81,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Freedom, volition, and ordinary usage"
+      },
+      {
+        "title": "Responsibility, desert, and ultimate luck"
+      },
+      {
+        "title": "Control, exceptions, and ordinary circumstances"
+      },
+      {
+        "title": "Suffering assumptions and qualifications"
+      },
+      {
+        "title": "Hatred, revenge, and forward-looking practice"
+      },
+      {
+        "title": "Deliberation, agency, and empowerment"
+      },
+      {
+        "title": "Social value, reform, and final positions"
+      }
+    ]
   }
 ];

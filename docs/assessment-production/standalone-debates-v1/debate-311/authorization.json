@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false,
+    "controllerModelCondition": {
+      "required": "gpt-6-astra",
+      "reasoningEffort": "xhigh",
+      "verified": true,
+      "controllerAgent": "/root/controller311",
+      "controllerSessionId": "01a27af0-0e01-75d1-94ad-661955f83a26",
+      "parentThreadId": "01a0f359-eb70-7da1-8b88-83ebe51a754a",
+      "verification": "Verified the assessment controller session turn_context as gpt-6-astra at xhigh. Parent handling workflow operations uses gpt-6.3-astra xhigh. Separate reviewer availability probe returned gpt-5.6-sol low."
+    }
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "authorizedAt": "2026-12-15T18:25:16.108170+00:00",
+  "userAuthorization": "The editor supplied this recording for the established addition workflow and identified both speakers as non-religious. Standing instructions cover direct argument and closings, excluding audience Q&A, with scope disclosed. No host exception is required. Routine validation, commit, push, checked merge and live verification are authorized.",
+  "repositoryBaseline": {
+    "head": "f416d50dbadfb6a87ee0a2d93c1e9bfe13ecc2ee",
+    "originMain": "f416d50dbadfb6a87ee0a2d93c1e9bfe13ecc2ee",
+    "branch": "codex/debate-green-clifton",
+    "cleanBeforeBranch": true,
+    "workingCopyRoot": "/Users/philstilwell/.codex/worktrees/slugfester-green-clifton/SLUGFESTER.com",
+    "preservationNote": "Clean isolated checkout at fetched origin/main. Original user checkout and unrelated work preserved."
+  },
+  "identity": {
+    "debateNumber": "311",
+    "debateId": "clifton-green-free-will-illusion-2022",
+    "title": "Scott Clifton vs Emerson Green — Is Free Will an Illusion? (2022)",
+    "label": "Free will, responsibility, and revenge",
+    "motion": "Is free will an illusion?",
+    "pro": {
+      "speaker": "Scott Clifton",
+      "position": "Free will skepticism"
+    },
+    "con": {
+      "speaker": "Emerson Green",
+      "position": "Free will is compatible with determinism"
+    },
+    "eventYear": 2022,
+    "videoId": "bQ7NGPsGndc",
+    "canonicalUrl": "https://www.youtube.com/watch?v=bQ7NGPsGndc",
+    "sourceTitle": "Is Free Will An Illusion? w/ Theoretical Bullshit",
+    "topicCategory": "free-will-determinism",
+    "dyadic": true,
+    "originalRecordingDyadic": true
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Free public captions and existing subscription. Any required audio verification will be estimated before the call."
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-311",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/clifton-green-free-will-illusion-2022.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/clifton-green-free-will-illusion-2022.js",
+    "src/data/interlocutor-bios.js",
+    "src/data/interlocutors.js",
+    "generated site output for this addition"
+  ]
+}
