@@ -2,6 +2,7 @@
 // Each entry has a public biographical source checked on the recorded review date.
 export const biographyReviewDate = "2026-09-05";
 const entries = [
+  ["Emerson Green", "Emerson Green hosts the podcasts Counter Apologetics and Walden Pod. On Counter Apologetics, he examines atheism and arguments for religious belief. On Walden Pod, he explores philosophy, science, and culture, often returning to questions about consciousness.", "https://emersongreenblog.wordpress.com/about/", "2026-12-15"],
   ["Randolf Richardson", "Randolf Richardson is the founding president of Canadian Atheists. His public advocacy addresses atheism, skepticism, freedom of expression, and equal treatment, and he created Define Atheism, a website documenting commonly used definitions of atheism and atheist.", "https://atheistalliance.org/our-advisory-council/randolf-richardson/", "2026-12-10"],
   ["Michael Nugent", "Michael Nugent is a writer from Dublin and a secular advocate with Atheist Ireland. His public work includes promoting atheism and secularism, campaigning against terrorism, and supporting assisted-dying rights. He also co-wrote the comedy musical I, Keano.", "https://www.michaelnugent.com/about/", "2026-10-07"],
   ["Raphael Lataster", "Raphael Lataster is a researcher and author whose work has examined religion, philosophy, history, and science. He holds a doctorate from the University of Sydney and also writes about misinformation in politics and health.", "https://www.raphaellataster.com/", "2026-10-07"],
