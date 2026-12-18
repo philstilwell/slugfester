@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "command": "node --test tests/featured-quote-correction.test.mjs tests/publication-source-language.test.mjs && node scripts/validate-debates.mjs && node scripts/validate-corpus-transcripts.mjs && npm run seo -- --check && node scripts/audit-assessment-production-standalone-v1.mjs --audit --debate 312 --repository-only && node scripts/audit-assessment-production-standalone-v1.mjs --audit --debate 313",
+  "exitCode": 0,
+  "baseRevision": "0914bf5ee116aacd5709c0ab6f2032277fd4863b",
+  "trackedDiffSha256": "c5c7edd060288179aede2fe4a4b92a446cf62da6a3249aae315e2c9e4ae6af3d",
+  "startedAt": "2026-12-18T18:30:55.498Z",
+  "finishedAt": "2026-12-18T18:31:01.007Z",
+  "elapsedSeconds": 5.509,
+  "log": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-313/validation/after-312-focused.txt",
+    "sha256": "8f7b1212f39058706bbd09051b1e4ccef32ffbdb86d4a4576345198994e54f13",
+    "bytes": 2866
+  }
+}

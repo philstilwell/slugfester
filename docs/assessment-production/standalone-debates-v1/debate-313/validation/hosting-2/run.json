@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "pid": 17354,
+  "startedAt": "2026-12-18T18:30:47.162Z",
+  "inputs": {
+    "head": "0914bf5ee116aacd5709c0ab6f2032277fd4863b",
+    "trackedDiffSha256": "531712658964c71a1c17df8da53e3d98e01e9dcb58d90c92882716755ae5e9e8",
+    "untracked": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-313/validation/generate-after-312-2.json",
+        "sha256": "2b52f89be78780b3101a205cd0863e10700886fb52f8811d51ed37020a46b056"
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-313/validation/generate-after-312-2.txt",
+        "sha256": "38d49fcc257f7dd7dd7954e5b6eb4ff9820a8656f71b300506212fb7c57f2907"
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-313/validation/generate-after-312.json",
+        "sha256": "190e8d8817e9acabe874713e7ee632a48e539802d646f6cf888cf75d2af1481b"
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-313/validation/generate-after-312.txt",
+        "sha256": "78f730d598025a91dca69cfc76d51f9b0a52ef717dd8088de90c70bb00ed446a"
+      }
+    ]
+  },
+  "results": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/build-cloudflare-pages.test.mjs"
+      ],
+      "startedAt": "2026-12-18T18:30:47.163Z",
+      "finishedAt": "2026-12-18T18:30:47.338Z",
+      "elapsedSeconds": 0.174,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/Users/philstilwell/.codex/worktrees/slugfester-jones-woodford/SLUGFESTER.com/docs/assessment-production/standalone-debates-v1/debate-313/validation/hosting-2/01.log",
+        "bytes": 776,
+        "sha256": "7b0e7b11646445cd17dd16aca4b52ca910d66acea52e1ea254f56018a6ac7ec8"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-cloudflare-pages.mjs"
+      ],
+      "startedAt": "2026-12-18T18:30:47.338Z",
+      "finishedAt": "2026-12-18T18:30:48.376Z",
+      "elapsedSeconds": 1.038,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/Users/philstilwell/.codex/worktrees/slugfester-jones-woodford/SLUGFESTER.com/docs/assessment-production/standalone-debates-v1/debate-313/validation/hosting-2/02.log",
+        "bytes": 97,
+        "sha256": "c8bf600ce6e1f43b02aea4f58832c560860133b453a36740c05edde4ebeed14f"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-18T18:30:48.376Z",
+  "elapsedSeconds": 1.214,
+  "commandsSkipped": 0
+}

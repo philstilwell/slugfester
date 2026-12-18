@@ -1,0 +1,22 @@
+{
+  "status": "passed-reader-facing-rules-with-production-ledger-pending",
+  "diagnostic": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-313/validation/pre-adapter-preview-2.json",
+    "sha256": "4bdea34a0644148b32114569d85538ec91f79978119acb1ccb78007d39538a55",
+    "bytes": 973
+  },
+  "candidate": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-313/publication/output.json",
+    "sha256": "034a3689339577893b51ed917554ad314013892fbc338f9e917eeaf4314178ec",
+    "bytes": 74509
+  },
+  "findings": [
+    "- debates.312.sections.2.exchanges: must contain no more than 3 items",
+    "- debates.312.sections.2.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.312.sections.5.exchanges: must contain no more than 3 items",
+    "- debates.312.sections.5.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.312.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "scope": "The initial preview also flagged the explicit caption-only disclosure. A sentence-specific source-note rule with negative tests now recognizes the truthful disclosure without changing the publication or scope. Temporary in-memory integration before ledger creation. The catalogue validator requires a production ledger to recognize authorized fourth rows. Only those ledger-dependent checks remain. Require the unmodified production validator to pass after installing the checked ledger.",
+  "unexpectedFindings": []
+}

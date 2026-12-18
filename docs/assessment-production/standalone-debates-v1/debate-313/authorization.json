@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "authorizedAt": "2026-12-18T17:22:19.553Z",
+  "userAuthorization": "The editor replied “Yes, proceed with the disclosed two-speaker assessment.” This follows the recording-specific proposal to score only Jones and Woodford, including their own replies and closing arguments, and to disclose Brierley’s independent objections as unscored context.",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false,
+    "controllerModelCondition": {
+      "required": "gpt-6-astra",
+      "reasoningEffort": "xhigh",
+      "verified": true,
+      "controllerAgent": "/root/source313",
+      "controllerSessionId": "01a28a24-35d5-7b21-9469-b41a0bf74841",
+      "parentThreadId": "01a0f359-eb70-7da1-8b88-83ebe51a754a",
+      "verification": "Verified the actual source controller’s model and effort in the session metadata. The controller read every event. A separate availability check confirmed GPT-5.6 Sol low."
+    }
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repositoryBaseline": {
+    "head": "a9f688bb5872fdd5565fcd4e52aecda228bb1131",
+    "originMain": "a9f688bb5872fdd5565fcd4e52aecda228bb1131",
+    "branch": "codex/debate-jones-woodford",
+    "cleanBeforeBranch": true,
+    "workingCopyRoot": "/Users/philstilwell/.codex/worktrees/slugfester-jones-woodford/SLUGFESTER.com",
+    "preservationNote": "Isolated checkout at fetched origin/main. Original user checkout and unrelated work preserved."
+  },
+  "identity": {
+    "debateNumber": "313",
+    "debateId": "jones-woodford-christianity-secularism-2026",
+    "title": "Michael Jones vs Stephen Woodford — Is Christianity Better for Society Than a Secular Framework? (2026)",
+    "label": "Christianity, secularism and social flourishing",
+    "motion": "Is Christianity better for society than a secular framework?",
+    "pro": {
+      "speaker": "Michael Jones",
+      "position": "Christian culture better supports social flourishing"
+    },
+    "con": {
+      "speaker": "Stephen Woodford",
+      "position": "Christianity’s claimed advantage is unproven"
+    },
+    "eventYear": 2026,
+    "videoId": "1d6wj5ep4Uc",
+    "canonicalUrl": "https://www.youtube.com/watch?v=1d6wj5ep4Uc",
+    "sourceTitle": "Michael Jones & Stephen Woodford: Christianity vs Secularism | Uncommon Ground",
+    "topicCategory": "religion-society-public-reason",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-approved-moderator-context-v1",
+      "explicitDebateSpecificApproval": true,
+      "videoId": "1d6wj5ep4Uc",
+      "userApproval": "The editor replied “Yes, proceed with the disclosed two-speaker assessment.” This follows the recording-specific proposal to score only Jones and Woodford, including their own replies and closing arguments, and to disclose Brierley’s independent objections as unscored context.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Justin Brierley"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 812799,
+        "endMs": 9297793,
+        "durationMs": 8484994
+      },
+      "requiredReaderDisclosure": "This assessment covers Michael Jones and Stephen Woodford’s own clarifications, direct exchange and closing arguments, from about 13:33 to 2:34:54 with breaks excluded. Host Justin Brierley raises objections of his own, including whether secular schools implicitly teach atheism. His contributions provide context only. The guests’ own replies count, with allowance for who had a chance to respond. The guests’ summaries of each other’s positions, promotions and farewell remarks are excluded. Jones argues that Christian culture helps societies flourish. Woodford defends equal treatment under secular law and questions whether Christianity best explains the benefits Jones cites.",
+      "scopeInterpretation": "This is a moderated dialogue with no formal opening rounds or audience questions. The two guests disagree over the social benefits of Christian culture. Woodford does not undertake to defend a comprehensive alternative worldview."
+    }
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Free public captions and existing subscription. Any required audio verification will be estimated before the call."
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-313",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/jones-woodford-christianity-secularism-2026.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/jones-woodford-christianity-secularism-2026.js",
+    "generated site output for this addition"
+  ]
+}

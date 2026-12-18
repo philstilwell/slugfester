@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "command": "node --input-type=module -e 'import {debates} from \"./src/data/debates.js\";import fs from \"node:fs\";import assert from \"node:assert/strict\";const candidate=JSON.parse(fs.readFileSync(\"docs/assessment-production/standalone-debates-v1/debate-313/publication/output.json\")).candidate;assert.equal(+debates.at(-1).number+1,+candidate.number);debates.push(candidate);await import(\"./scripts/validate-debates.mjs\");'",
+  "exitCode": 1,
+  "baseRevision": "a9f688bb5872fdd5565fcd4e52aecda228bb1131",
+  "trackedDiffSha256": "4cb8bb8911e07f64e4710e17e53da4c6945f470d26179a52ebe888f51db8163f",
+  "startedAt": "2026-12-18T18:21:40.680Z",
+  "finishedAt": "2026-12-18T18:21:42.002Z",
+  "elapsedSeconds": 1.322,
+  "log": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-313/validation/pre-adapter-preview-2.txt",
+    "sha256": "eaf10a8a66281f33d3dc21480346f4f1005de029baeb6d309bdf861fa0f2dc24",
+    "bytes": 527
+  }
+}

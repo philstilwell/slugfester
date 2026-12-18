@@ -1,0 +1,45 @@
+✔ reviewed quote completion preserves all other publication content and the frozen inputs (4.33325ms)
+✔ quote supplement cannot change an assessed score (0.918917ms)
+✔ quote completion rejects invented wording and the wrong speaker (1.189583ms)
+✔ quote correction refuses a changed original or tampered evidence reference (3.287625ms)
+✔ bracketed shorthand clarification preserves the assessment and the other quote (0.979708ms)
+✔ published Rauser–Malpass data matches only the verified quote correction (79.841375ms)
+✔ shorthand clarification requires visible brackets and an explicit explanation (0.732833ms)
+✔ shorthand clarification cannot invent a definition or change the conclusion (0.76275ms)
+✔ source-note copyediting preserves scope, scores and every other field (1.144458ms)
+✔ source-note supplement rejects changed scope, scoring fields, originals and duplicate repairs (1.406167ms)
+✔ Folley’s quote and disclosure are the only changes to the published assessment (1.986542ms)
+✔ opening cleanup cannot drop a qualification, shorten the source, or change other words (1.564208ms)
+✔ reader scope states coverage directly and preserves every qualification (0.914459ms)
+✔ reader formatting distinguishes process jargon from the substance of an argument (0.609291ms)
+✔ new critique headings validate and render like legacy headings without changing assessment content (3.525792ms)
+✔ reader copy preserves every numeric fact and all quoted critique passages across the catalogue (156.582167ms)
+✔ browser data retains every assessment field apart from the reader-facing notes (228.960333ms)
+✔ bounded source-quality disclosures preserve field and surrounding-text restrictions (0.344083ms)
+✔ caption-only disclosure is limited to the exact sentence in a source note (0.212ms)
+✔ reader source note may accurately disclose automated audio verification (0.071375ms)
+✔ source disclosure does not exempt internal metadata or other fields (0.248417ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 593.208833
+Validated 313 debates.
+{
+  "corpusDebates": 313,
+  "available": 313,
+  "unavailable": 0,
+  "acquisitionRate": 1,
+  "completeGateTranscripts": 3,
+  "localHashesChecked": 24
+}
+
+> slugfester@0.1.0 seo
+> node scripts/generate-seo-pages.mjs --check
+
+Validated 897 SEO files.
+Standalone debate audit passed: Debate 312, 29 moves, 5 sections, pro 75, con 85, 21 disputes, 0 audio checks, 2 viewports, $0 known direct incremental cost (repository-only hash replay); score stability mean 0.5, max 1, excursion 0.
+Standalone debate audit passed: Debate 313, 38 moves, 6 sections, pro 83, con 85, 38 disputes, 0 audio checks, 2 viewports, $0 known direct incremental cost (full replay including local source bytes); score stability mean 0.75, max 2, excursion 0.

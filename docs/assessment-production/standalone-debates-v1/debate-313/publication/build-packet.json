@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "313",
+  "debateId": "jones-woodford-christianity-secularism-2026",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-313/inventory/inventory.json",
+      "sha256": "4e9f8efcad557c4f0768da4f27578521e4cb3b089ffb5acb8d02c00f960a7a13",
+      "bytes": 192296
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-313/score-pass/output.json",
+      "sha256": "3f674c242b78a30e4770b56449cfb45a058f4406cb10afbb826994992e2ca6a2",
+      "bytes": 19825
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-313/publication/skeleton.json",
+      "sha256": "3cfdef4dfcb02f294dd46dd1546be0e8917caa4fdbef08fc49f2b64a2f5179aa",
+      "bytes": 14928
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-313/publication/reference-metrics.json",
+      "sha256": "5c4157a548728dce7489c118ed88c52b7864efe232fcb6c6c9f9631d156008e9",
+      "bytes": 232347
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

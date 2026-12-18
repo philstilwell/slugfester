@@ -108,6 +108,18 @@ test("bounded source-quality disclosures preserve field and surrounding-text res
   assert.equal(hasInternalDebateMetadata(boundedDisclosures[1].replace("no independent audio verification", "independent audio verification"), "sourceNote"), true);
 });
 
+test("caption-only disclosure is limited to the exact sentence in a source note", () => {
+  const note = "We used YouTube’s automatic English captions without an audio check.";
+  assert.equal(hasInternalDebateMetadata(note, "sourceNote"), false);
+  assert.equal(hasInternalDebateMetadata(`The exchange is assessed. ${note} Some words are unclear.`, "sourceNote"), false);
+  for (const text of [note.replace("without", "with"), "audio check", `${note} audio checks`, `events.json ${note}`, `prefix${note}`, `${note}suffix`]) {
+    assert.equal(hasInternalDebateMetadata(text, "sourceNote"), true);
+  }
+  for (const field of ["summary", "context", "critique", "sourceNoteExtra", undefined]) {
+    assert.equal(hasInternalDebateMetadata(note, field), true);
+  }
+});
+
 test("reader source note may accurately disclose automated audio verification", () => {
   assert.equal(hasInternalDebateMetadata(disclosure, "sourceNote"), false);
   assert.equal(hasInternalDebateMetadata(`Assessed discussion only. ${disclosure} Audience questions excluded.`, "sourceNote"), false);
