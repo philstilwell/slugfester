@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "312",
+  "debateId": "lennox-folley-christian-faith-2026",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-312/inventory/inventory.json",
+      "sha256": "f5b1326221c001455eab5d33b5b58e33581404869b9e27098400baf6be298160",
+      "bytes": 158406
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-312/score-pass/output.json",
+      "sha256": "32e5ad3a037d825cdc33c485aa3b751feb22cb051f82ed4674ff36de37225c58",
+      "bytes": 15366
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-312/publication/skeleton.json",
+      "sha256": "148c0244089871e834b5a05abbbf9dc3fb839a184072219daae498c68e5bde6a",
+      "bytes": 11915
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-312/publication/reference-metrics.json",
+      "sha256": "5c4157a548728dce7489c118ed88c52b7864efe232fcb6c6c9f9631d156008e9",
+      "bytes": 232347
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

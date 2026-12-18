@@ -14927,5 +14927,52 @@ export const debateSummaries = [
         "title": "Social value, reform, and final positions"
       }
     ]
+  },
+  {
+    "id": "lennox-folley-christian-faith-2026",
+    "number": "312",
+    "title": "John Lennox vs Joe Folley — Does the Evidence Warrant Christian Faith?",
+    "year": 2026,
+    "label": "Christian faith, miracles and personal experience",
+    "date": "2026-12-18",
+    "duration": "1 hr 23 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=GqhepMK4oAY",
+    "motion": "Does the evidence warrant Christian faith?",
+    "summary": "Joe Folley’s careful reservations proved stronger than John Lennox’s cumulative Christian case, especially on fine-tuning, rival miracles, and religious experience.",
+    "topicCategory": "religion-society-public-reason",
+    "sides": {
+      "pro": {
+        "name": "The evidence warrants Christian faith",
+        "speaker": "John Lennox",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The case remains unpersuasive",
+        "speaker": "Joe Folley",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 75,
+      "con": 85,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Worldview foundations and personal theism"
+      },
+      {
+        "title": "Fine-tuning and design inference"
+      },
+      {
+        "title": "Resurrection and competing miracle evidence"
+      },
+      {
+        "title": "Commitment, truth and religious distinction"
+      },
+      {
+        "title": "Experience, prayer and providence"
+      }
+    ]
   }
 ];
