@@ -12,9 +12,11 @@ const automatedAudioDisclosures = [
   "The source uses automatic captions and supplementary automated audio checks where available; no direct human listening is claimed."
 ];
 
+const captionOnlyDisclosure = /(?<!\S)We used YouTube’s automatic English captions without an audio check\.(?=\s|$)/gu;
+
 export function hasInternalDebateMetadata(value, fieldName) {
   const reviewedText = fieldName === "sourceNote"
-    ? automatedAudioDisclosures.reduce((text, disclosure) => text.replaceAll(disclosure, ""), value)
+    ? automatedAudioDisclosures.reduce((text, disclosure) => text.replaceAll(disclosure, ""), value.replace(captionOnlyDisclosure, ""))
     : value;
   return internalDebateMetadataPattern.test(reviewedText);
 }

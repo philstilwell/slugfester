@@ -14974,5 +14974,55 @@ export const debateSummaries = [
         "title": "Experience, prayer and providence"
       }
     ]
+  },
+  {
+    "id": "jones-woodford-christianity-secularism-2026",
+    "number": "313",
+    "title": "Michael Jones vs Stephen Woodford — Is Christianity Better for Society Than a Secular Framework?",
+    "year": 2026,
+    "label": "Christianity, secularism and social flourishing",
+    "date": "2026-12-18",
+    "duration": "2 hr 18 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=1d6wj5ep4Uc",
+    "motion": "Is Christianity better for society than a secular framework?",
+    "summary": "Woodford edges the debate by testing whether dignity, charity, and fertility claims can distinguish opposing outcomes, while Jones supplies strong historical counterexamples and qualified social research.",
+    "topicCategory": "religion-society-public-reason",
+    "sides": {
+      "pro": {
+        "name": "Christian culture better supports social flourishing",
+        "speaker": "Michael Jones",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Christianity’s claimed advantage is unproven",
+        "speaker": "Stephen Woodford",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 83,
+      "con": 85,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Framework definitions and comparative burdens"
+      },
+      {
+        "title": "Historical origins and rival causal explanations"
+      },
+      {
+        "title": "Equality, rights, slavery, and abolition"
+      },
+      {
+        "title": "Defining values and testing falsifiability"
+      },
+      {
+        "title": "Social outcomes, charity, and women’s rights"
+      },
+      {
+        "title": "Fertility, policy alternatives, and substantive closings"
+      }
+    ]
   }
 ];
