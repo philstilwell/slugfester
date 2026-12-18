@@ -142972,7 +142972,7 @@ export const debates = [
     "motion": "Does the evidence warrant Christian faith?",
     "assessmentModel": "5.6 Sol",
     "assessmentRubric": "Slugfester Reassessment Rubric v2",
-    "sourceNote": "This assessment covers John Lennox and Joe Folley’s direct exchange and closing reflections, from about 11:13 to 1:40:20, with breaks excluded. The programme has no formal rounds or audience questions. Host Justin Brierley offers arguments of his own, including a report on a prayer experiment. His contributions provide context only. The guests’ own replies count, and each is judged on the opportunities he had to respond. Introductions, the book discussion, promotions and sign-off carry no weight. Lennox argues that the evidence warrants Christian faith. Folley explains why he remains unconvinced without claiming to have disproved Christianity. The assessment uses automatic English captions from YouTube. These can mishear words or blur speaker changes. We left uncertain interjections out of the evidence. The featured quotations preserve the wording of the captions, including repetitions.",
+    "sourceNote": "This assessment covers John Lennox and Joe Folley’s direct exchange and closing reflections, from about 11:13 to 1:40:20, with breaks excluded. The programme has no formal rounds or audience questions. Host Justin Brierley offers arguments of his own, including a report on a prayer experiment. His contributions provide context only. The guests’ own replies count, and each is judged on the opportunities he had to respond. Introductions, the book discussion, promotions and sign-off carry no weight. Lennox argues that the evidence warrants Christian faith. Folley explains why he remains unconvinced without claiming to have disproved Christianity. The assessment uses automatic English captions from YouTube. These can mishear words or blur speaker changes. We left uncertain interjections out of the evidence. In Folley’s quotation at 54:55, we removed a false start and hyphenated “convinced-against” for clarity.",
     "scoringNote": "Scores are AI-generated estimates of argumentative performance, rather than judgments about worldview truth; the separate AI Contribution does not affect these scores.",
     "sides": {
       "pro": {
@@ -142998,7 +142998,7 @@ export const debates = [
         "context": "Lennox uses this sentence to distinguish Christian grace from final merit, arguing that acceptance begins with repentance and trust rather than being earned at the journey’s end."
       },
       "con": {
-        "text": "I'm I'm a an unconvinced person, rather than a convinced against person",
+        "text": "I'm an unconvinced person rather than a convinced-against person.",
         "context": "Folley describes open nonbelief that still includes prayer and willingness to respond to God, while denying that his present lack of conviction amounts to a positive case against belief."
       }
     },

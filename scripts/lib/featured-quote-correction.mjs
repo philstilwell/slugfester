@@ -27,7 +27,7 @@ export function applyFeaturedQuoteCorrection(candidate, inventory, correction) {
   assert.equal(inventory.debateNumber, candidate.number);
   assert.equal(inventory.debateId, candidate.id);
   assert(correction.authorization?.request?.trim(), "Missing user authorization");
-  assert(["capitalization-and-punctuation-only", "bracketed-source-shorthand"].includes(correction.normalization));
+  assert(["capitalization-and-punctuation-only", "bracketed-source-shorthand", "opening-false-start"].includes(correction.normalization));
   assert.equal(correction.directIncrementalCostUsd, 0);
   assert(Array.isArray(correction.shards) && correction.shards.length > 0);
   const result = structuredClone(candidate);
@@ -58,6 +58,12 @@ export function applyFeaturedQuoteCorrection(candidate, inventory, correction) {
     assert(typeof review.exactSourceText === "string" && review.exactSourceText.trim());
     assert(move.sourceSpan.excerpt.includes(review.exactSourceText), "Quote is absent from its locked full source span");
     let clarifiedSource = review.exactSourceText;
+    if (correction.normalization === "opening-false-start" && changed.has(`quotes.${side}.text`)) {
+      // Only drop the repeated contraction and abandoned article at the start.
+      assert.equal(clarifiedSource, candidate.quotes[side].text, "False start must match the entire frozen quote");
+      assert.match(clarifiedSource, /^I'm I'm a an /, "Expected a repeated opening and article restart");
+      clarifiedSource = clarifiedSource.replace(/^I'm I'm a an /, "I'm an ");
+    }
     if (review.shorthand) {
       assert.equal(correction.normalization, "bracketed-source-shorthand");
       const { symbol, expansion, definitionMoveId, definitionExactSourceText } = review.shorthand;
