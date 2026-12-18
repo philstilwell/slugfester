@@ -42,6 +42,8 @@ Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, 
 
 ## Efficient execution and completion
 
+Follow the [parallel schedule](references/efficient-execution.md#run-independent-work-together) from intake through deployment. Prepare draft warnings before freezing each new inventory, primary and writing checker. Give each reviewer only their own reading ranges and release them individually after authentication. Check for upstream changes before editing the shared catalogue and generating pages. Keep those checks outside blind contexts. Report the locked result and verified publication as separate milestones. Aim for an hour without cutting evidence, review, or release checks.
+
 Use lossless role packets: each shared evidence block is present once and fully read, with reversible references where duplicated. Keep executable checker source hash-pinned as tool input; reviewers need its result and contract, not repeated implementation reads. Never compact by summarizing away source evidence or exposing peer judgments.
 
 Record active work, waiting, and repairs with stage timers; close each interval when its activity ends, before changing phases. Check for open intervals on resume and before completion. Preserve an accidentally open interval with an honest qualification, never backdate it. Overlapping worker time is reported separately from elapsed time. Inspect each focused-check result before starting a dependent broad check. Use the maintained release runner for durable execution logs and clean staged/committed-package audits. Preserve an interrupted attempt and resume valid artifacts; status reporting is not permission to rerun.

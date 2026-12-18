@@ -33,12 +33,15 @@ try {
     const receipt = cleanLocalTools(root, path.resolve(a.receipt));
     result = {status:receipt.status, links:receipt.links.length, receipt:path.resolve(a.receipt)};
   } else if (command === 'check') {
-    assert(SUITES[a.suite] && a.output, 'Require --suite compatibility|repository|precommit|hosting --output NEW_DIRECTORY');
-    if (['repository','precommit'].includes(a.suite)) {
+    assert(Object.hasOwn(SUITES,a.suite) && a.output, 'Require --suite compatibility|repository|verification|precommit|hosting --output NEW_DIRECTORY');
+    if (['repository','verification','precommit'].includes(a.suite)) {
       const readiness = doctor(root);
       if (readiness.status !== 'ready') {console.log(JSON.stringify(readiness,null,2));process.exit(1);}
     }
-    result = await runChecks(root, path.resolve(a.output), SUITES[a.suite], {collectFailures:a.suite === 'compatibility'});
+    const independent = ['compatibility','verification'].includes(a.suite);
+    result = await runChecks(root, path.resolve(a.output), SUITES[a.suite], {
+      collectFailures:independent, concurrency:independent ? 2 : 1
+    });
   } else if (command === 'package') {
     assert(a.source && a.output, 'Require --source index|HEAD --output NEW_DIRECTORY');
     result = await auditPackage(root, a.source, path.resolve(a.output));
@@ -51,7 +54,8 @@ try {
   clean-local --receipt PATH        Remove only unchanged links in that receipt
   check --suite NAME --output DIR   Save one execution; stop dependent checks on failure
   package --source index|HEAD --output DIR   Audit a clean staged/committed export
-Suites: compatibility, repository, precommit, hosting.
+Suites: compatibility (two at once), repository, verification (repository + early site preflight),
+  precommit (fresh site preflight), hosting (test before build).
 Outputs must be new directories. Full logs stay on disk; inspect failures before continuing.
 Model availability, source eligibility, editorial review, staging review, and live checks remain required.`);
     process.exit(0);

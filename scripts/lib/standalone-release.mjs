@@ -194,6 +194,8 @@ export const SUITES = {
     ['npm', 'run', 'assessment:standalone:rhetorical-tags:check']
   ],
   repository: [['npm', 'run', 'check']],
+  // Both read the same completed site. Only site:preflight owns the browser server.
+  verification: [['npm', 'run', 'check'], ['npm', 'run', 'site:preflight']],
   precommit: [['npm', 'run', 'site:preflight']],
   hosting: [['node', '--test', 'tests/build-cloudflare-pages.test.mjs'], ['node', 'scripts/build-cloudflare-pages.mjs']]
 };
@@ -233,21 +235,39 @@ export function runCommand(command, cwd, logPath, {env=process.env, timeoutMs=25
   });
 }
 
-export async function runChecks(root, output, commands, {collectFailures=false, env=process.env, timeoutMs, inputs=inputState(root)}={}) {
+export async function runChecks(root, output, commands, {collectFailures=false, concurrency=1, env=process.env, timeoutMs, inputs=inputState(root)}={}) {
+  assert(concurrency === 1 || (collectFailures && concurrency === 2), 'Only independent checks may run in parallel');
   // One directory per execution; previous failures and receipts are never replaced.
   fs.mkdirSync(path.dirname(output), {recursive:true}); fs.mkdirSync(output);
-  const report = {status:'running', pid:process.pid, startedAt:new Date().toISOString(), inputs, results:[]};
+  const report = {status:'running', pid:process.pid, startedAt:new Date().toISOString(), inputs, concurrency, results:[]};
   const reportPath = path.join(output, 'run.json'); write(reportPath, report);
-  for (const [index, command] of commands.entries()) {
-    const result = await runCommand(command, root, path.join(output, `${String(index+1).padStart(2,'0')}.log`), {env, timeoutMs});
-    report.results.push(result); write(reportPath, report);
-    if (result.status !== 'passed' && (!collectFailures || result.killedBy)) break;
+  // Share a work queue, but preserve command order and the original log numbers.
+  const results = [];
+  let next = 0, stopped = false;
+  async function worker() {
+    while (!stopped && next < commands.length) {
+      const index = next++;
+      const result = await runCommand(commands[index], root, path.join(output, `${String(index+1).padStart(2,'0')}.log`), {env, timeoutMs});
+      results[index] = result;
+      report.results = results.filter(Boolean);
+      write(reportPath, report);
+      if (result.status !== 'passed' && (!collectFailures || result.killedBy)) stopped = true;
+    }
   }
-  report.status = report.results.length === commands.length && report.results.every(item => item.status === 'passed') ? 'passed' : 'failed';
+  const workers = await Promise.allSettled(Array.from({length:concurrency}, async () => {
+    try { await worker(); } catch (error) { stopped = true; throw error; }
+  }));
+  const error = workers.find(w => w.status === 'rejected');
+  if (error) {
+    report.error = error.reason.message;
+  }
+  report.status = !error && report.results.length === commands.length && report.results.every(item => item.status === 'passed') ? 'passed' : 'failed';
   report.finishedAt = new Date().toISOString();
   report.elapsedSeconds = Number(((Date.parse(report.finishedAt)-Date.parse(report.startedAt))/1000).toFixed(3));
   report.commandsSkipped = commands.length-report.results.length;
-  write(reportPath, report); return report;
+  write(reportPath, report);
+  if (error) throw error.reason;
+  return report;
 }
 
 export async function auditPackage(root, source, output, {reserveGiB=50}={}) {
