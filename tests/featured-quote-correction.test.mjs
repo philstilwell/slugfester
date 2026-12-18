@@ -126,3 +126,31 @@ test("source-note supplement rejects changed scope, scoring fields, originals an
   assert.throws(() => reviewedSourceNoteCandidate(root, badEntry, noteCandidate), /hash mismatch/);
   assert.throws(() => reviewedSourceNoteCandidate(root, noteEntry, {...noteCandidate, sourceNote: "altered"}), /base differs/);
 });
+
+const folleyEntry = read("docs/assessment-production/standalone-debates-v1/registry.json").debates.find(item => item.debateNumber === "312");
+const folleyCandidate = read(`${folleyEntry.root}/publication/output.json`).candidate;
+
+test("Folley’s quote and disclosure are the only changes to the published assessment", async () => {
+  const { debates } = await import("../src/data/debates.js");
+  const quoted = reviewedFeaturedQuoteCandidate(root, folleyEntry, folleyCandidate);
+  const expected = structuredClone(folleyCandidate);
+  expected.quotes.con.text = "I'm an unconvinced person rather than a convinced-against person.";
+  assert.deepEqual(quoted, expected);
+  const reviewed = reviewedSourceNoteCandidate(root, folleyEntry, quoted);
+  assert.match(reviewed.sourceNote, /54:55.*false start/);
+  assert.deepEqual(debates.find(item => item.id === folleyEntry.debateId), reviewed);
+});
+
+test("opening cleanup cannot drop a qualification, shorten the source, or change other words", () => {
+  const inventory = read(`${folleyEntry.root}/inventory/inventory.json`);
+  const correction = read(folleyEntry.featuredQuoteCorrection.record.path);
+  const field = correction.shards[0].fields[0];
+  const verify = () => applyFeaturedQuoteCorrection(folleyCandidate, inventory, correction);
+  for (const after of ["I'm an unconvinced person.", "I'm an unconvinced person rather than a convinced person."]) {
+    field.after = after;
+    assert.throws(verify, /changes source words/);
+  }
+  field.after = "An unconvinced person rather than a convinced-against person.";
+  correction.sourceReview.con.exactSourceText = field.before.slice("I'm I'm a ".length);
+  assert.throws(verify, /entire frozen quote/);
+});
