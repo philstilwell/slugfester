@@ -7,8 +7,10 @@ import {spawn} from 'node:child_process';
 import {once} from 'node:events';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
+import {createHash} from 'node:crypto';
+import {readingRanges} from '../skills/add-slugfester-youtube-debate/scripts/reading-ranges.mjs';
 import {git, videoId, intake, doctor, historicalCachePaths, packageVersion, linkLocalTools, cleanLocalTools,
-  runChecks, auditPackage} from '../scripts/lib/standalone-release.mjs';
+  runChecks, auditPackage, SUITES} from '../scripts/lib/standalone-release.mjs';
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 function fixture(t) {
@@ -116,6 +118,80 @@ test('independent compatibility probes collect all failures without calling them
     [process.execPath,'-e','process.exit(3)'],[process.execPath,'-e','process.exit(4)']],{collectFailures:true});
   assert.equal(result.status,'failed');assert.equal(result.results.length,2);assert.equal(result.commandsSkipped,0);
   assert.deepEqual(result.results.map(r=>r.exitCode),[3,4]);
+});
+
+test('reading schedule preserves every line and limits paired reads by encoded output size', () => {
+  const lines=Array.from({length:1500},(_,i)=>i<650 ? String(i) : 'é 🐝'.repeat(32));
+  lines.push('');
+  const bytes=Buffer.from(lines.join('\n'));
+  const path='test/reader.txt', input={path,bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')};
+  const plan={schemaVersion:'2.0-isolated-worker-execution-plan',allowedInputs:[input]};
+  const batches=readingRanges(plan,bytes,12000);
+  assert.deepEqual(batches[0],[[1,300],[301,300]]);
+  const seen=[];
+  for (const batch of batches) {
+    assert(batch.length===1 || batch.length===2);
+    let output='';
+    for (const [start,count] of batch) {
+      assert.equal(start,seen.length+1);
+      assert(count>=1 && count<=300);
+      const slice=lines.slice(start-1,start-1+count);
+      assert.equal(slice.length,count);
+      seen.push(...slice);
+      output+=slice.map((s,i)=>`${start+i}\t${s}\n`).join('');
+      output+=`Lines ${start}–${start+count-1} of ${lines.length}; input ${path}\n`;
+    }
+    assert(Buffer.byteLength(output)<=12000);
+  }
+  assert.deepEqual(seen,lines);
+  assert.throws(()=>readingRanges(plan,bytes,150),/individual complete read/);
+  assert.throws(()=>readingRanges(plan,Buffer.alloc(bytes.length)),/Reader has changed/);
+});
+
+test('early verification uses both complete checks and keeps the separate precommit command', () => {
+  assert.deepEqual(SUITES.verification,[...SUITES.repository,...SUITES.precommit]);
+  assert.deepEqual(SUITES.precommit,[['npm','run','site:preflight']]);
+});
+
+test('independent checks overlap, preserve log order and collect later failures', async t => {
+  const f=fixture(t), output=path.join(f.root,'.assessment-cache/overlap');
+  // The first command cannot complete until another worker has finished
+  // the second check and started the third. No assumptions about clock speed.
+  const commands=[
+    [process.execPath,'-e',`const fs=require('node:fs'); const timer=setInterval(()=>{
+      if(fs.existsSync('third-started')) {clearInterval(timer); console.log('first');}
+    },10)`],
+    [process.execPath,'-e',"console.log('second'); process.exitCode=3"],
+    [process.execPath,'-e',"require('node:fs').writeFileSync('third-started',''); console.log('third'); process.exitCode=4"]
+  ];
+  const report=await runChecks(f.root,output,commands,{collectFailures:true,concurrency:2,timeoutMs:10_000});
+  assert.equal(report.status,'failed');
+  assert.equal(report.commandsSkipped,0);
+  assert.equal(report.concurrency,2);
+  assert.deepEqual(report.results.map(r=>r.exitCode),[0,3,4]);
+  assert.deepEqual(report.results.map(r=>path.basename(r.log.path)),['01.log','02.log','03.log']);
+  assert.deepEqual(report.results.map(r=>fs.readFileSync(r.log.path,'utf8').trim()),['first','second','third']);
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(output,'run.json'))),report);
+});
+
+test('parallelism is bounded and disallowed for dependent commands', async t => {
+  const f=fixture(t), output=path.join(f.root,'.assessment-cache/invalid');
+  for (const options of [{concurrency:2},{collectFailures:true,concurrency:3}]) {
+    await assert.rejects(runChecks(f.root,output,[],options),/independent checks/);
+    assert(!fs.existsSync(output));
+  }
+});
+
+test('timeout stops new parallel work and keeps the other running result', async t => {
+  const f=fixture(t), output=path.join(f.root,'.assessment-cache/stop');
+  const hang=[process.execPath,'-e','setInterval(()=>{},1000)'];
+  const report=await runChecks(f.root,output,[hang,hang,[process.execPath,'-e','process.exit(0)']],
+    {collectFailures:true,concurrency:2,timeoutMs:200});
+  assert.equal(report.status,'failed');
+  assert.equal(report.commandsSkipped,1);
+  assert.equal(report.results.length,2);
+  assert(report.results.every(r=>r.timedOut && r.status==='failed'));
+  assert(!fs.existsSync(path.join(output,'03.log')));
 });
 
 test('hung checks time out and preserve a failed result without running the next command',async t=>{

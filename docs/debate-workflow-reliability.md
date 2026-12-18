@@ -15,4 +15,12 @@ The debate 309 release was ultimately verified, but preventable setup and releas
 
 The release helper has no model, paid-service, scoring, retry, commit, or publishing command. It complements the existing controllers and audits. Source eligibility, fresh isolated reviewers, the single score pass, complete quotations, independent comparison, local/live replay, protected-branch checks, and production verification remain required. Faster processing does not mean fewer assessment safeguards.
 
+## Parallel work and elapsed time
+
+Debate 313 took about 39 minutes from intake to the score and 99 minutes to verified publication. The two primary passes already overlapped, as did the two tag passes. The new [schedule](../skills/add-slugfester-youtube-debate/references/efficient-execution.md#run-independent-work-together) overlaps preparation with isolated reviews and keeps all evidence and approval boundaries. Record intake, score lock, writing, tags, release and live verification separately. Compare elapsed time across similar runs, counting overlaps once. An hour is a target for the full process, never a cutoff for review.
+
+In a local replay of the eight reading assignments, pairing bounded reads yielded 135 batches for the same 4,259,542 bytes, compared with 171 recorded evidence responses. Each reconstructed reader matched byte for byte. The helper supplies line ranges only. Real reviewers must still read and authenticate the full inputs. The same 79 browser tests passed once each in 132 seconds with one worker and 67 seconds with two. These component measurements do not predict end-to-end time.
+
+Use `check --suite verification` only after the generated site's focused checks pass. It runs repository checks alongside the earlier website preflight, preserving separate logs. The fresh immediate precommit preflight, package audits, production deployment and live verification remain separate. Browser tests use two workers across files and keep the original order within a file. Baseline compatibility checks run at most two at a time. Tests retain the same assertions, thresholds and zero retries.
+
 Run `node scripts/standalone-release.mjs help` for its commands. The operational instructions are in [efficient execution](../skills/add-slugfester-youtube-debate/references/efficient-execution.md). Regression coverage is in `tests/standalone-release.test.mjs` and runs in the existing workflow test command and Site Quality job.
