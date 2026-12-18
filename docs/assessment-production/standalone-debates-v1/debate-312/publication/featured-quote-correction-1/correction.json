@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0-featured-quote-correction",
+  "status": "user-authorized-copyedit",
+  "debateNumber": "312",
+  "debateId": "lennox-folley-christian-faith-2026",
+  "authorization": {
+    "request": "Correct this quote in the latest debate.",
+    "date": "2026-12-18"
+  },
+  "basePublication": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-312/publication/output.json",
+    "sha256": "1234552f310efdda3522686ce7a135d739c0780e514c5d5832398c8682555690",
+    "bytes": 58507
+  },
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-312/inventory/inventory.json",
+    "sha256": "f5b1326221c001455eab5d33b5b58e33581404869b9e27098400baf6be298160",
+    "bytes": 158406
+  },
+  "normalization": "opening-false-start",
+  "sourceReview": {
+    "pro": {
+      "moveId": "christian-grace-precedes-merit",
+      "exactSourceText": "Acceptance does not come at the end of the journey, but at the beginning.",
+      "sourceTime": "1:07:20",
+      "completeThoughtReview": "Lennox’s complete sentence about acceptance at the beginning of the journey and the accompanying explanation remain unchanged."
+    },
+    "con": {
+      "moveId": "open-prayer-reduces-epistemic-distance",
+      "exactSourceText": "I'm I'm a an unconvinced person, rather than a convinced against person",
+      "sourceTime": "54:55",
+      "completeThoughtReview": "In cues 1553–1555 Folley repeats “I'm” and starts with “a” before “an.” Removing that false start and punctuating “convinced-against” as a compound preserves his distinction between lacking conviction and having positive reasons to disbelieve. He goes on to explain why he continues to pray."
+    }
+  },
+  "shards": [
+    {
+      "id": "con",
+      "attempts": 1,
+      "fields": [
+        {
+          "path": "quotes.con.text",
+          "before": "I'm I'm a an unconvinced person, rather than a convinced against person",
+          "after": "I'm an unconvinced person rather than a convinced-against person."
+        }
+      ]
+    }
+  ],
+  "scope": "Only Folley’s featured quotation is edited here. The accompanying source note documents the edit separately. Both original caption spans, the frozen assessment, the explanation and all scores remain intact.",
+  "directIncrementalCostUsd": 0
+}
