@@ -2,6 +2,7 @@
 // Each entry has a public biographical source checked on the recorded review date.
 export const biographyReviewDate = "2026-09-05";
 const entries = [
+  ["Emily Qureshi-Hurst", "Emily Qureshi-Hurst is a philosopher of religion and science at the University of Oxford. She studies the relationship between modern physics and Christianity. Her research also explores the many-worlds interpretation of quantum mechanics.", "https://www.theology.ox.ac.uk/people/dr-emily-qureshi-hurst", "2026-12-18"],
   ["Michael Behe", "Michael Behe is a biochemist at Lehigh University who studies the evolution of complex systems in cells. In Darwin’s Black Box, he introduced the concept of irreducible complexity as part of his argument for intelligent design.", "https://bio.cas.lehigh.edu/faculty-staff/michael-behe", "2026-12-18"],
   ["Emerson Green", "Emerson Green hosts the podcasts Counter Apologetics and Walden Pod. On Counter Apologetics, he examines atheism and arguments for religious belief. On Walden Pod, he explores philosophy, science, and culture, often returning to questions about consciousness.", "https://emersongreenblog.wordpress.com/about/", "2026-12-15"],
   ["Randolf Richardson", "Randolf Richardson is the founding president of Canadian Atheists. His public advocacy addresses atheism, skepticism, freedom of expression, and equal treatment, and he created Define Atheism, a website documenting commonly used definitions of atheism and atheist.", "https://atheistalliance.org/our-advisory-council/randolf-richardson/", "2026-12-10"],
