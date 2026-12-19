@@ -1,9 +1,28 @@
 import assert from "node:assert/strict";
 
-// Explicit, recording-specific editor authority is distinct from the automatic
-// 5% primary-speaker exception. Neither route silently grants the other.
+// Keep standing instructions distinct from permission for a single recording.
+export const standingReplyProtocol = "editor-standing-principal-replies-v1";
+const standingInstruction = "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.";
+
 export function validateEditorScopedSource({ authorization, sourceLock, inventory }) {
   const scope = authorization.identity.editorApprovedScope;
+  if (scope?.protocolId === standingReplyProtocol) {
+    assert.equal(scope.standingInstructionDate, "2026-12-18");
+    assert.equal(scope.userApproval, standingInstruction);
+    assert.equal(scope.explicitDebateSpecificApproval, false);
+    assert.equal(scope.twoPrincipalDebatersConfirmed, true);
+    const primary = [authorization.identity.pro.speaker, authorization.identity.con.speaker];
+    const key = name => name.trim().replace(/\s+/g, " ").toLowerCase();
+    const names = [...primary, ...scope.contextOnlyParticipants].map(key);
+    assert(names.every(Boolean) && new Set(names).size === names.length);
+    assert.equal(typeof scope.requiredReaderDisclosure, "string");
+    for (const name of primary) assert(scope.requiredReaderDisclosure.includes(name));
+    for (const move of inventory.moves) {
+      assert(["pro", "con"].includes(move.side));
+      assert(move.sourceSpan.startMs < move.sourceSpan.endMs);
+    }
+    return checkContextOwnership({ authorization, sourceLock, inventory });
+  }
   if (scope?.protocolId === "editor-approved-moderator-context-v1") {
     return validateModeratorContextSource({ authorization, sourceLock, inventory });
   }
@@ -61,6 +80,11 @@ export function validateModeratorContextSource({ authorization, sourceLock, inve
   const scope = authorization.identity.editorApprovedScope;
   assert.equal(scope?.protocolId, "editor-approved-moderator-context-v1");
   assert.equal(scope.explicitDebateSpecificApproval, true);
+  return checkContextOwnership({ authorization, sourceLock, inventory });
+}
+
+function checkContextOwnership({ authorization, sourceLock, inventory }) {
+  const scope = authorization.identity.editorApprovedScope;
   assert.equal(scope.videoId, authorization.identity.videoId);
   assert.equal(typeof scope.userApproval, "string");
   assert(scope.userApproval.trim().length >= 40);

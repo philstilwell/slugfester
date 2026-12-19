@@ -9,7 +9,7 @@ import path from "node:path";
 import { debates } from "../src/data/debates.js";
 import { hasStructuredCritique, critiqueLabels as readerCritiqueLabels } from "../src/data/critique-format.js";
 import { openTeamRun } from "./lib/assessment-standalone-team-pipeline-v1.mjs";
-import { validateEditorScopedSource } from "./lib/assessment-editor-scoped-source.mjs";
+import { standingReplyProtocol, validateEditorScopedSource } from "./lib/assessment-editor-scoped-source.mjs";
 import { reviewedFeaturedQuoteCandidate } from "./lib/featured-quote-correction.mjs";
 import { reviewedSourceNoteCandidate } from "./lib/source-note-correction.mjs";
 import {
@@ -137,6 +137,9 @@ const absolute = (relative) => path.join(ROOT, relative);
 const bytes = (relative) => readFileSync(absolute(relative));
 const json = (relative) => JSON.parse(readFileSync(absolute(relative), "utf8"));
 const VERSIONED_CONTROL_SNAPSHOTS = new Map([
+  ["scripts/audit-assessment-production-standalone-v1.mjs\u000097659a18b55eeff1e25f080c9ca332f679a4b97086105ae952d3813c76277321", "docs/assessment-production/standalone-debates-v1/control-snapshots/97659a18b55eeff1e25f080c9ca332f679a4b97086105ae952d3813c76277321/audit-assessment-production-standalone-v1.mjs"],
+  ["scripts/lib/assessment-editor-scoped-source.mjs\u0000a97ee74f7afc04da1a943494d53a2aadb958618d0ab6296584603fdc5d4f7395", "docs/assessment-production/standalone-debates-v1/control-snapshots/a97ee74f7afc04da1a943494d53a2aadb958618d0ab6296584603fdc5d4f7395/assessment-editor-scoped-source.mjs"],
+  ["scripts/lib/standalone-workflow.mjs\u0000dca7765eb5156244436e51a849cc7d724e8c1f2fcf442702e6330127705b0da9", "docs/assessment-production/standalone-debates-v1/control-snapshots/dca7765eb5156244436e51a849cc7d724e8c1f2fcf442702e6330127705b0da9/standalone-workflow.mjs"],
   ["scripts/audit-assessment-production-standalone-v1.mjs\u0000d21537e999a13779867b5959a37b00e7ae8855fc03a54b51e6a21c3099db4ba6", "docs/assessment-production/standalone-debates-v1/control-snapshots/d21537e999a13779867b5959a37b00e7ae8855fc03a54b51e6a21c3099db4ba6/audit-assessment-production-standalone-v1.mjs"],
   ["scripts/lib/standalone-workflow.mjs\u00003851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415", "docs/assessment-production/standalone-debates-v1/control-snapshots/3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415/standalone-workflow.mjs"],
   ["scripts/audit-assessment-production-standalone-rhetorical-tags.mjs\u000097dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6", "docs/assessment-production/standalone-debates-v1/control-snapshots/97dc27932f1c0f9d2814e19218d2b24fb8db4731da4ae1cd67013a7d0e25f1c6/audit-assessment-production-standalone-rhetorical-tags.mjs"],
@@ -352,6 +355,11 @@ const changedLeafPaths = (before, after, prefix = "candidate.logicalExtension") 
   );
 };
 const validatePublicationIdentity = (candidate, authorization) => {
+  const scope = authorization.identity.editorApprovedScope;
+  if (scope?.protocolId === standingReplyProtocol) {
+    assert(candidate.sourceNote.includes(scope.requiredReaderDisclosure),
+      "The public source note must include the locked exclusions and treatment of replies");
+  }
   for (const side of ["pro", "con"]) {
     const productionSide = candidate.sides?.[side];
     if (selectedRegistryRecord.validationProfile !== "frozen-legacy-v1") {
@@ -671,6 +679,17 @@ function validateFrozenInputBoundary({
     assert.equal(manifest.sourceLocks.editorScope.path, selectedRegistryRecord.editorScopePath);
     assert.deepEqual(json(selectedRegistryRecord.editorScopePath), authorization.identity.editorApprovedScope);
     validateEditorScopedSource({ authorization, sourceLock, inventory });
+    const scope = authorization.identity.editorApprovedScope;
+    if (scope.protocolId === standingReplyProtocol) {
+      const disclosurePath = `${DEBATE_ROOT}/source/reader-scope-disclosure.json`;
+      assert.equal(selectedRegistryRecord.readerScopeDisclosurePath, disclosurePath);
+      assert.equal(manifest.sourceLocks.readerScopeDisclosure.path, disclosurePath);
+      const disclosure = json(disclosurePath);
+      assert.equal(disclosure.videoId, VIDEO_ID);
+      assert.equal(disclosure.debateNumber, DEBATE_NUMBER);
+      assert.equal(disclosure.debateId, selectedRegistryRecord.debateId);
+      assert.equal(disclosure.requiredReaderDisclosure, scope.requiredReaderDisclosure);
+    }
   }
   const primarySpeakerScopeValidation =
     selectedRegistryRecord.validationProfile ===
@@ -1719,6 +1738,10 @@ function audit({ repositoryOnly = false } = {}) {
   assert.equal(production.motion, authorization.identity.motion);
   const reviewedCandidate = reviewedTopicCategoryCandidate(ROOT, selectedRegistryRecord, reviewedSourceNoteCandidate(ROOT, selectedRegistryRecord, reviewedFeaturedQuoteCandidate(ROOT, selectedRegistryRecord, publication.candidate)));
   if (selectedRegistryRecord.sourceNoteCorrection) assert.equal(production.sourceNote, reviewedCandidate.sourceNote, "Production source note differs from its authenticated correction");
+  if (authorization.identity.editorApprovedScope?.protocolId === standingReplyProtocol) {
+    assert(production.sourceNote.includes(authorization.identity.editorApprovedScope.requiredReaderDisclosure),
+      "Production is missing the standing two-speaker disclosure");
+  }
   assert.deepEqual(
     publicationComparable(production),
     publicationComparable(reviewedCandidate),
