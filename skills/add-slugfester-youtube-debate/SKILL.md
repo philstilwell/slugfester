@@ -22,10 +22,16 @@ Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, 
 
 | Phase | Read and do |
 |---|---|
-| Source, inventory, judgments, scoring | [Source and assessment](references/source-assessment.md). Resolve source eligibility before launching reviewers. |
+| Source, inventory, judgments, scoring | [Source and assessment](references/source-assessment.md). Follow [attribution and transcript review](references/pre-score-source-review.md) before freezing evidence, before either primary and before scoring. |
 | Writing, fallacies, cognitive biases | [Publication and rhetorical review](references/publication-review.md). Start only after scores lock. |
 | Pages, graph, validation, publication | [Validation and release](references/validation-release.md). Test static and interactive pages before the first publication commit. |
 | Explicitly authorized two-team recording | [Team runbook](references/team-debate-runbook.md), plus repository team controls. Use its dedicated assessment tools. |
+
+## Mandatory checks before scoring
+
+For every new debate, including authorized teams, [verify ownership and wording](references/pre-score-source-review.md) before judgment. Check all selected arguments and reply targets against audio and surrounding turns, regardless of confidence. Correct supported readings or narrow or exclude unreliable evidence and all dependent inferences. Preserve the original source. Stop if a material effect remains. Never reward or penalize a speaker for a source defect.
+
+Use the controller’s [source review helper](scripts/source-review.mjs) for judgment packets, primary and adjudication plans, ledger assembly and the single score call. It requires a recorded inventory review before judgments and a separate review of every rating and reason before calculation. Verify agreements as well as disputes. Preserve all standard checks and attempt limits. Never bypass failure with a direct runner call.
 
 ## Authority and safeguards
 

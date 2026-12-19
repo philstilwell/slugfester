@@ -1,3 +1,4 @@
+import "./standalone-source-review.test.mjs";
 import "./publication-source-language.test.mjs";
 import "./standing-principal-replies.test.mjs";
 import "./featured-quote-correction.test.mjs";

@@ -11,6 +11,8 @@ Use the registry as the identity/path authority. `status` reports existing artif
 
 ## 1. Prepare inputs once
 
+Follow [attribution and transcript review](pre-score-source-review.md) from source acquisition. Set `GUARD="$SKILL_DIR/scripts/source-review.mjs"` using the installed skill directory. Seal the inventory review before the judgment packet. Use the guarded primary and adjudication preparation commands even on resume. Recheck existing plans without recreating them.
+
 First freeze the phase's contract and checker from the current repository schema. For a new publication contract, read `docs/assessment-writing-guide.md`, require its clearer critique headings in the checker, and retain the existing length, exact-score, source, and editorial checks. The runner includes and hash-pins this guide in newly prepared publication packets only; it does not rewrite existing plans or blind scoring packets. Source and packet preparation remains subject to [source controls](source-assessment.md) and [publication controls](publication-review.md). This is setup, not a new assessment context. Do not copy debate-specific source statements, counts, exclusions, or overrides into a shared tool.
 
 The runner recognizes these phase folders and checker interfaces:
@@ -27,8 +29,8 @@ The runner recognizes these phase folders and checker interfaces:
 Tag per-pass packet files must already define their expected publication-order move IDs. Their checker reads these as pinned tool inputs. Do not expose either blind output to the other reviewer. Contracts contain the output schema and full semantic obligations; checker implementation is executable tool input, not required reading.
 
 ```bash
-node scripts/standalone-workflow.mjs prepare --debate NNN --phase primary --dry-run
-node scripts/standalone-workflow.mjs prepare --debate NNN --phase primary
+node "$GUARD" prepare --debate NNN --phase primary --dry-run
+node "$GUARD" prepare --debate NNN --phase primary
 ```
 
 `prepare` creates a lossless packet and readable companion under the debate's `workflow/PHASE/`, and disjoint execution plans in the ordinary worker folders. Primary passes receive identical evidence. Existing plans/submissions are never overwritten. Shared blocks are exact repeated values, not summaries; the runner reconstructs every source document and checks equality. Both the original files and packed files are hash-pinned. Reading must cover all documents and all shared blocks. Byte savings are measured rather than assumed.
@@ -85,10 +87,19 @@ The `mechanical` command also replaces recurring helper construction: `inventory
 Inventory requires `--input PATH --approved-sha HASH`, where the hash is SHA-256 of `JSON.stringify` of the approved parsed parts. The memory-handoff byte hash remains separate. Skeleton preparation requires `--date YYYY-MM-DD --source-note-file PATH`; keep the reviewed note in a file instead of interpolating prose into a shell command. Rhetorical packet preparation requires `--phase blind` or `--phase adjudication`; then run `prepare` to make the corresponding compact reviewer plans. Inspect `mechanical` output and its existing audit records before proceeding.
 
 ```bash
-node scripts/standalone-workflow.mjs stage --debate NNN --stage judgment-packet
+# Two opponents. Run each step once, only at its phase.
+# After the inventory review is sealed
+node "$GUARD" stage --debate NNN --stage judgment-packet
+# After both primary passes
 node scripts/standalone-workflow.mjs stage --debate NNN --stage disagreements
-node scripts/standalone-workflow.mjs stage --debate NNN --stage assemble-ledger
-node scripts/standalone-workflow.mjs stage --debate NNN --stage score-once
+# After formal audio and dispute packet checks
+node "$GUARD" prepare --debate NNN --phase adjudication
+# After authenticated adjudication and all three compliance reviews
+node scripts/standalone-workflow.mjs mechanical --step source-eligibility --debate NNN
+# After the resolved review is sealed
+node "$GUARD" stage --debate NNN --stage assemble-ledger
+node "$GUARD" stage --debate NNN --stage score-once
+# After publication review
 node scripts/standalone-workflow.mjs stage --debate NNN --stage build-adapter
 ```
 
