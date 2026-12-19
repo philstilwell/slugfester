@@ -1,0 +1,71 @@
+import assert from 'node:assert/strict';
+import {validateEditorScopedSource} from '../../../../../scripts/lib/assessment-editor-scoped-source.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {validateStandaloneInventory} from '../../../../../scripts/lib/assessment-production-standalone-debate-v1.mjs';
+
+// Inline this pure function in a new phase checker before its hash is frozen.
+// Return review prompts only. Never rewrite text or infer an assessment.
+export function draftReviewHints(phase, candidate) {
+  const hints = [];
+  const rows = phase === 'primary' ? candidate.judgments : candidate.moves;
+  const add = (field, why, indices) => {
+    if (indices.length) hints.push({field, why, count: indices.length, firstRows: indices.slice(0, 5).map(i => i + 1)});
+  };
+  const matches = test => rows.flatMap((row, i) => test(row, i) ? [i] : []);
+  const words = text => text.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+  // Long shared passages catch templates even when names and labels differ.
+  // Thresholds only control what is highlighted for inspection.
+  function repeated(field, texts) {
+    const groups = new Map();
+    for (const [i, text] of texts.entries()) {
+      const w = words(text);
+      for (let j = 0; j + 10 <= w.length; j++) {
+        const phrase = w.slice(j, j + 10).join(' ');
+        if (!groups.has(phrase)) groups.set(phrase, new Set());
+        groups.get(phrase).add(i);
+      }
+    }
+    const affected = new Set();
+    for (const group of groups.values()) {
+      if (group.size >= Math.max(3, Math.ceil(rows.length / 4))) {
+        for (const i of group) affected.add(i);
+      }
+    }
+    add(field, 'Repeated explanation. Check whether the evidence is specific to each argument.', [...affected]);
+  }
+  if (phase === 'inventory') {
+    repeated('attributionRationale', rows.map(row => row.attributionRationale));
+    add('attributionRationale', 'Check quoted wording against the speaker’s actual words.',
+      matches(row => row.claim && (row.attributionRationale.includes('“' + row.claim + '”') ||
+                                    row.attributionRationale.includes('"' + row.claim + '"'))));
+  } else if (phase === 'primary') {
+    for (const key of Object.keys(rows[0]?.dimensions || {})) {
+      repeated(key, rows.map(row => row.dimensions[key].rationale));
+    }
+  } else if (phase === 'publication') {
+    const endings = matches(row => /\b(?:earn(?:s|ing)?|merit(?:s|ing)?|warrant(?:s|ing)?|justif(?:ies|ying)|support(?:s|ing)?|receiv(?:es|ing))\s+(?:an?\s+)?\d{1,3}\/100[.!?]?\s*$/iu.test(row.critique));
+    if (endings.length >= Math.max(3, Math.ceil(rows.length / 3))) {
+      add('critique', 'Similar score endings. Explain what the evidence establishes and why the limitation matters.', endings);
+    }
+    add('words or critique', 'Check a repeated word in context.',
+      matches(row => [row.words, row.critique].some(t => /\b([a-z]+)\s+\1\b/iu.test(t))));
+  } else {
+    throw new Error('Expected inventory, primary or publication.');
+  }
+  return hints;
+}
+
+const base=path.dirname(path.dirname(fileURLToPath(import.meta.url))),root=process.cwd(),read=p=>JSON.parse(fs.readFileSync(p));
+const auth=read(path.join(base,'authorization.json')),lock=read(path.join(base,'source/source-lock.json')),id=auth.identity;
+assert.equal(process.argv[process.argv.indexOf('--debate')+1],id.debateNumber);
+const entry=read('docs/assessment-production/standalone-debates-v1/registry.json').debates.find(x=>x.debateNumber===id.debateNumber);
+assert.equal(path.resolve(entry.root),base);assert.equal(entry.debateId,id.debateId);assert.equal(entry.videoId,id.videoId);
+const e=read(path.join(root,'.assessment-cache/captions',id.videoId,'events.json')),p=JSON.parse(fs.readFileSync(0,'utf8'));
+assert.deepEqual(Object.keys(p).sort(),['motion','routes','sections','moves','coverageAudit','speakerAttributionReview','selectionBalanceAudit','publicationCapacityAudit','moderatorContextAudit'].sort());assert.equal(p.motion,id.motion);
+const inv={schemaVersion:'1.2-standalone-score-blind-inventory',protocolId:auth.protocolId,status:'complete-and-frozen',debateNumber:id.debateNumber,debateId:id.debateId,assessmentModel:auth.execution.recordedDisplayModel,reasoningEffort:auth.execution.reasoningEffort,assessedDebateWindowMs:lock.participants.assessedDebateWindowMs,...p,audit:{calculatedTotalsAbsent:true,completeTranscriptReviewed:true,allSpansSourceExact:true},moves:p.moves.map(m=>{const {startEvent,endEvent,...rest}=m;assert(Number.isInteger(startEvent)&&Number.isInteger(endEvent)&&e[startEvent]&&e[endEvent]);return {...rest,sourceSpan:{startEvent,endEvent,startMs:e[startEvent].startMs,endMs:e[endEvent].startMs+e[endEvent].durationMs,excerpt:e.slice(startEvent,endEvent+1).map(x=>x.text).join(' ').replace(/\s+/g,' ').trim()}}})};
+inv.editorApprovedScope=id.editorApprovedScope;validateEditorScopedSource({authorization:auth,sourceLock:lock,inventory:inv});
+for(const m of inv.moves){assert.equal(m.speaker,id[m.side].speaker);assert(m.sourceSpan.startMs>=inv.assessedDebateWindowMs.start&&m.sourceSpan.endMs<=inv.assessedDebateWindowMs.end);for(const x of lock.excludedIntervals)assert(!(m.sourceSpan.startMs<x.endMs&&m.sourceSpan.endMs>x.startMs),'Excluded source overlap: '+m.moveId);assert(p.routes.find(x=>x.side===m.side).bridges.some(x=>x.bridgeId===m.burdenContact.bridgeId));assert.deepEqual([...new Set(m.responseComponents.map(x=>x.targetMoveId))].sort(),[...m.respondsToIds].sort());assert(m.sourceSpanSelectionRationale?.length>=40);if(m.sourceSpan.excerpt.length>2200)assert(m.sourceSpanSelectionRationale.length>=100);}
+for(const side of ['pro','con'])assert(inv.moves.some(m=>m.side===side&&m.quoteEligibleExactSpans.length));
+console.log(JSON.stringify({status:'passed-unsaved-inventory-mechanics',result:validateStandaloneInventory(inv,e),reviewHints:draftReviewHints('inventory',p),audioTriggers:inv.moves.filter(m=>m.attributionConfidence!=='high').map(m=>({moveId:m.moveId,reason:m.audioVerificationReason}))},null,2));

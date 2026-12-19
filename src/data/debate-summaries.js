@@ -15127,5 +15127,55 @@ export const debateSummaries = [
         "title": "Levels, disorder, viruses, and theological interpretation"
       }
     ]
+  },
+  {
+    "id": "davies-qureshi-hurst-cosmic-purpose-2026",
+    "number": "316",
+    "title": "Paul Davies vs Emily Qureshi-Hurst — Does the Universe Point Toward Conscious Life?",
+    "year": 2026,
+    "label": "Cosmic purpose and conscious life",
+    "date": "2026-12-18",
+    "duration": "1 hr 14 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=kpFkwFh_rjE",
+    "motion": "Does the universe show evidence of a direction toward life and conscious understanding?",
+    "summary": "Davies argued that cosmic intelligibility points toward conscious understanding, while Qureshi-Hurst’s cultural and selection-based alternatives earned the stronger overall case.",
+    "topicCategory": "meaning-purpose",
+    "sides": {
+      "pro": {
+        "name": "Cosmic order points toward conscious understanding",
+        "speaker": "Paul Davies",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Conscious observers have insufficient evidence for that direction",
+        "speaker": "Emily Qureshi-Hurst",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 84,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Cosmic intelligibility and direction"
+      },
+      {
+        "title": "Participation and observer centrality"
+      },
+      {
+        "title": "Measurement and quantum interpretation"
+      },
+      {
+        "title": "Consciousness, design, and complexity"
+      },
+      {
+        "title": "Origins, laws, regress, and explanation"
+      },
+      {
+        "title": "Future explanation and conceptual limits"
+      }
+    ]
   }
 ];
