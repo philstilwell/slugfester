@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "317",
+  "debateId": "brierley-oconnor-rebirth-belief-god-2024",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/inventory/inventory.json",
+      "sha256": "014f3702e9c69d0cf26cb2e0072c899fa5daeffecf2deca2dbc11bddcf44dd21",
+      "bytes": 174000
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/score-pass/output.json",
+      "sha256": "4fa55a64bb2418e53851686b499915d8ce73b0048f1b30df0e59e55a22f525ed",
+      "bytes": 18228
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/publication/skeleton.json",
+      "sha256": "cad8caa108c6fd65b7b488878836b7a823f4939c02596fbe1d20ddec4a7095b7",
+      "bytes": 13681
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "pid": 50994,
+  "startedAt": "2026-12-19T06:52:53.037Z",
+  "inputs": {
+    "head": "57e4eab583fc50bde948c524aed19d5b04d418fe",
+    "trackedDiffSha256": "f5319e8b4d0f6cc1684e319d310757503bee9533a4f1782fbf07e4642276e5fc",
+    "untracked": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/validation/staged-evidence-review.json",
+        "sha256": "c020241dd51b83e5523350c914754402e3678ac89418007300e3f0736f1c40ec"
+      }
+    ]
+  },
+  "concurrency": 1,
+  "results": [
+    {
+      "command": [
+        "npm",
+        "run",
+        "site:preflight"
+      ],
+      "startedAt": "2026-12-19T06:52:53.038Z",
+      "finishedAt": "2026-12-19T06:53:41.340Z",
+      "elapsedSeconds": 48.302,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/docs/assessment-production/standalone-debates-v1/debate-317/validation/immediate-precommit/01.log",
+        "bytes": 14888,
+        "sha256": "46fa8ac5e2a62b35e5335919e467aeaa82bcdea84e10d65c52c602909f23da53"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-19T06:53:41.340Z",
+  "elapsedSeconds": 48.303,
+  "commandsSkipped": 0
+}

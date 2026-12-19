@@ -1,0 +1,52 @@
+
+> slugfester@0.1.0 site:standalone:check
+> npx playwright test tests/site-quality/standalone-publication.spec.mjs tests/site-quality/standalone-team-publication.spec.mjs
+
+
+Running 2 tests using 2 workers
+
+(node:44238) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+(node:44239) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/2] tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion
+[2/2] tests/site-quality/standalone-publication.spec.mjs:7:1 › checks standalone publication before deployment, including static scope and every graph bucket
+  1) tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion 
+
+    Test timeout of 240000ms exceeded.
+
+    Error: locator.waitFor: Test timeout of 240000ms exceeded.
+    Call log:
+      - waiting for locator('a[href="/debate/knechtle-law-god-evil-morality-2020/"]').first() to be visible
+
+
+       at ../../scripts/lib/standalone-team-browser-replay-v2.mjs:56
+
+      54 |   }
+      55 |   await page.setViewportSize({width:1440,height:1000});const routes=[];
+    > 56 |   for(const path of ['/','/topics/'+d.topicCategory+'/']){await go(path);await page.locator('a[href="'+route+'"]').first().waitFor();routes.push(path);}
+         |                                                                                                                            ^
+      57 |   await go('/search/');const search=page.locator('input[type="search"]');await search.fill(d.sides.con.speaker);await settle();await search.press('Enter');await page.waitForLoadState('networkidle');
+      58 |   const searchedPages=new Set();
+      59 |   while(await page.locator('a[href="'+route+'"]').count()===0){
+        at replayTeamPublication (/private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/scripts/lib/standalone-team-browser-replay-v2.mjs:56:124)
+        at /private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/tests/site-quality/standalone-team-publication.spec.mjs:15:37
+
+    Error Context: .playwright-results/standalone-team-publicatio-1eb87-ember-and-ranking-exclusion/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .playwright-results/standalone-team-publicatio-1eb87-ember-and-ranking-exclusion/trace.zip
+    Usage:
+
+        npx playwright show-trace .playwright-results/standalone-team-publicatio-1eb87-ember-and-ranking-exclusion/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  1 failed
+    tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion 
+  1 passed (4.1m)
