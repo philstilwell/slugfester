@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "315",
+  "debateId": "behe-swamidass-biological-design-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-315/inventory/inventory.json",
+      "sha256": "05db12716e0ad894a86905e85c2209f9cb90bfc31110020d0dfc2dc3de17034a",
+      "bytes": 140380
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-315/score-pass/output.json",
+      "sha256": "d2e8bd46cd6035826aeab5f6faf94f583e3219477fc26e25d83f497aa990c33d",
+      "bytes": 15772
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-315/publication/skeleton.json",
+      "sha256": "666d12592638d278cf299ff73a46fabd80193babb476fa0f61fe797e0ed8b442",
+      "bytes": 12459
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-315/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
