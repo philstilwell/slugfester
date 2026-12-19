@@ -1,0 +1,514 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "317",
+  "debateId": "brierley-oconnor-rebirth-belief-god-2024",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "changed-conversation-and-public-examples:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "changed-conversation-and-public-examples",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "spectrum-from-utility-to-conviction:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "spectrum-from-utility-to-conviction",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "personal-testimony-can-complete-political-route:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "personal-testimony-can-complete-political-route",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "longitudinal-hosting-concedes-selection:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "longitudinal-hosting-concedes-selection",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "oconnor-as-counterexample:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "oconnor-as-counterexample",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 85,
+          "rationale": "First-person history provides direct evidence for the existence of at least one case, though not its population frequency."
+        },
+        "option-b": {
+          "value": 75,
+          "rationale": "His own history strongly warrants the existence of at least one such case, but one life cannot show how typical the trajectory is."
+        }
+      }
+    },
+    {
+      "disputeId": "meaning-crisis-as-entry-route:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "meaning-crisis-as-entry-route",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "experience-removes-roadblocks-and-requires-desire:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "experience-removes-roadblocks-and-requires-desire",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 85,
+          "rationale": "The division between public argument, private experience, and desire is coherent, though desire's epistemic role remains underexplained."
+        },
+        "option-b": {
+          "value": 81,
+          "rationale": "The public-evidence/private-experience distinction is coherent, but making desire indispensable risks weakening the independent force assigned to arguments."
+        }
+      }
+    },
+    {
+      "disputeId": "experience-removes-roadblocks-and-requires-desire:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "experience-removes-roadblocks-and-requires-desire",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 71,
+          "rationale": "The move accurately limits private evidence to the experiencer; the claim that apologetics removes roadblocks is experiential testimony."
+        },
+        "option-b": {
+          "value": 67,
+          "rationale": "Debatable arguments and personal apprehension are relevant categories; the universal claim about what apologetics primarily does rests on personal experience."
+        }
+      }
+    },
+    {
+      "disputeId": "experience-removes-roadblocks-and-requires-desire:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "experience-removes-roadblocks-and-requires-desire",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 89,
+          "rationale": "It directly accepts critique's limits and answers the non-theistic experience without pretending all experiences compel belief."
+        },
+        "option-b": {
+          "value": 88,
+          "rationale": "It responds to both narrative limits and the non-theistic beauty case by assigning experience a personal role without claiming it compels outsiders."
+        }
+      }
+    },
+    {
+      "disputeId": "experience-removes-roadblocks-and-requires-desire:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "experience-removes-roadblocks-and-requires-desire",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 83,
+          "rationale": "It advances the subsidiary experiential burden by articulating bounded roles, but does not itself show population renewal."
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "The move advances the experiential-case bridge, though it supplies permission to believe more clearly than warrant for the wider trend."
+        }
+      }
+    },
+    {
+      "disputeId": "experience-removes-roadblocks-and-requires-desire:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "experience-removes-roadblocks-and-requires-desire",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 88,
+          "rationale": "The three roles are carefully separated and the transferability limit is explicit."
+        },
+        "option-b": {
+          "value": 84,
+          "rationale": "Objective debate, private validity, roadblock removal, and desire are explained in an orderly sequence with understandable limits."
+        }
+      }
+    },
+    {
+      "disputeId": "experience-removes-roadblocks-and-requires-desire:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "experience-removes-roadblocks-and-requires-desire",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 91,
+          "rationale": "Brierley expressly denies that private experience should convince outsiders and avoids treating argument alone as conversion."
+        },
+        "option-b": {
+          "value": 81,
+          "rationale": "Brierley concedes that experience may not convince anyone else, but saying no argument can persuade without prior desire may attribute nonbelief too readily to motivation."
+        }
+      }
+    },
+    {
+      "disputeId": "experience-removes-roadblocks-and-requires-desire:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "experience-removes-roadblocks-and-requires-desire",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "biblical-trajectory-to-abolition:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "biblical-trajectory-to-abolition",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "express-ban-absent-but-moral-change:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "express-ban-absent-but-moral-change",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "moral-argument-cumulative-case:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "moral-argument-cumulative-case",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "interest-does-not-imply-existence:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "interest-does-not-imply-existence",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 92,
+          "rationale": "His own literary and historical interests are direct evidence, and the analogy supplies a strong independently understandable warrant."
+        },
+        "option-b": {
+          "value": 83,
+          "rationale": "O'Connor's own literary, historical, and sociological interests are excellent evidence of his motivation, though not a survey of every interested skeptic."
+        }
+      }
+    },
+    {
+      "disputeId": "christian-story-meets-suffering-and-qualified-hope:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "christian-story-meets-suffering-and-qualified-hope",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 11,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "The closing reconnects the Christian story to qualified hope and the early-sign motion, while admitting the thesis may fail."
+        },
+        "option-b": {
+          "value": 75,
+          "rationale": "The move connects experiential hope to the early-indicators burden only indirectly and explicitly allows that the trend thesis could be wrong."
+        }
+      }
+    },
+    {
+      "disputeId": "christian-story-meets-suffering-and-qualified-hope:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "christian-story-meets-suffering-and-qualified-hope",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "The pro debate-wide question is whether Brierley completed the debate-wide case that tentative Western indicators cross from cultural interest into genuine renewed belief. No separate adjustment applies because each completion strength and gap is already evaluated in the linked move dimensions.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-early-indicators",
+              "pro-belief-spectrum",
+              "pro-meaning-and-renewal",
+              "pro-experiential-case",
+              "pro-christian-trajectory"
+            ],
+            "completionCriterion": "Determine whether Brierley completed the debate-wide case that tentative Western indicators cross from cultural interest into genuine renewed belief, without counting any move-level strength or gap twice.",
+            "relatedMoveIds": [
+              "qualified-turning-tide-not-revival",
+              "surveys-campus-openness-and-limited-forecast",
+              "spectrum-from-utility-to-conviction",
+              "political-capture-versus-renewal",
+              "experience-removes-roadblocks-and-requires-desire",
+              "biblical-trajectory-to-abolition"
+            ],
+            "distinctConsequence": "No distinct consequence remains after the linked motion, central, and subsidiary moves are evaluated.",
+            "alreadyCapturedBy": [
+              "qualified-turning-tide-not-revival",
+              "surveys-campus-openness-and-limited-forecast",
+              "spectrum-from-utility-to-conviction",
+              "political-capture-versus-renewal",
+              "experience-removes-roadblocks-and-requires-desire",
+              "biblical-trajectory-to-abolition"
+            ],
+            "counterfactual": "If the linked moves had completed or failed these bridges differently, their relevance, warrant, and responsiveness ratings would change instead."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "The debate-wide pro question is whether scattered cultural, testimonial, and leading indicators jointly complete the bridge from renewed interest to early Western belief. That same incompleteness is already captured in the evidence, relevance, and calibration ratings for the survey, conversion, longitudinal, and church-report moves, so an additional adjustment would duplicate those judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-early-indicators",
+              "pro-belief-spectrum"
+            ],
+            "completionCriterion": "Show that the combined indicators cross from cultural openness and selected conversions to a warranted early Western belief trend.",
+            "relatedMoveIds": [
+              "adult-conversions-as-corroborating-signs",
+              "surveys-campus-openness-and-limited-forecast",
+              "longitudinal-hosting-concedes-selection",
+              "church-reports-and-alternative-concession"
+            ],
+            "distinctConsequence": "No additional consequence remains after the move ratings account for representativeness, category breadth, and the expressly limited forecast.",
+            "alreadyCapturedBy": [
+              "adult-conversions-as-corroborating-signs:evidenceWarrant",
+              "surveys-campus-openness-and-limited-forecast:evidenceWarrant",
+              "longitudinal-hosting-concedes-selection:relevanceBurden",
+              "church-reports-and-alternative-concession:calibrationCharity"
+            ],
+            "counterfactual": "If the indicators had representative methods and a demonstrated belief threshold, the cited move ratings would rise without requiring a separate debate-wide adjustment."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "The con debate-wide question is whether O'Connor completed the debate-wide case that present evidence remains insufficient because utility, selection, motives, scope, and counterevidence block the inference to rebirth. No separate adjustment applies because each completion strength and gap is already evaluated in the linked move dimensions.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-no-demographic-rebirth",
+              "con-utility-not-belief",
+              "con-selection-and-motives",
+              "con-consequence-uncertainty",
+              "con-moral-counterevidence"
+            ],
+            "completionCriterion": "Determine whether O'Connor completed the debate-wide case that present evidence remains insufficient because utility, selection, motives, scope, and counterevidence block the inference to rebirth, without counting any move-level strength or gap twice.",
+            "relatedMoveIds": [
+              "census-and-competing-religion",
+              "media-shift-and-utility-not-belief",
+              "spirituality-category-and-sample-bias",
+              "conditional-fruits-and-dangerous-forms",
+              "suffering-favors-amoral-universe"
+            ],
+            "distinctConsequence": "No distinct consequence remains after the linked motion, central, and subsidiary moves are evaluated.",
+            "alreadyCapturedBy": [
+              "census-and-competing-religion",
+              "media-shift-and-utility-not-belief",
+              "spirituality-category-and-sample-bias",
+              "conditional-fruits-and-dangerous-forms",
+              "suffering-favors-amoral-universe"
+            ],
+            "counterfactual": "If the linked moves had completed or failed these bridges differently, their relevance, warrant, and responsiveness ratings would change instead."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "The debate-wide con question is whether the media, selection, political, alternative-faith, and demographic objections collectively show only that rebirth is not yet established, rather than proving no early change exists. That bounded critical burden and its remaining geographic and evidential limits are already scored in the census, selection, political, and global-scope moves, so a separate adjustment would count them twice.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-no-demographic-rebirth",
+              "con-utility-not-belief",
+              "con-selection-and-motives"
+            ],
+            "completionCriterion": "Show that the pro evidence does not yet warrant renewed Western belief while avoiding the stronger burden of disproving every conversion or future reversal.",
+            "relatedMoveIds": [
+              "census-and-competing-religion",
+              "spirituality-category-and-sample-bias",
+              "political-right-explanation",
+              "global-growth-not-western-rebirth"
+            ],
+            "distinctConsequence": "No uncaptured debate-wide consequence remains beyond the scored success of the rival explanations and their limits in geography, causation, and representativeness.",
+            "alreadyCapturedBy": [
+              "census-and-competing-religion:relevanceBurden",
+              "spirituality-category-and-sample-bias:responsiveness",
+              "political-right-explanation:evidenceWarrant",
+              "global-growth-not-western-rebirth:evidenceWarrant"
+            ],
+            "counterfactual": "If the con case had comprehensive Western trend data and demonstrated the prevalence of its rival causes, the relevant move ratings would change directly without a separate adjustment."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 35,
+    "disputesExtracted": 21,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/inventory/inventory.json",
+      "sha256": "014f3702e9c69d0cf26cb2e0072c899fa5daeffecf2deca2dbc11bddcf44dd21"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-a/output.json",
+      "sha256": "347f059f180404f03fec348340cca2827bc7816147d512b95f2a50e4a3ae009b"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-b/output.json",
+      "sha256": "d0ca5f1d2d1645bf410bf30e3685c765e928c481690b67a1982bbf65a308dc77"
+    }
+  }
+}

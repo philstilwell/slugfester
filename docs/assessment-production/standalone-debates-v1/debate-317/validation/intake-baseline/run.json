@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "pid": 31968,
+  "startedAt": "2026-12-19T05:32:56.415Z",
+  "inputs": {
+    "head": "57e4eab583fc50bde948c524aed19d5b04d418fe",
+    "trackedDiffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked": []
+  },
+  "concurrency": 2,
+  "results": [
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-19T05:32:56.418Z",
+      "finishedAt": "2026-12-19T05:33:17.493Z",
+      "elapsedSeconds": 21.073,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/.assessment-cache/intake-1aGDjOA9sJ4/compatibility/01.log",
+        "bytes": 28747,
+        "sha256": "7a4fb5aa16133d97657905d58623f995e411dfcba9cc3055048ebce54667b084"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-calibration-promotion-v1.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-19T05:32:56.422Z",
+      "finishedAt": "2026-12-19T05:32:56.605Z",
+      "elapsedSeconds": 0.183,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/.assessment-cache/intake-1aGDjOA9sJ4/compatibility/02.log",
+        "bytes": 266,
+        "sha256": "64c08def5d0bdb0e2f65ccdda99577c284341e46d1f0d80cbe1f99fd5d16b32c"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-campaign-closure.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-19T05:32:56.605Z",
+      "finishedAt": "2026-12-19T05:32:57.696Z",
+      "elapsedSeconds": 1.091,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/.assessment-cache/intake-1aGDjOA9sJ4/compatibility/03.log",
+        "bytes": 259,
+        "sha256": "f33a24c6fa603cab61e264f9d2ef9eea4af73c2e0ad442adbcd40984f1125605"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:content-parity:check"
+      ],
+      "startedAt": "2026-12-19T05:32:57.697Z",
+      "finishedAt": "2026-12-19T05:33:01.427Z",
+      "elapsedSeconds": 3.73,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/.assessment-cache/intake-1aGDjOA9sJ4/compatibility/04.log",
+        "bytes": 15026,
+        "sha256": "881d4472277245ad7e3b79af3a6037b9244c44145bb4d72dc9684da8bd412c1e"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:rhetorical-tags:check"
+      ],
+      "startedAt": "2026-12-19T05:33:01.427Z",
+      "finishedAt": "2026-12-19T05:33:02.337Z",
+      "elapsedSeconds": 0.91,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1aGDjOA9sJ4.d5QgnHPA/.assessment-cache/intake-1aGDjOA9sJ4/compatibility/05.log",
+        "bytes": 15039,
+        "sha256": "4bfc6fb53a3ab09d4a6e803389e99e91cc743f13c0109cba629780d32d1e03e4"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-19T05:33:17.493Z",
+  "elapsedSeconds": 21.078,
+  "commandsSkipped": 0
+}

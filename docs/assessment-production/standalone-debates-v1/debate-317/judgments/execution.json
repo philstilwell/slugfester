@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0-standalone-judgment-execution",
+  "status": "complete-and-schema-valid",
+  "debateNumber": 317,
+  "debateId": "brierley-oconnor-rebirth-belief-god-2024",
+  "execution": {
+    "model": "gpt-5.6-sol",
+    "displayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "freshContextPerPass": true,
+    "forkTurns": "none",
+    "inventorySha256": "014f3702e9c69d0cf26cb2e0072c899fa5daeffecf2deca2dbc11bddcf44dd21",
+    "sharedReader": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-317/workflow/primary/reader.txt",
+      "sha256": "3d786f0d1bd72c5b3ceb43357390d98be73e255e2f0699ca7819fde58ccd5c28",
+      "bytes": 381601
+    },
+    "sourceInputs": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/contract.md",
+        "sha256": "1669d193cd2d71ae5fcfcf853a07d25debb78324b8543991fd41bf27b85949b3",
+        "bytes": 6444
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/judgment-packet.json",
+        "sha256": "e3dc949a33f50a95112f92f6c2f69fb8579a79b14e6f240cb8ff496810609978",
+        "bytes": 4991
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/inventory/inventory.json",
+        "sha256": "014f3702e9c69d0cf26cb2e0072c899fa5daeffecf2deca2dbc11bddcf44dd21",
+        "bytes": 174000
+      },
+      {
+        "path": "docs/reassessment-rubric-v2.1.md",
+        "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+        "bytes": 6634
+      },
+      {
+        "path": ".assessment-cache/intake-1aGDjOA9sJ4/full-indexed-transcript.txt",
+        "sha256": "94bee8e78984e46c78e200f40f306643028257430296e6ebdd35b06812d03163",
+        "bytes": 159158
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/source/assessment-source-notes.md",
+        "sha256": "4a3d16f724b614d536a9eaad09dd45d08822f04e6f21679c7b52f1de9aad7fbf",
+        "bytes": 1311
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/source/source-lock.json",
+        "sha256": "0fedb7c9be5443d21a098bad61ca27ad2f3390691dc48d9d948d0ad681f2ef4e",
+        "bytes": 29213
+      }
+    ],
+    "identicalEvidence": true,
+    "mutuallyBlind": true,
+    "concurrent": true,
+    "isolationMethod": "Two new independent subscription sessions with distinct destinations, both tied to the coordinating chat. Verified complete reads of the same evidence, actual tool calls and single approved saves. Procedural isolation.",
+    "automaticRetries": 0,
+    "directIncrementalCostUsd": 0
+  },
+  "passes": [
+    {
+      "pass": "pass-a",
+      "agent": "/root/judge317a",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-a/output.json",
+      "outputSha256": "347f059f180404f03fec348340cca2827bc7816147d512b95f2a50e4a3ae009b",
+      "judgmentCount": 35,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-a/execution-plan.json",
+        "sha256": "d1748eb930c6ebce9ccdbef6404c97c68407b31f7b4851e0d3d6e3bb5525bda2",
+        "bytes": 8461
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-317/workflow/primary/reader.txt",
+          "sha256": "3d786f0d1bd72c5b3ceb43357390d98be73e255e2f0699ca7819fde58ccd5c28",
+          "bytes": 381601
+        }
+      ],
+      "writablePath": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-a/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-a/execution.json",
+        "sha256": "09bf42f97b55117335a5531084842da9e62298511d987297c9081977ee94279a",
+        "bytes": 12992
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-a/execution-isolation-review.json",
+        "sha256": "7cea72bf53c1921b43dee99f8ddfba0bf10fb894f59004a6a274bb1451936425",
+        "bytes": 1838
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-a/source-eligibility-review.json",
+        "sha256": "56962b799cbc03dfa8635a6fc49032113153e4770078904cf5c735629f80dd18",
+        "bytes": 3552
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0
+    },
+    {
+      "pass": "pass-b",
+      "agent": "/root/judge317b",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-b/output.json",
+      "outputSha256": "d0ca5f1d2d1645bf410bf30e3685c765e928c481690b67a1982bbf65a308dc77",
+      "judgmentCount": 35,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-b/execution-plan.json",
+        "sha256": "a0729e165a38875427f12849fc32b2bf0c3eb4db945ac22afe6868fb39d7661b",
+        "bytes": 8461
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-317/workflow/primary/reader.txt",
+          "sha256": "3d786f0d1bd72c5b3ceb43357390d98be73e255e2f0699ca7819fde58ccd5c28",
+          "bytes": 381601
+        }
+      ],
+      "writablePath": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-b/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-b/execution.json",
+        "sha256": "dabff205c09ec10eb2db34544bdbbc9e31b9de2195e6c9687e5e39007e65036e",
+        "bytes": 14656
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-b/execution-isolation-review.json",
+        "sha256": "4709118d8503330a7db848fdb15284bed90a326404932e99b7a1afe21e6be5e3",
+        "bytes": 1733
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-317/judgments/pass-b/source-eligibility-review.json",
+        "sha256": "d6d7029eb38b941cf5e193a97a24e4a2f0b76daa091d76e63ee6c967f4d93724",
+        "bytes": 3569
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0
+    }
+  ]
+}

@@ -53,7 +53,28 @@ export async function replayTeamPublication(page, cfg) {
     observations.push({viewport,size,scopeDisclosure:scopeEvidence,sections:observed.sections.length,cards:observed.sections.reduce((n,s)=>n+s.cards.length,0),exactPublicationText:true,exactAiText:true,exactTimestampLinks:true,acceptedTags:count,critiquePointerEnterSpace:true,accordionPointerEnterSpace:true,immediateDistantControlAfterCritique:true,graph,profiles});
   }
   await page.setViewportSize({width:1440,height:1000});const routes=[];
-  for(const path of ['/','/topics/'+d.topicCategory+'/']){await go(path);await page.locator('a[href="'+route+'"]').first().waitFor();routes.push(path);}
+  // The latest team debate may no longer be one of the eight newest assessments.
+  await go('/');
+  const recent = page.locator('.recent-assessment-card h3 a');
+  await recent.first().waitFor();
+  same(await recent.evaluateAll(links => links.map(a => a.getAttribute('href'))),
+    cfg.recentRoutes, 'latest assessment links in order');
+  routes.push('/');
+  const teamCard = page.locator('.debate-grid .debate-title-link[href="' + route + '"]');
+  const nextPage = page.locator('.debate-list').getByRole('link', {name:'Next', exact:true}).first();
+  for (let n = 2; !(await teamCard.count()); n++) {
+    ok(await nextPage.count(), 'team assessment missing from the paginated archive');
+    const href = await nextPage.getAttribute('href');
+    same(href, '/?page=' + n, 'next archive page');
+    await go(href);
+    await page.locator('.debate-grid .debate-title-link').first().waitFor();
+    routes.push(href);
+  }
+  await visible(teamCard);
+  const topic = '/topics/' + d.topicCategory + '/';
+  await go(topic);
+  await page.locator('a[href="' + route + '"]').first().waitFor();
+  routes.push(topic);
   await go('/search/');const search=page.locator('input[type="search"]');await search.fill(d.sides.con.speaker);await settle();await search.press('Enter');await page.waitForLoadState('networkidle');
   const searchedPages=new Set();
   while(await page.locator('a[href="'+route+'"]').count()===0){

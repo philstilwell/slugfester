@@ -15177,5 +15177,55 @@ export const debateSummaries = [
         "title": "Future explanation and conceptual limits"
       }
     ]
+  },
+  {
+    "id": "brierley-oconnor-rebirth-belief-god-2024",
+    "number": "317",
+    "title": "Justin Brierley vs Alex O'Connor — Is Belief in God Returning in the West?",
+    "year": 2024,
+    "label": "Renewed belief in God in the West",
+    "date": "2026-12-19",
+    "duration": "1 hr 29 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=1aGDjOA9sJ4",
+    "motion": "Are there early signs of a rebirth of belief in God in the West?",
+    "summary": "Brierley identified tentative cultural and conversion signals, while O'Connor more strongly showed that interest, utility, and selected cases do not yet establish Western renewal.",
+    "topicCategory": "religion-society-public-reason",
+    "sides": {
+      "pro": {
+        "name": "Renewed interest shows the first signs of belief",
+        "speaker": "Justin Brierley",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The shift in interest falls short of showing renewed belief",
+        "speaker": "Alex O'Connor",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 80,
+      "con": 86,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "What counts as an early sign"
+      },
+      {
+        "title": "Belief, usefulness, and selection effects"
+      },
+      {
+        "title": "Motives, religious alternatives, and consequences"
+      },
+      {
+        "title": "Narrative, experience, and reason"
+      },
+      {
+        "title": "Scripture and moral trajectory"
+      },
+      {
+        "title": "Scope, moral evidence, and closing grounds"
+      }
+    ]
   }
 ];
