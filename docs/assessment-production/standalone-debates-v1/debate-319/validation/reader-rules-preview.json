@@ -1,0 +1,33 @@
+{
+  "debateNumber": "319",
+  "debateId": "behe-swamidass-irreducible-complexity-2020",
+  "videoId": "00L5hYalSUk",
+  "status": "candidate-passed-preview-requires-ledger",
+  "reviewedAt": "2026-12-19T19:11:53.610Z",
+  "candidate": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-319/publication/output.json",
+    "sha256": "a611eee6e05a85a77373dc020c1f7def6aa7afa3313922eeee2cce9834933f36",
+    "bytes": 55924
+  },
+  "review": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-319/publication/source-editorial-review.json",
+    "sha256": "b699f1ba3753aaf2cbb48cc031a5ad05aa2ba2a0885bd6005e8863fa2f3933b9",
+    "bytes": 3523
+  },
+  "result": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-319/validation/reader-preview/01.log",
+    "sha256": "e2dabb6f580e57345215fe42c5149985ec8255e37b00b02cb6de7b1bdddfef4a",
+    "bytes": 600
+  },
+  "ledgerDependentIssues": [
+    "- debates.318.assessmentRubric: requires a matching JSON assessment ledger",
+    "- debates.318.sections.0.exchanges.1.pro: must be an object",
+    "- debates.318.sections.1.exchanges: must contain no more than 3 items",
+    "- debates.318.sections.1.exchanges.3.pro: must be an object",
+    "- debates.318.sections.2.exchanges: must contain no more than 3 items",
+    "- debates.318.sections.2.exchanges.1.con: must be an object",
+    "- debates.318.sections.2.exchanges.2.con: must be an object",
+    "- debates.318.sections.2.exchanges.3.con: must be an object"
+  ],
+  "notes": "The temporary in-memory catalogue produced exactly the expected missing ledger, five rows with a single contribution and two sections with preauthorized fourth rows. No reader-facing errors. All eight must clear in the full production validation with the ledger."
+}

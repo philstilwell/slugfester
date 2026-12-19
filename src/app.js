@@ -1,15 +1,15 @@
-import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=e1f2c15754b9d31f";
-import { pageUpdates } from "./data/page-updates.js?v=e1f2c15754b9d31f";
-import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=e1f2c15754b9d31f";
-import { renderResponseOpportunity } from "./data/response-opportunity.js?v=e1f2c15754b9d31f";
-import { renderAssessmentFaq } from "./data/assessment-faq.js?v=e1f2c15754b9d31f";
-import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=e1f2c15754b9d31f";
-import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=e1f2c15754b9d31f";
-import { topicPreviewText } from "./data/topic-preview.js?v=e1f2c15754b9d31f";
-import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=e1f2c15754b9d31f";
-import { debateSummaries } from "./data/debate-summaries.js?v=e1f2c15754b9d31f";
-import { avatarsForSpeakerText } from "./data/interlocutors.js?v=e1f2c15754b9d31f";
-import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=e1f2c15754b9d31f";
+import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=a865b7f480fcbb2b";
+import { pageUpdates } from "./data/page-updates.js?v=a865b7f480fcbb2b";
+import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=a865b7f480fcbb2b";
+import { renderResponseOpportunity } from "./data/response-opportunity.js?v=a865b7f480fcbb2b";
+import { renderAssessmentFaq } from "./data/assessment-faq.js?v=a865b7f480fcbb2b";
+import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=a865b7f480fcbb2b";
+import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=a865b7f480fcbb2b";
+import { topicPreviewText } from "./data/topic-preview.js?v=a865b7f480fcbb2b";
+import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=a865b7f480fcbb2b";
+import { debateSummaries } from "./data/debate-summaries.js?v=a865b7f480fcbb2b";
+import { avatarsForSpeakerText } from "./data/interlocutors.js?v=a865b7f480fcbb2b";
+import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=a865b7f480fcbb2b";
 import {
   DEFAULT_IMAGE_ALT,
   DEFAULT_IMAGE_HEIGHT,
@@ -49,7 +49,7 @@ import {
   topicPath,
   topicSeo,
   withPageUpdate
-} from "./seo.js?v=e1f2c15754b9d31f";
+} from "./seo.js?v=a865b7f480fcbb2b";
 
 const app = document.querySelector("#app");
 let debates = debateSummaries;
@@ -109,7 +109,7 @@ const referencePathRoutePattern = /^\/reference\/(fallacy|bias)\/([a-z0-9-]+)\/?
 
 async function loadDebateAnalytics() {
   if (!debateAnalyticsPromise) {
-    debateAnalyticsPromise = import("./data/debate-analytics.js?v=e1f2c15754b9d31f")
+    debateAnalyticsPromise = import("./data/debate-analytics.js?v=a865b7f480fcbb2b")
       .then(({ debateAnalytics }) => {
         debates = debateSummaries.map((debate) => ({
           ...debate,
@@ -128,7 +128,7 @@ async function loadDebateAnalytics() {
 
 async function loadSectionScoreExtremes() {
   if (!sectionScoreExtremesPromise) {
-    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=e1f2c15754b9d31f")
+    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=a865b7f480fcbb2b")
       .then(({ sectionScoreExtremes: loadedSectionScoreExtremes }) => {
         sectionScoreExtremes = loadedSectionScoreExtremes || sectionScoreExtremes;
         return sectionScoreExtremes;
@@ -144,7 +144,7 @@ async function loadSectionScoreExtremes() {
 
 async function loadDebateDetail(id) {
   if (!debateDetailPromises.has(id)) {
-    const promise = import(`./data/debate-details/${id}.js?v=e1f2c15754b9d31f`)
+    const promise = import(`./data/debate-details/${id}.js?v=a865b7f480fcbb2b`)
       .then(({ debate }) => debate)
       .catch((error) => {
         debateDetailPromises.delete(id);
@@ -159,7 +159,7 @@ async function loadDebateDetail(id) {
 async function loadReferenceAppearances(type, slug) {
   const key = `${type}/${slug}`;
   if (!referenceAppearancePromises.has(key)) {
-    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=e1f2c15754b9d31f`)
+    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=a865b7f480fcbb2b`)
       .then(({ referenceAppearances }) => {
         referenceAppearanceCache.set(key, referenceAppearances);
         return referenceAppearances;
@@ -3606,29 +3606,29 @@ async function route({ focusMain = false } = {}) {
 
   if (backendMatch && !chartSnapshot) {
     chartsPromise ||= Promise.all([
-      import("./data/charts.js?v=e1f2c15754b9d31f"),
-      import("./data/chart-snapshot.js?v=e1f2c15754b9d31f")
+      import("./data/charts.js?v=a865b7f480fcbb2b"),
+      import("./data/chart-snapshot.js?v=a865b7f480fcbb2b")
     ]).then(([module, data]) => { chartsModule = module; chartSnapshot = data.chartSnapshot; })
       .catch((error) => { chartsPromise = undefined; throw error; });
     loaders.push(chartsPromise);
   }
 
   if (correctionsMatch && !renderDebateRecommendation) {
-    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=e1f2c15754b9d31f")
+    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=a865b7f480fcbb2b")
       .then((module) => { renderDebateRecommendation = module.renderDebateRecommendation; })
       .catch((error) => { debateRecommendationPromise = undefined; throw error; });
     loaders.push(debateRecommendationPromise);
   }
 
   if (interlocutorMatch && !biographies) {
-    biographiesPromise ||= import("./data/interlocutor-bios.js?v=e1f2c15754b9d31f")
+    biographiesPromise ||= import("./data/interlocutor-bios.js?v=a865b7f480fcbb2b")
       .then((module) => { biographies = module; })
       .catch((error) => { biographiesPromise = undefined; throw error; });
     loaders.push(biographiesPromise);
   }
 
   if (insightsMatch && window.location.pathname.includes("/data-and-methods") && !insightsMethodsContent) {
-    insightsMethodsPromise ||= import("./data/insights-methods.js?v=e1f2c15754b9d31f")
+    insightsMethodsPromise ||= import("./data/insights-methods.js?v=a865b7f480fcbb2b")
       .then((module) => { insightsMethodsContent = module.renderInsightsMethodsContent; })
       .catch((error) => { insightsMethodsPromise = undefined; throw error; });
     loaders.push(insightsMethodsPromise);
@@ -3636,7 +3636,7 @@ async function route({ focusMain = false } = {}) {
 
 
   if (insightsMatch && !insightsContent) {
-    insightsPromise ||= import("./data/insights.js?v=e1f2c15754b9d31f")
+    insightsPromise ||= import("./data/insights.js?v=a865b7f480fcbb2b")
       .then((module) => { insightsContent = module.renderInsightsContent; initializeWeightExplorer = module.initializeWeightExplorer; })
       .catch((error) => { insightsPromise = undefined; throw error; });
     loaders.push(insightsPromise);

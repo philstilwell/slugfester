@@ -15280,5 +15280,52 @@ export const debateSummaries = [
         "title": "Canon, writing delay, and divine disclosure"
       }
     ]
+  },
+  {
+    "id": "behe-swamidass-irreducible-complexity-2020",
+    "number": "319",
+    "title": "Michael Behe vs S. Joshua Swamidass — Does Irreducible Complexity Support Design?",
+    "year": 2020,
+    "label": "Irreducible complexity and design",
+    "date": "2026-12-19",
+    "duration": "1 hr 2 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=00L5hYalSUk",
+    "motion": "Does irreducible complexity in molecular machines provide scientific evidence of intelligent design?",
+    "summary": "Behe identified genuine questions about how coordinated molecular systems arise, but this exchange did not show that design explains them better than evolutionary reuse and interacting mechanisms.",
+    "topicCategory": "evolution-origins-life",
+    "sides": {
+      "pro": {
+        "name": "The need for coordinated parts supports a scientific inference to design",
+        "speaker": "Michael Behe",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The need for coordinated parts does not establish that inference",
+        "speaker": "S. Joshua Swamidass",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 77,
+      "con": 81,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Design inference and scientific terms"
+      },
+      {
+        "title": "Molecular machines and exaptation"
+      },
+      {
+        "title": "Experiments and component matching"
+      },
+      {
+        "title": "Common descent and explanatory reach"
+      },
+      {
+        "title": "Testing, cooperation and probability"
+      }
+    ]
   }
 ];

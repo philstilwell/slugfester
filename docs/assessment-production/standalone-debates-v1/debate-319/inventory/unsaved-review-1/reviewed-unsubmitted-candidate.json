@@ -1,0 +1,675 @@
+{
+  "motion": "Does irreducible complexity in molecular machines provide scientific evidence of intelligent design?",
+  "routes": [
+    {
+      "side": "pro",
+      "speaker": "Michael Behe",
+      "bridges": [
+        {
+          "bridgeId": "pro-motion-purposeful-design",
+          "tier": "motion",
+          "description": "Show that coordinated molecular parts and limits of unguided mechanisms make purposeful design the better scientific explanation."
+        },
+        {
+          "bridgeId": "pro-central-required-matching",
+          "tier": "central",
+          "description": "Show that necessary, mutually fitted parts resist plausible stepwise construction or simple reuse."
+        },
+        {
+          "bridgeId": "pro-central-experimental-limits",
+          "tier": "central",
+          "description": "Show that observed adaptation breaks, rearranges or slightly modifies existing systems rather than building new cooperative machinery."
+        },
+        {
+          "bridgeId": "pro-subsidiary-comparative-difficulty",
+          "tier": "subsidiary",
+          "description": "Use failure at a simple cooperative bond to challenge explanations of harder molecular machines."
+        }
+      ]
+    },
+    {
+      "side": "con",
+      "speaker": "S. Joshua Swamidass",
+      "bridges": [
+        {
+          "bridgeId": "con-motion-insufficient-warrant",
+          "tier": "motion",
+          "description": "Show that the cited examples and gaps do not scientifically establish design even if divine creation is true."
+        },
+        {
+          "bridgeId": "con-central-multiple-mechanisms",
+          "tier": "central",
+          "description": "Require evaluation of interacting neutral and other mechanisms rather than mutation and selection alone."
+        },
+        {
+          "bridgeId": "con-central-exaptation",
+          "tier": "central",
+          "description": "Require the pro case to exclude earlier functions, reuse and later assembly before inferring design from present part-dependence."
+        },
+        {
+          "bridgeId": "con-subsidiary-probability",
+          "tier": "subsidiary",
+          "description": "Challenge the probability model and favor concrete hypothesis testing over inference from unresolved history."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "inference-and-terms",
+      "title": "Design inference and scientific terms",
+      "weightPercent": 18,
+      "rationale": "Frames the motion and the dispute over whether the design intuition becomes a consistent scientific argument."
+    },
+    {
+      "sectionId": "machines-and-exaptation",
+      "title": "Molecular machines and exaptation",
+      "weightPercent": 28,
+      "rationale": "Tests the central mousetrap and flagellum examples against reuse and interacting mechanisms."
+    },
+    {
+      "sectionId": "experiments-and-matching",
+      "title": "Experiments and component matching",
+      "weightPercent": 22,
+      "rationale": "Compares matching requirements and laboratory observations with the interpretation of rearrangement."
+    },
+    {
+      "sectionId": "descent-and-explanation",
+      "title": "Common descent and explanatory reach",
+      "weightPercent": 12,
+      "rationale": "Separates agreement on ancestry from disagreement about origins and completeness."
+    },
+    {
+      "sectionId": "testing-and-probability",
+      "title": "Testing, cooperation and probability",
+      "weightPercent": 20,
+      "rationale": "Addresses molecular tests, comparative difficulty and the closing probability objection."
+    }
+  ],
+  "moves": [
+    {
+      "moveId": "behe-purposeful-arrangement",
+      "side": "pro",
+      "speaker": "Michael Behe",
+      "sectionId": "inference-and-terms",
+      "moveKind": "constructive",
+      "claim": "Purposeful arrangement of molecular parts supports an intelligent-design inference.",
+      "warrant": "Cells contain sophisticated machinery whose parts appear organized for functions, while mutation and selection face a molecular explanatory burden.",
+      "inference": "The coordination at life’s foundation is evidence for purposeful design.",
+      "startEvent": 475,
+      "endEvent": 542,
+      "sourceSpanSelectionRationale": "Begins with Behe’s requested sketch and ends after its stated gist, excluding his later report of critics.",
+      "quoteEligibleExactSpans": [
+        "the purposeful arrangement of parts",
+        "at the foundation of life there's an incredible"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Flynn hands the floor to Behe, who uses first-person references to his books and conclusion throughout.",
+      "audioVerificationReason": "Automatic captions are clear for the selected clauses; no mixed-voice words are used.",
+      "importance": 3,
+      "importanceRationale": "This directly bears on a principal burden under the motion.",
+      "burdenContact": {
+        "bridgeId": "pro-motion-purposeful-design",
+        "tier": "motion",
+        "rationale": "This move supplies evidence for pro-motion-purposeful-design by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "swamidass-belief-versus-warrant",
+      "side": "con",
+      "speaker": "S. Joshua Swamidass",
+      "sectionId": "inference-and-terms",
+      "moveKind": "reply",
+      "claim": "Agreement that God designed creation does not establish that Behe’s scientific argument is sound.",
+      "warrant": "Swamidass accepts divine creation but distinguishes that conclusion from the evidential quality of the particular argument.",
+      "inference": "The conclusion can be true while this scientific inference remains unsound.",
+      "startEvent": 569,
+      "endEvent": 617,
+      "sourceSpanSelectionRationale": "Covers the complete worldview-versus-argument distinction and ends with Swamidass’s clarification question.",
+      "quoteEligibleExactSpans": [
+        "the difference really has to do",
+        "whether or not the argument being made is sound"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Flynn asks Josh to respond; Swamidass speaks in first person about his own agreement and disagreement.",
+      "audioVerificationReason": "The source restriction resolves 'against it' as against the argument, and that corrected meaning is preserved.",
+      "importance": 3,
+      "importanceRationale": "This directly bears on a principal burden under the motion.",
+      "burdenContact": {
+        "bridgeId": "con-motion-insufficient-warrant",
+        "tier": "motion",
+        "rationale": "This move supplies evidence for con-motion-insufficient-warrant by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [
+        "behe-purposeful-arrangement"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "behe-purposeful-arrangement",
+          "description": "Accepts divine design while disputing that Behe’s stated argument establishes it scientifically."
+        }
+      ]
+    },
+    {
+      "moveId": "behe-mousetrap-flagellum",
+      "side": "pro",
+      "speaker": "Michael Behe",
+      "sectionId": "machines-and-exaptation",
+      "moveKind": "constructive",
+      "claim": "The mousetrap and flagellum illustrate systems whose required parts make gradual construction difficult, and Behe says no scientific paper has demonstrated such construction.",
+      "warrant": "Removing a necessary part destroys function, while gradual selection requires useful slight steps; the flagellum needs a motor, propeller and other parts.",
+      "inference": "Present interdependence plus the claimed literature gap weighs against unguided construction.",
+      "startEvent": 942,
+      "endEvent": 1017,
+      "sourceSpanSelectionRationale": "Includes Behe’s complete mousetrap and flagellum examples, their stepwise rationale and literature claim, stopping before floor negotiation.",
+      "quoteEligibleExactSpans": [
+        "if you take one of the parts away it doesn't work anymore",
+        "there have been no scientific papers published"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Behe requests specificity and immediately supplies his own examples; the moderator’s interjection around 983 is excluded.",
+      "audioVerificationReason": "No damaged fragment after 1017 is used.",
+      "importance": 3,
+      "importanceRationale": "This directly bears on a principal burden under the motion.",
+      "burdenContact": {
+        "bridgeId": "pro-central-required-matching",
+        "tier": "central",
+        "rationale": "This move supplies evidence for pro-central-required-matching by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "swamidass-exaptation-and-mechanisms",
+      "side": "con",
+      "speaker": "S. Joshua Swamidass",
+      "sectionId": "machines-and-exaptation",
+      "moveKind": "reply",
+      "claim": "Present loss of function does not show that a system could not arise through earlier functions, reuse and interacting mechanisms.",
+      "warrant": "Exaptation allows parts with previous functions to be co-opted; ruling it out requires understanding past functions and showing the parts could not evolve separately and later assemble.",
+      "inference": "The mousetrap argument leaves a gap unless reuse histories are excluded.",
+      "startEvent": 1112,
+      "endEvent": 1237,
+      "sourceSpanSelectionRationale": "Begins with Swamidass’s answer that multiple mechanisms interact, then preserves the complete current-function and exaptation exclusion criterion through his stated omission from Behe’s list.",
+      "quoteEligibleExactSpans": [
+        "each of those individual parts could have had other functions",
+        "the fact that you take a one part here doesn't mean that it can't evolve"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Swamidass owns the retained turns; Behe’s short question and damaged overlap at 1107–1110 are not credited as Swamidass evidence.",
+      "audioVerificationReason": "The source-guided corrected negative at 1215–1220 is used only in paraphrase, never as a caption quotation.",
+      "importance": 3,
+      "importanceRationale": "This directly bears on a principal burden under the motion.",
+      "burdenContact": {
+        "bridgeId": "con-central-exaptation",
+        "tier": "central",
+        "rationale": "This move supplies evidence for con-central-exaptation by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [
+        "behe-mousetrap-flagellum"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "behe-mousetrap-flagellum",
+          "description": "Concedes limits of mutation plus selection alone but argues that current indispensability does not exclude multi-mechanism reuse histories."
+        }
+      ]
+    },
+    {
+      "moveId": "behe-matching-and-experiments",
+      "side": "pro",
+      "speaker": "Michael Behe",
+      "sectionId": "experiments-and-matching",
+      "moveKind": "reply",
+      "claim": "Reuse does not solve the origin problem unless parts are matched, and the malaria example shows small changes rather than new machinery.",
+      "warrant": "A tire iron and clock spring require adjustment; Behe cites chloroquine resistance as two point mutations in an existing protein and says laboratory changes break or rearrange existing genes.",
+      "inference": "Observed adaptation supports a limit on unguided construction of coordinated systems.",
+      "startEvent": 1255,
+      "endEvent": 1328,
+      "sourceSpanSelectionRationale": "Retains Behe’s complete component-fit answer and malaria-resistance example, ending before Swamidass begins the rearrangement question; it excludes the later reading quarrel entirely.",
+      "quoteEligibleExactSpans": [
+        "you can't use those parts unless they are matched to each other",
+        "two little point mutations in a pre-existing protein"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Flynn gives Mike the floor; Behe’s garage and malaria examples remain in his voice through event 1328, and no claim is drawn from the excluded reading quarrel.",
+      "audioVerificationReason": "Source-note corrections distinguish parasite count from independent trials; uncertain names and the reading quarrel are omitted.",
+      "importance": 3,
+      "importanceRationale": "This directly bears on a principal burden under the motion.",
+      "burdenContact": {
+        "bridgeId": "pro-central-experimental-limits",
+        "tier": "central",
+        "rationale": "This move supplies evidence for pro-central-experimental-limits by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [
+        "swamidass-exaptation-and-mechanisms"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "swamidass-exaptation-and-mechanisms",
+          "description": "Replies that reused parts need matching and that observed evolution has not built comparable machinery."
+        }
+      ]
+    },
+    {
+      "moveId": "swamidass-rearrangement-and-intermediates",
+      "side": "con",
+      "speaker": "S. Joshua Swamidass",
+      "sectionId": "experiments-and-matching",
+      "moveKind": "reply",
+      "claim": "Rearranging existing parts can produce a new function, which Swamidass identifies as the relevant exaptation concept.",
+      "warrant": "He sets terminology aside and asks whether Behe accepts that new functions arise from rearranging existing parts.",
+      "inference": "Behe’s description of rearrangement does not by itself exclude evolutionary novelty.",
+      "startEvent": 1391,
+      "endEvent": 1407,
+      "sourceSpanSelectionRationale": "Uses only Swamidass’s compact retained restatement and question before Behe’s directed-reuse reply; the excluded reading quarrel is not spanned or used.",
+      "quoteEligibleExactSpans": [
+        "new functions can be a rise out of rearranging existing parts",
+        "that's what i mean when i say acceptation"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "The source lock assigns events 1391–1407 to Swamidass, who speaks in first person and directly addresses Behe’s earlier rearrangement claim.",
+      "audioVerificationReason": "Caption variants of exaptation are normalized only in paraphrase; no audio correction is quoted.",
+      "importance": 2,
+      "importanceRationale": "This preserves a distinct supporting limitation or reply.",
+      "burdenContact": {
+        "bridgeId": "con-central-exaptation",
+        "tier": "central",
+        "rationale": "This move supplies evidence for con-central-exaptation by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [
+        "behe-matching-and-experiments"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "behe-matching-and-experiments",
+          "description": "Questions the classification of rearrangement as non-novel and answers the later flipper-change objection conditionally."
+        }
+      ]
+    },
+    {
+      "moveId": "swamidass-partial-explanation",
+      "side": "con",
+      "speaker": "S. Joshua Swamidass",
+      "sectionId": "descent-and-explanation",
+      "moveKind": "constructive",
+      "claim": "Common ancestry and evolutionary evidence can explain part of biological history without explaining everything.",
+      "warrant": "Ancestry with great apes is a legitimate part of the story even though fine-grained history and a complete account remain unavailable.",
+      "inference": "Incomplete explanation does not warrant saying evolution explains nothing or inferring design from every unresolved detail.",
+      "startEvent": 1723,
+      "endEvent": 1748,
+      "sourceSpanSelectionRationale": "Keeps Swamidass’s complete partial-versus-total explanation distinction and common-ancestry application after Flynn yields.",
+      "quoteEligibleExactSpans": [
+        "that's not the whole story",
+        "there's legitimacy to some of the answers it's given"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Swamidass resumes and owns the full retained interval; no host argument is incorporated.",
+      "audioVerificationReason": "The later unstable double negative in the soldiers analogy is not used.",
+      "importance": 2,
+      "importanceRationale": "This preserves a distinct supporting limitation or reply.",
+      "burdenContact": {
+        "bridgeId": "con-motion-insufficient-warrant",
+        "tier": "motion",
+        "rationale": "This move supplies evidence for con-motion-insufficient-warrant by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "behe-descent-not-origin",
+      "side": "pro",
+      "speaker": "Michael Behe",
+      "sectionId": "descent-and-explanation",
+      "moveKind": "reply",
+      "claim": "Common descent records inheritance but does not explain the origin of traits or major transformations.",
+      "warrant": "An ancestor can transmit traits without identifying how those traits arose or how profound changes occurred.",
+      "inference": "Evidence of descent does not answer the separate design question about origins.",
+      "startEvent": 1749,
+      "endEvent": 1776,
+      "sourceSpanSelectionRationale": "Selects Behe’s complete distinction between descent and origins through his human-rationality example.",
+      "quoteEligibleExactSpans": [
+        "common descent is true but i think common descent is trivial",
+        "it doesn't say where it came from"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Behe explicitly returns to biology and states both acceptance and limitation in his own voice.",
+      "audioVerificationReason": "The inventory treats 'trivial' as Behe’s characterization, not an assessment.",
+      "importance": 2,
+      "importanceRationale": "This preserves a distinct supporting limitation or reply.",
+      "burdenContact": {
+        "bridgeId": "pro-motion-purposeful-design",
+        "tier": "motion",
+        "rationale": "This move supplies evidence for pro-motion-purposeful-design by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [
+        "swamidass-partial-explanation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "swamidass-partial-explanation",
+          "description": "Accepts descent but argues that it does not explain the origin of shared machinery or human differences."
+        }
+      ]
+    },
+    {
+      "moveId": "behe-cooperation-comparative-difficulty",
+      "side": "pro",
+      "speaker": "Michael Behe",
+      "sectionId": "testing-and-probability",
+      "moveKind": "constructive",
+      "claim": "If evolutionary accounts cannot explain a simple cooperative disulfide bond, they are less able to explain more complex molecular machinery.",
+      "warrant": "Behe reduces the challenge to a small cooperative bond and proposes comparative difficulty: inability to do an easier task warrants doubt about a harder one.",
+      "inference": "Failure at the simpler cooperation threshold generalizes the design challenge beyond the flagellum.",
+      "startEvent": 2086,
+      "endEvent": 2135,
+      "sourceSpanSelectionRationale": "Retains the complete uninterrupted argument from the disulfide-bond example through the comparative-difficulty principle, ending before the simultaneous interruption.",
+      "quoteEligibleExactSpans": [
+        "the principle of comparative difficulty",
+        "if an easier thing is too hard to do then a harder thing"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Flynn invites Behe to respond; Behe owns the machinery, bond and comparative-difficulty sequence through event 2135.",
+      "audioVerificationReason": "The source note supplies the bond correction; no corrupted names or interrupted words are used.",
+      "importance": 3,
+      "importanceRationale": "This directly bears on a principal burden under the motion.",
+      "burdenContact": {
+        "bridgeId": "pro-subsidiary-comparative-difficulty",
+        "tier": "subsidiary",
+        "rationale": "This move supplies evidence for pro-subsidiary-comparative-difficulty by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "swamidass-birthday-paradox",
+      "side": "con",
+      "speaker": "S. Joshua Swamidass",
+      "sectionId": "testing-and-probability",
+      "moveKind": "reply",
+      "claim": "Behe’s probability treatment contains a mathematical misunderstanding analogous to missing the birthday paradox.",
+      "warrant": "Swamidass says pairwise coincidences can be likelier than intuition suggests and asserts that relevant phenomena can be observed experimentally.",
+      "inference": "The comparative-difficulty conclusion is insecure without correcting the probability model.",
+      "startEvent": 2167,
+      "endEvent": 2209,
+      "sourceSpanSelectionRationale": "Selects Swamidass’s complete final answer, including his disclaimer of dishonesty, without inventing missing arithmetic or a specific experiment.",
+      "quoteEligibleExactSpans": [
+        "there's something called the birthday paradox",
+        "that's where the math went wrong"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Swamidass identifies his mathematical and computational background and explicitly treats the turn as his last thought.",
+      "audioVerificationReason": "No missing calculation is supplied; the inventory records only the allegation actually made.",
+      "importance": 3,
+      "importanceRationale": "This directly bears on a principal burden under the motion.",
+      "burdenContact": {
+        "bridgeId": "con-subsidiary-probability",
+        "tier": "subsidiary",
+        "rationale": "This move supplies evidence for con-subsidiary-probability by stating an observable argumentative criterion."
+      },
+      "respondsToIds": [
+        "behe-cooperation-comparative-difficulty"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "behe-cooperation-comparative-difficulty",
+          "description": "Alleges that a birthday-paradox-type counting error undermines Behe’s probability and comparative-difficulty inference."
+        }
+      ]
+    }
+  ],
+  "coverageAudit": [
+    {
+      "eventRange": "137–450",
+      "selectedMoveIds": [],
+      "reason": "Dover and teaching policy are context. Swamidass denies that majority disagreement makes Behe wrong; Behe’s Big Bang analogy challenges consensus, but neither supplies direct molecular evidence."
+    },
+    {
+      "eventRange": "475–941",
+      "selectedMoveIds": [
+        "behe-purposeful-arrangement",
+        "swamidass-belief-versus-warrant"
+      ],
+      "reason": "Covers design and intention plus the core scientific-warrant distinction. The separate consistency-of-terms challenge is represented through its concrete exaptation application."
+    },
+    {
+      "eventRange": "942–1237",
+      "selectedMoveIds": [
+        "behe-mousetrap-flagellum",
+        "swamidass-exaptation-and-mechanisms"
+      ],
+      "reason": "Covers mousetrap, motor, interacting mechanisms and exaptation, including the corrected negative. The earlier neutral-process example is accounted for as support for the multiple-mechanism premise but is not spanned across Flynn’s excluded prompt."
+    },
+    {
+      "eventRange": "1255–1433",
+      "selectedMoveIds": [
+        "behe-matching-and-experiments",
+        "swamidass-rearrangement-and-intermediates"
+      ],
+      "reason": "Covers matching, malaria, rearrangement and the new-function dispute. Lenski, extensive modification and flippers are source-reviewed but omitted to preserve compact contiguous rows without crossing excluded overlap or the reading quarrel; no failure to read or concession is inferred."
+    },
+    {
+      "eventRange": "1468–1776",
+      "selectedMoveIds": [
+        "swamidass-partial-explanation",
+        "behe-descent-not-origin"
+      ],
+      "reason": "The Lego analogy and human distinctiveness are supporting examples; the selected ancestry exchange preserves the shared ground and divergent inferences without over-weighting theology."
+    },
+    {
+      "eventRange": "1802–1922",
+      "selectedMoveIds": [],
+      "reason": "The historical soldiers analogy, molecular-testing demand and hypothesis-testing response are material but substantially recur in the final testing exchange; damaged double negatives and overlap are excluded."
+    },
+    {
+      "eventRange": "2086–2241",
+      "selectedMoveIds": [
+        "behe-cooperation-comparative-difficulty",
+        "swamidass-birthday-paradox"
+      ],
+      "reason": "Covers testing, comparative difficulty, probability and the final substantive con reply. Behe’s later closing is recapitulation with no new scientific answer."
+    }
+  ],
+  "speakerAttributionReview": {
+    "method": "Reviewed all retained handoffs, named addressees, first-person continuity and mixed-span restrictions in the complete packet. This is an AI inventory review, not a claim of human listening.",
+    "participants": [
+      {
+        "speaker": "Michael Behe",
+        "review": "Flynn and Behe identify him; later turns address Mike and continue his mousetrap, matching, experiments and cooperation examples."
+      },
+      {
+        "speaker": "S. Joshua Swamidass",
+        "review": "Flynn identifies Swamidass; later turns address Josh and continue his first-person scientific and theological distinctions."
+      }
+    ],
+    "mixedSpans": "Moderator arguments, damaged cross-talk, the 1269–1270 reading overlap and all specified crossover clauses are excluded. No failure to read, concession or missing answer is inferred. The corrected negative at 1215–1220 appears only as source-guided paraphrase, never as a quote.",
+    "remainingUncertainty": "Automatic captions remain imperfect, but selected ownership is clear; uncertain exact wording is omitted from quotations."
+  },
+  "selectionBalanceAudit": {
+    "thresholds": {
+      "totalAbsoluteDifference": 3,
+      "sectionAbsoluteDifference": 2
+    },
+    "totals": {
+      "pro": 5,
+      "con": 5,
+      "absoluteDifference": 0
+    },
+    "sections": [
+      {
+        "sectionId": "inference-and-terms",
+        "pro": 1,
+        "con": 1,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "machines-and-exaptation",
+        "pro": 1,
+        "con": 1,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "experiments-and-matching",
+        "pro": 1,
+        "con": 1,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "descent-and-explanation",
+        "pro": 1,
+        "con": 1,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "testing-and-probability",
+        "pro": 1,
+        "con": 1,
+        "absoluteDifference": 0
+      }
+    ],
+    "rationaleRequired": false,
+    "rationale": "The selected inventory is balanced overall and within every section while preserving the source’s distinct arguments rather than manufacturing mirrored claims."
+  },
+  "publicationCapacityAudit": {
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "sections": [
+      {
+        "sectionId": "inference-and-terms",
+        "pro": 1,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Each side has one selected move in this section, so no fourth-row authorization is needed."
+      },
+      {
+        "sectionId": "machines-and-exaptation",
+        "pro": 1,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Each side has one selected move in this section, so no fourth-row authorization is needed."
+      },
+      {
+        "sectionId": "experiments-and-matching",
+        "pro": 1,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Each side has one selected move in this section, so no fourth-row authorization is needed."
+      },
+      {
+        "sectionId": "descent-and-explanation",
+        "pro": 1,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Each side has one selected move in this section, so no fourth-row authorization is needed."
+      },
+      {
+        "sectionId": "testing-and-probability",
+        "pro": 1,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Each side has one selected move in this section, so no fourth-row authorization is needed."
+      }
+    ],
+    "allSectionsWithinCapacity": true,
+    "allFourthRowsPreauthorized": true
+  },
+  "moderatorContextAudit": {
+    "protocolId": "editor-standing-principal-replies-v1",
+    "contextOnlyParticipants": [
+      "Pat Flynn"
+    ],
+    "primaryRepliesRemainEligible": true,
+    "noModeratorMoveSelected": true,
+    "allSelectedEvidenceOwnedByAssignedPrimarySpeaker": true,
+    "questioningAsymmetryTreatment": "Flynn frequently frames and redirects the exchange, but none of his efficiency objections, autobiography or evaluations are credited; only each principal’s own answer is selected, and substantive prior prompts are recorded.",
+    "moves": [
+      {
+        "moveId": "behe-purposeful-arrangement",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "Michael Behe owns the selected clauses in events 475–542; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": {
+          "startEvent": 451,
+          "endEvent": 474,
+          "summary": "Flynn asks Behe to sketch his empirical criticism and design case for the audience."
+        }
+      },
+      {
+        "moveId": "swamidass-belief-versus-warrant",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "S. Joshua Swamidass owns the selected clauses in events 569–617; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": {
+          "startEvent": 557,
+          "endEvent": 568,
+          "summary": "Flynn asks Swamidass to explain his scientific disagreement with Behe."
+        }
+      },
+      {
+        "moveId": "behe-mousetrap-flagellum",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "Michael Behe owns the selected clauses in events 942–1017; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": null
+      },
+      {
+        "moveId": "swamidass-exaptation-and-mechanisms",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "S. Joshua Swamidass owns the selected clauses in events 1039–1237; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": null
+      },
+      {
+        "moveId": "behe-matching-and-experiments",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "Michael Behe owns the selected clauses in events 1255–1390; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": {
+          "startEvent": 1254,
+          "endEvent": 1254,
+          "summary": "Flynn gives Behe the floor to answer the exaptation challenge."
+        }
+      },
+      {
+        "moveId": "swamidass-rearrangement-and-intermediates",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "S. Joshua Swamidass owns the selected clauses in events 1330–1433; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": null
+      },
+      {
+        "moveId": "swamidass-partial-explanation",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "S. Joshua Swamidass owns the selected clauses in events 1723–1748; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": null
+      },
+      {
+        "moveId": "behe-descent-not-origin",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "Michael Behe owns the selected clauses in events 1749–1776; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": null
+      },
+      {
+        "moveId": "behe-cooperation-comparative-difficulty",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "Michael Behe owns the selected clauses in events 2086–2161; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": {
+          "startEvent": 2081,
+          "endEvent": 2085,
+          "summary": "Flynn invites Behe to respond after discussion of substantive published replies."
+        }
+      },
+      {
+        "moveId": "swamidass-birthday-paradox",
+        "hostArgumentNotCredited": true,
+        "scoredClaimOwnership": "S. Joshua Swamidass owns the selected clauses in events 2167–2209; first-person continuity, named address or the retained-floor handoff identifies the voice, while Flynn’s independent reasoning is excluded.",
+        "moderatorPrompt": null
+      }
+    ]
+  }
+}

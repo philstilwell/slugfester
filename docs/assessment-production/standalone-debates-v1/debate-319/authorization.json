@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Complete public English captions, original audio checked locally, independent subscription reviews. No paid call planned. Estimate and report any new cost before spending."
+  },
+  "authorizedAt": "2026-12-19T18:07:20.705Z",
+  "userAuthorization": "The editor submitted https://www.youtube.com/watch?v=00L5hYalSUk in this coordinating chat under standing instructions to add one debate through verified publication.",
+  "repositoryBaseline": {
+    "head": "a17e3013a29465799153eaacbb3669e9307f1ced",
+    "originMain": "a17e3013a29465799153eaacbb3669e9307f1ced",
+    "branch": "codex/debate-00L5hYalSUk",
+    "workingCopyRoot": "/private/tmp/slugfester-00L5hYalSUk.BOGJIys3",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Clean isolated checkout on verified origin/main. The original working folder remains untouched."
+  },
+  "identity": {
+    "debateNumber": "319",
+    "debateId": "behe-swamidass-irreducible-complexity-2020",
+    "videoId": "00L5hYalSUk",
+    "title": "Michael Behe vs S. Joshua Swamidass — Does Irreducible Complexity Support Design? (2020)",
+    "label": "Irreducible complexity and design",
+    "motion": "Does irreducible complexity in molecular machines provide scientific evidence of intelligent design?",
+    "pro": {
+      "speaker": "Michael Behe",
+      "position": "The need for coordinated parts supports a scientific inference to design"
+    },
+    "con": {
+      "speaker": "S. Joshua Swamidass",
+      "position": "The need for coordinated parts does not establish that inference"
+    },
+    "eventYear": 2020,
+    "canonicalUrl": "https://www.youtube.com/watch?v=00L5hYalSUk",
+    "sourceTitle": "Debate on Intelligent Design: Dr. Michael Behe and Dr. Joshua Swamidass",
+    "topicCategory": "evolution-origins-life",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "00L5hYalSUk",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Pat Flynn"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 60800,
+        "endMs": 4423679,
+        "durationMs": 4362879
+      },
+      "requiredReaderDisclosure": "We assess only Michael Behe and S. Joshua Swamidass, including their replies to host Pat Flynn. Flynn’s own arguments count for neither side. We exclude the introductions, book promotions and unclear speech. Each guest is judged only on points he had a chance to address.",
+      "scopeInterpretation": "Guest turns from Swamidass’s first answer through Behe’s closing remarks. Background gives context. The issue is whether the examples establish a scientific case for design. Both accept divine creation and common ancestry. Preserve the distinction between selection alone and evolutionary explanations more broadly."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-319",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/behe-swamidass-irreducible-complexity-2020.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/behe-swamidass-irreducible-complexity-2020.js",
+    "generated site output for this addition"
+  ]
+}
