@@ -2,6 +2,7 @@
 // Each entry has a public biographical source checked on the recorded review date.
 export const biographyReviewDate = "2026-09-05";
 const entries = [
+  ["Paul Davies", "Paul Davies is a theoretical physicist, cosmologist and science writer at Arizona State University. His research explores the early universe, the quantum properties of black holes and the nature of time. He also studies how life began.", "https://newsroom.asu.edu/experts/paul-davies", "2026-12-18"],
   ["Emily Qureshi-Hurst", "Emily Qureshi-Hurst is a philosopher of religion and science at the University of Oxford. She studies the relationship between modern physics and Christianity. Her research also explores the many-worlds interpretation of quantum mechanics.", "https://www.theology.ox.ac.uk/people/dr-emily-qureshi-hurst", "2026-12-18"],
   ["Michael Behe", "Michael Behe is a biochemist at Lehigh University who studies the evolution of complex systems in cells. In Darwin’s Black Box, he introduced the concept of irreducible complexity as part of his argument for intelligent design.", "https://bio.cas.lehigh.edu/faculty-staff/michael-behe", "2026-12-18"],
   ["Emerson Green", "Emerson Green hosts the podcasts Counter Apologetics and Walden Pod. On Counter Apologetics, he examines atheism and arguments for religious belief. On Walden Pod, he explores philosophy, science, and culture, often returning to questions about consciousness.", "https://emersongreenblog.wordpress.com/about/", "2026-12-15"],
