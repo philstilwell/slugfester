@@ -809,7 +809,7 @@ export const interlocutorAvatars = [
   {
     name: "S. Joshua Swamidass",
     src: `${avatarBasePath}/s-joshua-swamidass.webp`,
-    aliases: ["S. Joshua Swamidass"]
+    aliases: ["S. Joshua Swamidass", "Joshua Swamidass"]
   },
   {
     name: "John Dominic Crossan",
@@ -1015,6 +1015,11 @@ export const interlocutorAvatars = [
     name: "Emerson Green",
     src: `${avatarBasePath}/emerson-green.webp`,
     aliases: ["Emerson Green"]
+  },
+  {
+    name: "Michael Behe",
+    src: `${avatarBasePath}/michael-behe.webp`,
+    aliases: ["Michael Behe", "Michael J. Behe"]
   }
 ];
 
