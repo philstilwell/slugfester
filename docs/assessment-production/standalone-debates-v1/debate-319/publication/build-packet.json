@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "319",
+  "debateId": "behe-swamidass-irreducible-complexity-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-319/inventory/inventory.json",
+      "sha256": "a31e325c5ac4d2a78bddb417195789e47258e8f29a3768a2c161e8a394afe739",
+      "bytes": 107930
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-319/score-pass/output.json",
+      "sha256": "4f9ec6b897f049abb9c040ed12fdebbdf78623069a902917654524a693a17d58",
+      "bytes": 14232
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-319/publication/skeleton.json",
+      "sha256": "f160f0daf712931246687e04846e7e7a9a1f9b3b37ca29177a6d5c90a2b7cdf4",
+      "bytes": 11069
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-319/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
