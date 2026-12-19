@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "318",
+  "debateId": "williams-holland-gospel-details-2026",
+  "videoId": "bai9Wzb9lNI",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/manifest.json",
+      "sha256": "b1275ca0b0f73f0283dc0e4de69639a0bdb67d774d3cd39eb65668e1c1adace9",
+      "bytes": 10863
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/authorization.json",
+      "sha256": "f14cb20d051712b1af2077f222aed856893dfd1ae16d5398b0ba2f6f47c0413a",
+      "bytes": 5469
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/source/source-lock.json",
+      "sha256": "289f49d18c721a74798303230815bac3471850326c2991244829d7fcabdd4bbd",
+      "bytes": 29265
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-bai9Wzb9lNI/full-indexed-transcript.txt",
+      "sha256": "bd8c7eb25d4a863a873157c5b93d6accc9375d65e6d641c936d1cccfeafd6c40",
+      "bytes": 106474
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/source/assessment-source-notes.md",
+      "sha256": "57d77166e5bd290ea5eea2872d0ea9d7c136f44d98c69fe425b29bec725a60f4",
+      "bytes": 5868
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/inventory/inventory.json",
+      "sha256": "a47d06530ec341527482757a10dfcd3aae9b1a4ebc44f642b809c6537afd8656",
+      "bytes": 157847
+    }
+  },
+  "review": {
+    "coverageAndGaps": "Read all 2347 timed events of the supplied English edit through both closing answers, credits and music. Checked the matching English track and gaps against the audio. Overlapping end times do not determine speakers. Neither lead-in, promotions nor trailing music removes a material answer. The restricted time for the birth reply and unequal final opportunity are explicit. No source gap remains material to either case.",
+    "speakerAnchors": "Brierley names Tom and Peter. Holland speaks of his Roman history, Muhammad and his change of perspective. Williams discusses his own research on Luke and turns to Tom by name. Verified interjections and answers by voice, first-person continuity and direct address, with visible handoff checks on the client kings, census, Paul, monotheism and bodily resurrection. Only their own reasoning enters, including answers to third parties.",
+    "audioMethod": "AI listening to overlapping original English audio windows logged in source/caption-integrity-review.json. Compared the indexed captions, the full turns and immediate replies against that recording, including every selected span regardless of confidence. Additional video checks recorded in validation/attribution-trace.json. No human attestation, paid transcription or replacement of the original track.",
+    "issues": [
+      {
+        "location": "0–236, 876–888, 1653–1672 and 2336–2346 • Brierley and introductions",
+        "finding": "The trailer repeats remarks, two appeals divide the discussion and the final captions corrupt both names. Holland describes past skepticism in his introduction.",
+        "basis": "The introduction and subsequent direct addresses establish names. The repeated material, biography, promotions and sign-off provide no scored premises or missed opportunities.",
+        "action": "excluded",
+        "instruction": "0–68, 196–222 and 2336 onward. Brierley names Holland and Peter J. Williams. Ignore garbled school, job and credit text, including “Convoland and Killian”. The trailer is not another exchange.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "237–469 • Holland then Williams",
+        "finding": "Gore, Plenny, Tastas and illusions distort the Roman survey. The worship test contains a misleading negative. Can’t Trust reverses a title, and words about Josephus report a scholar’s proposal.",
+        "basis": "Holland’s list distinguishes possible sources. Williams picks it up after Peter is addressed. Singing and refusal of imperial worship support his limited inference independently of the garbled test. He expressly hedges his paraphrase. No conclusion rests on a title.",
+        "action": "corrected",
+        "instruction": "114–174 and 237–469. Holland’s earlier skepticism is autobiographical. Retain his qualifications on Suetonius and Josephus. The references are to Gaul, Tacitus, Pliny and allusions, not caption spellings or illusions. At 357 Williams takes over. Treat the test of worship in 420–431 only as his inference from refusal of imperial worship. Exclude the garbled test wording. His book is Can We Trust the Gospels? At 438 the negative title is a caption error. At 453–465 he paraphrases a proposal about Josephus with limited assent.",
+        "affectedMoveIds": [
+          "holland-external-attestation-baseline",
+          "williams-external-sources-and-early-worship",
+          "williams-monotheism-distinguishes-jesus"
+        ]
+      },
+      {
+        "location": "480–611 • Williams, Holland and Brierley",
+        "finding": "A thank-you interrupts the answer on genre. 530 and 542 run speakers together and the year in the comparison is unreliable.",
+        "basis": "The acknowledgment of the translation, comparison to Plutarch, ensuing question and first-person return to the Gospels locate the boundaries. The time comparison needs relative distance alone.",
+        "action": "narrowed",
+        "instruction": "480–694. Holland’s thanks are incidental. At 505 he takes over from Williams and ends at “think of” in 530. At 542 the host finishes first. Keep only the timing comparison, not the isolated year at 550. At 633–644 exclude other voices on client kings and the host’s paraphrase. Williams resumes with speech patterns. Brierley supplies fabrication and exaggeration at 693–694. Neither expression establishes Holland’s charge. Do not infer deception.",
+        "affectedMoveIds": [
+          "williams-selective-biography-category",
+          "holland-jesus-focused-biography",
+          "holland-setting-fit-but-local-errors",
+          "williams-local-knowledge-and-speech-patterns"
+        ]
+      },
+      {
+        "location": "623–716 • Williams, Holland and Brierley",
+        "finding": "The client kings and the host’s paraphrase interrupt Williams. Fabrication and exaggeration sound like a challenge by Holland in the text.",
+        "basis": "Audio and the 1312–1349 second video separate the interjection from Williams’s two steps. Brierley introduces the strong language. Holland’s ensuing example concerns ordinary errors. Exclude the interruption, paraphrase and attribution of deception.",
+        "action": "excluded",
+        "instruction": "480–694. Holland’s thanks are incidental. At 505 he takes over from Williams and ends at “think of” in 530. At 542 the host finishes first. Keep only the timing comparison, not the isolated year at 550. At 633–644 exclude other voices on client kings and the host’s paraphrase. Williams resumes with speech patterns. Brierley supplies fabrication and exaggeration at 693–694. Neither expression establishes Holland’s charge. Do not infer deception.",
+        "affectedMoveIds": [
+          "williams-local-knowledge-and-speech-patterns",
+          "holland-birth-narrative-tensions",
+          "holland-poetry-josephus-and-augustus",
+          "holland-scriptural-shaping-with-sincerity"
+        ]
+      },
+      {
+        "location": "695–875 • Holland",
+        "finding": "The captions garble Polybius, Quirinius, Herod Antipas, the massacre and Suetonius. The AD year is tentative, the end of 809 unfinished and the two proposed literary influences uncertain.",
+        "basis": "The comparison with ancient narrative, approximate decade, different rulers and travel objection are audible. The rebellion in Acts and the imperial contrast are offered as suggestions. No stronger date, objection or claim of dependence is needed.",
+        "action": "corrected",
+        "instruction": "695–875. Polybius is Holland’s comparison. His dating objection concerns a gap of roughly a decade. Exclude the tentative exact AD year and garbled names. The references are to the massacre of the innocents, Quirinius, Herod Antipas and Suetonius. At 809 an unfinished line cannot establish a further objection. His suggestions of borrowing and imperial contrast remain conjectures.",
+        "affectedMoveIds": [
+          "holland-birth-narrative-tensions",
+          "holland-poetry-josephus-and-augustus",
+          "williams-lukan-care-and-matthean-knowledge",
+          "williams-census-complexity-and-open-solutions",
+          "holland-special-pleading-objection",
+          "williams-charitable-uncertainty-reply"
+        ]
+      },
+      {
+        "location": "889–1021 • Williams and Brierley",
+        "finding": "Artistic hole, interrupted material about Herod’s reputation, confused ranks and names and a host summary can overstate Williams’s answer or fabricate an omission.",
+        "basis": "The first-person limit on time precedes the argument about artistic unity, care and succession. Williams stresses first, accepts the force of Josephus and calls this a major problem. No unspoken reconciliation is assumed. Exclude the interruption and corrupted details.",
+        "action": "narrowed",
+        "instruction": "889–1083. Williams explicitly limits his reply for time. At 898 the point is artistic unity. Exclude the interjection around 928–933, garbled ranks, names, self-corrections and the broken fragment at 1060. Williams offers possibilities, preserves Josephus’s chronology and calls this a major difficulty. The benefit-of-the-doubt formulation belongs to Brierley. Holland raises special pleading at 1023. Williams’s draw is conditional, not a settled probability or an admission that the accounts conflict.",
+        "affectedMoveIds": [
+          "williams-lukan-care-and-matthean-knowledge",
+          "williams-census-complexity-and-open-solutions",
+          "holland-special-pleading-objection",
+          "williams-charitable-uncertainty-reply"
+        ]
+      },
+      {
+        "location": "1022–1083 • Holland then Williams",
+        "finding": "The interruption, 50/50 and a broken fragment at 1060 risk turning an illustration into a concession or a probability.",
+        "basis": "Holland’s claim is special pleading. Williams repeats let’s say, disclaims a necessary conflict and allows future information. His graded uncertainty survives removal of the number and garbled fragment.",
+        "action": "narrowed",
+        "instruction": "889–1083. Williams explicitly limits his reply for time. At 898 the point is artistic unity. Exclude the interjection around 928–933, garbled ranks, names, self-corrections and the broken fragment at 1060. Williams offers possibilities, preserves Josephus’s chronology and calls this a major difficulty. The benefit-of-the-doubt formulation belongs to Brierley. Holland raises special pleading at 1023. Williams’s draw is conditional, not a settled probability or an admission that the accounts conflict.",
+        "affectedMoveIds": [
+          "williams-census-complexity-and-open-solutions",
+          "holland-special-pleading-objection",
+          "williams-charitable-uncertainty-reply"
+        ]
+      },
+      {
+        "location": "1084–1315 • Holland and Williams",
+        "finding": "A discussion of shaping can sound like a claim of fabrication. Backineer garbles Williams’s concession and 1291 joins his voice to Holland’s.",
+        "basis": "Holland distinguishes sincere interpretation from accuracy and argues against wholesale invention. Williams explicitly agrees, allows some literary fitting, and ends at ready for him. Footage at 2670–2698 seconds and the audible change locate Holland's turn on Paul.",
+        "action": "corrected",
+        "instruction": "1084–1333. Holland allows sincere theological shaping, then explicitly treats wholesale invention as unlikely. Williams agrees at 1218. At 1289 Williams allows literary construction of some details. At 1291 Williams ends with “ready for him” and Holland takes over on Paul’s excitement.",
+        "affectedMoveIds": [
+          "holland-scriptural-shaping-with-sincerity",
+          "holland-wholesale-invention-unlikely",
+          "williams-extraordinary-teaching-and-symbolic-fit",
+          "holland-paul-shows-early-scriptural-excitement"
+        ]
+      },
+      {
+        "location": "1316–1318 • unidentified speaker",
+        "finding": "The caption marker and initial source labels suggest the host made a single-figure timing estimate. The handoff does not establish that ownership securely.",
+        "basis": "Rechecked 2730–2751 seconds against the surrounding audio. The timing aside is unnecessary. The explicit inventory correction supersedes the label for everyone. Paul’s evidence and earlier material stand without the estimate. No precision or omission inference.",
+        "action": "excluded",
+        "instruction": "Treat 1316–1318 as an excluded timing aside of uncertain ownership. Do not attribute it to the host or either guest, and give no credit or penalty for that precise estimate.",
+        "affectedMoveIds": [
+          "holland-wholesale-invention-unlikely",
+          "williams-extraordinary-teaching-and-symbolic-fit",
+          "holland-paul-shows-early-scriptural-excitement",
+          "holland-early-belief-not-event-proof",
+          "williams-strong-noncoercive-resurrection-case"
+        ]
+      },
+      {
+        "location": "1334–1516 • Brierley, Holland and Williams",
+        "finding": "The crucifixion premise is Brierley’s. Every new bow corrupts a scriptural reference. A quip and the next question touch adjacent answers.",
+        "basis": "Holland speaks of belief and Augustus. Audio, the 2919–2956 second footage and the undamaged repetition identify Williams’s monotheism argument and every knee. Holland resumes on earthly power. Exclude the damaged quote, quip and Another. At 1522 Brierley finishes naming Peter before Williams starts.",
+        "action": "corrected",
+        "instruction": "1334–1543. Brierley supplies the crucifixion prompt. Holland affirms early sincere belief, distinguishes it from the event and uses Augustus as a comparison. Williams introduces the monotheism objection at 1409. The reference in Philippians concerns every knee bowing. Exclude damaged quotation wording, the interjection at 1438 and the host’s next question beginning with Another at 1516.",
+        "affectedMoveIds": [
+          "holland-early-belief-not-event-proof",
+          "williams-monotheism-distinguishes-jesus",
+          "holland-augustus-and-jesus-social-recalibration",
+          "williams-priors-shape-supernatural-possibility",
+          "williams-strong-noncoercive-resurrection-case",
+          "holland-narrated-alternatives-and-persistent-disbelief",
+          "williams-bodily-resurrection-doubt-and-reasons"
+        ]
+      },
+      {
+        "location": "1544–1690 • Holland quoting an audience member",
+        "finding": "The challenge in the first person comes from a woman recalled by Holland. His former position, later conditional explanation and damaged asides could be read as a present denial.",
+        "basis": "He recounts his own change after the question. Keep the remarks on historical perspective separate from the later discussion of religious success. No weight for the quoted challenge, garbled words or promotion.",
+        "action": "narrowed",
+        "instruction": "1544–1690. The woman in Holland’s recollection supplies her own challenge. His former materialism is not a current categorical exclusion of miracles. Ignore garbled asides at 1647 and 1675 and all promotional material.",
+        "affectedMoveIds": [
+          "williams-priors-shape-supernatural-possibility",
+          "holland-prior-objectivity-was-not-neutral",
+          "holland-narrated-alternatives-and-persistent-disbelief",
+          "holland-materialist-success-versus-truth"
+        ]
+      },
+      {
+        "location": "1691–1835 • Williams, Holland and Brierley",
+        "finding": "Ruled out is ambiguous. A claim of sincerity overlaps Holland’s short Paul comment. The change to Williams runs into 1797.",
+        "basis": "Williams explicitly denies compulsion while offering a missing body as a premise. Holland presents alternatives and persistent doubt without endorsing a scenario. Brierley supplies the sincerity prompt. Audio and 3735–3765 second footage anchor Williams’s bodily reading of Romans and his agreement about doubt.",
+        "action": "narrowed",
+        "instruction": "1691–1835. Williams says evidence is strong but not coercive. His missing body is an argued premise. Holland considers possible misidentification and removal without asserting either happened. Never use the ambiguous “ruled out” alone as denial of resurrection. The sincerity prompt at 1788–1793 belongs to Brierley. Williams begins after the prompt at 1797. His claim about Paul concerns bodily resurrection. Both recognize doubt in the narratives.",
+        "affectedMoveIds": [
+          "williams-strong-noncoercive-resurrection-case",
+          "holland-narrated-alternatives-and-persistent-disbelief",
+          "williams-bodily-resurrection-doubt-and-reasons",
+          "williams-faith-as-evidence-based-trust"
+        ]
+      },
+      {
+        "location": "1845–1990 • Williams, Brierley, Holland",
+        "finding": "An unreliable Latin derivation, a conditional materialist perspective, the host’s alternative, broken handoff and hypothetical atheist speech could assign the wrong commitments.",
+        "basis": "Williams’s example of relational trust stands independently. Holland describes a perspective and poses questions. Brierley introduces usefulness. The later illustration cannot establish Holland’s atheism.",
+        "action": "narrowed",
+        "instruction": "1845–1990. Exclude corrupted Latin. Holland takes a materialist perspective conditionally. Brierley introduces usefulness versus truth. Holland poses alternatives without choosing between them. At 1966 omit the garbled handoff. The atheist speech is an illustration, not Holland’s own declaration.",
+        "affectedMoveIds": [
+          "williams-faith-as-evidence-based-trust",
+          "holland-materialist-success-versus-truth"
+        ]
+      },
+      {
+        "location": "2001–2205 • Williams then Holland",
+        "finding": "The teenage theory is disowned. Marcian, cannon and Oregon distort the discussion. A broken list, interruption and a confused negative affect the Marcion passage.",
+        "basis": "Williams describes scriptural openings and dispersed recognition. Holland disowns his teenage account at 2077–78. His history of the challenge to the church and its tests of authenticity remains intelligible without the broken list, correction or the 2126–2130 negative. Treat repaired names as paraphrase only.",
+        "action": "corrected",
+        "instruction": "2001–2286. Williams argues for early claims to authority and dispersed recognition. Holland disowns his teenage theory. Marcion, canon and Origen are the relevant names or terms. Exclude the broken list and intervening correction at 2097–2103, and the unstable negative at 2126–2130. At 2214 Williams explicitly allows error. At 2254 Holland takes over with two possibilities. Ignore the garbled duration at 2286.",
+        "affectedMoveIds": [
+          "williams-early-authority-and-dispersed-recognition",
+          "holland-canon-as-early-stress-test",
+          "williams-attribution-and-careful-transmission"
+        ]
+      },
+      {
+        "location": "2214–2286 • Williams then Holland",
+        "finding": "The two delay answers abut. The apparent duration several days some time is unusable.",
+        "basis": "Williams allows error and offers conditional links to the first generation. Holland begins two possibilities at 2254. Keep both answers distinct from the audience question, omit the broken duration and do not infer that either took a fixed date.",
+        "action": "narrowed",
+        "instruction": "2001–2286. Williams argues for early claims to authority and dispersed recognition. Holland disowns his teenage theory. Marcion, canon and Origen are the relevant names or terms. Exclude the broken list and intervening correction at 2097–2103, and the unstable negative at 2126–2130. At 2214 Williams explicitly allows error. At 2254 Holland takes over with two possibilities. Ignore the garbled duration at 2286.",
+        "affectedMoveIds": [
+          "williams-attribution-and-careful-transmission",
+          "holland-delay-from-expectation-and-expansion"
+        ]
+      },
+      {
+        "location": "2287–2335 • Brierley, Williams and Holland",
+        "finding": "The short last word could be taken as a reply against Williams or a concession through silence.",
+        "basis": "Williams argues for personal disclosure in response to a question from the audience. Holland declines to explain divine motives. The recording gives him a brief last word only. No opposing inference, missing reply penalty or balancing move.",
+        "action": "excluded",
+        "instruction": "2296–2335. Williams argues for disclosure in a person. Holland’s final refusal to speculate about God’s motives neither accepts nor refutes that argument. They do not receive equal time for this question.",
+        "affectedMoveIds": [
+          "williams-disclosure-through-person-and-testimony"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "holland-external-attestation-baseline",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 237,
+        "endEvent": 344,
+        "startMs": 501599,
+        "endMs": 733760,
+        "respondsToIds": [],
+        "audioAndContext": "Holland answers the call to Tom with his Roman comparison in Gaul, distinguishes possible attestations from firmer ones, and explicitly rejects the claim that no such figure existed. He gives no blanket assurance about particular stories.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "williams-external-sources-and-early-worship",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 357,
+        "endEvent": 469,
+        "startMs": 755679,
+        "endMs": 990959,
+        "respondsToIds": [
+          "holland-external-attestation-baseline"
+        ],
+        "audioAndContext": "After Brierley turns to Peter, Williams explicitly takes up Tom’s sources. He distinguishes what Tacitus reports about the execution from Pliny’s account of Christians singing. He qualifies his assent to the Josephus reading. The test wording and mistaken book title do no work.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "williams-selective-biography-category",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 480,
+        "endEvent": 504,
+        "startMs": 1009519,
+        "endMs": 1062000,
+        "respondsToIds": [],
+        "audioAndContext": "Williams answers the biography question, praises Tom’s translation, and resumes after the short thanks. His comparison with lives and emphasis on the passion support a broad category with selective coverage.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-jesus-focused-biography",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 505,
+        "endEvent": 530,
+        "startMs": 1059599,
+        "endMs": 1117280,
+        "respondsToIds": [
+          "williams-selective-biography-category"
+        ],
+        "audioAndContext": "Holland asks whether Williams agrees with a difference from other lives, contrasts their contextual digressions with Jesus at the center, and recognizes the Baptist exception. Stop at think of before the host’s question.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-setting-fit-but-local-errors",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 542,
+        "endEvent": 611,
+        "startMs": 1136719,
+        "endMs": 1288479,
+        "respondsToIds": [],
+        "audioAndContext": "Brierley finishes first. Holland then describes his own work on Muhammad, accepts the fit with Roman rule and daily conditions, and shifts to problems close up, including the birth and Barabbas. The relative distance matters, not a disputed year.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-local-knowledge-and-speech-patterns",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 623,
+        "endEvent": 683,
+        "startMs": 1306000,
+        "endMs": 1415359,
+        "respondsToIds": [
+          "holland-setting-fit-but-local-errors"
+        ],
+        "audioAndContext": "Williams takes two steps. He names geography, jobs and tax collectors, then resumes after the client kings and host interruptions to describe recurring speech and naming layers. This engages Holland’s broad versus local distinction without adopting the host’s later wording.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-birth-narrative-tensions",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 736,
+        "endEvent": 804,
+        "startMs": 1513039,
+        "endMs": 1658640,
+        "respondsToIds": [],
+        "audioAndContext": "After the question ends, Holland sets the birth accounts alongside each other, then ties the rough interval between Herod and the census to jurisdiction and the rule about ancestral travel. His objection survives without the tentative year or unfinished remark.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "holland-poetry-josephus-and-augustus",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 814,
+        "endEvent": 875,
+        "startMs": 1670959,
+        "endMs": 1808959,
+        "respondsToIds": [],
+        "audioAndContext": "Holland’s repeated first-person suggestions connect the tax rebellion in Acts with a possible source in Josephus and contrast imperial reach with an obscure birth. His frame is poetic purpose, with dependence and intent still conjectural.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "williams-lukan-care-and-matthean-knowledge",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 889,
+        "endEvent": 956,
+        "startMs": 1836319,
+        "endMs": 1984880,
+        "respondsToIds": [
+          "holland-birth-narrative-tensions",
+          "holland-poetry-josephus-and-augustus"
+        ],
+        "audioAndContext": "Williams explicitly restricts his reply for time. He moves from Luke’s care and tax-aware audience to the uncertainty of succession under Herod’s changing will in Matthew. These support taking the reports seriously. Brierley’s news aside supplies no support.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-census-complexity-and-open-solutions",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 961,
+        "endEvent": 994,
+        "startMs": 1989919,
+        "endMs": 2068560,
+        "respondsToIds": [
+          "holland-birth-narrative-tensions"
+        ],
+        "audioAndContext": "Williams emphasizes first in Luke, keeps Josephus’s account of the transfer and rebellion intact, and allows several possibilities. At 1007–1021 he endorses no particular solution and calls the problem major. The host supplies the benefit-of-the-doubt formula.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-special-pleading-objection",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1023,
+        "endEvent": 1050,
+        "startMs": 2120479,
+        "endMs": 2179279,
+        "respondsToIds": [
+          "williams-census-complexity-and-open-solutions"
+        ],
+        "audioAndContext": "Brierley returns to Tom. Holland points to very fine adjustments and ordinary ancient mistakes to challenge the motivation behind reconciliations. This does not establish that Williams chose a date or a particular solution.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "williams-charitable-uncertainty-reply",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 1053,
+        "endEvent": 1083,
+        "startMs": 2183520,
+        "endMs": 2251760,
+        "respondsToIds": [
+          "holland-special-pleading-objection"
+        ],
+        "audioAndContext": "Williams begins with let’s say and immediately disclaims a necessary contradiction. He recognizes Josephus’s fuller account and distinguishes high confidence from fact in answering special pleading. Neither a fixed probability nor acceptance of a conflict follows.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-scriptural-shaping-with-sincerity",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1084,
+        "endEvent": 1130,
+        "startMs": 2249839,
+        "endMs": 2350959,
+        "respondsToIds": [],
+        "audioAndContext": "Holland turns from the census exchange to Paul rereading scripture after his experience, then to David and prophecy. He expressly distinguishes sincere fulfillment reasoning from fabrication and leaves historical error possible.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "holland-wholesale-invention-unlikely",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1149,
+        "endEvent": 1215,
+        "startMs": 2389760,
+        "endMs": 2527119,
+        "respondsToIds": [],
+        "audioAndContext": "In answer to Brierley, Holland compares the difficulty of invention with transmission of an extraordinary life and teaching, citing echoes in Paul. This supports authentic tradition while preserving his earlier doubts about details.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "williams-extraordinary-teaching-and-symbolic-fit",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 1218,
+        "endEvent": 1290,
+        "startMs": 2527520,
+        "endMs": 2678399,
+        "respondsToIds": [
+          "holland-wholesale-invention-unlikely"
+        ],
+        "audioAndContext": "Williams explicitly agrees and builds on Holland, moves from the density of the sayings to Passover and the tree parallel, and grants that some writing could have been shaped to fit. His final clause runs to ready for him.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "holland-paul-shows-early-scriptural-excitement",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1291,
+        "endEvent": 1315,
+        "startMs": 2676159,
+        "endMs": 2738719,
+        "respondsToIds": [],
+        "audioAndContext": "After Williams finishes ready for him, Holland adds his own reading of Paul’s excitement, the tree echo and the supper tradition. The claim of material earlier than Paul ends before the uncertain short interval estimate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-early-belief-not-event-proof",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1371,
+        "endEvent": 1407,
+        "startMs": 2845760,
+        "endMs": 2927760,
+        "respondsToIds": [],
+        "audioAndContext": "Holland answers the host’s crucifixion comparison by distinguishing what the followers believed from what a life reporting exaltation can establish. He invokes the spread of Christianity and Suetonius on Augustus. Brierley’s premise remains context.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "williams-monotheism-distinguishes-jesus",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 1409,
+        "endEvent": 1437,
+        "startMs": 2927760,
+        "endMs": 2987599,
+        "respondsToIds": [
+          "holland-early-belief-not-event-proof"
+        ],
+        "audioAndContext": "Williams asks for a distinction between adding gods and identifying Jesus with the one God. His example uses Isaiah in Philippians. He challenges the kind of comparison without claiming the difference proves resurrection.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "holland-augustus-and-jesus-social-recalibration",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1441,
+        "endEvent": 1516,
+        "startMs": 2988800,
+        "endMs": 3162319,
+        "respondsToIds": [
+          "williams-monotheism-distinguishes-jesus"
+        ],
+        "audioAndContext": "Holland distinguishes the kingdom and earthly authority, then expressly returns to Augustus. He locates a parallel in accounts of social transformation even given the different religious settings. Stop before Brierley’s next question.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-priors-shape-supernatural-possibility",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 1522,
+        "endEvent": 1541,
+        "startMs": 3171040,
+        "endMs": 3213280,
+        "respondsToIds": [],
+        "audioAndContext": "Williams answers the audience question first, using someone who already accepts earlier divine action to explain what seems possible. His two perspectives are expressly comparable. This is his example, independent of Holland’s memoir.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-prior-objectivity-was-not-neutral",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1544,
+        "endEvent": 1652,
+        "startMs": 3216399,
+        "endMs": 3452639,
+        "respondsToIds": [],
+        "audioAndContext": "Brierley asks Tom about both camps. Holland revisits his own assumption of neutrality, voices another person’s question and describes the change in his historical imagination. His old skepticism does not represent a settled present-day exclusion.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-strong-noncoercive-resurrection-case",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 1691,
+        "endEvent": 1734,
+        "startMs": 3529439,
+        "endMs": 3631760,
+        "respondsToIds": [
+          "holland-early-belief-not-event-proof"
+        ],
+        "audioAndContext": "After Peter is named, Williams pairs strong evidence with a denial of compulsion. Early belief, Paul, a claimed missing body and the pattern around Jesus are his reasons for going beyond sincerity. The comic aside adds nothing.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-narrated-alternatives-and-persistent-disbelief",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1743,
+        "endEvent": 1787,
+        "startMs": 3644319,
+        "endMs": 3740159,
+        "respondsToIds": [
+          "williams-strong-noncoercive-resurrection-case"
+        ],
+        "audioAndContext": "Holland answers the historical-method question with Mary, the guards and continuing disbelief. The possibilities answer the issue of compulsion, which Williams already qualified. Holland does not assert theft, mistaken identity or impossibility.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-bodily-resurrection-doubt-and-reasons",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 1797,
+        "endEvent": 1835,
+        "startMs": 3753679,
+        "endMs": 3835439,
+        "respondsToIds": [
+          "holland-narrated-alternatives-and-persistent-disbelief"
+        ],
+        "audioAndContext": "After the short prompt Williams turns to mortal bodies in Romans and expressly agrees with Tom about narrated doubt. He goes on to examples and reason-giving. The host’s sincerity question and Holland’s shorthand about Paul remain separate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-faith-as-evidence-based-trust",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 1845,
+        "endEvent": 1878,
+        "startMs": 3851839,
+        "endMs": 3928560,
+        "respondsToIds": [],
+        "audioAndContext": "Williams explains his own preference for trust with prior contact in Abraham’s case and ordinary reliance on testimony. The forward-looking element rests on earlier experience. The damaged Latin contributes nothing.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "holland-materialist-success-versus-truth",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 1880,
+        "endEvent": 1928,
+        "startMs": 3929439,
+        "endMs": 4037679,
+        "respondsToIds": [],
+        "audioAndContext": "Holland marks the materialist standpoint as a perspective, appeals to the persistence of religious desire and compares success in answering it. His later rabbit and duck questions do not resolve truth or utility.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-early-authority-and-dispersed-recognition",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 2001,
+        "endEvent": 2057,
+        "startMs": 4178879,
+        "endMs": 4304479,
+        "respondsToIds": [],
+        "audioAndContext": "Williams turns from permission to read widely to the scriptural echoes in the openings and dispersed late second-century recognition. He distinguishes what the works claim from what later authority can decide.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "holland-canon-as-early-stress-test",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 2077,
+        "endEvent": 2157,
+        "startMs": 4336719,
+        "endMs": 4502719,
+        "respondsToIds": [
+          "williams-early-authority-and-dispersed-recognition"
+        ],
+        "audioAndContext": "Holland’s rejection of his teenage theory introduces his own answer to the question about contenders. He explains the selection process, describes the challenge of Marcion and the search for early authenticated accounts. His narrative examples concern appeal. The broken list and unstable negative do not support the argument.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "williams-attribution-and-careful-transmission",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 2214,
+        "endEvent": 2253,
+        "startMs": 4625919,
+        "endMs": 4714319,
+        "respondsToIds": [],
+        "audioAndContext": "Williams begins with the possibility of both accuracy and error. He uses the unobvious names of Mark and Luke, conditional links with the first generation and care with sayings to answer the writing-delay question.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "holland-delay-from-expectation-and-expansion",
+        "speaker": "Tom Holland",
+        "side": "con",
+        "startEvent": 2254,
+        "endEvent": 2284,
+        "startMs": 4713040,
+        "endMs": 4774879,
+        "respondsToIds": [],
+        "audioAndContext": "Holland follows the transmission answer with two possibilities about delay, imminent return in Paul and Greek-speaking communities further afield. Neither possibility constitutes a finding of distortion or a precise time estimate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "williams-disclosure-through-person-and-testimony",
+        "speaker": "Peter J. Williams",
+        "side": "pro",
+        "startEvent": 2296,
+        "endEvent": 2329,
+        "startMs": 4796080,
+        "endMs": 4871520,
+        "respondsToIds": [],
+        "audioAndContext": "Williams answers the last audience question with several kinds of evidence, then specifically argues from human limits and ordinary trust to disclosure in a person. Holland declines speculation in the short final word, with no inference for either side.",
+        "disposition": "verified"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}
