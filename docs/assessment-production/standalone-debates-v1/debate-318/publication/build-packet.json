@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "318",
+  "debateId": "williams-holland-gospel-details-2026",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/inventory/inventory.json",
+      "sha256": "a47d06530ec341527482757a10dfcd3aae9b1a4ebc44f642b809c6537afd8656",
+      "bytes": 157847
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/score-pass/output.json",
+      "sha256": "aa8150b9b5c0f56c36cbe2aead8e6f0cd00aec8cd67526ec47b69f6e2099260a",
+      "bytes": 17024
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/publication/skeleton.json",
+      "sha256": "b7d2a0d52fd1153036f9f4c772f6469c58971aaa6d1432822bc359e5289ff002",
+      "bytes": 13164
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-318/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

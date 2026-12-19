@@ -15227,5 +15227,58 @@ export const debateSummaries = [
         "title": "Scope, moral evidence, and closing grounds"
       }
     ]
+  },
+  {
+    "id": "williams-holland-gospel-details-2026",
+    "number": "318",
+    "title": "Peter J. Williams vs Tom Holland — Can We Trust the Gospels on Disputed Details?",
+    "year": 2026,
+    "label": "Disputed details in the Gospels",
+    "date": "2026-12-19",
+    "duration": "1 hr 9 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bai9Wzb9lNI",
+    "motion": "Does the historical evidence warrant trusting the Gospels on disputed details of Jesus’s life and resurrection?",
+    "summary": "Holland narrowly leads by pressing specific infancy tensions and separating early belief from event proof, while Williams builds a careful cumulative defense of qualified Gospel trust.",
+    "topicCategory": "scripture-jesus-resurrection",
+    "sides": {
+      "pro": {
+        "name": "The evidence supports trust in the disputed accounts",
+        "speaker": "Peter J. Williams",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The evidence leaves important details in doubt",
+        "speaker": "Tom Holland",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 82,
+      "con": 83,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "External attestation and Gospel genre"
+      },
+      {
+        "title": "Setting, speech, and remembered teaching"
+      },
+      {
+        "title": "Birth accounts, chronology, and the census"
+      },
+      {
+        "title": "Scriptural interpretation, divine identity, and social function"
+      },
+      {
+        "title": "Presuppositions and historical outlook"
+      },
+      {
+        "title": "Resurrection, doubt, and evidence-based trust"
+      },
+      {
+        "title": "Canon, writing delay, and divine disclosure"
+      }
+    ]
   }
 ];
