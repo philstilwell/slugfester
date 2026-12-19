@@ -1,4 +1,5 @@
 import "./publication-source-language.test.mjs";
+import "./standing-principal-replies.test.mjs";
 import "./featured-quote-correction.test.mjs";
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -72,6 +73,24 @@ test('published plan replay is portable while active output paths and evidence s
   fs.writeFileSync(path.join(exported,planPath),json(plan));
   fs.appendFileSync(path.join(exported,plan.sourceInputs[0].path),'changed');
   assert.throws(()=>loadPlan(run,planPath),/Changed input/);
+});
+
+test('only published plans can use exact prior tool versions',t=>{
+  const f=fixture(t),tool='scripts/lib/standalone-workflow.mjs';
+  const snapshot='docs/assessment-production/standalone-debates-v1/control-snapshots/dca7765eb5156244436e51a849cc7d724e8c1f2fcf442702e6330127705b0da9/standalone-workflow.mjs';
+  const old=fs.readFileSync(path.join(repository,snapshot),'utf8');
+  f.put(tool,old);
+  f.put(snapshot,old);
+  const plan=prepare(f.run,'primary').plans[0].path;
+  f.put(tool,fs.readFileSync(path.join(repository,tool),'utf8'));
+  assert.throws(()=>loadPlan(f.run,plan),/Changed input/);
+  const registry=JSON.parse(fs.readFileSync(path.join(f.root,REGISTRY)));
+  registry.debates[0].status='published-and-frozen';
+  f.put(REGISTRY,registry);
+  const run=openRun(f.root,'900');
+  loadPlan(run,plan);
+  f.put(snapshot,old+' ');
+  assert.throws(()=>loadPlan(run,plan),/Changed historical tool snapshot/);
 });
 
 test('new publication packets carry hash-pinned writing guidance without rewriting frozen plans',t=>{

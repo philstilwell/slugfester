@@ -173,6 +173,15 @@ export function prepare(run, phase, { dryRun = false } = {}) {
   return { phase, ...metrics, plans:records, packet:packetRec, reader:readerRec };
 }
 
+// The allowlist binds each historical tool to the exact bytes recorded before
+// it changed. Only completed plans can use these copies. Evidence stays live.
+const publishedToolVersions = new Set([
+  'scripts/lib/standalone-workflow.mjs:3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415',
+  'scripts/audit-assessment-production-standalone-v1.mjs:97659a18b55eeff1e25f080c9ca332f679a4b97086105ae952d3813c76277321',
+  'scripts/lib/assessment-editor-scoped-source.mjs:a97ee74f7afc04da1a943494d53a2aadb958618d0ab6296584603fdc5d4f7395',
+  'scripts/lib/standalone-workflow.mjs:dca7765eb5156244436e51a849cc7d724e8c1f2fcf442702e6330127705b0da9',
+]);
+
 export function loadPlan(run, relative) {
   assert(relative.startsWith(run.base+'/'), 'Plan belongs to another debate');
   const plan=readJson(inside(run.root,relative));
@@ -181,12 +190,9 @@ export function loadPlan(run, relative) {
   for(const rec of [...plan.allowedInputs,...plan.sourceInputs,plan.packet]) verify(run.root,rec);
   const published = run.entry.status === 'published-and-frozen';
   for(const rec of plan.toolInputs) {
-    // Completed plans retain the exact tool bytes actually used by reviewers.
-    // Only this versioned control has a historical fallback, never evidence.
-    const historical = published && rec.path === 'scripts/lib/standalone-workflow.mjs' &&
-      rec.sha256 === '3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415';
+    const historical = published && publishedToolVersions.has(`${rec.path}:${rec.sha256}`);
     if(historical && record(run.root,rec.path).sha256 !== rec.sha256) {
-      const snapshot = `docs/assessment-production/standalone-debates-v1/control-snapshots/${rec.sha256}/standalone-workflow.mjs`;
+      const snapshot = `docs/assessment-production/standalone-debates-v1/control-snapshots/${rec.sha256}/${path.basename(rec.path)}`;
       assert.deepEqual({...record(run.root,snapshot),path:rec.path},rec,'Changed historical tool snapshot');
     } else verify(run.root,rec);
   }

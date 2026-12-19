@@ -18,7 +18,7 @@ Append one debate object to `src/data/debates.js` that follows the current repos
 - The current AI Contribution structure and styling.
 - A valid topic category and unique speaker-free label.
 - A separate human-readable position label and frozen person identity for each side: `sides.<side>.name` is the position, while `sides.<side>.speaker` is the interlocutor. Validate both and reject records where the two fields are identical.
-- For a primary-speaker exception, a reader-facing source note that names the excluded host participation and states that neither side was scored on the excluded intervention or its directly dependent replies.
+- Before the first score, name the two assessed debaters, identify excluded third parties by name or role, and state that only the debaters’ own arguments and replies count. Explain any material attribution or opportunity limit. Preserve the approved disclosure verbatim. For older frozen assessments, describe the actual exclusions, including any excluded replies, exactly as originally authorized.
 
 Read every proposed featured quote without its supporting context: it must still express a complete thought and fairly represent the speaker’s point. Reject mid-sentence fragments and excerpts that omit a meaning-changing challenge, condition, or qualification. The context may identify a referent or explain the setting, but must not finish the quotation’s argument. Verify adjacent source sentences before accepting the excerpt; a word-count or exact-substring pass does not establish completeness. Preserve source words and the active contract’s punctuation rules.
 
