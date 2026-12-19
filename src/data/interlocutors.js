@@ -1020,6 +1020,11 @@ export const interlocutorAvatars = [
     name: "Michael Behe",
     src: `${avatarBasePath}/michael-behe.webp`,
     aliases: ["Michael Behe", "Michael J. Behe"]
+  },
+  {
+    name: "Emily Qureshi-Hurst",
+    src: `${avatarBasePath}/emily-qureshi-hurst.webp`,
+    aliases: ["Emily Qureshi-Hurst"]
   }
 ];
 
