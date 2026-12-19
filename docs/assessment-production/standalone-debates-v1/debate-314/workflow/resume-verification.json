@@ -1,0 +1,133 @@
+{
+  "status": "verified",
+  "debateNumber": "314",
+  "debateId": "green-sechler-evil-strong-evidence-2021",
+  "videoId": "qww5LRUkNJ8",
+  "checkedAt": "2026-12-18T23:33:39.463Z",
+  "head": "2bcf0a5d0f3905959b5df59e6f7d480127ef332d",
+  "upstream": "2bcf0a5d0f3905959b5df59e6f7d480127ef332d",
+  "branch": "codex/debate-qww5LRUkNJ8",
+  "priorStage": "source-locked-awaiting-inventory",
+  "priorAssessmentAttempts": 0,
+  "priorScorePasses": 0,
+  "priorOpenIntervals": [],
+  "priorDirectCostUsd": 0,
+  "estimateUsd": 0,
+  "paidAttempts": 0,
+  "initialHandoff": {
+    "path": ".assessment-cache/resume-debate-314/RESUME.md",
+    "sha256": "216ae504ef806086ee10b427d442afacd300140a7a6cc16cf994b0038b3e45db",
+    "bytes": 5345
+  },
+  "reviewerProbe": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-314/workflow/reviewer-availability.json",
+    "sha256": "8c1b18aa0e2ab2948da913b3846f87dad5cc3b72537696919de18d3d4a919e99",
+    "bytes": 899
+  },
+  "manifest": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-314/manifest.json",
+    "sha256": "c955aeddb6a33dbdcf88062bbe4a98fff0c4c48b90f6c9ad3e0b59cdc7cfe3a4",
+    "bytes": 9584
+  },
+  "counts": {
+    "sourceLocks": 12,
+    "controlLocks": 26
+  },
+  "localReadiness": [
+    {
+      "name": "git",
+      "status": "passed"
+    },
+    {
+      "name": "node",
+      "status": "passed"
+    },
+    {
+      "name": "python",
+      "status": "passed"
+    },
+    {
+      "name": "disk",
+      "status": "passed"
+    },
+    {
+      "name": "@playwright/test",
+      "status": "passed"
+    },
+    {
+      "name": "@axe-core/playwright",
+      "status": "passed"
+    },
+    {
+      "name": "chromium",
+      "status": "passed"
+    },
+    {
+      "name": "historical-local-caches",
+      "status": "passed"
+    }
+  ],
+  "priorCompatibility": [
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "status": "passed",
+      "sha256": "296f2c8edccf4058d389276cda2406f437128c1e8027a2564f2e0fceb1161be0"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-calibration-promotion-v1.mjs",
+        "--repository-only"
+      ],
+      "status": "passed",
+      "sha256": "bc08cac67ebfc349cc782115de470d7b53af4badcb251c36151ff8476befd5c1"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-campaign-closure.mjs",
+        "--repository-only"
+      ],
+      "status": "passed",
+      "sha256": "f33a24c6fa603cab61e264f9d2ef9eea4af73c2e0ad442adbcd40984f1125605"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:content-parity:check"
+      ],
+      "status": "passed",
+      "sha256": "26f440cb9ff818d66bec7475797373d6ed20efdc236417cb43be9f80b9590232"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:rhetorical-tags:check"
+      ],
+      "status": "passed",
+      "sha256": "30fc534af5696ae65cfaa1e9a7079800686d43236406846ba57a85c435bd94cf"
+    }
+  ],
+  "scope": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-314/source/editor-scope.json",
+    "sha256": "03c3a0c5fcbc0cb3fbf48333997acadac2aa7e80e2a048946d578be18259f658",
+    "bytes": 1633
+  },
+  "sourceReview": {
+    "events": 1596,
+    "indexReconstructed": true,
+    "retainedIntervals": 14,
+    "excludedIntervals": 15,
+    "contiguousPartition": true,
+    "endMs": 5988000,
+    "findings": "The guest turns run from Sechler’s opening account of loss through his conditional proposal for animal development after death. Green distinguishes evolved function from a designer’s foresight. Sechler grants an evidential difference while disputing its size. Retain both guests’ answers to Dustin, excluding his premises, uncertain statistics and the ambiguous final interjections. No separate closing speeches occur. Caption durations are indexing intervals. No independent listening is claimed."
+  },
+  "execution": "Built-in subscription review in distinct fresh contexts. The controller coordinates checks and does not supply assessment judgments. The local availability probe used no source evidence."
+}

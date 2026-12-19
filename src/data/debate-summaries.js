@@ -15024,5 +15024,58 @@ export const debateSummaries = [
         "title": "Fertility, policy alternatives, and substantive closings"
       }
     ]
+  },
+  {
+    "id": "green-sechler-evil-strong-evidence-2021",
+    "number": "314",
+    "title": "Emerson Green vs Zac Sechler — Is Evil Strong Evidence Against God?",
+    "year": 2021,
+    "label": "The evidential weight of evil",
+    "date": "2026-12-18",
+    "duration": "1 hr 31 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=qww5LRUkNJ8",
+    "motion": "Is evil strong evidence against God?",
+    "summary": "Green’s comparison of what rival explanations predict about animal suffering defeated Sechler’s thoughtful but more speculative defenses, producing an 87–73 result.",
+    "topicCategory": "evil-suffering-hiddenness",
+    "sides": {
+      "pro": {
+        "name": "Evil is strong evidence against God",
+        "speaker": "Emerson Green",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Evil carries some weight against God, but too little to count as strong evidence",
+        "speaker": "Zac Sechler",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 87,
+      "con": 73,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Evidence strength, background beliefs, and updates"
+      },
+      {
+        "title": "Agency, character, and conscious suffering"
+      },
+      {
+        "title": "Teleological suffering, function, foresight, and renewal"
+      },
+      {
+        "title": "Life, evolution, and conditional predictions"
+      },
+      {
+        "title": "Natural order, intervention, and alternative laws"
+      },
+      {
+        "title": "Animal afterlife, development, and compensation"
+      },
+      {
+        "title": "Possibility, probability, specificity, and explanatory cost"
+      }
+    ]
   }
 ];
