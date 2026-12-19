@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "314",
+  "debateId": "green-sechler-evil-strong-evidence-2021",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/inventory/inventory.json",
+      "sha256": "7d3a2939f4cc57c2af413fa8417f40ba04d90b832e0684e43486228e401a16b4",
+      "bytes": 193609
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/score-pass/output.json",
+      "sha256": "2f4251e4f5afb7224bf28a48c6b66c0b143155bc1c6d61d217ef565149b6a87b",
+      "bytes": 23272
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/publication/skeleton.json",
+      "sha256": "a53159f0106a6a5b637780edc6d445967e13ca7a31de17144447cea9c3d83899",
+      "bytes": 16927
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

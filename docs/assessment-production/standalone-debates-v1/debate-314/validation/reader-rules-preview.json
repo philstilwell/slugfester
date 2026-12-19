@@ -1,0 +1,28 @@
+{
+  "status": "passed-reader-facing-rules-with-production-ledger-pending",
+  "diagnostic": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-314/validation/reader-preview/run.json",
+    "sha256": "ef2271cc5728a6c1a6505ba471dea1a66a81b5195ec33c4cfb5e8e6c0ed70974",
+    "bytes": 65099
+  },
+  "candidate": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-314/publication/output.json",
+    "sha256": "3f204c721a6b5ba9f495ffd5649e96d99db628701ec7ed74ecf391d627bc26b8",
+    "bytes": 80536
+  },
+  "findings": [
+    "- debates.313.sections.0.exchanges: must contain no more than 3 items",
+    "- debates.313.sections.0.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.313.sections.1.exchanges.2.pro: must be an object",
+    "- debates.313.sections.2.exchanges: must contain no more than 3 items",
+    "- debates.313.sections.2.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.313.sections.3.exchanges.2.pro: must be an object",
+    "- debates.313.sections.5.exchanges: must contain no more than 3 items",
+    "- debates.313.sections.5.exchanges.3.pro: must be an object",
+    "- debates.313.sections.6.exchanges: must contain no more than 3 items",
+    "- debates.313.sections.6.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.313.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "scope": "The preview in memory checked the complete tagged publication. The only pending requirements depend on the production ledger and its proof of distinct locked moves in the four-row sections and three Sechler-only exchanges. Inspected the adapter conditions in scripts/validate-debates.mjs. Without the ledger the validator requires a pair even where only one guest contributed a new argument. The production validator must pass in full once that ledger is present.",
+  "unexpectedFindings": []
+}

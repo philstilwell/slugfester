@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0-rhetorical-tag-application",
+  "status": "applied-once-and-frozen",
+  "debateNumber": "314",
+  "debateId": "green-sechler-evil-strong-evidence-2021",
+  "originalPublicationPath": "docs/assessment-production/standalone-debates-v1/debate-314/publication/output.json",
+  "preservedPriorOutput": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-314/publication/rhetorical-tag-review-1/preserved-prior-output.json",
+    "sha256": "7a55f0f749274bbc368fb54c6a662011308fa832f9b146944854b1e800a3f996",
+    "bytes": 79816
+  },
+  "evidence": {
+    "after": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/publication/output.json",
+      "sha256": "3f204c721a6b5ba9f495ffd5649e96d99db628701ec7ed74ecf391d627bc26b8",
+      "bytes": 80536
+    },
+    "rhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "3ae043fd74b05d869776f90dda4edb10c4a958f082ea1c4b758ed35d534d9a27",
+      "bytes": 21360
+    },
+    "rhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "d3157b8725937ddfb1e4823c7a6f779569c5dd7d7382d7449c29ab536f320b6f",
+      "bytes": 5766
+    }
+  },
+  "writableShards": [
+    {
+      "shard": 1,
+      "fields": [
+        {
+          "path": "candidate.sections.0.exchanges.1.con.tags",
+          "moveId": "sechler-background-priors-and-moorean-worry",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Equivocation",
+              "url": "https://logfall.com/fallacies/equivocation/",
+              "context": "Sechler shifts strong evidence from suffering's comparative force to whether it overturns a person's overall belief in God."
+            }
+          ]
+        },
+        {
+          "path": "candidate.sections.2.exchanges.0.con.tags",
+          "moveId": "sechler-life-and-goods-beyond-suffering",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Red herring",
+              "url": "https://logfall.com/fallacies/red-herring/",
+              "context": "Sechler lists life's wider goods instead of explaining why particular predatory mechanisms function by harming conscious animals."
+            }
+          ]
+        }
+      ],
+      "writableFieldCount": 2,
+      "attempts": 1,
+      "retries": 0,
+      "method": "Deterministic exact metadata application from authenticated adjudication; no model rewrite."
+    }
+  ],
+  "audit": {
+    "judgmentChanges": 0,
+    "scoreChanges": 0,
+    "moveChanges": 0,
+    "critiqueChanges": 0,
+    "descriptionChanges": 0,
+    "tagChanges": 2,
+    "acceptedTagCount": 2,
+    "maximumWritableFieldsPerShard": 2
+  }
+}

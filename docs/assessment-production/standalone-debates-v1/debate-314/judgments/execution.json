@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0-standalone-judgment-execution",
+  "status": "complete-and-schema-valid",
+  "debateNumber": 314,
+  "debateId": "green-sechler-evil-strong-evidence-2021",
+  "execution": {
+    "model": "gpt-5.6-sol",
+    "displayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "freshContextPerPass": true,
+    "forkTurns": "none",
+    "inventorySha256": "7d3a2939f4cc57c2af413fa8417f40ba04d90b832e0684e43486228e401a16b4",
+    "sharedReader": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-314/workflow/primary/reader.txt",
+      "sha256": "a89383927ad52262505f403717e6236425c0acf211815b3bdfd9689f561bfdeb",
+      "bytes": 363946
+    },
+    "identicalEvidence": true,
+    "mutuallyBlind": true,
+    "concurrent": true,
+    "isolationMethod": "Concurrent fresh contexts read the same evidence under disjoint plans. Separate local session records and all actual tools checked for complete reading and access to allowed material only. Procedural isolation.",
+    "automaticRetries": 0,
+    "directIncrementalCostUsd": 0
+  },
+  "passes": [
+    {
+      "pass": "pass-a",
+      "agent": "/root/primary314a",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-a/output.json",
+      "outputSha256": "b3d5f98a04f65efa1dd77a91d70a41ddf9c9c8ec258e24a5a7546704494cba7e",
+      "judgmentCount": 45,
+      "validationStatus": "passed",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-a/execution.json",
+        "sha256": "22a7ca8bf7906ac4a788a35690fe9a6f66ae500b79188e3a7fc9b54691ea6017",
+        "bytes": 13528
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-a/execution-isolation-review.json",
+        "sha256": "78ffc62f5931d3075f2879bdf46e31ba927f9a2e7d87b9322fe3e435ed26fb14",
+        "bytes": 1272
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-a/source-eligibility-review.json",
+        "sha256": "472fa9f3fb9183120cafd41404c5e9c39c9de21479b5dfdd26c3dfcd6ab590e7",
+        "bytes": 4145
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0
+    },
+    {
+      "pass": "pass-b",
+      "agent": "/root/primary314b",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-b/output.json",
+      "outputSha256": "df562453e9a87921dedca5e5faa4c9927874872b21ad84f0a2eeb74860d9319f",
+      "judgmentCount": 45,
+      "validationStatus": "passed",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-b/execution.json",
+        "sha256": "bc4961c63ce77fb26c7e7dba3aac439c105c4f4fbf0be57b3faad9a579d4c7ee",
+        "bytes": 11276
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-b/execution-isolation-review.json",
+        "sha256": "6e3d5a7efa212be59cede9983183d31b5d07b300079c6076d60a288697c25537",
+        "bytes": 1270
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-314/judgments/pass-b/source-eligibility-review.json",
+        "sha256": "a3be6e2e1812bacdd761166f3f87fc030cae18921234c62232d5caa0986e5836",
+        "bytes": 4142
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0
+    }
+  ]
+}
