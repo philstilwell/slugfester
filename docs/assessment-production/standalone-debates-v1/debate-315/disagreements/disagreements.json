@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "315",
+  "debateId": "behe-swamidass-biological-design-2020",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "swamidass-biological-complexity-reshapes-intuition:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "swamidass-biological-complexity-reshapes-intuition",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 68,
+          "rationale": "Swamidass appropriately calls the reply unsatisfying and grants legitimacy to the concern rather than presenting expertise as decisive."
+        },
+        "option-b": {
+          "value": 77,
+          "rationale": "He grants legitimacy to the chemist's perspective and admits the answer may be unsatisfying, appropriately moderating a weakly supported response."
+        }
+      }
+    },
+    {
+      "disputeId": "swamidass-biological-complexity-reshapes-intuition:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "swamidass-biological-complexity-reshapes-intuition",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "swamidass-dna-code-analogy-has-disanalogies:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "swamidass-dna-code-analogy-has-disanalogies",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "That express qualification is charitable, while the phrase 'unlike any human code' remains broader than the one feature demonstrated."
+        },
+        "option-b": {
+          "value": 84,
+          "rationale": "He explicitly denies that the disanalogy means God is a poor programmer, appropriately restricting what his example establishes."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted: Behe's induction, examples, qualifications, and remaining causal-comparison gap are already evaluated in the individual moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-motion-inference"
+            ],
+            "completionCriterion": "Whether purposeful biological arrangement supports a scientific intelligent-cause inference beyond the scored moves.",
+            "relatedMoveIds": [
+              "behe-five-step-inductive-argument",
+              "behe-defends-inductive-scientific-status"
+            ],
+            "distinctConsequence": "Any remaining causal-comparison weakness is already reflected in the relevant move dimensions.",
+            "alreadyCapturedBy": [
+              "behe-five-step-inductive-argument.evidenceWarrant",
+              "behe-defends-inductive-scientific-status.calibrationCharity"
+            ],
+            "counterfactual": "Without those scored limitations, the affirmative burden would be more complete, but no distinct consequence remains."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No extra pro adjustment applies: Behe's design induction, functional examples, neutral-theory scope reply, and unresolved causal-comparison gaps are already scored in their linked moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Whether Behe completed the inference from functional biological arrangement to an intelligent cause is fully represented in the pro move judgments.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No separate pro-wide consequence remains beyond the scored induction, examples, qualifications, and replies.",
+            "alreadyCapturedBy": [
+              "judgments"
+            ],
+            "counterfactual": "Stronger comparison with unintelligent causes would raise the relevant move ratings, not create a separate pro adjustment."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted: Swamidass's analogy objections, scientific-limit distinction, and neutral-theory qualification are already evaluated move by move.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-scientific-detection"
+            ],
+            "completionCriterion": "Whether the negative established a scientific-method objection beyond the consequences already scored in its selected moves.",
+            "relatedMoveIds": [
+              "swamidass-gears-require-systematic-differences",
+              "swamidass-neutral-theory-does-not-explain-new-functions"
+            ],
+            "distinctConsequence": "The remaining lack of enumerated disanalogies and mechanism scope is already captured in move ratings.",
+            "alreadyCapturedBy": [
+              "swamidass-gears-require-systematic-differences.evidenceWarrant",
+              "swamidass-neutral-theory-does-not-explain-new-functions.logicalCoherence"
+            ],
+            "counterfactual": "If those move-level gaps had not been scored, burden completion could change, but no independent consequence remains."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No extra con adjustment applies: Swamidass's detection standard, analogy objections, ancestry evidence, and express limit on neutral theory are already scored in their linked moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Whether Swamidass separated ancestry evidence from novel function and challenged the scientific design inference is fully represented in the con move judgments.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No separate con-wide consequence remains beyond the scored methodological objections, concessions, and scope limits.",
+            "alreadyCapturedBy": [
+              "judgments"
+            ],
+            "counterfactual": "More concrete biological disanalogies would raise the relevant move ratings, not create a separate con adjustment."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 29,
+    "disputesExtracted": 5,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-315/inventory/inventory.json",
+      "sha256": "05db12716e0ad894a86905e85c2209f9cb90bfc31110020d0dfc2dc3de17034a"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-315/judgments/pass-a/output.json",
+      "sha256": "04da970d4b48f4877aecd5f99e8a3b800efc2454ff2d7f8f26dcaedfcf24e14e"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-315/judgments/pass-b/output.json",
+      "sha256": "0d1325b59d66f8d454dcf4471945da38ee7f3a2bab88f0073ceb7435a7e4bd34"
+    }
+  }
+}

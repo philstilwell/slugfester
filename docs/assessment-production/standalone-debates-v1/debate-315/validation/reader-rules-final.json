@@ -1,0 +1,33 @@
+{
+  "debateNumber": "315",
+  "debateId": "behe-swamidass-biological-design-2020",
+  "status": "passed-reader-facing-rules-with-production-ledger-pending",
+  "diagnostic": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-315/validation/reader-preview/run.json",
+    "sha256": "bb7b466a8ae23c5645da2210c3a1a1e62515bf8d0e3fc9c3aaf5a8e10f78d066",
+    "bytes": 60869
+  },
+  "candidate": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-315/publication/output.json",
+    "sha256": "16b160131a07ee1d9770bedd007fab8845059e65c4334f9787587da5c5ad8b2a",
+    "bytes": 58768
+  },
+  "initial": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-315/validation/reader-rules-preview.json",
+    "sha256": "8decc6fa33c7d3b293a494c52266ca4abcf129a2a015aa218d193b17a79d7cb7",
+    "bytes": 2084
+  },
+  "finalDisclosure": "We assess only Michael Behe and S. Joshua Swamidass, including their own replies during the question period. Arguments from James Tour, the moderator and audience members count for neither side. Tour raises the chemistry objection. The moderator mentions the “showstopper” criticism, which Swamidass disclaims. Each speaker is judged only on points he had a chance to address. Both accept common descent and believe God created life. They disagree about what science can infer from the way living parts fit together. We covered the discussion from 4:35 to 1:35:53, including the final individual answers. We used YouTube’s automatic English captions. An AI reviewer also listened near 1:09:55 to clarify the end of Swamidass’s reply to Tour. Some captions mix voices or mishear technical terms. We left out unclear wording. The two featured quotations preserve the caption text. The argument summaries condense each speaker’s reasoning.",
+  "scopePresent": true,
+  "findings": [
+    "- debates.314.sections.3.exchanges: must contain no more than 3 items",
+    "- debates.314.sections.3.exchanges.2.pro: must be an object",
+    "- debates.314.sections.3.exchanges.3.pro: must be an object",
+    "- debates.314.sections.4.exchanges.1.con: must be an object",
+    "- debates.314.sections.5.exchanges.1.con: must be an object",
+    "- debates.314.sections.5.exchanges.2.con: must be an object",
+    "- debates.314.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "unexpectedFindings": [],
+  "scope": "The final note records the listening check made after the first preview. The standalone checks passed. The full validator still needs the ledger to verify four distinct Swamidass arguments on evolutionary explanations, including the two separate clarifications. It also needs proof that Behe alone supplied the science defense and the two later points on levels of design and viral function. The preview found only these five single-speaker rows, the fourth row and the pending ledger itself. Full validation follows integration."
+}
