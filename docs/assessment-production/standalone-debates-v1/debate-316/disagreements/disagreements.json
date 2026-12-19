@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "316",
+  "debateId": "davies-qureshi-hurst-cosmic-purpose-2026",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "pro-mechanism-agency-not-exhaustive:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "pro-mechanism-agency-not-exhaustive",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 79,
+          "rationale": "Agency, mechanism, and X are intelligibly separated, although the content and success conditions of X remain unspecified."
+        },
+        "option-b": {
+          "value": 69,
+          "rationale": "Agency and mechanism are intelligible poles, but the decisive alternative X is deliberately undefined and therefore difficult to assess."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-everett-defines-consciousness-away:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "pro-everett-defines-consciousness-away",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 81,
+          "rationale": "It preserves the pro participation concern that an observer-free formalism may omit a motion-relevant phenomenon, without completing a positive cosmic link."
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "The move protects a role for consciousness but only indirectly supports observer participation or a directed cosmic connection."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate pro adjustment is warranted on the debate-wide question whether cosmic order and intelligibility evidence a direction toward conscious understanding: all completion effects are already scored in the locked pro moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No independent completion criterion remains beyond the locked moves already assessed.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct unscored debate-wide consequence was identified for this side.",
+            "alreadyCapturedBy": [
+              "judgments"
+            ],
+            "counterfactual": "Removing the scored move effects leaves no separate burden-level consequence to adjust."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted: Davies’s incomplete motion connection and its qualifications are already captured move by move.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No additional completion criterion remains outside the locked move ratings.",
+            "relatedMoveIds": [
+              "pro-qualified-final-connection"
+            ],
+            "distinctConsequence": "No distinct consequence exists beyond the already rated motion-level inference.",
+            "alreadyCapturedBy": [
+              "pro-qualified-final-connection"
+            ],
+            "counterfactual": "Removing this adjustment would leave every identified pro consequence scored once."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate con adjustment is warranted on the debate-wide question whether intelligibility, participation, life, or consciousness justify a universe-level direction inference: all completion effects are already scored in the locked con moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No independent completion criterion remains beyond the locked moves already assessed.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct unscored debate-wide consequence was identified for this side.",
+            "alreadyCapturedBy": [
+              "judgments"
+            ],
+            "counterfactual": "Removing the scored move effects leaves no separate burden-level consequence to adjust."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted: Qureshi-Hurst’s cumulative critical case and epistemic restraint are fully scored in their moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No additional completion criterion remains outside the locked move ratings.",
+            "relatedMoveIds": [
+              "con-human-categories-limit-conclusion"
+            ],
+            "distinctConsequence": "No distinct consequence exists beyond the already rated con replies and restraint.",
+            "alreadyCapturedBy": [
+              "con-human-categories-limit-conclusion"
+            ],
+            "counterfactual": "Removing this adjustment would leave every identified con consequence scored once."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 32,
+    "disputesExtracted": 4,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-316/inventory/inventory.json",
+      "sha256": "b70a2fc7ab2547bedd72480304c0a15aaf1bb2f1fcdaccd68029236a42372a90"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-316/judgments/pass-a/output.json",
+      "sha256": "6062d051fc2521d04d3884f66386e9ae567ec0bf0b4133ae37ac36cbd1dbd4f3"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-316/judgments/pass-b/output.json",
+      "sha256": "ee74d2645f0cc0b24a315ec16035245e0e7909343d1195b3d827d0be64827c05"
+    }
+  }
+}

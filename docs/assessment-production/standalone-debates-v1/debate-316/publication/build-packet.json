@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "316",
+  "debateId": "davies-qureshi-hurst-cosmic-purpose-2026",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-316/inventory/inventory.json",
+      "sha256": "b70a2fc7ab2547bedd72480304c0a15aaf1bb2f1fcdaccd68029236a42372a90",
+      "bytes": 148495
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-316/score-pass/output.json",
+      "sha256": "d774dff4d3c2389036776f7db2ee2b45f343029a6e3b39f8a026fe4a62145605",
+      "bytes": 16767
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-316/publication/skeleton.json",
+      "sha256": "5d84e4c38ee95e6649d83db9bd0b12d31af44ed5cff75ebe9ec80ed0d0fa8e66",
+      "bytes": 12835
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-316/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
