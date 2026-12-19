@@ -15077,5 +15077,55 @@ export const debateSummaries = [
         "title": "Possibility, probability, specificity, and explanatory cost"
       }
     ]
+  },
+  {
+    "id": "behe-swamidass-biological-design-2020",
+    "number": "315",
+    "title": "Michael Behe vs S. Joshua Swamidass — Does Biology Reveal Intelligent Design?",
+    "year": 2020,
+    "label": "Scientific evidence for biological design",
+    "date": "2026-12-18",
+    "duration": "1 hr 25 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=6Pi5UoZkn4g",
+    "motion": "Does the arrangement of parts in living systems provide scientific evidence of intelligent design?",
+    "summary": "Behe argued that purposeful biological machinery supports design, while Swamidass challenged the scientific analogy. Behe prevailed narrowly after both carefully limited their claims.",
+    "topicCategory": "evolution-origins-life",
+    "sides": {
+      "pro": {
+        "name": "The arrangement of parts supports a scientific inference to intelligent design",
+        "speaker": "Michael Behe",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The arrangement of parts does not justify that scientific inference",
+        "speaker": "S. Joshua Swamidass",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 83,
+      "con": 82,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Motion, shared ground, and the limits of the claim"
+      },
+      {
+        "title": "Machinery examples and artifact comparison"
+      },
+      {
+        "title": "Recognizing purpose and inferring intelligence"
+      },
+      {
+        "title": "Neutral change, common descent, and new functions"
+      },
+      {
+        "title": "Induction, intuition, and scientific status"
+      },
+      {
+        "title": "Levels, disorder, viruses, and theological interpretation"
+      }
+    ]
   }
 ];
