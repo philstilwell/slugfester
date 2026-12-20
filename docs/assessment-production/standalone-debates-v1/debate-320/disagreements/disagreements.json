@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "320",
+  "debateId": "sterba-johnson-objective-ethics-2024",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "sterba-independent-discovery-response:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "sterba-independent-discovery-response",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "The response preserves the secular-access route from a subjectivist characterization, though assertion of realism does not complete its grounding."
+        },
+        "option-b": {
+          "value": 91,
+          "rationale": "The response establishes the precise objectivity required by the motion as Sterba's burden."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Sterba develops secular access through fair interests and non-question-begging compromise, and tests perfect theism through A–C and post-creation duties; their strengths and remaining bridges are already scored in the linked moves, so no distinct adjustment remains.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-secular-access",
+              "pro-perfect-theism-exclusion",
+              "pro-fair-compromise",
+              "pro-rights-and-worth"
+            ],
+            "completionCriterion": "Whether Sterba completes secular objectivity and his exclusion of perfect theism is fully represented by the locked moves.",
+            "relatedMoveIds": [
+              "sterba-three-prevention-requirements",
+              "sterba-residual-harm-and-reductio",
+              "sterba-accessible-fair-interest-standard",
+              "sterba-nonquestionbegging-compromise",
+              "sterba-obligations-after-creation",
+              "sterba-fair-procedure-rights-and-worth"
+            ],
+            "distinctConsequence": "No separate pro-side consequence remains beyond the scored warrants, replies, and acknowledged gaps in those moves.",
+            "alreadyCapturedBy": [
+              "move-level judgments"
+            ],
+            "counterfactual": "Changing this adjustment would count the same secular-grounding or prevention-account consequences a second time."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Sterba's secular-access and perfect-theism burdens have no uncaptured debate-wide effect beyond their judged moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No uncaptured completion effect remains for the secular-access or perfect-theism bridges.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "All identified consequences for Sterba's two main routes are represented in move ratings.",
+            "alreadyCapturedBy": [
+              "All identified consequences are captured in the move judgments."
+            ],
+            "counterfactual": "Omitting an adjustment leaves no separate Sterba burden consequence unrepresented."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Johnson develops Divine Love Theory, the ultimate-good comparison, evolutionary contingency, relational authority, and a possible-world reply to evil; completion and residual speculation are already scored in those moves, so no distinct adjustment remains.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-divine-best-explanation",
+              "con-evil-possibility",
+              "con-ultimate-good",
+              "con-evolutionary-contingency",
+              "con-relational-authority"
+            ],
+            "completionCriterion": "Whether Johnson completes the divine explanatory comparison and a coherent evil countermodel is fully represented by the locked moves.",
+            "relatedMoveIds": [
+              "johnson-fourfold-divine-love-account",
+              "johnson-freedom-love-possible-world",
+              "johnson-open-question-and-regress",
+              "johnson-intervention-ripple-effects",
+              "johnson-evolutionary-contingency-objection",
+              "johnson-fallible-human-access"
+            ],
+            "distinctConsequence": "No separate con-side consequence remains beyond the scored explanatory correspondences, modal replies, and evidential gaps.",
+            "alreadyCapturedBy": [
+              "move-level judgments"
+            ],
+            "counterfactual": "Changing this adjustment would count the same divine-grounding or possible-world consequences a second time."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Johnson's divine-explanation and evil-possibility burdens have no uncaptured effect beyond their judged moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No uncaptured completion effect remains for the divine-explanation or evil-possibility bridges.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "All identified consequences for Johnson's two main routes are represented in move ratings.",
+            "alreadyCapturedBy": [
+              "All identified consequences are captured in the move judgments."
+            ],
+            "counterfactual": "Omitting an adjustment leaves no separate Johnson burden consequence unrepresented."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 29,
+    "disputesExtracted": 3,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-320/inventory/inventory.json",
+      "sha256": "c5cd0cfc7e47794c514f095d9b5724cc8627776dca160cef322bb347a7874fb8"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-320/judgments/pass-a/output.json",
+      "sha256": "a4ed451120df5ae471852c2965fadf095a927161e863b49a8bae7f39253bfb93"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-320/judgments/pass-b/output.json",
+      "sha256": "eec3cfa6f35d7e38bb44991c2227bef390ff10fbb1917e8ce891f23370d8b83a"
+    }
+  }
+}
