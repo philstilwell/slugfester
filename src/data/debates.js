@@ -148938,6 +148938,492 @@ export const debates = [
         ]
       }
     }
+  },
+  {
+    "number": "323",
+    "id": "white-aron-ra-biblical-secular-ethics-2026",
+    "date": "2026-12-20",
+    "title": "James White vs Aron Ra — Biblical and Secular Ethics (2026)",
+    "label": "Biblical and secular ethics",
+    "topicCategory": "morality-ethics",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JjAv2Cd3ihM",
+    "duration": "1 hr 42 min",
+    "motion": "Which worldview can better inform us concerning ethics, the biblical or the secular?",
+    "assessmentModel": "5.6 Sol",
+    "assessmentRubric": "Slugfester Reassessment Rubric v2",
+    "sourceNote": "We assess only James White and Aron Ra, including their own replies to audience questions. We exclude the hosts, moderator Dean Holzer, questioners and conversations during breaks. Questions provide context only. The format allowed shorter replies and sometimes no follow-up. Neither speaker loses credit for those limits or for unclear captions. We used YouTube’s automatic English captions and listened to the recording to check each selected argument, reply and quotation. The openings and rebuttals run from 8:57 to 51:40, the cross-examination and closings from 1:01:41 to 1:50:49, and the audience answers from 1:57:37 to 2:12:18. Where the captions joined speakers, we separated their words. Unclear passages and any conclusions that depend on them count for neither side. The two featured quotations use the speakers’ words. The argument summaries are paraphrases.",
+    "scoringNote": "Scores are AI-generated estimates of argumentative performance, rather than judgments about worldview truth; the separate AI Contribution does not affect these scores.",
+    "sides": {
+      "pro": {
+        "name": "Biblical ethics gives firmer guidance through the character and authority of the Creator",
+        "speaker": "James White",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Secular ethics gives better guidance through human well-being and the prevention of unnecessary harm",
+        "speaker": "Aron Ra",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 75,
+      "con": 79,
+      "winner": "con"
+    },
+    "summary": "Aron Ra’s secular account edged James White’s biblical case by offering more usable public guidance, though both left their deepest moral foundations contested.",
+    "quotes": {
+      "pro": {
+        "text": "morality and ethics is grounded in the triune God",
+        "context": "White uses this claim to anchor moral authority in God’s character, creation, revelation, and judgment rather than in changing human preferences."
+      },
+      "con": {
+        "text": "It's what we do while we live that matters",
+        "context": "Ra answers White’s duration challenge by locating meaning in finite lives and their present effects, without requiring an eternal future."
+      }
+    },
+    "sections": [
+      {
+        "sectionId": "grounds-of-moral-authority",
+        "title": "Grounds of moral authority",
+        "timebox": "11:39–2:07:20",
+        "score": {
+          "pro": 73,
+          "con": 82
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "white-creator-grounds-ethics",
+              "time": "11:39",
+              "score": 79,
+              "role": "Argument for this side",
+              "words": "White grounds morality in the triune God’s just character, human creation in God’s image, coming judgment, and a revealed standard for accountable creatures.",
+              "critique": "Main strength: White presents a clear chain from divine character through creaturely accountability to revealed moral standards, directly answering where biblical guidance gets authority and stability. Main limitation: The chain remains conditional because this passage asserts the creator, revelation, resurrection, and judgment rather than independently establishing those premises for a listener who disputes them. What remains to be shown: White still needs to explain why judgment entails moral standards and provide comparative support that the claimed revelation reliably conveys God’s character better than rival accounts guide conduct, including how textual and historical evidence would make those premises publicly assessable rather than merely internally consistent. Why this score: A coherent biblical structure and direct relevance count strongly, while externally contested premises leave the evidential balance at 79/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-wellbeing-harm-standard",
+              "time": "31:50",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Ra proposes promoting happiness, health, or well-being or minimizing unnecessary harm, or doing both, while acknowledging hard cases and claiming universal agreement.",
+              "critique": "Main strength: Ra gives secular ethics two explicit routes, promoting happiness, health, or well-being or minimizing unnecessary harm, or both, with consequences that people can investigate publicly. Main limitation: Those goods may conflict, unnecessary harm remains disputed, and his claim of universal agreement exceeds what is demonstrated, particularly when individual autonomy conflicts with predicted collective benefit. What remains to be shown: Ra needs a public procedure to weigh health against happiness, identify when harm is necessary, protect minorities when prevailing judgment discounts them, and state how uncertain evidence changes the permissible response. Why this score: The proposal offers the debate’s clearest practical secular guidance and honestly concedes hard cases, but unresolved tradeoffs and an unsupported universal claim keep this strong contribution at 81/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-challenges-who-defines-wellbeing",
+              "time": "43:26",
+              "score": 75,
+              "role": "Reply",
+              "words": "White challenges Ra’s welfare rule by asking who defines its key goods when contested applications of health and well-being point toward incompatible practices.",
+              "critique": "Main strength: White identifies a genuine application problem in Ra’s central rule by showing that broad terms such as health and well-being do not settle disputed cases without further standards. Main limitation: His charged descriptions of abortion and bodily treatment assume the very moral conclusions under dispute, and disagreement about application does not show that every secular specification is arbitrary. What remains to be shown: White needs to compare proposed secular methods for resolving conflicts and show why biblical interpretation avoids comparable disputes, rather than moving directly from ambiguity to divine authority, since both worldviews face disagreement about interpretation and institutional authority. Why this score: The objection exposes real ambiguity but partly assumes its controversial examples and does not defeat refined secular standards, yielding 75/100.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Begging the question",
+                  "url": "https://logfall.com/fallacies/begging-the-question/",
+                  "context": "White assumes the disputed practices are murder and mutilation while using those descriptions to argue that welfare standards cannot resolve them."
+                }
+              ]
+            },
+            "con": {
+              "ledgerMoveId": "ra-denies-creation-as-established-fact",
+              "time": "2:06:54",
+              "score": 83,
+              "role": "Reply",
+              "words": "Ra says creation is not an established fact because it is neither undisputed nor objectively verifiable, and criticizes White for presenting it as one.",
+              "critique": "Main strength: Ra applies his stated test for a fact, something undisputed or objectively verifiable, and accurately observes that White’s claim of human creation is disputed in this exchange. Main limitation: Failure to meet that public standard supports withholding assent, but it does not establish that White is deliberately pretending to know or presenting the claim dishonestly. What remains to be shown: Ra should explain how objective verification applies to a disputed claim and what publicly available evidence would count for or against it within this contested creation claim, while keeping evidential insufficiency separate from a judgment about White’s intent. Why this score: The reply sharply identifies an unsupported premise carrying much of White’s moral foundation, yet its unwarranted accusation of dishonesty weakens an otherwise precise burden challenge, earning 83/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-questions-ends-and-rejects-no-god-premise",
+              "time": "1:15:27",
+              "score": 65,
+              "role": "Reply",
+              "words": "White asks which ends a society needs, then rejects a premise that assumes his position false after Ra denies God and separately poses a conditional no-soul hypothetical.",
+              "critique": "Main strength: White distinguishes Ra’s ordinary ends from the worldview premise beneath the exchange and objects when Ra’s direct denial of God would assume White’s own position false. Main limitation: Ra also separately poses a conditional no-soul hypothetical and names work, children, education, and leisure as purposes that would remain under that condition, so the practical answer is not identical to his denial. What remains to be shown: White must explain why those familiar ends offer inadequate ethical direction and how affirming a creator changes choices among them, while preserving the difference between Ra’s asserted atheism and his hypothetical reasoning. Why this score: White identifies a worldview-dependent assumption in Ra’s framing but still must confront the counterfactual challenge that everyday purposes can coordinate behavior, leaving the reply at 65/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "human-value-and-social-cooperation",
+        "title": "Human value and social cooperation",
+        "timebox": "13:11–2:06:55",
+        "score": {
+          "pro": 72,
+          "con": 78
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "white-image-conscience-value",
+              "time": "13:11",
+              "score": 77,
+              "role": "Argument for this side",
+              "words": "White grounds human dignity and conscience in creation in God’s image, a spiritual aspect of persons, and an internal moral witness beyond physical processes.",
+              "critique": "Main strength: White joins dignity and conscience in one biblical account, treating every person as made in God’s image and moral awareness as testimony that human life exceeds physical processes. Main limitation: Creation, a spiritual aspect, and an implanted conscience are asserted rather than independently supported, while the possibility of mistaken or conflicting consciences receives no explanation in this move. What remains to be shown: White needs to connect image bearing to reliable moral knowledge, explain how errors of conscience are corrected, and compare the resulting protections for human worth with Ra’s social account. Why this score: The move gives biblical ethics a clear reason to value persons beyond utility and explains moral awareness within White’s worldview, but its mechanism and claimed comparative advantage remain insufficiently demonstrated, yielding 77/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-empathy-altruism-cooperation",
+              "time": "27:23",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Ra traces morality to social dependence, compassion, empathy, and altruistic cooperation that made another person’s loss costly to the whole community.",
+              "critique": "Main strength: Ra offers an understandable natural pathway from shared vulnerability to empathy, mutual defense, and fellowship, explaining why cooperative conduct can emerge without requiring supernatural premises. Main limitation: An evolutionary genealogy of prosocial feelings does not yet establish which actions are morally required, especially when empathy, loyalty, and wider impartial concern point in competing directions. What remains to be shown: Ra needs to show how evolved capacities generate or recognize reasons that extend beyond favored groups and how conflicts among loyalties should be resolved consistently, and he should distinguish evolved empathy from a justified duty to care when feeling is absent or narrowly directed. Why this score: The credible account of cooperative feeling earns 81/100 because it explains a moral capacity more successfully than it justifies impartial obligation.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-innate-morality-transcends-chemistry",
+              "time": "2:05:53",
+              "score": 66,
+              "role": "Argument for this side",
+              "words": "White argues that innate morality reflects a spiritual human nature made in God’s image, while chemistry alone would leave moral standards to governments and law.",
+              "critique": "Main strength: White presents a positive biblical explanation for innate moral awareness and argues that if persons are only chemistry, moral standards must be located outside them in government, law, or similar authorities. Main limitation: That inference overlooks Ra’s account of empathy, cooperation, trust, and evolved social tendencies, which offers a natural source of moral behavior without making government its creator. What remains to be shown: White must establish the spiritual dimension he invokes and explain why Ra’s interpersonal and evolutionary mechanisms cannot support moral reasons or criticism of governments. Why this score: The move states White’s alternative and identifies a real concern about state authority, but its chemistry-to-government inference misses the secular account actually offered and remains insufficiently supported, warranting 66/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-selection-rewards-trustworthy-conduct",
+              "time": "30:51",
+              "score": 69,
+              "role": "Argument for this side",
+              "words": "Ra says neural dispositions supporting fairness and trust can be favored when communities reward dependable partners and sanction persistently cruel or predatory conduct.",
+              "critique": "Main strength: Ra identifies a plausible pathway from neural dispositions to social outcomes, where trustworthy partners gain opportunities and persistently cruel people face sanctions, while conceding inconsistency and countervailing pressures. Main limitation: The passage blurs learned behavior, neural variation, reproductive selection, and present moral approval, so success within a community can be mistaken for evidence that a behavior is right. What remains to be shown: Ra needs evidence that rewarded neural traits are inherited and selected, a separation of biological change from cultural learning, and an argument connecting either history to moral justification. Why this score: The proposed mechanism adds explanatory substance and acknowledges exceptions, but its movement among neural, cultural, evolutionary, and normative claims remains too loose for more than 69/100.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "ra-no-soul-society-needs-prosocial-rules",
+              "time": "1:14:42",
+              "score": 82,
+              "role": "Argument for this side",
+              "words": "Ra argues that people need cooperative rules because they live together and pursue shared interests, regardless of whether souls or supernatural commands exist.",
+              "critique": "Main strength: Ra explains why finite social beings still need ethical rules by pointing to shared projects, mutual dependence, family life, work, education, and leisure rather than relying on souls or supernatural commands. Main limitation: Those practical goals show why cooperation is instrumentally advantageous, but they do not determine which person should bear a loss when liberty, protection, reciprocity, and aggregate benefit conflict. What remains to be shown: Ra must supply publicly defensible principles for resolving those conflicts and explain why people who cannot reciprocate retain protection when a cooperative majority could benefit by neglecting them. Why this score: The argument directly answers the claim that morality requires a soul and gives concrete secular purposes for rules, while its incomplete account of priority and impartial obligation keeps it at 82/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "rights-law-and-public-power",
+        "title": "Rights, law, and public power",
+        "timebox": "25:59–2:08:07",
+        "score": {
+          "pro": 80,
+          "con": 79
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "white-presses-law-change-problem",
+              "time": "1:04:47",
+              "score": 84,
+              "role": "Reply",
+              "words": "White tests Ra’s view by asking whether killing an elderly person becomes moral if a society changes its law to permit that act.",
+              "critique": "Main strength: White’s changed-law hypothetical removes Ra’s appeal to present illegality and asks whether killing an unwilling seventy-five-year-old becomes moral when legislation and asserted social benefit favor that result. Main limitation: The example pressures Ra’s answer but does not establish that secular ethics generally equates legality with morality or excludes consent, rights, and standards capable of criticizing enacted law. What remains to be shown: White must demonstrate that Ra’s welfare rule itself cannot protect the unwilling person under the stipulated change in principle and under institutional pressure, while allowing Ra to answer with principles already present in his view. Why this score: The hypothetical is unusually clear, relevant, and effective at exposing a gap between law and moral justification, even though it does not foreclose every secular reply, earning 84/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-public-policy-requires-shared-reasons",
+              "time": "25:59",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Ra argues that policy should not rest solely on religious motivation because public decisions require reasons accessible beyond one faith, while allowing ordinary shared concerns.",
+              "critique": "Main strength: Ra offers a useful public standard for a mixed-belief society by objecting only when religious belief is the sole motivation for policy, not whenever a religious citizen participates. Main limitation: Reasons accessible across faiths can still support coercion or mistaken welfare judgments, and the opening does not identify an independent source of rights that limits a majority. What remains to be shown: Ra needs to explain which shared considerations justify rights before legal codification and how citizens should handle deep factual or moral disagreement under conditions of deep pluralism without merely counting prevailing preferences. Why this score: The sole-motivation qualifier makes the proposal more careful than a blanket exclusion of religion and gives secular guidance practical value, but incomplete protections for rights and dissenters hold it to 81/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-government-rights-danger",
+              "time": "2:02:03",
+              "score": 76,
+              "role": "Argument for this side",
+              "words": "White warns that treating government as the source of rights invites authoritarian abuse, citing communist regimes and contrasting rights understood as given by God.",
+              "critique": "Main strength: White identifies a serious danger in treating enacted political authority as the ultimate source of rights, using authoritarian communist regimes to illustrate why power requires an independent moral limit. Main limitation: The historical comparison is asserted rather than demonstrated, and divine origin alone does not explain how disputed revelation restrains governments or prevents authoritarian interpretation by religious rulers. What remains to be shown: White must connect the cited regimes to the principle he criticizes and compare divine grounding with secular constitutional or communal accounts that also deny unlimited state authority. Why this score: The warning clearly distinguishes power from moral right and anticipates genuine abuse, but it precedes Ra’s explicit denial that the state originates rights and therefore only partly engages his position, supporting 76/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-nonconsent-limits-majority",
+              "time": "1:04:07",
+              "score": 79,
+              "role": "Argument for this side",
+              "words": "Ra rejects involuntary death at seventy-five through nonconsent, current murder law, and institutional accountability, without claiming that legislation automatically guarantees morality.",
+              "critique": "Main strength: Ra directly refuses involuntary death and invokes three different protections, the person’s nonconsent, current murder law, and accountable institutions, rather than accepting White’s asserted social benefit. Main limitation: Present illegality does not answer a hypothetical that changes the law, and institutional difficulty alone does not explain why an empowered majority remains morally forbidden to impose the policy. What remains to be shown: Ra must state whether nonconsent is an absolute barrier, a strong presumption, or a defeasible value when serious harm to other people is alleged, even after democratic authorization. Why this score: The refusal clearly prevents Ra’s welfare standard from becoming simple majority arithmetic, but the underlying priority among consent, law, institutions, and claimed collective benefit remains incomplete, warranting 79/100.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "ra-rights-codified-by-communities",
+              "time": "2:03:03",
+              "score": 84,
+              "role": "Reply",
+              "words": "Ra outright denies that the state is the source of rights and says communities at many levels recognize respect for people and codify it in law.",
+              "critique": "Main strength: Ra outright denies that the state is the source of rights and instead describes communities at many levels as recognizing respect for people and recording that recognition in law. Main limitation: This successfully distinguishes moral rights from legal codification, but communities can recognize incompatible or oppressive claims, and the clarification does not identify which proposed rights deserve protection. What remains to be shown: Ra needs an independent criterion that can criticize codification across conflicting communities and explain why some claims count as rights without turning lawmakers into their moral authors. Why this score: The answer precisely corrects White’s centralized-state reconstruction and gives a plausible account of legal recognition, while its unresolved standard for selecting and evaluating rights keeps the strong reply at 84/100.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "ra-later-community-and-evolved-standard-clarification",
+              "time": "2:07:33",
+              "score": 73,
+              "role": "Reply",
+              "words": "Ra later distinguishes White’s hypothetical from ordinary practice and invokes a shared evolved moral standard, supplementing his earlier consent and accountability replies.",
+              "critique": "Main strength: Ra returns to the age hypothetical and adds community practice plus an evolved moral standard, showing that his position is not simply whatever present legislation happens to permit. Main limitation: He partly retreats from White’s stipulated changed law to ordinary practice and asserts a shared evolved standard without explaining its content or authority against a harmful community. What remains to be shown: Ra must explain why the evolved standard protects the unwilling individual when law and asserted welfare oppose that protection, and how the standard corrects rather than merely reflects community judgment. Why this score: The clarification supplies a foundation beyond legislation and responds to White’s pressure, but its moral ordering of competing principles remains asserted and the original hypothetical is not fully answered, resulting in 73/100.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Red herring",
+                  "url": "https://logfall.com/fallacies/red-herring/",
+                  "context": "Ra returns to present law and ordinary parliamentary practice instead of explaining protection after the hypothetical majority changes the law."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "scripture-interpretation-and-authority",
+        "title": "Scripture, interpretation, and authority",
+        "timebox": "34:54–2:00:55",
+        "score": {
+          "pro": 80,
+          "con": 70
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "white-context-and-sufficiency-reply",
+              "time": "38:55",
+              "score": 77,
+              "role": "Reply",
+              "words": "White demands references and context for Ra’s broad list, then cites liability for harm after someone strikes a woman as one example of biblical protection.",
+              "critique": "Main strength: White correctly requires references, historical setting, and linguistic context before accepting Ra’s sweeping scriptural indictment, then identifies liability for harm after someone strikes a woman as one protective example. Main limitation: He does not demonstrate that reading in detail, and one example cannot by itself answer Ra’s separate allegations concerning slavery, abuse, prejudice, murder, and sexual exploitation. What remains to be shown: White needs representative passages and contextual reasoning explaining why the alleged permissions or promotions are misread, without bearing an obligation here to disprove an unsupported list or anticipate Numbers 5. Why this score: The evidential demand is well-founded and the liability example begins a substantive answer, but its narrow reach leaves much of the scriptural dispute unresolved, supporting 77/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-scripture-records-harmful-permissions",
+              "time": "34:54",
+              "score": 61,
+              "role": "Argument for this side",
+              "words": "Ra alleges that scripture permits or promotes slavery, abuse, prejudice, murder, and sexual exploitation, while limiting his criminality claim to people relying exclusively on scripture.",
+              "critique": "Main strength: Ra directly challenges biblical ethical authority by alleging that scripture permits or promotes slavery, abuse, prejudice, murder, and sexual exploitation, while limiting his criminality claim to exclusive reliance on scripture. Main limitation: The rapid catalogue supplies almost no references or textual analysis, then moves from several disputed allegations to the categorical conclusion that the Bible contains no morality. What remains to be shown: Ra must document representative passages, distinguish narrative description, legal regulation, and moral endorsement, and show how supported examples justify the full breadth of his conclusion. Why this score: The allegations concern morally serious material and directly test White’s claimed authority, but unsupported scope, missing textual distinctions, and minimal engagement with context make the confident conclusion worth only 61/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-texts-identify-jesus-and-ground-authority",
+              "time": "1:34:14",
+              "score": 85,
+              "role": "Reply",
+              "words": "White argues that New Testament writers apply Yahweh texts to Jesus and therefore ground Jesus’s authority to define morality and ethics.",
+              "critique": "Main strength: White presents a coherent textual progression from named earlier passages through New Testament application to divine identity and then explicitly completes the ethical-authority inference central to his position. Main limitation: The cited passages are named but not fully examined, and the argument does not answer alternative explanations such as theological development or competing interpretations of those applications. What remains to be shown: White must demonstrate the readings in context and explain why the New Testament-wide witness reliably establishes authority rather than only recording early followers’ beliefs, and the inference must separate Jesus’s reported words from later testimony while explaining why both are trustworthy. Why this score: White supplies focused textual support for Christ’s authority, but compressed exegesis and dependence on reported testimony keep the strong reply at 85/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-numbers-five-conditional-challenge",
+              "time": "49:32",
+              "score": 76,
+              "role": "Reply",
+              "words": "Ra reads the Numbers 5 womb discharge as abortion if the woman is pregnant and unfaithful, while expressly denying that every tested woman must be pregnant.",
+              "critique": "Main strength: Ra replaces his earlier undifferentiated list with a textually specific Numbers 5 reading, reasoning that discharge from the womb indicates abortion when the tested woman is pregnant and has been unfaithful. Main limitation: Ra says not every tested woman need be pregnant, while his inference from the described womb discharge to pregnancy loss still needs textual support, especially language describing that physical consequence within its surrounding ritual context. What remains to be shown: Ra must quote the relevant language, explain why womb discharge means pregnancy loss in this setting, and show how his pregnancy and unfaithfulness conditions relate to the passage. Why this score: The reasoning is more carefully delimited and concrete than the opening accusation, but its decisive textual interpretation is asserted rather than demonstrated, producing 76/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-progressive-revelation-coherence",
+              "time": "1:59:19",
+              "score": 75,
+              "role": "Argument for this side",
+              "words": "White says revelation given over centuries through different writers and political settings nevertheless provides a consistent revelation of God rather than unrelated messages.",
+              "critique": "Main strength: White acknowledges that revelation comes over centuries through different writers, genres, and political settings, then directly claims that these varied sources consistently reveal the same God. Main limitation: Stating consistency answers the question clearly but does not demonstrate it, because the card supplies no representative comparison between laws, narratives, prophecy, and later writings alleged to teach different moral standards. What remains to be shown: White’s broader case needs examples in which the relevant texts remain coherent despite their different circumstances, together with reasons that the apparent tensions do not amount to contradiction. Why this score: The answer is responsive, concise, and accurately frames White’s view of scriptural unity, but the central consistency claim receives assertion rather than illustration here, supporting 75/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-distinguishes-jesus-self-identification",
+              "time": "1:24:47",
+              "score": 74,
+              "role": "Argument for this side",
+              "words": "Ra distinguishes Jesus’s reported self-descriptions from later claims about him and notes that Jesus also asks his disciples to be one, challenging a simple oneness inference.",
+              "critique": "Main strength: Ra carefully distinguishes Jesus’s reported self-description from later writers’ claims and makes his oneness comparison intelligible by noting that Jesus also asks his disciples to be one. Main limitation: The parallel shows that oneness language need not always identify divinity, but different contexts may give the expressions different meanings in John’s surrounding argument and Ra does not examine them here. What remains to be shown: Ra needs to compare the passages, explain what relational oneness communicates, and show why the prayer that the disciples be one weakens White’s inference about Jesus’s identity without dismissing later testimony. Why this score: The distinction accurately separates direct speech from later witness and supplies a relevant textual comparison, but limited contextual analysis and indirect ethical relevance keep the reply at 74/100.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "ra-denies-scriptural-univocality",
+              "time": "2:00:37",
+              "score": 69,
+              "role": "Reply",
+              "words": "Ra argues that scripture borrows from older neighboring religions and contains distinct perspectives, undermining the claim that the collection speaks with one consistent divine voice.",
+              "critique": "Main strength: Ra challenges scriptural univocality by alleging identifiable borrowing from older neighboring religions and by emphasizing distinct perspectives within the biblical collection rather than assuming a single voice. Main limitation: Borrowing or perspective differences do not automatically establish moral contradiction, and the card provides no developed example showing that the relevant teachings cannot coherently coexist. What remains to be shown: Ra needs specific parallels with the older sources, representative biblical passages expressing incompatible ethical claims, and reasons contextual interpretation cannot reconcile the alleged religious differences. Why this score: The argument raises a relevant historical challenge to White’s claimed revelation, but unsupported borrowing claims and missing textual comparisons restrict its evidential force to 69/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "meaning-judgment-and-conduct",
+        "title": "Meaning, judgment, and conduct",
+        "timebox": "15:18–1:41:19",
+        "score": {
+          "pro": 71,
+          "con": 84
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "white-duration-test-for-lasting-meaning",
+              "time": "15:18",
+              "score": 66,
+              "role": "Argument for this side",
+              "words": "White’s opening conditionally pictures humanity as undirected physical processes and asks which worldview gives meaning tomorrow, a century later, and after present people die.",
+              "critique": "Main strength: White’s opening sets a clear conditional comparison before Ra speaks, asking which worldview can sustain meaning tomorrow, a hundred years later, and after the people now living have died. Main limitation: Describing humanity under the secular picture as undirected physical processes does not independently demonstrate that finite projects, relationships, remembrance, or later consequences lack meaning. What remains to be shown: White must explain why those sources of value become inadequate under his conditional picture and why the biblical view better preserves ethical significance across the three time horizons he names. Why this score: The questions frame an important contrast about the durability of meaning, but the move from undirected physical origins to insufficient future significance remains asserted rather than demonstrated, supporting 66/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-finite-life-retains-meaning",
+              "time": "1:10:30",
+              "score": 84,
+              "role": "Reply",
+              "words": "Ra replies that finite conduct matters while people live and may remain meaningful through remembrance and effects that continue after a person’s death.",
+              "critique": "Main strength: Ra answers White by locating meaning in finite conduct while people live and by noting that remembrance and the consequences of a person’s actions can continue after death. Main limitation: This shows why mortality does not erase value, but it does not fully explain how competing finite projects generate obligations rather than personally selected sources of satisfaction. What remains to be shown: Ra should connect lived meaning and later effects to reasons for sacrifice, duties toward strangers, and concern for people affected after the actor dies, including later generations who cannot reciprocate. Why this score: The reply directly answers White’s time questions and preserves significance beyond an individual lifespan without requiring endless existence, while its less comprehensive account of meaning stops short of a complete ethic, supporting 84/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-resurrection-authorizes-christ",
+              "time": "17:30",
+              "score": 74,
+              "role": "Argument for this side",
+              "words": "White connects incarnation, judgment, and the empty tomb to Christ’s authority and argues that these events give lasting ethical significance beyond a finite life.",
+              "critique": "Main strength: White ties the incarnation, coming judgment, and the empty tomb to Christ’s authority, offering a theological reason that moral choices possess significance beyond the span of a finite life. Main limitation: The move assumes the historicity and theological meaning of those events, and it does not independently establish that resurrection or judgment validates the particular ethical authority claimed. What remains to be shown: White needs evidence for the empty tomb and resurrection, an argument connecting those events to Christ’s divine authority, and an explanation of why judgment secures lasting moral significance for people facing mortality. Why this score: The argument clearly identifies White’s route from central Christian events to enduring ethics, but several contested historical and theological inferences remain compressed and unproved, warranting 74/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ra-charity-versus-belief-challenge",
+              "time": "1:37:22",
+              "score": 83,
+              "role": "Argument for this side",
+              "words": "Ra asks how White’s judgment standard treats a charitable Sikh or Hindu whose conduct is exemplary but whose religious beliefs differ from Christianity.",
+              "critique": "Main strength: Ra constructs a focused comparison between exemplary charitable conduct and non-Christian belief, asking how White’s judgment standard treats a Sikh or Hindu whose life displays the relevant virtues. Main limitation: The move is deliberately interrogative, so it diagnoses a possible tension between conduct and belief without itself supplying Ra’s preferred principle or a developed conclusion. What remains to be shown: The comparison needs White’s criteria applied to the stipulated religious believer and a principled account of how charity, sincerity, doctrinal error, and available evidence should relate under religious pluralism and unequal evidence. Why this score: Asking the question is not a defect because testing White’s position is its argumentative function, and the case is carefully framed, but its ultimate force depends on the answer, earning 83/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "white-judgment-addresses-sin-and-unbelief",
+              "time": "1:41:04",
+              "score": 74,
+              "role": "Reply",
+              "words": "White says people are judged for sin, including unbelief, and that salvation requires repentance and trust in Christ, answering a later atheist question rather than the charitable believer case.",
+              "critique": "Main strength: White clarifies that judgment concerns sin, including unbelief, and that salvation requires repentance plus trust in Christ within his account of guilt, pardon, and reconciliation. Main limitation: White had already described suppression as including religious unbelief and identified salvation through Jesus, while the later atheist answer sheds only indirect light on Ra’s sincere, charitable Sikh or Hindu case. What remains to be shown: White must justify why sincere religious error should count against exemplary charity and explain how conduct, repentance, sin, unbelief, and trust in Christ combine in a just judgment. Why this score: The answer accurately identifies the Christian categories relevant to salvation, but it does not resolve the original comparison that gave Ra’s charitable-believer challenge its force, leaving a partially responsive reply at 74/100.",
+              "tags": []
+            }
+          }
+        ]
+      }
+    ],
+    "overall": {
+      "pro": {
+        "score": 75,
+        "strengths": [
+          "White presented a unified biblical basis for moral authority through God’s character, human creation in God’s image, revelation, judgment, and the claimed vindication of Christ by resurrection.",
+          "His rebuttal pressed a real problem for broad welfare language by asking who defines health and well-being when disputed applications lead to incompatible conclusions.",
+          "White’s changed-law hypothetical sharply tested whether legality or community acceptance can make involuntary killing right, building on Ra’s earlier refusal to accept the proposed death without consent."
+        ],
+        "blunders": [
+          {
+            "text": "White repeatedly relied on disputed theological premises without enough public support, especially creation, revelation, resurrection, judgment, and the reliability of the biblical witness.",
+            "links": []
+          },
+          {
+            "text": "White’s rights warning associated government codification and secular grounding too broadly with authoritarianism, without establishing that every community-based account makes political power the moral source of rights.",
+            "links": []
+          }
+        ]
+      },
+      "con": {
+        "score": 79,
+        "strengths": [
+          "Ra offered a readily applicable standard centered on happiness, health, well-being, and minimizing unnecessary harm, while acknowledging hard cases rather than pretending the rule mechanically settles everything.",
+          "He connected secular ethics to empathy, cooperation, trust, sanctions, consent, and shared public reasons, giving a layered account of how communities can guide conduct.",
+          "Ra refused involuntary death in the age hypothetical and later answered White’s rights warning by saying communities recognize and legally codify rights while the state is not their source."
+        ],
+        "blunders": [
+          {
+            "text": "Ra sometimes overstated agreement and historical evidence, especially when treating his welfare rule as universal or describing scripture’s effects more broadly than the cited examples established.",
+            "links": []
+          },
+          {
+            "text": "His evolutionary account blurred cultural learning, biological selection, and moral justification, so an explanation of prosocial behavior sometimes stood in for a reason that conduct is right.",
+            "links": []
+          }
+        ]
+      }
+    },
+    "logicalExtension": {
+      "pro": {
+        "finalArgument": {
+          "thesis": "Universal creation in God’s image makes every person morally inviolable before any government recognizes that status, provided the theological claim is evidentially defensible.",
+          "premises": [
+            "If every person bears a value not granted by governments, then legal recognition can protect dignity without pretending to create it.",
+            "A moral authority is useful only when interpreters can identify its content through evidence and can publicly correct mistaken applications.",
+            "The biblical story supplies a unified reason to protect strangers, opponents, and powerless people as accountable image bearers rather than useful members alone.",
+            "Historical and textual claims about Jesus and resurrection must therefore be defended independently, because the authority conclusion cannot carry its own evidence.",
+            "Public rules drawn from that story should remain open to shared scrutiny and institutional checks, since claimed revelation does not make officials infallible."
+          ],
+          "conclusion": "A disciplined biblical ethic could combine durable human worth with public accountability, but its comparative advantage depends on evidentially supporting its theological claims and constraining interpreters."
+        },
+        "newArguments": [
+          {
+            "title": "Equal worth beyond contribution",
+            "text": "A society that measures welfare can still ask why the interests of an unconscious patient, a future generation, or a burdensome stranger count equally. Image bearing offers an answer that does not depend on productivity, popularity, or reciprocal benefit. If that status is genuinely universal, policies must treat each person as an end even when aggregate welfare would improve by sacrificing a few. That premise yields a concrete anti-sacrifice constraint instead of merely contrasting spirit with chemistry."
+          },
+          {
+            "title": "Correctable revelation",
+            "text": "Religious guidance becomes publicly safer when a community treats interpretation as answerable to the text’s central moral commitments, historical evidence, and the experience of people harmed by an application. A claimed command that contradicts equal image-bearing worth would then face a structured presumption against it. This does not prove revelation, but it shows how a biblical community could correct itself without making current government or current clergy the source of morality. The resulting institutions could preserve authority claims while making their applications answerable to correction."
+          }
+        ]
+      },
+      "con": {
+        "finalArgument": {
+          "thesis": "Observable harms and benefits support revisable public rules when equal standing and consent prevent majorities from converting advantage into moral authority.",
+          "premises": [
+            "Health, happiness, suffering, and opportunity have observable effects that people with different metaphysical beliefs can investigate together.",
+            "Aggregate benefit alone is unsafe because majorities may improve their position by imposing severe losses on minorities or unwilling individuals.",
+            "Equal standing and consent therefore constrain welfare calculations, while necessity must be demonstrated by those proposing preventable harm.",
+            "Rights can record these constraints in law without implying that lawmakers create a person’s entire moral value or may withdraw it arbitrarily.",
+            "Because evidence and social conditions change, transparent review and peaceful revision improve guidance more reliably than claims insulated from correction."
+          ],
+          "conclusion": "A secular framework best informs shared policy when measurable welfare is bounded by consent, equal protection, and revisable institutions rather than treated as an unrestricted calculation."
+        },
+        "newArguments": [
+          {
+            "title": "The reversibility test",
+            "text": "Before endorsing a rule, each decision maker should ask whether the rule remains acceptable when personal roles are assigned only afterward. A legislator who might become the patient, dissenter, prisoner, or dependent child has reason to reject protections tailored to present power. Uncertain role assignment turns nonconsent into a general check on welfare policy. It does not require unanimous outcomes, but it forces proposed harms to survive uncertainty about who will bear them and exposes rules that merely rename majority advantage as well-being."
+          },
+          {
+            "title": "Moral learning through repair",
+            "text": "A secular community can measure moral progress partly by whether institutions detect injury, hear affected people, compensate victims, and change recurring practices. The capacity to repair matters because no founding rule anticipates every medical technology, family form, or distributional conflict. When a policy predictably produces avoidable suffering, documented outcomes create reasons for revision even if the policy was once popular. Rights then constrain social experimentation while evidence of injury supplies a continuing method of moral learning."
+          }
+        ]
+      }
+    }
   }
 ];
 

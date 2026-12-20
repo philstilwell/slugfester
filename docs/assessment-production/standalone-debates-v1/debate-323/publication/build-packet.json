@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "323",
+  "debateId": "white-aron-ra-biblical-secular-ethics-2026",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-323/inventory/inventory.json",
+      "sha256": "35e3a2f7c492f646cbd6f6e43222e17cfd0718959f1c98ffb55482c061dc068b",
+      "bytes": 107939
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-323/score-pass/output.json",
+      "sha256": "8c3293266496893abecc1a0fc056615622fc6253180874723d9ec248a91ae8cd",
+      "bytes": 14839
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-323/publication/skeleton.json",
+      "sha256": "1c06a4ddb520238258f6d73333c5d83c17b915dba9f6c514bfef9dd18ab59e07",
+      "bytes": 11663
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-323/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
