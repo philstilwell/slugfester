@@ -15524,5 +15524,52 @@ export const debateSummaries = [
         "title": "Meaning, judgment, and conduct"
       }
     ]
+  },
+  {
+    "id": "johnson-bayer-roots-of-morality-2024",
+    "number": "324",
+    "title": "Adam Lloyd Johnson vs Ben Bayer — The Roots of Morality",
+    "year": 2024,
+    "label": "The roots of morality",
+    "date": "2026-12-20",
+    "duration": "2 hr 15 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=c6R_1rawpqo",
+    "motion": "Does divine love explain objective morality better than the biological requirements of human life?",
+    "summary": "Johnson grounded morality in God’s loving nature and equal human worth, while Bayer won by answering the vaccine, evolution, faith, and relationship challenges more precisely.",
+    "topicCategory": "morality-ethics",
+    "sides": {
+      "pro": {
+        "name": "Divine love provides the better foundation for objective morality",
+        "speaker": "Adam Lloyd Johnson",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The requirements of human life provide the better foundation for objective morality",
+        "speaker": "Ben Bayer",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 74,
+      "con": 83,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Competing standards of moral goodness"
+      },
+      {
+        "title": "Objectivity, moral knowledge, and faith"
+      },
+      {
+        "title": "Obligation, human worth, and rights"
+      },
+      {
+        "title": "Abraham, commands, and moral limits"
+      },
+      {
+        "title": "Human life, relationships, and moral experience"
+      }
+    ]
   }
 ];

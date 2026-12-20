@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public captions and local original audio verification completed without charge. Subscription review planned. Estimate any new paid transcription before use. No automatic retries."
+  },
+  "authorizedAt": "2026-12-20T16:37:53.540Z",
+  "userAuthorization": "Phil invoked the add-debate skill with https://www.youtube.com/watch?v=c6R_1rawpqo&t=1557s. Assess the complete debate, with the standing exclusions.",
+  "repositoryBaseline": {
+    "head": "6e7c6ceefd61d48d714360db9590a871a5fbd464",
+    "originMain": "6e7c6ceefd61d48d714360db9590a871a5fbd464",
+    "branch": "codex/debate-c6R_1rawpqo",
+    "workingCopyRoot": "/private/tmp/slugfester-c6R_1rawpqo.WzigR35D",
+    "cleanBeforeBranch": true,
+    "initialIntakeRevision": "65d99044900657991c19e308cc039f2ba4c6ac8b",
+    "preservationNote": "Advanced the clean branch to include the new Ben Bayer profile. Rechecked intake, readiness and compatibility. A different in-progress debate has the preceding number. Verify its integration before publication."
+  },
+  "identity": {
+    "debateNumber": "324",
+    "debateId": "johnson-bayer-roots-of-morality-2024",
+    "videoId": "c6R_1rawpqo",
+    "title": "Adam Lloyd Johnson vs Ben Bayer — The Roots of Morality (2024)",
+    "label": "The roots of morality",
+    "motion": "Does divine love explain objective morality better than the biological requirements of human life?",
+    "pro": {
+      "speaker": "Adam Lloyd Johnson",
+      "position": "Divine love provides the better foundation for objective morality"
+    },
+    "con": {
+      "speaker": "Ben Bayer",
+      "position": "The requirements of human life provide the better foundation for objective morality"
+    },
+    "eventYear": 2024,
+    "canonicalUrl": "https://www.youtube.com/watch?v=c6R_1rawpqo",
+    "sourceTitle": "DEBATE: The Roots of Morality - Divine or Biological? Ben Bayer vs. Adam Lloyd Johnson",
+    "topicCategory": "morality-ethics",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "c6R_1rawpqo",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Moderator reading audience questions",
+        "Audience and event organizers"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 2000,
+        "endMs": 8445070,
+        "durationMs": 8443070
+      },
+      "requiredReaderDisclosure": "We assess only Adam Lloyd Johnson and Ben Bayer, including their own replies to audience questions. The moderator’s remarks and the audience’s questions provide context only. We exclude the closing poll, applause and unclear speech. Neither speaker gains or loses credit for someone else’s words or for a reply they had no opportunity to give.",
+      "scopeInterpretation": "The question compares two proposed grounds for objective morality. Both reject mere preference. Johnson distinguishes the standard of goodness from awareness of duties. Bayer includes thought, character and relationships in human life. Assess their actual proposals, including later clarifications."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-324",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/johnson-bayer-roots-of-morality-2024.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/johnson-bayer-roots-of-morality-2024.js",
+    "generated site output for this addition"
+  ]
+}

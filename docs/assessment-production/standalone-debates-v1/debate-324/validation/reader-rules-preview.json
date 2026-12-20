@@ -1,0 +1,84 @@
+{
+  "debateNumber": "324",
+  "debateId": "johnson-bayer-roots-of-morality-2024",
+  "videoId": "c6R_1rawpqo",
+  "at": "2026-12-20T17:52:14.705Z",
+  "status": "reviewed-before-ledger",
+  "preview": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-324/validation/reader-preview/run.json",
+    "sha256": "69465a3fdec42e66da9c5165fd66835300be0155e487fce848d48ea7fefd8aca",
+    "bytes": 75207
+  },
+  "publication": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-324/publication/output.json",
+    "sha256": "ec7c8ff56b397862b1704bf9b83b7c1fad9efa3bec678f0188777a6d909c98da",
+    "bytes": 59530
+  },
+  "capacity": {
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "sections": [
+      {
+        "sectionId": "standards-of-goodness",
+        "pro": 4,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Both fourth rows are individually necessary: pro-intrinsic-good-final-answer is Johnson's final rejection of usefulness as necessary and cannot be merged with his opening measuring-stick case; con-learned-good-for-final-reply is Bayer's final concept-acquisition reply and cannot be merged with his earlier self-sustaining or relational-property arguments."
+      },
+      {
+        "sectionId": "objectivity-knowledge-and-faith",
+        "pro": 3,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches a fourth row; all selected rows are ordinary."
+      },
+      {
+        "sectionId": "obligation-worth-and-rights",
+        "pro": 4,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "The pro fourth row, pro-survival-to-virtue-bridge-challenge, is Johnson's closing inferential-gap argument. It is distinct from created purpose, divine-image status, and the earlier aspiration objection because it targets the unshown transition from biological survival to the jointly recognized ideal life."
+      },
+      {
+        "sectionId": "abraham-commands-and-moral-limits",
+        "pro": 3,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches a fourth row; the selected theoretical, direct-answer, analogy, and reply distinctions remain within capacity."
+      },
+      {
+        "sectionId": "human-life-relationships-and-experience",
+        "pro": 3,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches a fourth row; friendship, richer human life, justice, and intrinsic-worth exchanges remain within capacity."
+      }
+    ],
+    "allSectionsWithinCapacity": true,
+    "allFourthRowsPreauthorized": true
+  },
+  "standalone": {
+    "status": "passed",
+    "sections": 5,
+    "moves": 31
+  },
+  "ledgerDependentIssues": [
+    "- debates.323.assessmentRubric: requires a matching JSON assessment ledger",
+    "- debates.323.sections.0.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.323.sections.0.exchanges: must contain no more than 3 items",
+    "- debates.323.sections.2.exchanges.2.con: must be an object",
+    "- debates.323.sections.2.exchanges.3.con: must be an object",
+    "- debates.323.sections.2.exchanges: must contain no more than 3 items",
+    "- debates.323.sections.3.exchanges.2.con: must be an object"
+  ],
+  "notes": "Only the pending ledger and the exact rows it authorizes are flagged in the pre-render check. Verified each against the reviewed inventory. The production validator must pass with zero issues after the ledger is installed."
+}
