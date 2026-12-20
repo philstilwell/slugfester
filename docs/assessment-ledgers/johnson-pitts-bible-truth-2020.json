@@ -1,0 +1,910 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "321",
+  "debateId": "johnson-pitts-bible-truth-2020",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/VPZ0pne_us0/captions.srv3.xml",
+      "bytes": 487726,
+      "sha256": "07c76c65cb5083d920f8a6fccbb267e6405fc4f9271332068122421173f570ec"
+    },
+    "events": {
+      "path": ".assessment-cache/captions/VPZ0pne_us0/events.json",
+      "bytes": 258657,
+      "sha256": "08de441080ac4d3db58c1dbf934c83741e7ded88c870eac904467d052bbb8b70"
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/VPZ0pne_us0/transcript.txt",
+      "bytes": 107253,
+      "sha256": "c5a71b1f88d15543c151dbdc6286c41163e435d50b123e7eb25e84fba55410c5"
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/VPZ0pne_us0/manifest.json",
+      "bytes": 1006,
+      "sha256": "e20d3b5223fc082b2a744b46e41ce8ba6ba09748fa2328a8dbd74bba2ed991b9"
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-VPZ0pne_us0/full-indexed-transcript.txt",
+      "bytes": 123230,
+      "sha256": "fddb5aed3d13b9e899ae8632fa772bdc7cbe0a3c7fc0568a04b189b2464cb299"
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/authorization.json",
+      "bytes": 5509,
+      "sha256": "6274f556947946a3816c5cb47ab68103ddf320b4057a100b333edc9c775d5dcc"
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/source-lock.json",
+      "bytes": 16439,
+      "sha256": "5e3b7be00efc850cf3646edd262813413e6d007e5bd1786a5b006f4b629694a8"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/assessment-source-notes.md",
+      "bytes": 8744,
+      "sha256": "4c62929152787a4db90e96c7637a288d54d6a4fda6a76d9bdc2486671c8abd51"
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/reader-scope-disclosure.json",
+      "bytes": 11990,
+      "sha256": "b5f3dce03eca04993570ef438f3f584850140c72d6d892807cdf225b420c2bb2"
+    },
+    "editorScope": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/editor-scope.json",
+      "bytes": 1438,
+      "sha256": "5e7944d3675b170da1479cd27e8d5c84724622c02a86094e3b20429f5c92c53e"
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/caption-integrity-review.json",
+      "bytes": 20896,
+      "sha256": "d2f935db9bf70a04d0e6bc47a83913e5982bfde2a8d5bec0ba3b8ad1f8dc6cdd"
+    },
+    "intervalReview": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/interval-review.json",
+      "bytes": 4274,
+      "sha256": "5ba4f767f8e2c4f6c3431e9971e2d26ef2306b9c39f64045a867c577c2a6a083"
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/validation/reviewer-availability.json",
+      "bytes": 285,
+      "sha256": "9987afd64d58ccc82946f5a13212b0c45c1d99bbb0699b51661a8d21343f8f3f"
+    },
+    "baseline": {
+      "path": ".assessment-cache/intake-VPZ0pne_us0/updated-compatibility/run.json",
+      "bytes": 3664,
+      "sha256": "033d1ecd1f227394b1cf2daf1ce948f96ba1374eb2dbd4b6755e1faea251d90e"
+    },
+    "readiness": {
+      "path": ".assessment-cache/intake-VPZ0pne_us0/current-doctor.log",
+      "bytes": 1252,
+      "sha256": "e88df309866dfbc010a7a524dfbe804eb5f258aada3b666559f3f8d55d6a02cf"
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-VPZ0pne_us0/current-intake.json",
+      "bytes": 205,
+      "sha256": "bcd717e2b903e99487b793bd151b6e409904dfc0582ed4d30c29297c5ec89f82"
+    },
+    "transcriptCheck": {
+      "path": ".assessment-cache/intake-VPZ0pne_us0/transcript-check.json",
+      "bytes": 1033,
+      "sha256": "04508503ff079ac183b2d254b45499ee31463da88647ab07da9d3c1daea0fb5d"
+    },
+    "scopeTests": {
+      "path": ".assessment-cache/intake-VPZ0pne_us0/scope-tests.log",
+      "bytes": 269,
+      "sha256": "b1a697c2c1d5f414e6977e5dc45dae3583585294ef422b9e20a44b6c37bf154d"
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/authorization.json",
+      "sha256": "6274f556947946a3816c5cb47ab68103ddf320b4057a100b333edc9c775d5dcc",
+      "bytes": 5509
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/manifest.json",
+      "sha256": "53fe269b2438c96112bd3b838bdb9940b3fda2a4c6e102ac75122ba69316b26b",
+      "bytes": 10852
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/source-lock.json",
+      "sha256": "5e3b7be00efc850cf3646edd262813413e6d007e5bd1786a5b006f4b629694a8",
+      "bytes": 16439
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/inventory/inventory.json",
+      "sha256": "01c4ca401d5bfb11ae4075ad651b6c9bf2541c7d4fe79953621b624698a3ddfc",
+      "bytes": 189086
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/judgment-packet.json",
+      "sha256": "544b41e7c50152316b05b62022dab3b359f3b534858dc9f9f22695cb6b5ee4db",
+      "bytes": 5003
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/execution.json",
+      "sha256": "ee3f75ecf20196835ffeaa23ca4ddfc72fb4c4fcaf6f0c39b8c0e9b6cca03246",
+      "bytes": 6246
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/output.json",
+      "sha256": "6edcfcff7c5a8cbb4dbe4ed3facd9eab3357ca024796513eb905ab013408da1d",
+      "bytes": 38231
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/output.json",
+      "sha256": "a3aec8280d4a31ae46b211e5cb2caefd758d1f7c794290f6867638aa0481e309",
+      "bytes": 54094
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/disagreements/disagreements.json",
+      "sha256": "229badbc38c0631fc1e54dbfff04f717eb068c9920c25d3f6d473a539ea5d496",
+      "bytes": 21859
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/audio/audio-verification.json",
+      "sha256": "fb7de3a0cc29f00b2a10d6ca2b22eb75171a042b2c7ff8e357450baed7cb25a5",
+      "bytes": 2601
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/adjudication/packet.json",
+      "sha256": "e5f22ff83111551e10a4c62a7cd5e13e10b1fbc5974c286110dc929a5093d437",
+      "bytes": 108586
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/adjudication/output.json",
+      "sha256": "4b9fc19017f98c3ddf90b833c3e279356dcafbab26ba35336eac406c9836fc7f",
+      "bytes": 8479
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/final-ledger/final-ledger.json",
+      "sha256": "f1d369d694a91948c041c9d3d2d01ddb6380fca42f30e9247a445525e632ec9f",
+      "bytes": 343494
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/score-pass/input.json",
+      "sha256": "59e0f74a77561557b43dba2452ff647b884a8a4d45d478a3273dc25c7283a03a",
+      "bytes": 949
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/score-pass/output.json",
+      "sha256": "48ce4c630e2e1192f73106fb29f68efcb6753dc3ab1ddf97bdeddc477bbcd5cb",
+      "bytes": 20669
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/score-pass/attestation.json",
+      "sha256": "d5cd7584d5498698d63de0cecd666b052e0a312669ff6ddda019069af7b7dd0e",
+      "bytes": 817
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/output.json",
+      "sha256": "9737b91751172778e0d559b799f40de430edcea0b17501232f15da6619c1500b",
+      "bytes": 73214
+    },
+    "events": {
+      "path": ".assessment-cache/captions/VPZ0pne_us0/events.json",
+      "sha256": "08de441080ac4d3db58c1dbf934c83741e7ded88c870eac904467d052bbb8b70",
+      "bytes": 258657
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/VPZ0pne_us0/transcript.txt",
+      "sha256": "c5a71b1f88d15543c151dbdc6286c41163e435d50b123e7eb25e84fba55410c5",
+      "bytes": 107253
+    },
+    "publicationContentParityAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/content-parity-audit.json",
+      "sha256": "9d7282528239f2ada2dc8ee55c4b34c8b1c717843e0931e37a6d4943b93a0158",
+      "bytes": 7943
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/correction-rhetorical-tags.json",
+      "sha256": "678515c0f352097240ab342fce3afb44f24fa3e4da6573f7360a60b5e17715a6",
+      "bytes": 2379
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "0dce898ba7ed8610b6390e4e58c5f7a3fb9d6f7aeeb19bede396216ff9a20a49",
+      "bytes": 24610
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "6602718ab46996a05801035cf9ec87a7b9da40c30d328500c779d90bd2edef0c",
+      "bytes": 5752
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "321",
+    "debateId": "johnson-pitts-bible-truth-2020",
+    "sections": [
+      {
+        "sectionId": "framing-transmission-and-early-belief",
+        "title": "Truth, transmission, and early belief",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "johnson-two-senses-and-burdens",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 92,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 91,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 89
+                },
+                "score": 89
+              },
+              {
+                "moveId": "johnson-text-recoverability",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 86,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 82
+                },
+                "score": 84
+              },
+              {
+                "moveId": "johnson-early-proclamation",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 84,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 91
+                },
+                "score": 83
+              },
+              {
+                "moveId": "johnson-acts-historical-detail",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 82,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 78
+                },
+                "score": 79
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "pitts-upbringing-bias",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 84,
+                  "relevanceBurden": 75,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 90
+                },
+                "score": 81
+              },
+              {
+                "moveId": "pitts-creed-insufficient",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 91,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 91
+                },
+                "score": 87
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "historical-corroboration-and-witnesses",
+        "title": "Historical corroboration and witnesses",
+        "weightPercent": 18,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "johnson-nonchristian-corroboration",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 83,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 83
+                },
+                "score": 81
+              },
+              {
+                "moveId": "johnson-convergent-accounts",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 63,
+                  "responsiveness": 78,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 70
+                },
+                "score": 74
+              },
+              {
+                "moveId": "johnson-transformations",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 77,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 68
+                },
+                "score": 73
+              },
+              {
+                "moveId": "johnson-costly-sincerity-and-best-explanation",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 79,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 82
+                },
+                "score": 78
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "pitts-later-gospels-mixed-history",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 87,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 90
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "comparative-method",
+        "title": "Comparative tests and consistent method",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 82,
+            "moves": [
+              {
+                "moveId": "johnson-evidence-not-initial-strangeness",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 67,
+                  "relevanceBurden": 75,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 67
+                },
+                "score": 75
+              },
+              {
+                "moveId": "johnson-parallels-do-not-negate-history",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 84,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 81
+                },
+                "score": 82
+              },
+              {
+                "moveId": "johnson-upbringing-and-religious-diversity",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 87,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 85
+                },
+                "score": 85
+              },
+              {
+                "moveId": "johnson-resurrection-not-sole-ground",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 91,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 90
+                },
+                "score": 85
+              }
+            ]
+          },
+          "con": {
+            "score": 74,
+            "moves": [
+              {
+                "moveId": "pitts-quiz-variants-laws-and-flood",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 77,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 69,
+                  "calibrationCharity": 73
+                },
+                "score": 73
+              },
+              {
+                "moveId": "pitts-quiz-later-additions-and-miracles",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 74,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 79,
+                  "relevanceBurden": 75,
+                  "precisionClarity": 72,
+                  "calibrationCharity": 77
+                },
+                "score": 75
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "deduction-authorship-and-motives",
+        "title": "Complete-accuracy deduction, authorship, and motives",
+        "weightPercent": 13,
+        "sides": {
+          "pro": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "johnson-deduction-divine-messages",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 82,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 78
+                },
+                "score": 80
+              },
+              {
+                "moveId": "johnson-minor-error-consequence",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 92,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 88,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 94
+                },
+                "score": 90
+              },
+              {
+                "moveId": "johnson-motive-guesses-not-historical-test",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 70,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 66
+                },
+                "score": 73
+              },
+              {
+                "moveId": "johnson-pastorals-evidence-over-count",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 70,
+                  "evidenceWarrant": 58,
+                  "responsiveness": 55,
+                  "relevanceBurden": 71,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 47
+                },
+                "score": 63
+              }
+            ]
+          },
+          "con": {
+            "score": 80,
+            "moves": [
+              {
+                "moveId": "pitts-pastorals-authorship-challenge",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 78,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 85
+                },
+                "score": 79
+              },
+              {
+                "moveId": "pitts-human-routes-to-false-reports",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 81,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 84
+                },
+                "score": 81
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "birth-narratives",
+        "title": "Birth narratives, family, and itineraries",
+        "weightPercent": 17,
+        "sides": {
+          "pro": {
+            "score": 69,
+            "moves": [
+              {
+                "moveId": "johnson-magi-and-family-replies",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 68,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 78,
+                  "relevanceBurden": 72,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 61
+                },
+                "score": 69
+              }
+            ]
+          },
+          "con": {
+            "score": 82,
+            "moves": [
+              {
+                "moveId": "pitts-mark-micah-birth-setup",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 83,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 75
+                },
+                "score": 79
+              },
+              {
+                "moveId": "pitts-birth-narrative-route-conflict",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 86,
+                  "responsiveness": 89,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 87
+                },
+                "score": 89
+              },
+              {
+                "moveId": "pitts-birth-theological-conclusion-and-value",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 79,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 72
+                },
+                "score": 75
+              },
+              {
+                "moveId": "pitts-mother-and-brothers-answer",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 92,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 80
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "census-genealogy-and-trust",
+        "title": "Census, genealogy, and provisional trust",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 76,
+            "moves": [
+              {
+                "moveId": "johnson-genealogy-alternatives",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 63,
+                  "responsiveness": 82,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 75
+                },
+                "score": 76
+              },
+              {
+                "moveId": "johnson-census-possibilities-and-provisional-trust",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 83,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 78
+                },
+                "score": 77
+              },
+              {
+                "moveId": "johnson-error-not-deceit",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 63,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 54
+                },
+                "score": 75
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "pitts-census-and-genealogy-history",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 87,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 84
+                },
+                "score": 87
+              },
+              {
+                "moveId": "pitts-explanations-have-costs",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 92,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 92
+                },
+                "score": 89
+              },
+              {
+                "moveId": "pitts-genealogy-reconciliation-cost",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 82,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 72,
+                  "calibrationCharity": 62
+                },
+                "score": 79
+              },
+              {
+                "moveId": "pitts-census-and-acts-challenge-to-trust",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 94,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 89
+                },
+                "score": 89
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "closing-history-instruction-and-faith",
+        "title": "Flood, instruction, resurrection, and faith",
+        "weightPercent": 10,
+        "sides": {
+          "pro": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "johnson-faith-as-evidenced-trust",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 88,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 91
+                },
+                "score": 87
+              },
+              {
+                "moveId": "johnson-instructions-life-cross-and-forgiveness",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 80,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 81
+                },
+                "score": 78
+              }
+            ]
+          },
+          "con": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "pitts-flood-history-and-earlier-tradition",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 84,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 80
+                },
+                "score": 83
+              },
+              {
+                "moveId": "pitts-instruction-consistency",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 87,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 70
+                },
+                "score": 78
+              },
+              {
+                "moveId": "pitts-resurrection-consistency-and-hope",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 91,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 82
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 77.87,
+        "burdenCompletionAdjustment": 0,
+        "score": 78
+      },
+      "con": {
+        "weightedSectionMean": 82.47,
+        "burdenCompletionAdjustment": 0,
+        "score": 82
+      }
+    },
+    "winner": "con",
+    "winningMargin": 4,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0.5,
+      "maximumDistance": 1,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 40,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

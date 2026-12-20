@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "321",
+  "debateId": "johnson-pitts-bible-truth-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/inventory/inventory.json",
+      "sha256": "01c4ca401d5bfb11ae4075ad651b6c9bf2541c7d4fe79953621b624698a3ddfc",
+      "bytes": 189086
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/score-pass/output.json",
+      "sha256": "48ce4c630e2e1192f73106fb29f68efcb6753dc3ab1ddf97bdeddc477bbcd5cb",
+      "bytes": 20669
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/skeleton.json",
+      "sha256": "1955a7aa949ce391b5bf42afff1384907a126f61a8fba555625fa26082dba6f0",
+      "bytes": 15307
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

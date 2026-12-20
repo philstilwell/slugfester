@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0-authenticated-subscription-worker-evidence",
+  "status": "authenticated-and-released-for-first-unsaved-candidate",
+  "debateNumber": "321",
+  "debateId": "johnson-pitts-bible-truth-2020",
+  "createdAt": "2026-12-20T01:48:03.529475+00:00",
+  "agentPath": "/root/inventory321",
+  "actualContextModels": [
+    {
+      "model": "gpt-5.6-sol",
+      "reasoningEffort": "low"
+    }
+  ],
+  "plan": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-321/inventory/execution-plan.json",
+    "sha256": "90ee5126c0a4e78e5a8811977b0f6f82f2406af74fb2f8835658cfbef2eb5d32",
+    "bytes": 7806
+  },
+  "sessionSnapshot": {
+    "externalLocalSessionPath": "/Users/philstilwell/.codex/sessions/2026/12/19/rollout-2026-12-19T20-47-29-01a29121-ec58-7f42-af45-361d28c45545.jsonl",
+    "sessionId": "01a29121-ec58-7f42-af45-361d28c45545",
+    "parentThreadId": "01a28ca6-a779-72f3-b88f-dec33bead19b",
+    "sha256": "0403468956d8d34e8a45ef98d2c5a7f8cd2f163dc3cdf138c0c598a3e29a96e4",
+    "bytes": 610024,
+    "rawSessionCommitted": false
+  },
+  "authentication": "ChatGPT subscription via built-in collaboration; no API inference",
+  "isolation": "Fresh fork-none context, restricted inputs and disjoint output. No operating-system sandbox claimed. Controller inspects tool calls separately.",
+  "attempts": 1,
+  "retries": 0,
+  "attemptNumber": 1,
+  "replacementAuthorization": null,
+  "directIncrementalCostUsd": 0,
+  "inputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/inventory/execution-plan.json",
+      "sha256": "90ee5126c0a4e78e5a8811977b0f6f82f2406af74fb2f8835658cfbef2eb5d32",
+      "bytes": 7806,
+      "literalCompleteReadAuthenticated": true,
+      "nonemptyLines": 199,
+      "missingLines": [],
+      "toolOutputEvidence": [
+        {
+          "callId": "call_4c2c0a7596d74286bce064dff7682a65",
+          "sourceLineCount": 199,
+          "firstSourceLine": 1,
+          "lastSourceLine": 199
+        },
+        {
+          "callId": "call_d46a64ac1b04417f83e29278e74e645e",
+          "sourceLineCount": 70,
+          "firstSourceLine": 1,
+          "lastSourceLine": 199
+        }
+      ]
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/workflow/inventory/reader.txt",
+      "sha256": "ab044399982ff8c6b41920200fd42337dde2c208173fdc504898e9454c0903e3",
+      "bytes": 158363,
+      "literalCompleteReadAuthenticated": true,
+      "nonemptyLines": 2817,
+      "missingLines": [],
+      "toolOutputEvidence": [
+        {
+          "callId": "call_ce657022d6b945edb32a7b2eda74254f",
+          "sourceLineCount": 578,
+          "firstSourceLine": 1,
+          "lastSourceLine": 2880
+        },
+        {
+          "callId": "call_70df1427e1d54723979b823f7d06609d",
+          "sourceLineCount": 600,
+          "firstSourceLine": 601,
+          "lastSourceLine": 1200
+        },
+        {
+          "callId": "call_a2d25b5e5e4845d4bdc9daf26eafe6c2",
+          "sourceLineCount": 600,
+          "firstSourceLine": 1201,
+          "lastSourceLine": 1800
+        },
+        {
+          "callId": "call_558d3b0e9de6442c979f0bfe352fdfc1",
+          "sourceLineCount": 600,
+          "firstSourceLine": 1801,
+          "lastSourceLine": 2400
+        },
+        {
+          "callId": "call_d46a64ac1b04417f83e29278e74e645e",
+          "sourceLineCount": 443,
+          "firstSourceLine": 62,
+          "lastSourceLine": 2880
+        }
+      ]
+    }
+  ],
+  "toolCallRecords": [
+    {
+      "callId": "call_4c2c0a7596d74286bce064dff7682a65",
+      "tool": "exec",
+      "argumentsSha256": "1486f553d15a3b662ac530cd599ab832ecbf9e187ff4dc088b8a4d6e3fad40ff"
+    },
+    {
+      "callId": "call_ce657022d6b945edb32a7b2eda74254f",
+      "tool": "exec",
+      "argumentsSha256": "e68e0a11d302214ffc3dbc8f8d0baab0897b2278ee84edc5de918b8946b5e272"
+    },
+    {
+      "callId": "call_70df1427e1d54723979b823f7d06609d",
+      "tool": "exec",
+      "argumentsSha256": "f5addd097ff973346125abcb3dd0c27e48a039c72dad03042f849d902a45c421"
+    },
+    {
+      "callId": "call_a2d25b5e5e4845d4bdc9daf26eafe6c2",
+      "tool": "exec",
+      "argumentsSha256": "520cd27f00f658128a04b5c1c2d41fe5a2409a9c2c02cbb97464ffb4c30752a3"
+    },
+    {
+      "callId": "call_558d3b0e9de6442c979f0bfe352fdfc1",
+      "tool": "exec",
+      "argumentsSha256": "cfddf9001a39613ba93ab6744df2747ab1aac62c224e6cf41169cacb7f592202"
+    },
+    {
+      "callId": "call_d46a64ac1b04417f83e29278e74e645e",
+      "tool": "exec",
+      "argumentsSha256": "c84af0ff6a641e76b15eb169fdffcd5469cb3f40efd299a6f877439d6b9c849c"
+    },
+    {
+      "callId": "call_b85a0b26ef5948fca520861877fa8ad1",
+      "tool": "send_message",
+      "argumentsSha256": "c08774983f30b3db9a0012664ea35a40d3873b85c2feae355a559f4e4da92ec7"
+    },
+    {
+      "callId": "call_761e7870cb5c4d0482f0647d8d1137d0",
+      "tool": "wait_agent",
+      "argumentsSha256": "7d04d57c16360ab72473962796ad05822bc069874d59d5edcc66fd72a377fbfb"
+    }
+  ],
+  "outputAbsentAtRelease": true
+}
