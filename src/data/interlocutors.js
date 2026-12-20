@@ -1055,6 +1055,12 @@ export const interlocutorAvatars = [
     name: "Darth Arianus",
     src: `${avatarBasePath}/darth-arianus-v2.webp`,
     aliases: ["Darth Arianus"]
+  },
+  {
+    name: "Apollo",
+    src: `${avatarBasePath}/apollo.webp`,
+    aliases: ["Apollo", "Apollo_tka"],
+    wholeWords: true
   }
 ];
 
@@ -1064,13 +1070,29 @@ function normalize(value = "") {
     .toLowerCase();
 }
 
+function aliasPosition(text, alias, wholeWords) {
+  const name = normalize(alias);
+  if (!name) return -1;
+  let index = text.indexOf(name);
+  if (!wholeWords) return index;
+
+  // Skip partial matches such as "Apollos" even if "Apollo" appears later.
+  while (index >= 0) {
+    const before = text[index - 1] ?? "";
+    const after = text[index + name.length] ?? "";
+    if (!/[\p{L}\p{N}_]/u.test(before + after)) return index;
+    index = text.indexOf(name, index + 1);
+  }
+  return -1;
+}
+
 export function avatarsForSpeakerText(speakerText = "") {
   const text = normalize(speakerText);
 
   const matches = interlocutorAvatars
     .map((avatar, order) => {
       const positions = avatar.aliases
-        .map((alias) => text.indexOf(normalize(alias)))
+        .map((alias) => aliasPosition(text, alias, avatar.wholeWords))
         .filter((position) => position >= 0);
 
       return {
@@ -1084,7 +1106,7 @@ export function avatarsForSpeakerText(speakerText = "") {
 
   return [
     ...new Map(
-      matches.map(({ order, position, aliases, ...avatar }) => [
+      matches.map(({ order, position, aliases, wholeWords, ...avatar }) => [
         avatar.name,
         avatar
       ])

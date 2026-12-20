@@ -2,6 +2,7 @@
 // Each entry has a public biographical source checked on the recorded review date.
 export const biographyReviewDate = "2026-09-05";
 const entries = [
+  ["Apollo", "Apollo is a Muslim apologist who posts debates on YouTube under the handle @Apollo_tka. His discussions with Christians and atheists cover the Quran, the Trinity, and whether the fine-tuning of the universe points to a creator.", "https://www.youtube.com/@Apollo_tka", "2026-12-20"],
   ["Darth Arianus", "Darth Arianus takes part in online philosophy debates. In a recorded exchange with Apollo, Arianus discussed ethics and ontology, the branch of philosophy that asks what exists.", "https://www.youtube.com/watch?v=iBGEz3av4oA", "2026-12-20"],
   ["Ben Bayer", "Ben Bayer is a philosopher and senior fellow at the Ayn Rand Institute. His research has explored how people acquire knowledge and whether human choices are determined. He also writes for and edits New Ideal, the institute’s online journal.", "https://ari.aynrand.org/experts/ben-bayer/", "2026-12-20"],
   ["Rupert Sheldrake", "Rupert Sheldrake is a biologist and author who studied plant development at the University of Cambridge and helped develop new ways to grow crops in India. He and Michael Shermer wrote Arguing Science, a book about the scope and limits of science.", "https://www.sheldrake.org/about-rupert-sheldrake/biography", "2026-12-19"],
