@@ -1,0 +1,753 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "322",
+  "debateId": "sheldrake-shermer-scientific-skepticism-2023",
+  "videoId": "XoaJbNswze8",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/manifest.json",
+      "sha256": "dd71bc4826f0895e52a696fe14af4ebfcf1201f99dee62a5fe39b7f153ab1c9d",
+      "bytes": 10864
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/authorization.json",
+      "sha256": "29c901dbd4bb4854896f20ffe5f97bc1784e6640e57c5f388ed39d7262dd6d0e",
+      "bytes": 5725
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/source/source-lock.json",
+      "sha256": "c9b9be278c1d69250c15261442a23d9846b53a9b1ba5727498476c4615851527",
+      "bytes": 16741
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-XoaJbNswze8/full-indexed-transcript.txt",
+      "bytes": 46456,
+      "sha256": "8856c7e965531bed20e9816c3c08165873745b0c686aa631a45c3bb27e3bd145"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/source/assessment-source-notes.md",
+      "bytes": 13410,
+      "sha256": "9beb846c7aa44e91ba6b9394262b2ada0746e5241bf285463a02da397da582ff"
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/inventory/inventory.json",
+      "sha256": "764fc890f3795635d31231a1d27bc8b13f795d311da7bc51137bbbfa7d672f90",
+      "bytes": 123262
+    }
+  },
+  "review": {
+    "coverageAndGaps": "Checked 944 English caption events against 37 minutes 14 seconds of audio. The first sound is music, and the last argument ends at Taylor’s thanks. The 2.841 second gap around applause, laughter around the Penrose exchange and a pause at the close cover no missing reasoning. Display tails occasionally cross a change of voice. All selected evidence and responses fall inside the retained exchange.",
+    "speakerAnchors": "Taylor introduces the pair, names Michael for the first answer and Rupert for the next. Shermer addresses the author of the studies, restarts after applause and later mentions the theories both receive. Sheldrake reports his experiments and distinguishes his own view from Michael’s. The Penrose turns switch on a direct address and a contrast with the speaker’s image of Michael. The last reply starts after Sheldrake addresses Michael. Taylor’s questions and interjections never count as either man’s argument.",
+    "audioMethod": "Direct listening to the original English track, with contiguous overlapping windows, repeated checks and focused rechecks of the small probability shares and the last handoff. See the hash and windows in source/caption-integrity-review.json and the mapping of each selected span and target in validation/selection-playback.json. Original audio and caption hashes were rechecked. All reported results remain speaker claims. No scoring from mixed clauses, repaired text as quotations or a missing opportunity to reply.",
+    "issues": [
+      {
+        "location": "0–35, 141–146, 938–943 Taylor and principals",
+        "finding": "The captions merge no pressure and the handoffs. Rupert is sometimes called sheldrick or rer.",
+        "basis": "Taylor names both guests and calls Michael first, then Rupert. The Institute of Art and Ideas credits Güneş Taylor on its recording of this event. Her thanks follow the last reply.",
+        "action": "corrected",
+        "instruction": "Use Rupert Sheldrake and Michael Shermer. Taylor frames the question. Shermer answers from all right in 35. Sheldrake starts at I think in 146. Exclude Taylor’s introductions and thanks, all other interjections and the final caption tail.",
+        "affectedMoveIds": [
+          "shermer-fallible-empiricism",
+          "shermer-proportional-priors",
+          "sheldrake-agrees-methods-disputes-limits",
+          "sheldrake-academic-access-restrictions",
+          "sheldrake-staring-controlled-tests",
+          "sheldrake-taboo-materialist-filter",
+          "shermer-publicity-versus-persuasion",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-survivorship-of-successful-rebels"
+        ]
+      },
+      {
+        "location": "40–56, 72–99 Shermer",
+        "finding": "Certican, basian and bows obscure names and a quotation.",
+        "basis": "Shermer says Copernican, uses Bayesian probabilities and illustrates fallibility with Cromwell. He attributes the definition of reality to Philip K. Dick.",
+        "action": "corrected",
+        "instruction": "Treat the Copernican analogy and Bayesian approach as Shermer’s. Neither Dick’s maxim nor Cromwell’s plea is a featured quotation from Shermer. His percentages illustrate degrees of confidence.",
+        "affectedMoveIds": [
+          "shermer-fallible-empiricism",
+          "shermer-proportional-priors",
+          "sheldrake-agrees-methods-disputes-limits",
+          "sheldrake-staring-controlled-tests",
+          "sheldrake-taboo-materialist-filter"
+        ]
+      },
+      {
+        "location": "98–141 Shermer",
+        "finding": "The captions split 2 and 12% and run jokes into the qualification.",
+        "basis": "The audio has two and a half percent for each of two small bins after 95 percent. He leaves open a surprise and mentions Rupert’s ideas.",
+        "action": "corrected",
+        "instruction": "Use 95 percent and two illustrative 2.5 percent shares. Never infer arithmetic error from the captions. The example favors an ordinary cause without ruling alternatives out. Exclude the brief sheep banter.",
+        "affectedMoveIds": [
+          "shermer-fallible-empiricism",
+          "shermer-proportional-priors",
+          "sheldrake-agrees-methods-disputes-limits",
+          "sheldrake-staring-controlled-tests",
+          "sheldrake-telephone-random-caller-test",
+          "sheldrake-dogs-nonroutine-return-test",
+          "sheldrake-taboo-materialist-filter",
+          "shermer-replication-and-experimenter-bias",
+          "shermer-selection-and-convergence",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition"
+        ]
+      },
+      {
+        "location": "146–198 Sheldrake",
+        "finding": "The track loses taboo at 162, confuses Randi and renders ran foul as ran F.",
+        "basis": "Sheldrake first agrees on scientific methods, then contrasts limits. His reports about training, his TEDx talk and funding follow the contrast.",
+        "action": "corrected",
+        "instruction": "Sheldrake endorses scientific testing. His charge concerns organized resistance and academic access. Treat the workshop, TEDx censorship and motives as his reports. Do not assign his account of James Randi or skeptics to Shermer.",
+        "affectedMoveIds": [
+          "sheldrake-agrees-methods-disputes-limits",
+          "sheldrake-academic-access-restrictions",
+          "sheldrake-taboo-materialist-filter",
+          "shermer-publicity-versus-persuasion",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition"
+        ]
+      },
+      {
+        "location": "199–249 Sheldrake",
+        "finding": "The figures can be mistaken for trial results. Lish papers and Herods are garbled.",
+        "basis": "He separately gives reports of common experiences, randomized looking versus not looking and interviews with surveillance workers.",
+        "action": "narrowed",
+        "instruction": "Keep reported prevalence separate from experimental performance. He tests coincidence and selective recall. His trial claim is above chance in many experiments, not all. Use the surveillance interviews as reported observations only.",
+        "affectedMoveIds": [
+          "sheldrake-staring-controlled-tests",
+          "shermer-replication-and-experimenter-bias",
+          "shermer-selection-and-convergence",
+          "sheldrake-scrutiny-and-positive-replications",
+          "sheldrake-asymmetric-experimenter-effect",
+          "sheldrake-independent-replications-and-discouragement",
+          "sheldrake-inconsistent-theory-standards",
+          "shermer-scarce-attention-and-open-dissent"
+        ]
+      },
+      {
+        "location": "250–274 Sheldrake",
+        "finding": "Tests for potential callers obscures four. The dog example loses owners and contains a restart.",
+        "basis": "He specifies four friends, random choice, a filmed landline test without caller identification and a guess before answering. The next example varies the timing of returns and qualifies its sample.",
+        "action": "corrected",
+        "instruction": "Four callers give a 25 percent chance rate against a reported roughly 45 percent in filmed trials. For dogs retain nonroutine times, unfamiliar vehicles and the limitation to dogs studied. Do not infer a demonstrated mechanism or generalize to all dogs.",
+        "affectedMoveIds": [
+          "sheldrake-telephone-random-caller-test",
+          "sheldrake-dogs-nonroutine-return-test",
+          "shermer-replication-and-experimenter-bias",
+          "shermer-selection-and-convergence",
+          "sheldrake-scrutiny-and-positive-replications",
+          "sheldrake-asymmetric-experimenter-effect",
+          "sheldrake-independent-replications-and-discouragement",
+          "shermer-scarce-attention-and-open-dissent"
+        ]
+      },
+      {
+        "location": "275–307 Sheldrake and Shermer",
+        "finding": "The aside I knew that was coming interrupts a sentence. Later the speaker describes someone else’s impossibility inference.",
+        "basis": "Shermer jokes at 285. Sheldrake resumes with where he and I differ, allows exceptions and grants Michael may be open minded.",
+        "action": "narrowed",
+        "instruction": "Keep the doctoral exceptions and the distinction between Michael and some colleagues. The impossibility claim is reasoning Sheldrake attributes to materialists and rejects. Exclude the aside.",
+        "affectedMoveIds": [
+          "sheldrake-academic-access-restrictions",
+          "sheldrake-taboo-materialist-filter",
+          "shermer-publicity-versus-persuasion",
+          "sheldrake-inconsistent-theory-standards",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition"
+        ]
+      },
+      {
+        "location": "308–339 Sheldrake and Shermer",
+        "finding": "James OK, magazine jokes and the end of the turn could merge different voices.",
+        "basis": "Sheldrake names Steven Pinker and James Alcock, gives accounts of their views and ends by calling this dogmatism. Shermer says ours is the good one and offers membership. Applause splits first of all.",
+        "action": "corrected",
+        "instruction": "Use Pinker and Alcock as reported examples, not direct concessions by Shermer or verified quotations. Exclude magazine banter at 322–327 and applause. Sheldrake finishes at holds back science in 337. Shermer’s substantive response starts at 339.",
+        "affectedMoveIds": [
+          "sheldrake-taboo-materialist-filter",
+          "shermer-publicity-versus-persuasion",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition"
+        ]
+      },
+      {
+        "location": "339–388 Shermer",
+        "finding": "Summarizing as a denial of all resistance or failed replication in every case would erase explicit qualifications. Experiment or bias is garbled.",
+        "basis": "He distinguishes attention from persuasion, acknowledges some skeptics fit the description and contrasts Schlitz with Wiseman.",
+        "action": "corrected",
+        "instruction": "Shermer says most of the time, not all, and raises possible experimenter bias on either side. He grants some skepticism fits Sheldrake’s description. His account of what Rupert means is a contested interpretation.",
+        "affectedMoveIds": [
+          "shermer-publicity-versus-persuasion",
+          "shermer-replication-and-experimenter-bias",
+          "shermer-selection-and-convergence",
+          "sheldrake-scrutiny-and-positive-replications",
+          "sheldrake-asymmetric-experimenter-effect",
+          "sheldrake-independent-replications-and-discouragement",
+          "sheldrake-inconsistent-theory-standards",
+          "shermer-scarce-attention-and-open-dissent"
+        ]
+      },
+      {
+        "location": "389–444 Shermer, Taylor and Sheldrake",
+        "finding": "Failed to replicate follows a false start have not. Fire file drawer, the pose joke and exactly overlap the speakers.",
+        "basis": "Shermer completes failed to replicate and uses a selection illustration across psychology. Taylor interjects on posing and later says exactly. Sheldrake begins well I we agree.",
+        "action": "corrected",
+        "instruction": "Use the file drawer example as an illustration, not evidence of nine actual Sheldrake experiments. Exclude Taylor’s power pose joke, Shermer’s joking reply and Taylor’s exactly. Shermer treats consensus as convergence, not a vote. Sheldrake’s agreement concerns broader replication difficulties.",
+        "affectedMoveIds": [
+          "shermer-replication-and-experimenter-bias",
+          "shermer-selection-and-convergence",
+          "sheldrake-scrutiny-and-positive-replications",
+          "sheldrake-asymmetric-experimenter-effect",
+          "sheldrake-independent-replications-and-discouragement",
+          "sheldrake-inconsistent-theory-standards",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition",
+          "shermer-burden-field-engagement-convergence",
+          "sheldrake-paradigms-marginalize-anomalies",
+          "sheldrake-comparative-medicine-proposal"
+        ]
+      },
+      {
+        "location": "441–479 Sheldrake",
+        "finding": "Names and emotional risal are corrupted. A student’s data might be confused with a different experiment.",
+        "basis": "Sheldrake contrasts publication of null findings, the Blackmore student story, Wiseman with student observers and then a camera study.",
+        "action": "corrected",
+        "instruction": "Preserve the claimed publication of failed replications in psychical research. The lost data concern the Blackmore student account. Distinguish the staring experiments from the Schlitz and Wiseman camera study of skin resistance and emotional arousal.",
+        "affectedMoveIds": [
+          "shermer-selection-and-convergence",
+          "sheldrake-scrutiny-and-positive-replications",
+          "sheldrake-asymmetric-experimenter-effect",
+          "sheldrake-independent-replications-and-discouragement",
+          "sheldrake-inconsistent-theory-standards"
+        ]
+      },
+      {
+        "location": "480–509 Sheldrake",
+        "finding": "The track compresses the observer counterfactual and the later report of a skeptical view.",
+        "basis": "He claims a positive effect cannot be willed into existence but a null could follow weak attention. He then claims separate replications and describes the discouraging effect of summaries.",
+        "action": "narrowed",
+        "instruction": "Keep the direction of the asymmetry. Inattention and the interview are Sheldrake’s account, not an established cause. Preserve his independent replication claim for telephone tests. Do not treat his paraphrase of skeptical dismissal as his own conclusion or as Shermer’s exact words.",
+        "affectedMoveIds": [
+          "shermer-replication-and-experimenter-bias",
+          "sheldrake-scrutiny-and-positive-replications",
+          "sheldrake-asymmetric-experimenter-effect",
+          "sheldrake-independent-replications-and-discouragement",
+          "shermer-scarce-attention-and-open-dissent"
+        ]
+      },
+      {
+        "location": "510–553 Sheldrake",
+        "finding": "Highly AED and the shift to reported belief can invert the attribution.",
+        "basis": "He defines prejudice as prejudging, attributes brain confinement to materialists and contrasts their treatment of speculative physics with psychic claims.",
+        "action": "narrowed",
+        "instruction": "Sheldrake alleges inconsistent standards. Preserve his exception about balancing equations and his references to most skeptics he knows. The no God and mind equals brain statements characterize views he challenges. He does not adopt them or establish that Shermer holds them.",
+        "affectedMoveIds": [
+          "sheldrake-taboo-materialist-filter",
+          "sheldrake-inconsistent-theory-standards",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition",
+          "sheldrake-false-physics-opposition"
+        ]
+      },
+      {
+        "location": "553–577, 737–772 Taylor",
+        "finding": "The bench scientist and heliocentrism remarks run into the principals’ replies.",
+        "basis": "The host identifies her role in research, addresses the audience, later calls time and asks how acceptance forms. Shermer’s voice resumes each time.",
+        "action": "excluded",
+        "instruction": "Exclude Taylor’s evidence and trust framing in 553–576 and her historical example and opinion question in 737–771. Shermer’s subsequent reasoning is eligible. No debater inherits her claims, and unequal time cannot establish evasion.",
+        "affectedMoveIds": [
+          "sheldrake-inconsistent-theory-standards",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition",
+          "sheldrake-false-physics-opposition",
+          "shermer-competing-theories-continue-testing",
+          "shermer-burden-field-engagement-convergence",
+          "sheldrake-paradigms-marginalize-anomalies",
+          "sheldrake-comparative-medicine-proposal",
+          "shermer-survivorship-of-successful-rebels"
+        ]
+      },
+      {
+        "location": "577–644 Shermer",
+        "finding": "BAM, co bear and an incomplete remark about string theory conceal the example. Hypothetical first person language can imply ownership.",
+        "basis": "He switches from an influx of alternative theories to a challenge about the evidential bar, naming Bem and the Colbert Report.",
+        "action": "corrected",
+        "instruction": "Shermer describes competition for attention and cites actual dissent. He uses Bem’s reported 53 percent against 50 percent as a comparison with possible error. It is not Sheldrake’s study or Shermer’s own experiment. Do not infer an admission of fraud, a complete rejection of replication or ownership of a quoted opinion about string theory.",
+        "affectedMoveIds": [
+          "sheldrake-inconsistent-theory-standards",
+          "shermer-scarce-attention-and-open-dissent",
+          "shermer-extraordinary-implications-demand-repetition",
+          "sheldrake-false-physics-opposition",
+          "shermer-penrose-counterexample"
+        ]
+      },
+      {
+        "location": "645–692 Sheldrake and Shermer",
+        "finding": "Over hearing and chel dr obscure a restated objection. Brief jokes interrupt. The final life analogy trails off.",
+        "basis": "Sheldrake attributes an earlier version to Susan Blackmore, calls the choice false and explicitly denies saying four centuries of physics are wrong. Shermer jokes about originality.",
+        "action": "corrected",
+        "instruction": "Sheldrake rejects the all physics versus Sheldrake choice. Preserve his narrower criticism of mechanistic materialism and his broad claim about physicists’ lack of study. Exclude the jokes at 646–647 and 656–659 and the unfinished life analogy as an independent claim.",
+        "affectedMoveIds": [
+          "shermer-extraordinary-implications-demand-repetition",
+          "sheldrake-false-physics-opposition",
+          "shermer-penrose-counterexample",
+          "sheldrake-extended-mind-distinction",
+          "shermer-competing-theories-continue-testing"
+        ]
+      },
+      {
+        "location": "692–737 Shermer, Sheldrake and Taylor",
+        "finding": "Fys, interviews projected and an approving comment mix three voices and reported speech.",
+        "basis": "Shermer interrupts with Penrose. Sheldrake describes his image of Michael, projection and a conversation with Penrose. Taylor responds to the reported answer. Shermer then mentions competing theories.",
+        "action": "corrected",
+        "instruction": "Shermer supplies the physicist counterexample without endorsing the theory. Sheldrake says his image of Shermer is projected and might affect someone. Distinguish that proposal from the microtubules account and Penrose’s reported reply. Exclude Taylor’s as good an answer comment at 726–728. Shermer resumes at but you know and counsels continued inquiry.",
+        "affectedMoveIds": [
+          "sheldrake-false-physics-opposition",
+          "shermer-penrose-counterexample",
+          "sheldrake-extended-mind-distinction",
+          "shermer-competing-theories-continue-testing"
+        ]
+      },
+      {
+        "location": "771–819 Shermer",
+        "finding": "Dan Dana, burden tennis and embedded first person objections could misplace the climate challenge.",
+        "basis": "Shermer attributes the metaphor to Dennett. He quotes alternative theorists and switches back to his own conclusion on burden and evidence.",
+        "action": "corrected",
+        "instruction": "Volcanoes and sunspots are examples of claims Shermer describes, not his stance or Sheldrake’s. Include both field participation and quality of evidence in his answer. Keep his 97 percent illustration and convergence argument distinct from a vote.",
+        "affectedMoveIds": [
+          "shermer-competing-theories-continue-testing",
+          "shermer-burden-field-engagement-convergence",
+          "sheldrake-paradigms-marginalize-anomalies",
+          "sheldrake-comparative-medicine-proposal",
+          "shermer-survivorship-of-successful-rebels"
+        ]
+      },
+      {
+        "location": "819–862 Sheldrake and Shermer",
+        "finding": "A political joke, Ganesh, Thomas and vagan blur the switch, host and historical names.",
+        "basis": "Sheldrake calls the position scientifically conservative. Shermer distinguishes politics. Sheldrake invokes the host’s sociology question, Kuhn, Wegener and meteorites.",
+        "action": "corrected",
+        "instruction": "Keep scientific conservatism distinct from politics. Sheldrake gives the institutional characterization, not a verbatim concession by Shermer. Preserve the later mechanism for continental drift and the historical reports as Sheldrake’s examples. Exclude the political asides.",
+        "affectedMoveIds": [
+          "shermer-burden-field-engagement-convergence",
+          "sheldrake-paradigms-marginalize-anomalies",
+          "sheldrake-comparative-medicine-proposal",
+          "shermer-survivorship-of-successful-rebels"
+        ]
+      },
+      {
+        "location": "863–916 Sheldrake",
+        "finding": "The interrupted formulation about accepting therapies can drop the negative. The forecast is conditional.",
+        "basis": "He explicitly disclaims accepting every therapy, proposes comparative effectiveness and qualifies the funding statement. He forecasts a shift.",
+        "action": "narrowed",
+        "instruction": "Sheldrake proposes comparative tests, including possible placebo benefits, without endorsing every therapy. Preserve as far as I know on British funding. His proposed change in outlook and environmental motivation are predictions or advocacy, not observed results.",
+        "affectedMoveIds": [
+          "sheldrake-paradigms-marginalize-anomalies",
+          "sheldrake-comparative-medicine-proposal",
+          "shermer-survivorship-of-successful-rebels"
+        ]
+      },
+      {
+        "location": "917–943 Both principals and Taylor",
+        "finding": "The caption runs a parody of Shermer, an objection and the last answer together.",
+        "basis": "Sheldrake admits putting words in Michael’s mouth. Taylor objects that it is unfair. Shermer starts his own argument with survivorship bias and Taylor closes.",
+        "action": "excluded",
+        "instruction": "Exclude the keep things as they are characterization as evidence of Shermer’s position and exclude Taylor’s objection. Shermer owns the survivorship challenge at 922–937. Ten thousand illustrates missing failures rather than a counted survey. Sheldrake has no further turn. No omission penalty for either speaker where time or interruption prevented a reply.",
+        "affectedMoveIds": [
+          "sheldrake-paradigms-marginalize-anomalies",
+          "sheldrake-comparative-medicine-proposal",
+          "shermer-survivorship-of-successful-rebels"
+        ]
+      },
+      {
+        "location": "267–274 Sheldrake",
+        "finding": "Ambiguous they in the clause about advance knowledge.",
+        "basis": "The return conditions and observed behavior are separable from the unresolved pronoun.",
+        "action": "narrowed",
+        "instruction": "Selected the dog-return test separately for its nonroutine return, unfamiliar vehicle, filmed observation, anticipatory waiting, and limitation to the dogs studied, without deciding who 'they' refers to in the advance-knowledge clause.",
+        "affectedMoveIds": [
+          "sheldrake-dogs-nonroutine-return-test",
+          "shermer-replication-and-experimenter-bias",
+          "shermer-selection-and-convergence"
+        ]
+      },
+      {
+        "location": "411–419 Shermer and Taylor",
+        "finding": "A single caption line can join the substantive example to the joke.",
+        "basis": "Shermer introduces the example, Taylor says what she did before coming in, and Shermer resumes the replication point following their joke.",
+        "action": "corrected",
+        "instruction": "Shermer owns the file-drawer reasoning and substantive power-pose example through 'when they go' in 416, resumes with 'no uh that failed' within 419, and continues to consensus. Taylor owns only her 416–417 interjection; Shermer’s intervening joke is excluded.",
+        "affectedMoveIds": [
+          "shermer-selection-and-convergence",
+          "sheldrake-scrutiny-and-positive-replications",
+          "sheldrake-independent-replications-and-discouragement",
+          "sheldrake-inconsistent-theory-standards"
+        ]
+      },
+      {
+        "location": "702, 726–728, 737, 819, 922 both speakers and Taylor",
+        "finding": "A single event number cannot establish who said the last words or began the next topic.",
+        "basis": "The preceding voice finishes a sentence or direct address within the event before the new speaker supplies the response. Mixed lead-ins do not transfer the earlier premise.",
+        "action": "corrected",
+        "instruction": "Taylor gives Michael the opening at 35 and Rupert the next answer at 146. Shermer restarts at 339; Sheldrake responds at 441. Sheldrake finishes on 'bias' within 553, after which Taylor begins her prompt. Shermer resumes at 577. In the Penrose exchange, Shermer finishes 'talking about' within 702 and Sheldrake starts later in 702; Sheldrake finishes the reported 'somewhere' within 726 and Taylor reacts until 'any' within 728; Shermer resumes at 'but you know' in 728 and ends at 'figure it out' within 737, where Taylor then starts her time warning. Shermer introduces burden at 772 and ends on 'working' within 819; Sheldrake begins later in 819. Sheldrake’s direct address 'Michael' starts 922, after which Shermer begins survivorship bias.",
+        "affectedMoveIds": [
+          "shermer-penrose-counterexample",
+          "sheldrake-extended-mind-distinction",
+          "shermer-competing-theories-continue-testing",
+          "shermer-burden-field-engagement-convergence",
+          "sheldrake-paradigms-marginalize-anomalies",
+          "sheldrake-comparative-medicine-proposal",
+          "shermer-survivorship-of-successful-rebels"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "shermer-fallible-empiricism",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 35,
+        "endEvent": 113,
+        "startMs": 92000,
+        "endMs": 272720,
+        "respondsToIds": [],
+        "audioAndContext": "Taylor calls Michael. Shermer picks up the limits question after her last word, applies the Copernican principle to himself and the listener, then moves to collective checking. His distinction between reality and knowing it is his own. The maxim he attributes to Dick is separate.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "shermer-proportional-priors",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 114,
+        "endEvent": 141,
+        "startMs": 270199,
+        "endMs": 340280,
+        "respondsToIds": [],
+        "audioAndContext": "Shermer moves from what a replacement for the Big Bang must explain to unidentified sightings. He divides the remaining five percent between two small bins at two and a half each. His explicit openness to Rupert survives the sheep aside. This is an illustration of a prior.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-agrees-methods-disputes-limits",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 146,
+        "endEvent": 164,
+        "startMs": 347319,
+        "endMs": 399520,
+        "respondsToIds": [
+          "shermer-fallible-empiricism"
+        ],
+        "audioAndContext": "After Taylor turns from Michael to Rupert, Sheldrake first grants Michael the value of scientific methods, then changes the question to what can be investigated. The returning reference to taboos supplies the word lost at 162. The agreement does not concede where the limits belong.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-academic-access-restrictions",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 169,
+        "endEvent": 198,
+        "startMs": 408800,
+        "endMs": 490159,
+        "respondsToIds": [],
+        "audioAndContext": "The references to Michael’s workshops give way to Sheldrake describing what happens when he visits a town and what happened to his TEDx talk. His inference concerns academic and funding access. These are his allegations, including his interpretation of motives.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "sheldrake-staring-controlled-tests",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 199,
+        "endEvent": 235,
+        "startMs": 487960,
+        "endMs": 579680,
+        "respondsToIds": [
+          "shermer-proportional-priors"
+        ],
+        "audioAndContext": "Sheldrake asks whether ordinary turning and selective memory suffice. His randomized looking and not looking contrast addresses ordinary explanations in substance. The high percentage earlier is prevalence of reports. He claims above chance in many experiments, and presents surveillance workers’ impressions separately.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "sheldrake-telephone-random-caller-test",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 250,
+        "endEvent": 267,
+        "startMs": 613519,
+        "endMs": 658120,
+        "respondsToIds": [],
+        "audioAndContext": "Sheldrake asks about coincidence and forgotten misses, then shifts to what his group does. One randomly selected caller from four, prediction before answering and no caller ID lead to the 25 versus about 45 percent comparison. This is evidence he offers against chance, not a direct exchange about unidentified objects.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-dogs-nonroutine-return-test",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 267,
+        "endEvent": 274,
+        "startMs": 653760,
+        "endMs": 675279,
+        "respondsToIds": [],
+        "audioAndContext": "Sheldrake moves from callers to filming dogs, changing the timing and vehicle. He describes waiting at the door in advance of the return. His immediate restriction to the dogs studied limits any challenge to ordinary cue explanations.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "sheldrake-taboo-materialist-filter",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 275,
+        "endEvent": 337,
+        "startMs": 673720,
+        "endMs": 834639,
+        "respondsToIds": [
+          "shermer-proportional-priors"
+        ],
+        "audioAndContext": "Sheldrake allows doctoral exceptions and resumes after Shermer’s brief joke. He grants possible openness to Michael, contrasting some colleagues with Michael’s avowed openness. He presents brain confinement as their premise. Pinker and Alcock are his reported examples, separated by magazine banter.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "shermer-publicity-versus-persuasion",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 339,
+        "endEvent": 361,
+        "startMs": 837480,
+        "endMs": 894759,
+        "respondsToIds": [
+          "sheldrake-academic-access-restrictions"
+        ],
+        "audioAndContext": "After applause Shermer repeats his opening, points to the audience and addresses Sheldrake about his books. The move from public exposure to nonpersuasion is Shermer’s proposed reinterpretation of the access complaint. He grants some skeptics fit the description before turning to convergence.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "shermer-replication-and-experimenter-bias",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 362,
+        "endEvent": 388,
+        "startMs": 893160,
+        "endMs": 956240,
+        "respondsToIds": [
+          "sheldrake-staring-controlled-tests",
+          "sheldrake-dogs-nonroutine-return-test"
+        ],
+        "audioAndContext": "Shermer names the coauthored book, then staring and dogs while answering the reported tests. He adds not all immediately after most of the time. Schlitz and Wiseman supply his question about bias on either side. No specific failed telephone trial is described.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "shermer-selection-and-convergence",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 389,
+        "endEvent": 440,
+        "startMs": 952920,
+        "endMs": 1061720,
+        "respondsToIds": [
+          "sheldrake-staring-controlled-tests",
+          "sheldrake-dogs-nonroutine-return-test"
+        ],
+        "audioAndContext": "Shermer restarts the sentence about failures, uses a one-in-nine selection example and returns after Taylor’s pose joke to the demand for repeated success. This general response to reported findings is not an allegation about a particular series. Consensus means evidential agreement here.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-scrutiny-and-positive-replications",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 441,
+        "endEvent": 471,
+        "startMs": 1058799,
+        "endMs": 1129760,
+        "respondsToIds": [
+          "shermer-replication-and-experimenter-bias",
+          "shermer-selection-and-convergence"
+        ],
+        "audioAndContext": "Sheldrake grants wider replication difficulties and continues past Taylor’s exactly to counter the file drawer and failure objections. He contrasts the publication of nulls with the reported Blackmore student data loss and Wiseman’s change of observer. The next study is different.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-asymmetric-experimenter-effect",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 472,
+        "endEvent": 493,
+        "startMs": 1127679,
+        "endMs": 1179240,
+        "respondsToIds": [
+          "shermer-replication-and-experimenter-bias"
+        ],
+        "audioAndContext": "The reference to what Michael mentioned marks Sheldrake’s direct answer on Schlitz and Wiseman. He contrasts changes in skin resistance with nulls, denying that wishing alone could cause the former and proposing weak attention for the latter. His account of an interview does not establish causation.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "sheldrake-independent-replications-and-discouragement",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 494,
+        "endEvent": 509,
+        "startMs": 1176720,
+        "endMs": 1219480,
+        "respondsToIds": [
+          "shermer-selection-and-convergence"
+        ],
+        "audioAndContext": "Returning to the literature, Sheldrake disputes the general failure diagnosis, claims repeated staring results and separately names independent telephone replication. The voice imagining why anyone would look further is his illustration of discouragement, not his view that examination is pointless.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "sheldrake-inconsistent-theory-standards",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 510,
+        "endEvent": 553,
+        "startMs": 1215960,
+        "endMs": 1325520,
+        "respondsToIds": [
+          "shermer-selection-and-convergence"
+        ],
+        "audioAndContext": "Sheldrake defines prejudice, specifies most materialist skeptics he knows and tests uniformity of the convergence standard against physics. He allows that the equations balance. The account of a confined mind is the outlook he challenges. Taylor takes over after bias.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "shermer-scarce-attention-and-open-dissent",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 577,
+        "endEvent": 613,
+        "startMs": 1374200,
+        "endMs": 1461159,
+        "respondsToIds": [
+          "sheldrake-academic-access-restrictions",
+          "sheldrake-independent-replications-and-discouragement"
+        ],
+        "audioAndContext": "After Taylor’s trust question Shermer refers to mail both he and Rupert receive. The number of alternatives and the presence of dissenting professors inform his replies to restricted access and discouragement. His examples concern attention and the opportunity to dissent.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "shermer-extraordinary-implications-demand-repetition",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 614,
+        "endEvent": 644,
+        "startMs": 1458039,
+        "endMs": 1537960,
+        "respondsToIds": [
+          "sheldrake-inconsistent-theory-standards",
+          "sheldrake-taboo-materialist-filter"
+        ],
+        "audioAndContext": "Shermer shifts from the reason to demand more evidence to Bem’s image task and contrasts a small departure from chance with possible error. His four centuries comparison defends a high bar against the charge of prejudice. He asks for further replication before replacing theory.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-false-physics-opposition",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 645,
+        "endEvent": 692,
+        "startMs": 1536159,
+        "endMs": 1659559,
+        "respondsToIds": [
+          "shermer-extraordinary-implications-demand-repetition"
+        ],
+        "audioAndContext": "Sheldrake addresses Michael, recalls Blackmore’s version of the dilemma and disavows rejection of four centuries of physics. He narrows the target to mechanistic materialism while making a broad assertion about physicists’ study of mind. Exclude Shermer’s originality joke and the unfinished life analogy.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "shermer-penrose-counterexample",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 693,
+        "endEvent": 702,
+        "startMs": 1656640,
+        "endMs": 1684320,
+        "respondsToIds": [
+          "sheldrake-false-physics-opposition"
+        ],
+        "audioAndContext": "Shermer breaks in with Rupert’s name and identifies a physicist who does study consciousness. Penrose is a counterexample to that broad assertion. The speaker does not adopt the microtubule proposal. The turn back starts after what are you talking about.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "sheldrake-extended-mind-distinction",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 703,
+        "endEvent": 726,
+        "startMs": 1681600,
+        "endMs": 1741120,
+        "respondsToIds": [
+          "shermer-penrose-counterexample"
+        ],
+        "audioAndContext": "Sheldrake picks up quantum theory and contrasts structures inside neurons with his own image of Michael where Michael sits. Projection might affect someone. This distinguishes proposed ranges, and the answer attributed to Penrose is reported speech. Taylor’s approving reaction is separate.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "shermer-competing-theories-continue-testing",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 728,
+        "endEvent": 737,
+        "startMs": 1743120,
+        "endMs": 1767360,
+        "respondsToIds": [
+          "sheldrake-extended-mind-distinction"
+        ],
+        "audioAndContext": "After Taylor’s reaction Shermer resumes with but you know, compares Rupert’s and Penrose’s theories with other contenders, and recommends continued work pending conviction. Taylor starts the time warning after figure it out.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "shermer-burden-field-engagement-convergence",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 772,
+        "endEvent": 819,
+        "startMs": 1845760,
+        "endMs": 1948840,
+        "respondsToIds": [],
+        "audioAndContext": "Taylor asks about acceptance. Shermer supplies the burden question and Dennett comparison, then the example of climate dissenters writing to him. He appeals to both engagement and evidence. The competing explanations are theirs. His answer ends at working.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-paradigms-marginalize-anomalies",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 820,
+        "endEvent": 863,
+        "startMs": 1946639,
+        "endMs": 2051879,
+        "respondsToIds": [
+          "shermer-burden-field-engagement-convergence"
+        ],
+        "audioAndContext": "After working the voice changes. Sheldrake calls the position conservative in science, invokes the host’s question and Kuhn, then gives drift and meteorites in response to Shermer on acceptance. Preserve the later mechanism for drift. His characterization is not a concession by Shermer.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "sheldrake-comparative-medicine-proposal",
+        "speaker": "Rupert Sheldrake",
+        "side": "pro",
+        "startEvent": 863,
+        "endEvent": 900,
+        "startMs": 2046279,
+        "endMs": 2139040,
+        "respondsToIds": [
+          "shermer-burden-field-engagement-convergence"
+        ],
+        "audioAndContext": "Sheldrake continues from predicted changes in outlook to the question of which therapies work. He expressly rejects blanket acceptance, treats placebo benefits as possible and qualifies the funding claim about the Medical Research Council. His test proposal illustrates an alternative approach to evidence.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "shermer-survivorship-of-successful-rebels",
+        "speaker": "Michael Shermer",
+        "side": "con",
+        "startEvent": 922,
+        "endEvent": 937,
+        "startMs": 2186280,
+        "endMs": 2222280,
+        "respondsToIds": [
+          "sheldrake-paradigms-marginalize-anomalies"
+        ],
+        "audioAndContext": "Sheldrake acknowledges his caricature after Taylor objects. Shermer takes over after Michael and recalls the two historical successes to ask about missing failures. Ten thousand is illustrative. Taylor closes immediately, so there is no later chance to answer.",
+        "disposition": "narrowed"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}

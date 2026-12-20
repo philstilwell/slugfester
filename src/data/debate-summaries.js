@@ -15430,5 +15430,52 @@ export const debateSummaries = [
         "title": "Flood, instruction, resurrection, and faith"
       }
     ]
+  },
+  {
+    "id": "sheldrake-shermer-scientific-skepticism-2023",
+    "number": "322",
+    "title": "Rupert Sheldrake vs Michael Shermer — On the Edges of Knowledge",
+    "year": 2023,
+    "label": "The limits of scientific skepticism",
+    "date": "2026-12-20",
+    "duration": "33 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=XoaJbNswze8",
+    "motion": "Does mainstream scientific skepticism unduly restrict inquiry into unexplained phenomena?",
+    "summary": "Sheldrake argued that skeptical assumptions restrict legitimate inquiry, but Shermer won by showing why replication, hidden nulls, and failed alternatives justify caution.",
+    "topicCategory": "science-design",
+    "sides": {
+      "pro": {
+        "name": "Materialist assumptions discourage serious tests of unexplained experiences",
+        "speaker": "Rupert Sheldrake",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Selective attention is justified until repeated tests produce convincing evidence",
+        "speaker": "Michael Shermer",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 81,
+      "con": 86,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Openness, publicity, and access to inquiry"
+      },
+      {
+        "title": "Ordinary unexplained experiences and their tests"
+      },
+      {
+        "title": "Replication, selection, and evidential standards"
+      },
+      {
+        "title": "Mind, physics, and prior beliefs"
+      },
+      {
+        "title": "Scientific change, burden, and survivorship"
+      }
+    ]
   }
 ];

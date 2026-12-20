@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Complete public English captions, original audio checked locally, independent subscription reviews. No paid call planned. Estimate and report any new cost before spending."
+  },
+  "authorizedAt": "2026-12-20T05:02:54.959Z",
+  "userAuthorization": "Phil submitted https://www.youtube.com/watch?v=XoaJbNswze8&pp=ygUoUnVwZXJ0IFNoZWxkcmFrZSBkZWJhdGVzIE1pY2hhZWwgU2hlcm1lcg%3D%3D to the project and confirmed to proceed with the full discussion through verified publication.",
+  "repositoryBaseline": {
+    "head": "a96b9cbcde12332fb9870b405a5057b2f4d9bd45",
+    "originMain": "a96b9cbcde12332fb9870b405a5057b2f4d9bd45",
+    "branch": "codex/debate-XoaJbNswze8",
+    "workingCopyRoot": "/private/tmp/slugfester-XoaJbNswze8.XLoD5zRV",
+    "cleanBeforeBranch": true,
+    "initialIntakeRevision": "cea21e6a24658f07ecbf869971ad945fe0ccb837",
+    "preservationNote": "Clean checkout advanced to include the separate Sheldrake profile and portrait. Intake, readiness and compatibility rechecked."
+  },
+  "identity": {
+    "debateNumber": "322",
+    "debateId": "sheldrake-shermer-scientific-skepticism-2023",
+    "videoId": "XoaJbNswze8",
+    "title": "Rupert Sheldrake vs Michael Shermer — On the Edges of Knowledge (2023)",
+    "label": "The limits of scientific skepticism",
+    "motion": "Does mainstream scientific skepticism unduly restrict inquiry into unexplained phenomena?",
+    "pro": {
+      "speaker": "Rupert Sheldrake",
+      "position": "Materialist assumptions discourage serious tests of unexplained experiences"
+    },
+    "con": {
+      "speaker": "Michael Shermer",
+      "position": "Selective attention is justified until repeated tests produce convincing evidence"
+    },
+    "eventYear": 2023,
+    "canonicalUrl": "https://www.youtube.com/watch?v=XoaJbNswze8",
+    "sourceTitle": "Sheldrake VS Shermer - a Debate on Science - How The Light Gets In 2023",
+    "topicCategory": "science-design",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "XoaJbNswze8",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Güneş Taylor (moderator)"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 92000,
+        "endMs": 2222280,
+        "durationMs": 2130280
+      },
+      "requiredReaderDisclosure": "We assess only Rupert Sheldrake and Michael Shermer, including their own replies to questions. Moderator Güneş Taylor’s questions, examples and comments supply context only. We exclude unclear speech and give neither speaker credit or blame for a point made by someone else. The session ends after Shermer’s final reply, without a further turn for Sheldrake.",
+      "scopeInterpretation": "On the Edges of Knowledge is an open discussion. The question captures the dispute after the broad opening prompt. Distinguish funding and freedom to test from acceptance of a result. Shermer need not defend every skeptic. Sheldrake need not overthrow physics. End times include caption display tails, never any subsequent host speech."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-322",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/sheldrake-shermer-scientific-skepticism-2023.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/sheldrake-shermer-scientific-skepticism-2023.js",
+    "generated site output for this addition"
+  ]
+}

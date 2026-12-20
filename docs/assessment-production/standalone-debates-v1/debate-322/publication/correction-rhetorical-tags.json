@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0-rhetorical-tag-application",
+  "status": "applied-once-and-frozen",
+  "debateNumber": "322",
+  "debateId": "sheldrake-shermer-scientific-skepticism-2023",
+  "originalPublicationPath": "docs/assessment-production/standalone-debates-v1/debate-322/publication/output.json",
+  "preservedPriorOutput": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-322/publication/rhetorical-tag-review-1/preserved-prior-output.json",
+    "sha256": "df5b855784fe9671bf9f458a70cc5fd7cd7fca09204d6b6fbca4abe84c80bbce",
+    "bytes": 51921
+  },
+  "evidence": {
+    "after": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/publication/output.json",
+      "sha256": "d2de9e3e5ee4ba8334bc66fb2477250d35d0184f4eb3f74b9ec011783a52087b",
+      "bytes": 52690
+    },
+    "rhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "204c3356749fe2ba0855a19521b3b39b75682a129f1ab4fe97cc67fac0dbccab",
+      "bytes": 23231
+    },
+    "rhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "8759a8cee8c201f71739bcb9810e142be9eea43789d086e9a1967a1e5a074072",
+      "bytes": 5777
+    }
+  },
+  "writableShards": [
+    {
+      "shard": 1,
+      "fields": [
+        {
+          "path": "candidate.sections.0.exchanges.1.con.tags",
+          "moveId": "shermer-publicity-versus-persuasion",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Red herring",
+              "url": "https://logfall.com/fallacies/red-herring/",
+              "context": "Shermer answers claims about university research access and funding by citing Sheldrake’s books, television appearances, and this packed event."
+            }
+          ]
+        },
+        {
+          "path": "candidate.sections.2.exchanges.1.pro.tags",
+          "moveId": "sheldrake-asymmetric-experimenter-effect",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Begging the question",
+              "url": "https://logfall.com/fallacies/begging-the-question/",
+              "context": "Sheldrake treats the positive response as genuine because desire alone could not create it, while allowing weak attention to explain a null."
+            }
+          ]
+        }
+      ],
+      "writableFieldCount": 2,
+      "attempts": 1,
+      "retries": 0,
+      "method": "Deterministic exact metadata application from authenticated adjudication; no model rewrite."
+    }
+  ],
+  "audit": {
+    "judgmentChanges": 0,
+    "scoreChanges": 0,
+    "moveChanges": 0,
+    "critiqueChanges": 0,
+    "descriptionChanges": 0,
+    "tagChanges": 2,
+    "acceptedTagCount": 2,
+    "maximumWritableFieldsPerShard": 2
+  }
+}

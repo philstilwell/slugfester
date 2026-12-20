@@ -1,0 +1,32 @@
+{
+  "debateNumber": "322",
+  "debateId": "sheldrake-shermer-scientific-skepticism-2023",
+  "videoId": "XoaJbNswze8",
+  "status": "reviewed-before-ledger",
+  "reviewedAt": "2026-12-20T05:49:45.554Z",
+  "candidate": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-322/publication/output.json",
+    "bytes": 52690,
+    "sha256": "d2de9e3e5ee4ba8334bc66fb2477250d35d0184f4eb3f74b9ec011783a52087b"
+  },
+  "review": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-322/publication/source-editorial-review.json",
+    "bytes": 1636,
+    "sha256": "efc9e3529a652409760a5a84e5152270c559e8fdfcb5cd53ff5a066ed1cabbfc"
+  },
+  "result": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-322/validation/reader-preview/01.log",
+    "bytes": 530,
+    "sha256": "440f9234be06133e56421006db426631bb81273685d690778c0674068447a22f"
+  },
+  "ledgerDependentIssues": [
+    "- debates.321.assessmentRubric: requires a matching JSON assessment ledger",
+    "- debates.321.sections.0.exchanges.2.pro: must be an object",
+    "- debates.321.sections.1.exchanges.1.con: must be an object",
+    "- debates.321.sections.1.exchanges.2.con: must be an object",
+    "- debates.321.sections.3.exchanges.2.con: must be an object",
+    "- debates.321.sections.3.exchanges.3.con: must be an object",
+    "- debates.321.sections.3.exchanges: must contain no more than 3 items"
+  ],
+  "notes": "One missing ledger, the fourth row approved before scoring, and the one-sided rows are the only issues when testing the proposed page in memory before adding its production ledger. All of these must clear on full validation."
+}
