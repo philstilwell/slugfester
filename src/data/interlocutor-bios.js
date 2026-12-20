@@ -2,6 +2,7 @@
 // Each entry has a public biographical source checked on the recorded review date.
 export const biographyReviewDate = "2026-09-05";
 const entries = [
+  ["Rupert Sheldrake", "Rupert Sheldrake is a biologist and author who studied plant development at the University of Cambridge and helped develop new ways to grow crops in India. He and Michael Shermer wrote Arguing Science, a book about the scope and limits of science.", "https://www.sheldrake.org/about-rupert-sheldrake/biography", "2026-12-19"],
   ["Luke Pitts", "Luke Pitts took the skeptical side in a 2020 debate with Adam Lloyd Johnson about the reliability of the Bible. In his opening remarks, Pitts described how he came to question the Christian beliefs he grew up with.", "https://convincingproof.org/christian-skeptic-debate-is-the-bible-true/", "2026-12-19"],
   ["James Sterba", "James Sterba is a philosophy professor at the University of Notre Dame. He teaches ethics and political philosophy and has written about whether a good God could permit the suffering we see in the world.", "https://philosophy.nd.edu/people/faculty/james-sterba/", "2026-12-19"],
   ["Paul Davies", "Paul Davies is a theoretical physicist, cosmologist and science writer at Arizona State University. His research explores the early universe, the quantum properties of black holes and the nature of time. He also studies how life began.", "https://newsroom.asu.edu/experts/paul-davies", "2026-12-18"],
