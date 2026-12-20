@@ -15327,5 +15327,55 @@ export const debateSummaries = [
         "title": "Testing, cooperation and probability"
       }
     ]
+  },
+  {
+    "id": "sterba-johnson-objective-ethics-2024",
+    "number": "320",
+    "title": "James Sterba vs Adam Lloyd Johnson — Can There Be Objective Ethics Without God?",
+    "year": 2024,
+    "label": "Objective ethics without God",
+    "date": "2026-12-19",
+    "duration": "2 hr 9 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=069UNQ_n3FQ",
+    "motion": "Can there be objective ethics without God?",
+    "summary": "Sterba narrowly prevailed by developing rational fairness and a focused evil argument, while Johnson mounted strong grounding and possibility objections that remained incompletely specified.",
+    "topicCategory": "morality-ethics",
+    "sides": {
+      "pro": {
+        "name": "Fair consideration of competing interests can ground objective ethics without God",
+        "speaker": "James Sterba",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Divine love best explains objective ethics and the secular account falls short",
+        "speaker": "Adam Lloyd Johnson",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 82,
+      "con": 80,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Horrendous evil and perfect theism"
+      },
+      {
+        "title": "Secular objectivity and rational fairness"
+      },
+      {
+        "title": "Divine love as the moral ground"
+      },
+      {
+        "title": "Possibility replies and duties after creation"
+      },
+      {
+        "title": "Moral realism and evolutionary origins"
+      },
+      {
+        "title": "Questions on reason, freedom, and moral status"
+      }
+    ]
   }
 ];

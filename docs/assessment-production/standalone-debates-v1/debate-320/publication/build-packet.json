@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "320",
+  "debateId": "sterba-johnson-objective-ethics-2024",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-320/inventory/inventory.json",
+      "sha256": "c5cd0cfc7e47794c514f095d9b5724cc8627776dca160cef322bb347a7874fb8",
+      "bytes": 158731
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-320/score-pass/output.json",
+      "sha256": "809c43fb8f739dc0ed11e3c324a761e8688b1d6233f5efa414782253f5edb285",
+      "bytes": 15707
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-320/publication/skeleton.json",
+      "sha256": "4ce341524317c6a469515ec7dbadf781a9b414734c129b21dcc2fddc082c3fa9",
+      "bytes": 12103
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-320/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

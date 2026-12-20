@@ -1,0 +1,32 @@
+{
+  "debateNumber": "320",
+  "debateId": "sterba-johnson-objective-ethics-2024",
+  "videoId": "069UNQ_n3FQ",
+  "status": "reviewed-before-ledger",
+  "reviewedAt": "2026-12-19T23:58:28.299Z",
+  "candidate": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-320/publication/output.json",
+    "bytes": 57234,
+    "sha256": "bb52261f48d76ba71fd8c5cf607cbc712e100124fe4e2c6a457cc07255b6e776"
+  },
+  "review": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-320/publication/source-editorial-review.json",
+    "bytes": 1690,
+    "sha256": "d59a1d60e73894dadd8ba77b350d96beb9e0f7ca09664ee9e5f92a2aded99488"
+  },
+  "result": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-320/validation/reader-preview/01.log",
+    "bytes": 530,
+    "sha256": "f850ac4e26ecd0793f84bfbd579e2203cb2b417d7306e366cc37a7a1a344b43d"
+  },
+  "ledgerDependentIssues": [
+    "- debates.319.assessmentRubric: requires a matching JSON assessment ledger",
+    "- debates.319.sections.0.exchanges.1.con: must be an object",
+    "- debates.319.sections.1.exchanges.2.con: must be an object",
+    "- debates.319.sections.1.exchanges.3.con: must be an object",
+    "- debates.319.sections.1.exchanges: must contain no more than 3 items",
+    "- debates.319.sections.2.exchanges.2.pro: must be an object",
+    "- debates.319.sections.3.exchanges.2.pro: must be an object"
+  ],
+  "notes": "One missing ledger, the fourth row approved before scoring, and five single-speaker rows are the only issues when testing the proposed page in memory before adding its production ledger. All seven must clear on full validation."
+}

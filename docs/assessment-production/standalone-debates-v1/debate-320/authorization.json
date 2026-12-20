@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Complete public English captions, original audio checked locally, independent subscription reviews. No paid call planned. Estimate and report any new cost before spending."
+  },
+  "authorizedAt": "2026-12-19T22:58:30.049Z",
+  "userAuthorization": "Submitted https://www.youtube.com/watch?v=069UNQ_n3FQ&t=1s to this debate chat for addition through verified publication under standing instructions. The full recording supplies the evidence.",
+  "repositoryBaseline": {
+    "head": "76fd2a25551c22a2d0b893567e2e417dd771f606",
+    "originMain": "76fd2a25551c22a2d0b893567e2e417dd771f606",
+    "branch": "codex/debate-069UNQ_n3FQ",
+    "workingCopyRoot": "/private/tmp/slugfester-069UNQ_n3FQ.7C7q6pSx",
+    "cleanBeforeBranch": true,
+    "initialIntakeRevision": "8e286bea1c9dd6ab4236e26570cd3c6888e158b7",
+    "preservationNote": "Updated the clean topic checkout to include the separately published portrait before freezing evidence. Catalogue, historical records and assessment controls unchanged."
+  },
+  "identity": {
+    "debateNumber": "320",
+    "debateId": "sterba-johnson-objective-ethics-2024",
+    "videoId": "069UNQ_n3FQ",
+    "title": "James Sterba vs Adam Lloyd Johnson — Can There Be Objective Ethics Without God? (2024)",
+    "label": "Objective ethics without God",
+    "motion": "Can there be objective ethics without God?",
+    "pro": {
+      "speaker": "James Sterba",
+      "position": "Fair consideration of competing interests can ground objective ethics without God"
+    },
+    "con": {
+      "speaker": "Adam Lloyd Johnson",
+      "position": "Divine love best explains objective ethics and the secular account falls short"
+    },
+    "eventYear": 2024,
+    "canonicalUrl": "https://www.youtube.com/watch?v=069UNQ_n3FQ",
+    "sourceTitle": "DEBATE: Without God, Can There Be Objective Ethics? Dr. James P. Sterba vs. Dr. Adam Lloyd Johnson",
+    "topicCategory": "morality-ethics",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "069UNQ_n3FQ",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Moderator",
+        "Audience questioners"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 210519,
+        "endMs": 8335000,
+        "durationMs": 8124481
+      },
+      "requiredReaderDisclosure": "We assess only James Sterba and Adam Lloyd Johnson, including their answers to audience questions. The moderator’s words, audience questions and reactions, introductions and unclear speech count for neither side. Each speaker is judged only on points he had a chance to address.",
+      "scopeInterpretation": "Full debate from Sterba’s opening through his last reply to Johnson. Each speaker accepts objective ethics. Sterba seeks to show a secular foundation and argues against perfect theism. Johnson defends the superior explanation provided by divine love and disputes the secular alternative. Distinguish possibility from comparative plausibility. Assess actual claims and their force on the question."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-320",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/sterba-johnson-objective-ethics-2024.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/sterba-johnson-objective-ethics-2024.js",
+    "generated site output for this addition"
+  ]
+}
