@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "1.0-standalone-judgment-execution",
+  "status": "complete-and-schema-valid",
+  "debateNumber": 321,
+  "debateId": "johnson-pitts-bible-truth-2020",
+  "execution": {
+    "model": "gpt-5.6-sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "freshContextPerPass": true,
+    "forkTurns": "none",
+    "inventorySha256": "01c4ca401d5bfb11ae4075ad651b6c9bf2541c7d4fe79953621b624698a3ddfc",
+    "sharedReader": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/workflow/primary/reader.txt",
+      "sha256": "e2959c4e60295687d54d699f59cbb2adc0f1b3e12833313c1f1178ca0dd10aa4",
+      "bytes": 356014
+    },
+    "sourceInputs": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/contract.md",
+        "sha256": "ab9234b71476eae55fe31215ae9ed0c270c430bad052404ae3c3a8ca02d4554d",
+        "bytes": 6895
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/judgment-packet.json",
+        "sha256": "544b41e7c50152316b05b62022dab3b359f3b534858dc9f9f22695cb6b5ee4db",
+        "bytes": 5003
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/inventory/inventory.json",
+        "sha256": "01c4ca401d5bfb11ae4075ad651b6c9bf2541c7d4fe79953621b624698a3ddfc",
+        "bytes": 189086
+      },
+      {
+        "path": "docs/reassessment-rubric-v2.1.md",
+        "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+        "bytes": 6634
+      },
+      {
+        "path": ".assessment-cache/intake-VPZ0pne_us0/full-indexed-transcript.txt",
+        "sha256": "fddb5aed3d13b9e899ae8632fa772bdc7cbe0a3c7fc0568a04b189b2464cb299",
+        "bytes": 123230
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/assessment-source-notes.md",
+        "sha256": "4c62929152787a4db90e96c7637a288d54d6a4fda6a76d9bdc2486671c8abd51",
+        "bytes": 8744
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/source-lock.json",
+        "sha256": "5e3b7be00efc850cf3646edd262813413e6d007e5bd1786a5b006f4b629694a8",
+        "bytes": 16439
+      }
+    ],
+    "mutualBlindness": true,
+    "attemptsPerPass": 1,
+    "automaticRetries": 0,
+    "directIncrementalCostUsd": 0,
+    "displayModel": "5.6 Sol"
+  },
+  "passes": [
+    {
+      "pass": "pass-a",
+      "agent": "/root/judge321a",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/output.json",
+      "outputSha256": "6edcfcff7c5a8cbb4dbe4ed3facd9eab3357ca024796513eb905ab013408da1d",
+      "judgmentCount": 40,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/execution-plan.json",
+        "bytes": 8451,
+        "sha256": "79924c502137b507bdd167655849193af4b60d322781b01f4933c812f0f1896d"
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-321/workflow/primary/reader.txt",
+          "sha256": "e2959c4e60295687d54d699f59cbb2adc0f1b3e12833313c1f1178ca0dd10aa4",
+          "bytes": 356014
+        }
+      ],
+      "writablePath": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/execution.json",
+        "bytes": 12596,
+        "sha256": "590d04393ef8d91a859d9620511344703130caccf3f58a06586b49f42df0c72e"
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/execution-isolation-review.json",
+        "bytes": 1377,
+        "sha256": "8c90b25fbcc81b1bde261d25d0887b98bbf9f5c87c6e920dc542722fc4621eb1"
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/source-eligibility-review.json",
+        "bytes": 3508,
+        "sha256": "21c189fc3bed22fa5a75f37125374161fafab07df42df5792be0fdc466037303"
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0
+    },
+    {
+      "pass": "pass-b",
+      "agent": "/root/judge321b",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/output.json",
+      "outputSha256": "a3aec8280d4a31ae46b211e5cb2caefd758d1f7c794290f6867638aa0481e309",
+      "judgmentCount": 40,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/execution-plan.json",
+        "bytes": 8451,
+        "sha256": "1c6b7fc221e3e42ac586af0c151a2101affe1fccf30637a69736415fee7f49e1"
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-321/workflow/primary/reader.txt",
+          "sha256": "e2959c4e60295687d54d699f59cbb2adc0f1b3e12833313c1f1178ca0dd10aa4",
+          "bytes": 356014
+        }
+      ],
+      "writablePath": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/execution.json",
+        "bytes": 12412,
+        "sha256": "fee9761262492491f44ecfe1cc54f8e4f4972a8cbf6eed1138dc707cb0102608"
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/execution-isolation-review.json",
+        "bytes": 1377,
+        "sha256": "e33ef96905a4258a68c583f01a73e9d9d9c9a22ffdbc3710a1948aca68fc0d28"
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/source-eligibility-review.json",
+        "bytes": 3677,
+        "sha256": "3ae7c9e8852041f8728d4f9b46a3842498f75d76c31c0b9334f97e7212179931"
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0
+    }
+  ]
+}

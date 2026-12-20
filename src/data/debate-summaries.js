@@ -15377,5 +15377,58 @@ export const debateSummaries = [
         "title": "Questions on reason, freedom, and moral status"
       }
     ]
+  },
+  {
+    "id": "johnson-pitts-bible-truth-2020",
+    "number": "321",
+    "title": "Adam Lloyd Johnson vs Luke Pitts — Is the Bible True?",
+    "year": 2020,
+    "label": "Biblical reliability and inerrancy",
+    "date": "2026-12-20",
+    "duration": "1 hr 33 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=VPZ0pne_us0",
+    "motion": "Is the Bible true?",
+    "summary": "Johnson clearly separates historical reliability from inerrancy, but Pitts narrowly wins through detailed birth, census, genealogy, and resurrection challenges.",
+    "topicCategory": "scripture-jesus-resurrection",
+    "sides": {
+      "pro": {
+        "name": "The Bible reports the major events reliably and is correct in every detail",
+        "speaker": "Adam Lloyd Johnson",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The Bible contains history, but its conflicting accounts and signs of invention undermine trust in it",
+        "speaker": "Luke Pitts",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 78,
+      "con": 82,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Truth, transmission, and early belief"
+      },
+      {
+        "title": "Historical corroboration and witnesses"
+      },
+      {
+        "title": "Comparative tests and consistent method"
+      },
+      {
+        "title": "Complete-accuracy deduction, authorship, and motives"
+      },
+      {
+        "title": "Birth narratives, family, and itineraries"
+      },
+      {
+        "title": "Census, genealogy, and provisional trust"
+      },
+      {
+        "title": "Flood, instruction, resurrection, and faith"
+      }
+    ]
   }
 ];

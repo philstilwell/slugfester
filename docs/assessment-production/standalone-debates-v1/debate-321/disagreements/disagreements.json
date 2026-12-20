@@ -1,0 +1,589 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "321",
+  "debateId": "johnson-pitts-bible-truth-2020",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "johnson-convergent-accounts:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "johnson-convergent-accounts",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "johnson-transformations:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "johnson-transformations",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pitts-pastorals-authorship-challenge:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "pitts-pastorals-authorship-challenge",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 76,
+          "rationale": "Pitts says nearly all, not all, and does not claim unanimous scholarly judgment."
+        },
+        "option-b": {
+          "value": 85,
+          "rationale": "Pitts does not claim unanimity and preserves distinct confidence levels, but still leans heavily on scholarly head count without presenting the evidence."
+        }
+      }
+    },
+    {
+      "disputeId": "pitts-pastorals-authorship-challenge:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pitts-pastorals-authorship-challenge",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "johnson-parallels-do-not-negate-history:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "johnson-parallels-do-not-negate-history",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 14,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 84,
+          "rationale": "It directly answers the opening flood resemblance by showing that similarity alone is not dispositive."
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "Johnson answers the narrow parallel-implies-false reading, while Pitts's stronger source-age and continuity arguments arise only later and cannot reduce this move's timing-based responsiveness."
+        }
+      }
+    },
+    {
+      "disputeId": "johnson-motive-guesses-not-historical-test:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "johnson-motive-guesses-not-historical-test",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "Hope does not entail lying, but Pitts offered sincere-error routes beyond deception."
+        },
+        "option-b": {
+          "value": 83,
+          "rationale": "Hopeful motivation does not entail lying, and the scientist analogy coherently shows why motivation cannot substitute for testing the claim."
+        }
+      }
+    },
+    {
+      "disputeId": "johnson-motive-guesses-not-historical-test:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "johnson-motive-guesses-not-historical-test",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 67,
+          "rationale": "The scientist analogy supports compatibility between hope and truth, not actual historicity."
+        },
+        "option-b": {
+          "value": 74,
+          "rationale": "The analogy supports the limited logical point, but Johnson offers no evidence against Pitts's separate mechanisms of sincere error, transmission, or metaphor."
+        }
+      }
+    },
+    {
+      "disputeId": "johnson-motive-guesses-not-historical-test:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "johnson-motive-guesses-not-historical-test",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 69,
+          "rationale": "The reply reaches one strand while underrepresenting Pitts's broader causal alternatives."
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "He answers hope-as-proof-of-lying, whereas Pitts proposed hope as a common motive and several routes not reducible to deliberate deception."
+        }
+      }
+    },
+    {
+      "disputeId": "johnson-motive-guesses-not-historical-test:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "johnson-motive-guesses-not-historical-test",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 75,
+          "rationale": "It protects evidential assessment but only partly answers the con source-development burden."
+        },
+        "option-b": {
+          "value": 79,
+          "rationale": "The reply preserves an evidence-first historical method but only partially engages the con source-development challenge."
+        }
+      }
+    },
+    {
+      "disputeId": "johnson-motive-guesses-not-historical-test:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "johnson-motive-guesses-not-historical-test",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "Motivation and truth are distinguished, though lying becomes an unstable target."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "Johnson clearly distinguishes difficult-to-know motive from publicly testable evidence and makes his scientist example easy to follow."
+        }
+      }
+    },
+    {
+      "disputeId": "johnson-motive-guesses-not-historical-test:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "johnson-motive-guesses-not-historical-test",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 8,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 58,
+          "rationale": "Describing the proposed motives as mostly evil is less charitable than Pitts's presentation."
+        },
+        "option-b": {
+          "value": 66,
+          "rationale": "Describing Pitts's mostly non-deceptive possibilities as 'mostly evil' motives and as lying is an avoidably uncharitable reconstruction."
+        }
+      }
+    },
+    {
+      "disputeId": "johnson-motive-guesses-not-historical-test:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "johnson-motive-guesses-not-historical-test",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "johnson-pastorals-evidence-over-count:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "johnson-pastorals-evidence-over-count",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pitts-birth-theological-conclusion-and-value:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pitts-birth-theological-conclusion-and-value",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "johnson-magi-and-family-replies:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "johnson-magi-and-family-replies",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "johnson-genealogy-alternatives:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "johnson-genealogy-alternatives",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "johnson-census-possibilities-and-provisional-trust:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "johnson-census-possibilities-and-provisional-trust",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pitts-genealogy-reconciliation-cost:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "pitts-genealogy-reconciliation-cost",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 8,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 88,
+          "rationale": "Unmarked switches away from the named Joseph impose a real explanatory burden."
+        },
+        "option-b": {
+          "value": 80,
+          "rationale": "Luke's repeated Joseph-to-David presentation supports questioning an unmarked maternal-line reading, but Pitts's recap does not accurately encompass Johnson's legal-versus-biological father alternative."
+        }
+      }
+    },
+    {
+      "disputeId": "pitts-genealogy-reconciliation-cost:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "pitts-genealogy-reconciliation-cost",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 2,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 80,
+          "rationale": "Luke's consecutive Joseph-to-David presentation provides strong internal textual support."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "The textual sequence is strong evidence against a simple switch to Mary's genealogy; it is less decisive against the distinct levirate legal-father mechanism Johnson actually described."
+        }
+      }
+    },
+    {
+      "disputeId": "pitts-genealogy-reconciliation-cost:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "pitts-genealogy-reconciliation-cost",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 92,
+          "rationale": "The move directly examines the weakest bridge in Johnson's alternatives."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "Pitts engages the alternatives' textual cost, but weakens the reply by characterizing Johnson as admitting ignorance when Johnson instead offered several possibilities without that concession."
+        }
+      }
+    },
+    {
+      "disputeId": "pitts-genealogy-reconciliation-cost:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "pitts-genealogy-reconciliation-cost",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 89,
+          "rationale": "It materially challenges whether possible reconciliations satisfy complete accuracy."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "The absence of textual markers materially advances the con challenge to unsupported harmonization, though the reply does not dispose of every proposed genealogy convention."
+        }
+      }
+    },
+    {
+      "disputeId": "pitts-genealogy-reconciliation-cost:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "pitts-genealogy-reconciliation-cost",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 15,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 87,
+          "rationale": "The same-Joseph argument is clear despite rhetorical sacred-lineage framing."
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "Pitts's language about 'two different Josephs' and what Johnson knows blurs the difference among Mary's line, Joseph's maternal line, and legal fatherhood."
+        }
+      }
+    },
+    {
+      "disputeId": "pitts-genealogy-reconciliation-cost:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "pitts-genealogy-reconciliation-cost",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 20,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "Pitts accurately says Johnson offered alternatives, not that Johnson affirmed them together."
+        },
+        "option-b": {
+          "value": 62,
+          "rationale": "Saying Johnson admits he does not know why the lists differ overstates his position, and the recap fails to represent the legal-versus-biological proposal in its strongest form."
+        }
+      }
+    },
+    {
+      "disputeId": "pitts-instruction-consistency:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pitts-instruction-consistency",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "The affirmative's completion strengths and gaps are already represented in the individual historical, deductive, and reconciliation moves, so no separate adjustment is warranted.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No separate debate-wide completion effect remains beyond the move-level judgments already recorded.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct consequence is added because the relevant strengths and defects are captured move by move.",
+            "alreadyCapturedBy": [
+              "johnson-deduction-divine-messages",
+              "johnson-census-possibilities-and-provisional-trust"
+            ],
+            "counterfactual": "Removing the already scored move-level effects would not reveal an independent completion consequence."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate pro adjustment is warranted: the historical-core case, complete-accuracy deduction, and reconciliation limits are already captured move by move.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-motion-bible-truth",
+              "pro-central-historical-reliability",
+              "pro-central-complete-accuracy"
+            ],
+            "completionCriterion": "No separate completion criterion remains beyond the locked moves already assessed.",
+            "relatedMoveIds": [
+              "johnson-costly-sincerity-and-best-explanation",
+              "johnson-deduction-divine-messages",
+              "johnson-census-possibilities-and-provisional-trust"
+            ],
+            "distinctConsequence": "The remaining pro burden question is entirely represented by the scored evidential bridges and replies.",
+            "alreadyCapturedBy": [
+              "johnson-costly-sincerity-and-best-explanation",
+              "johnson-deduction-divine-messages",
+              "johnson-census-possibilities-and-provisional-trust"
+            ],
+            "counterfactual": "Changing this would only repeat consequences already reflected in the individual move ratings."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "The negative's completion strengths and limits are already represented in the individual source, consistency, and reply moves, so no separate adjustment is warranted.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No separate debate-wide completion effect remains beyond the move-level judgments already recorded.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct consequence is added because the relevant strengths and defects are captured move by move.",
+            "alreadyCapturedBy": [
+              "pitts-birth-narrative-route-conflict",
+              "pitts-resurrection-consistency-and-hope"
+            ],
+            "counterfactual": "Removing the already scored move-level effects would not reveal an independent completion consequence."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate con adjustment is warranted: source development, internal tensions, and the closing consistency challenge are already captured move by move.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-motion-bible-not-reliable",
+              "con-central-source-development",
+              "con-central-internal-tensions"
+            ],
+            "completionCriterion": "No separate completion criterion remains beyond the locked moves already assessed.",
+            "relatedMoveIds": [
+              "pitts-birth-narrative-route-conflict",
+              "pitts-census-and-acts-challenge-to-trust",
+              "pitts-resurrection-consistency-and-hope"
+            ],
+            "distinctConsequence": "The remaining con burden question is entirely represented by the scored challenges and replies.",
+            "alreadyCapturedBy": [
+              "pitts-birth-narrative-route-conflict",
+              "pitts-census-and-acts-challenge-to-trust",
+              "pitts-resurrection-consistency-and-hope"
+            ],
+            "counterfactual": "Changing this would only repeat consequences already reflected in the individual move ratings."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 40,
+    "disputesExtracted": 26,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/inventory/inventory.json",
+      "sha256": "01c4ca401d5bfb11ae4075ad651b6c9bf2541c7d4fe79953621b624698a3ddfc"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-a/output.json",
+      "sha256": "6edcfcff7c5a8cbb4dbe4ed3facd9eab3357ca024796513eb905ab013408da1d"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/judgments/pass-b/output.json",
+      "sha256": "a3aec8280d4a31ae46b211e5cb2caefd758d1f7c794290f6867638aa0481e309"
+    }
+  }
+}

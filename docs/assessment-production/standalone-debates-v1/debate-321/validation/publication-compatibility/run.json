@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "pid": 4168,
+  "startedAt": "2026-12-20T01:44:11.027Z",
+  "inputs": {
+    "head": "6b79ce69cf8e9fe942b270ec57fec9ac75ecddad",
+    "trackedDiffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked": []
+  },
+  "concurrency": 2,
+  "results": [
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-20T01:44:11.028Z",
+      "finishedAt": "2026-12-20T01:44:34.568Z",
+      "elapsedSeconds": 23.539,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/.assessment-cache/intake-VPZ0pne_us0/updated-compatibility/01.log",
+        "bytes": 29682,
+        "sha256": "b6d0201dce6a46f4d6155499d3502f6bb84df8dd4705d780db30df303d64ec18"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-calibration-promotion-v1.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-20T01:44:11.030Z",
+      "finishedAt": "2026-12-20T01:44:11.226Z",
+      "elapsedSeconds": 0.196,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/.assessment-cache/intake-VPZ0pne_us0/updated-compatibility/02.log",
+        "bytes": 266,
+        "sha256": "f0841717be7efdf9d25b985b6ea94b943620511f35249899fb31253a827a2be1"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-campaign-closure.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-20T01:44:11.226Z",
+      "finishedAt": "2026-12-20T01:44:12.848Z",
+      "elapsedSeconds": 1.622,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/.assessment-cache/intake-VPZ0pne_us0/updated-compatibility/03.log",
+        "bytes": 259,
+        "sha256": "f33a24c6fa603cab61e264f9d2ef9eea4af73c2e0ad442adbcd40984f1125605"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:content-parity:check"
+      ],
+      "startedAt": "2026-12-20T01:44:12.849Z",
+      "finishedAt": "2026-12-20T01:44:16.740Z",
+      "elapsedSeconds": 3.891,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/.assessment-cache/intake-VPZ0pne_us0/updated-compatibility/04.log",
+        "bytes": 15518,
+        "sha256": "8f3e89c46cc228ecc12f3157aec7178e927709df1f2d607a3c3f06dd1b66a48d"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:rhetorical-tags:check"
+      ],
+      "startedAt": "2026-12-20T01:44:16.740Z",
+      "finishedAt": "2026-12-20T01:44:17.881Z",
+      "elapsedSeconds": 1.14,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/.assessment-cache/intake-VPZ0pne_us0/updated-compatibility/05.log",
+        "bytes": 15531,
+        "sha256": "28edea393727f2887d4f6492acdd7c5ffdedfb48ba1f616bf7a5b6bb5bf5f045"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-20T01:44:34.568Z",
+  "elapsedSeconds": 23.541,
+  "commandsSkipped": 0
+}

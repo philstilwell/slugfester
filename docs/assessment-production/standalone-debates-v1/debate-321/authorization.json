@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Complete public English captions, original audio checked locally, independent subscription reviews. No paid call planned. Estimate and report any new cost before spending."
+  },
+  "authorizedAt": "2026-12-20T01:46:24.315Z",
+  "userAuthorization": "Submitted https://www.youtube.com/watch?v=VPZ0pne_us0&t=3483s to the project debate chat for addition through verified publication. Assess the full posted exchange.",
+  "repositoryBaseline": {
+    "head": "6b79ce69cf8e9fe942b270ec57fec9ac75ecddad",
+    "originMain": "6b79ce69cf8e9fe942b270ec57fec9ac75ecddad",
+    "branch": "codex/debate-VPZ0pne_us0",
+    "workingCopyRoot": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv",
+    "cleanBeforeBranch": true,
+    "initialIntakeRevision": "719b25303e3dddce84555add3dfbf265c3685739",
+    "preservationNote": "Fast-forwarded the clean checkout for the separate Luke Pitts profile and portrait. Rechecked intake, readiness and compatibility before authorization."
+  },
+  "identity": {
+    "debateNumber": "321",
+    "debateId": "johnson-pitts-bible-truth-2020",
+    "videoId": "VPZ0pne_us0",
+    "title": "Adam Lloyd Johnson vs Luke Pitts — Is the Bible True? (2020)",
+    "label": "Biblical reliability and inerrancy",
+    "motion": "Is the Bible true?",
+    "pro": {
+      "speaker": "Adam Lloyd Johnson",
+      "position": "The Bible reports the major events reliably and is correct in every detail"
+    },
+    "con": {
+      "speaker": "Luke Pitts",
+      "position": "The Bible contains history, but its conflicting accounts and signs of invention undermine trust in it"
+    },
+    "eventYear": 2020,
+    "canonicalUrl": "https://www.youtube.com/watch?v=VPZ0pne_us0",
+    "sourceTitle": "Christian and Skeptic Debate: Is the Bible True? (Is the Bible True? Part 7)",
+    "topicCategory": "scripture-jesus-resurrection",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "VPZ0pne_us0",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Joel (moderator)"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 151632,
+        "endMs": 5951000,
+        "durationMs": 5799368
+      },
+      "requiredReaderDisclosure": "We assess only Adam Lloyd Johnson and Luke Pitts, including their own replies to others. We exclude the moderator’s introductions and transitions and any unclear speech. The recording ends after both closing statements, before the announced audience questions. Neither speaker loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Four speeches each. The supplied link points inside the second round. The complete recording sets the scope. The event description also mentions questions but none follow the last speech here. Distinguish both senses of truth and assess the skeptical challenge at its actual strength."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-321",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/johnson-pitts-bible-truth-2020.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/johnson-pitts-bible-truth-2020.js",
+    "generated site output for this addition"
+  ]
+}

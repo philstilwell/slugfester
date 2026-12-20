@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "2.0-isolated-worker-execution-plan",
+  "status": "frozen-before-execution",
+  "phase": "rhetorical",
+  "debateNumber": "321",
+  "debateId": "johnson-pitts-bible-truth-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "allowedInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/workflow/rhetorical/reader.txt",
+      "sha256": "4931c69c59fbc54f7a31f44cc8edb8729768582f9ec24227331a0a6672246eb2",
+      "bytes": 349856
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/contract.md",
+      "sha256": "32761651c0b7fa0f6d9a4298247b40f8c63a5f73ceafce9c90812a5cd6378925",
+      "bytes": 4784
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "3a76387442867982040cc334422ceb15ef99b382be681bc5c6a2587d493e15ef",
+      "bytes": 199860
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "43d66fba9414e87288aebcb01d196762c815c9cc5e1103f6c64ba6c177dcb3c3",
+      "bytes": 4402
+    },
+    {
+      "path": ".assessment-cache/intake-VPZ0pne_us0/full-indexed-transcript.txt",
+      "sha256": "fddb5aed3d13b9e899ae8632fa772bdc7cbe0a3c7fc0568a04b189b2464cb299",
+      "bytes": 123230
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/assessment-source-notes.md",
+      "sha256": "4c62929152787a4db90e96c7637a288d54d6a4fda6a76d9bdc2486671c8abd51",
+      "bytes": 8744
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/source/source-lock.json",
+      "sha256": "5e3b7be00efc850cf3646edd262813413e6d007e5bd1786a5b006f4b629694a8",
+      "bytes": 16439
+    }
+  ],
+  "toolInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/check-review.mjs",
+      "sha256": "f11157345994b855c6e7b3e81c4743361b371e56f713b2688362114a62b42af9",
+      "bytes": 3437
+    },
+    {
+      "path": "scripts/standalone-workflow.mjs",
+      "bytes": 5880,
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc"
+    },
+    {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "bytes": 20524,
+      "sha256": "7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7"
+    },
+    {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "bytes": 6020,
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f"
+    },
+    {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "bytes": 6247,
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e"
+    },
+    {
+      "path": "docs/assessment-production-workflow.md",
+      "bytes": 7006,
+      "sha256": "4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5"
+    },
+    {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "bytes": 6634,
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c"
+    },
+    {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "bytes": 2669,
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315"
+    },
+    {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "bytes": 8857,
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f"
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "bytes": 4896,
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666"
+    },
+    {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "bytes": 49735,
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a"
+    },
+    {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "bytes": 44028,
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d"
+    },
+    {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "bytes": 13666,
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "bytes": 87464,
+      "sha256": "e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "bytes": 13277,
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "bytes": 16005,
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505"
+    },
+    {
+      "path": "scripts/validate-debates.mjs",
+      "bytes": 91601,
+      "sha256": "23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 65592,
+      "sha256": "b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1"
+    },
+    {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "bytes": 1331,
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba"
+    },
+    {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "bytes": 3037,
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1"
+    },
+    {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "bytes": 5778,
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70"
+    },
+    {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "bytes": 8369,
+      "sha256": "eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec"
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "bytes": 3702,
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2"
+    },
+    {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "bytes": 6923,
+      "sha256": "f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8"
+    },
+    {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "bytes": 8154,
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/pass-a/packet.json",
+      "sha256": "8a5b8dcd6aa47c18e60fcbd389b1b9d63993f5b362139982139426f08f97fe94",
+      "bytes": 2323
+    }
+  ],
+  "packet": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-321/workflow/rhetorical/packet.json",
+    "sha256": "8190c76b178271248dd6e0ff421eb25cd21b33dd25b102bd3e625cd4e3446966",
+    "bytes": 364002
+  },
+  "fullReadRequiredForAllAllowedInputs": true,
+  "toolSourceReadRequired": false,
+  "validationParameters": {
+    "mode": "blind-review",
+    "debateNumber": "321",
+    "debateId": "johnson-pitts-bible-truth-2020",
+    "sourcePacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "3a76387442867982040cc334422ceb15ef99b382be681bc5c6a2587d493e15ef",
+      "bytes": 199860
+    },
+    "catalogSnapshot": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "43d66fba9414e87288aebcb01d196762c815c9cc5e1103f6c64ba6c177dcb3c3",
+      "bytes": 4402
+    },
+    "expectedMoveIds": [
+      "johnson-two-senses-and-burdens",
+      "pitts-upbringing-bias",
+      "johnson-text-recoverability",
+      "pitts-creed-insufficient",
+      "johnson-early-proclamation",
+      "johnson-acts-historical-detail",
+      "johnson-nonchristian-corroboration",
+      "pitts-later-gospels-mixed-history",
+      "johnson-convergent-accounts",
+      "johnson-transformations",
+      "johnson-costly-sincerity-and-best-explanation",
+      "johnson-evidence-not-initial-strangeness",
+      "pitts-quiz-variants-laws-and-flood",
+      "johnson-parallels-do-not-negate-history",
+      "pitts-quiz-later-additions-and-miracles",
+      "johnson-upbringing-and-religious-diversity",
+      "johnson-resurrection-not-sole-ground",
+      "johnson-deduction-divine-messages",
+      "pitts-pastorals-authorship-challenge",
+      "johnson-minor-error-consequence",
+      "pitts-human-routes-to-false-reports",
+      "johnson-motive-guesses-not-historical-test",
+      "johnson-pastorals-evidence-over-count",
+      "johnson-magi-and-family-replies",
+      "pitts-mark-micah-birth-setup",
+      "pitts-birth-narrative-route-conflict",
+      "pitts-birth-theological-conclusion-and-value",
+      "pitts-mother-and-brothers-answer",
+      "johnson-genealogy-alternatives",
+      "pitts-census-and-genealogy-history",
+      "johnson-census-possibilities-and-provisional-trust",
+      "pitts-explanations-have-costs",
+      "johnson-error-not-deceit",
+      "pitts-genealogy-reconciliation-cost",
+      "pitts-census-and-acts-challenge-to-trust",
+      "johnson-faith-as-evidenced-trust",
+      "pitts-flood-history-and-earlier-tradition",
+      "johnson-instructions-life-cross-and-forgiveness",
+      "pitts-instruction-consistency",
+      "pitts-resurrection-consistency-and-hope"
+    ]
+  },
+  "outputPath": "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/pass-a/output.json",
+  "portableOutputPath": "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/pass-a/output.json",
+  "allowedOutputPaths": [
+    "/private/tmp/slugfester-VPZ0pne_us0.mgNoGLnv/docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/pass-a/output.json"
+  ],
+  "checker": [
+    "/opt/homebrew/Cellar/node/25.9.0_3/bin/node",
+    "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/check-review.mjs",
+    "--debate",
+    "321",
+    "--packet",
+    "docs/assessment-production/standalone-debates-v1/debate-321/publication/rhetorical-tag-review-1/pass-a/packet.json"
+  ],
+  "attempts": 1,
+  "retries": 0,
+  "directIncrementalCostUsd": 0,
+  "pass": "pass-a",
+  "instructions": "Read this plan and the entire reader.txt including shared blocks. Never open peer outputs. Run the pinned checker without rereading its implementation. Authenticate reading before authoring. Keep candidates in memory; handoff holds approved candidate bytes in memory until the controller supplies authenticated source/editorial release. Only that release writes the first submission. A saved failure consumes its attempt. No autonomous retry.",
+  "isolation": "Fresh fork-none subscription context; protocol isolation, not an operating-system sandbox.",
+  "packetMetrics": {
+    "originalBytes": 357459,
+    "readerBytes": 349856,
+    "sharedBlocks": 1,
+    "completeDocuments": 6,
+    "losslessRoundTrip": true
+  }
+}
