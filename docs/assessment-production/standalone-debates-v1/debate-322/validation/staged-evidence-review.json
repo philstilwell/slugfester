@@ -1,0 +1,51 @@
+{
+  "debateNumber": "322",
+  "debateId": "sheldrake-shermer-scientific-skepticism-2023",
+  "videoId": "XoaJbNswze8",
+  "at": "2026-12-20T05:54:01.030Z",
+  "status": "passed",
+  "initialStagedReplay": {
+    "status": "passed",
+    "pid": 95800,
+    "startedAt": "2026-12-20T05:53:19.860Z",
+    "inputs": {
+      "source": "index",
+      "tree": "449eceedaba76edd9c25ed8811254f04439c7d15",
+      "commit": null,
+      "committedOrStagedFilesOnly": true,
+      "copiedUntrackedFiles": 0,
+      "localCachesPresent": false
+    },
+    "concurrency": 1,
+    "results": [
+      {
+        "command": [
+          "node",
+          "scripts/audit-assessment-production-standalone-v1.mjs",
+          "--audit",
+          "--repository-only"
+        ],
+        "startedAt": "2026-12-20T05:53:19.861Z",
+        "finishedAt": "2026-12-20T05:53:44.159Z",
+        "elapsedSeconds": 24.297,
+        "status": "passed",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "killedBy": null,
+        "log": {
+          "path": "/private/tmp/slugfester-XoaJbNswze8.XLoD5zRV/.assessment-cache/intake-XoaJbNswze8/stage-package/01.log",
+          "bytes": 30151,
+          "sha256": "701448bcc71449c0b6f51e6b32c9a3c0c4cb44680669bc05f9566915b2f9f25c"
+        }
+      }
+    ],
+    "finishedAt": "2026-12-20T05:53:44.160Z",
+    "elapsedSeconds": 24.3,
+    "commandsSkipped": 0
+  },
+  "privateFilesExcluded": 12,
+  "validationLogsChecked": 18,
+  "assessmentFilesChecked": 315,
+  "comparison": "Verified the exact staged source, final ledger and evidence locks. Verified all retained logs against their execution records and scanned for credentials and temporary media links. No private reading copies, media or raw transcripts were staged. The sole added record and the generated site passed a clean export. Final staged and committed replays are retained separately."
+}

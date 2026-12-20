@@ -1,0 +1,286 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "322",
+  "debateId": "sheldrake-shermer-scientific-skepticism-2023",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "sheldrake-academic-access-restrictions:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "sheldrake-academic-access-restrictions",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "sheldrake-taboo-materialist-filter:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "sheldrake-taboo-materialist-filter",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "sheldrake-scrutiny-and-positive-replications:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "sheldrake-scrutiny-and-positive-replications",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "sheldrake-asymmetric-experimenter-effect:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "sheldrake-asymmetric-experimenter-effect",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "sheldrake-independent-replications-and-discouragement:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "sheldrake-independent-replications-and-discouragement",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "sheldrake-inconsistent-theory-standards:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "sheldrake-inconsistent-theory-standards",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "shermer-extraordinary-implications-demand-repetition:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "shermer-extraordinary-implications-demand-repetition",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 79,
+          "rationale": "Shermer treats error as more likely and asks for verification, but the four-centuries framing understates narrower mind-theory possibilities."
+        },
+        "option-b": {
+          "value": 69,
+          "rationale": "Shermer recommends closer examination rather than prohibition, but the rhetorical contrast is insufficiently charitable to Sheldrake's narrower mind-related claim."
+        }
+      }
+    },
+    {
+      "disputeId": "sheldrake-extended-mind-distinction:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "sheldrake-extended-mind-distinction",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "sheldrake-comparative-medicine-proposal:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "sheldrake-comparative-medicine-proposal",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 87,
+          "rationale": "A concrete comparative program materially supports broader inquiry, though medicine is somewhat removed from the central examples."
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "The move offers a practical broader-inquiry model, but its connection to the central unexplained-phenomena evidence is indirect."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No additional pro adjustment is warranted because inquiry access, empirical support, framework bias, and scientific-change consequences are already captured move by move.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-inquiry-access",
+              "pro-empirical-case",
+              "pro-framework-bias",
+              "pro-scientific-change"
+            ],
+            "completionCriterion": "Whether pro completed the debate-wide case that skepticism unduly restricts inquiry beyond withheld acceptance.",
+            "relatedMoveIds": [
+              "sheldrake-academic-access-restrictions",
+              "sheldrake-independent-replications-and-discouragement",
+              "sheldrake-inconsistent-theory-standards"
+            ],
+            "distinctConsequence": "No distinct unscored consequence remains beyond the access, evidence, and framework effects assessed in the listed moves.",
+            "alreadyCapturedBy": [
+              "relevanceBurden",
+              "responsiveness",
+              "evidenceWarrant"
+            ],
+            "counterfactual": "Removing any claimed global effect would simply repeat deductions or credit already assigned within the relevant move dimensions."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No distinct pro debate-wide consequence remains uncaptured after the move-level ratings; access, empirical support, framework bias, and historical change are already assessed.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No additional completion criterion remains outside the locked move-level assessment.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No separate debate-wide consequence was identified beyond effects already rated.",
+            "alreadyCapturedBy": [
+              "move-level dimensions"
+            ],
+            "counterfactual": "Removing any claimed global effect would not alter burden completion beyond the move ratings."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No additional con adjustment is warranted because selective attention, replication, open competition, and proportional-prior consequences are already captured move by move.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-selective-attention",
+              "con-replication-standard",
+              "con-proportional-priors",
+              "con-open-competition"
+            ],
+            "completionCriterion": "Whether con completed the debate-wide case that evidential triage and nonacceptance are justified rather than undue restriction.",
+            "relatedMoveIds": [
+              "shermer-scarce-attention-and-open-dissent",
+              "shermer-selection-and-convergence",
+              "shermer-survivorship-of-successful-rebels"
+            ],
+            "distinctConsequence": "No distinct unscored consequence remains beyond the triage, replication, prior, and openness effects assessed in the listed moves.",
+            "alreadyCapturedBy": [
+              "relevanceBurden",
+              "responsiveness",
+              "logicalCoherence"
+            ],
+            "counterfactual": "Removing any claimed global effect would only duplicate credit or deductions already expressed in the move-level dimensions."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No distinct con debate-wide consequence remains uncaptured after the move-level ratings; priors, replication, triage, openness, and survivorship are already assessed.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No additional completion criterion remains outside the locked move-level assessment.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No separate debate-wide consequence was identified beyond effects already rated.",
+            "alreadyCapturedBy": [
+              "move-level dimensions"
+            ],
+            "counterfactual": "Removing any claimed global effect would not alter burden completion beyond the move ratings."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 25,
+    "disputesExtracted": 11,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/inventory/inventory.json",
+      "sha256": "764fc890f3795635d31231a1d27bc8b13f795d311da7bc51137bbbfa7d672f90"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/judgments/pass-a/output.json",
+      "sha256": "3444dd09a47160bad9a7cee221177e250068b78100f4e98e250589a5ff1055c3"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-322/judgments/pass-b/output.json",
+      "sha256": "2e22ff6c0db326582e3085e8a777dc0568e02910b37435a82aacb69a4a1ddce8"
+    }
+  }
+}
