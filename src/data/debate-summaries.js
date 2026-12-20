@@ -15571,5 +15571,58 @@ export const debateSummaries = [
         "title": "Human life, relationships, and moral experience"
       }
     ]
+  },
+  {
+    "id": "dyer-arianus-orthodox-god-knowledge-2021",
+    "number": "325",
+    "title": "Jay Dyer vs Darth Arianus — Is God Necessary for Knowledge?",
+    "year": 2021,
+    "label": "The Orthodox God and knowledge",
+    "date": "2026-12-20",
+    "duration": "1 hr 7 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=kHuQ3muibqk",
+    "motion": "Is the God of Eastern Orthodox Christianity necessary for knowledge?",
+    "summary": "Dyer argued that knowledge ultimately depends on the Orthodox triune God. Arianus granted many intermediate claims but more successfully challenged the unproved step from necessary conditions to that unique conclusion.",
+    "topicCategory": "logic-reason-presuppositions",
+    "sides": {
+      "pro": {
+        "name": "Knowledge requires the God of Eastern Orthodox Christianity",
+        "speaker": "Jay Dyer",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The case for that requirement remains unproven",
+        "speaker": "Darth Arianus",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 82,
+      "con": 86,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "The argument, alternatives, and initial burden"
+      },
+      {
+        "title": "Certainty, necessity, and rival exclusion"
+      },
+      {
+        "title": "Rival frameworks and internal critique"
+      },
+      {
+        "title": "Universals, logoi, and created necessity"
+      },
+      {
+        "title": "Creation, time, and divine freedom"
+      },
+      {
+        "title": "Truth, dependence, and analogical language"
+      },
+      {
+        "title": "Distinctions, simplicity, and Trinitarian coherence"
+      }
+    ]
   }
 ];

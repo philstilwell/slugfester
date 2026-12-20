@@ -1,0 +1,967 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "325",
+  "debateId": "dyer-arianus-orthodox-god-knowledge-2021",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/kHuQ3muibqk/captions.srv3.xml",
+      "sha256": "c1e466709b90e0ae387863fe60b7f325acde50892ef9230f3b63c9bff02dec0a",
+      "bytes": 386747
+    },
+    "events": {
+      "path": ".assessment-cache/captions/kHuQ3muibqk/events.json",
+      "sha256": "ce60e7bdf191ba8639cb4c375a489c54291c6049bbba6165410e1aef1de55847",
+      "bytes": 207082
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/kHuQ3muibqk/transcript.txt",
+      "sha256": "5843fb29e0eae7bff7d74b64ccdc594f837f6e203f1746f54d121b8efd45367c",
+      "bytes": 83842
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/kHuQ3muibqk/manifest.json",
+      "sha256": "faf48656d3a2e5af5c6bd2a6398bdffb5a75723109b7c496820b77749a4e415f",
+      "bytes": 1002
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-kHuQ3muibqk/full-indexed-transcript.txt",
+      "sha256": "cee1b6addd4f8a7977fc2126f5c159e793351e90be3c6baeb6160fd091be815a",
+      "bytes": 110593
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/authorization.json",
+      "sha256": "dd4db284d380742c24eb4ba50d77643fff429d7b08dd9be6361dd25a30f041e0",
+      "bytes": 5522
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/source/source-lock.json",
+      "sha256": "297909e2fd66b2e38aa9aa5c10cf27e661a412e91a4f9fce69ae8f106aff68f4",
+      "bytes": 57198
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/source/assessment-source-notes.md",
+      "sha256": "c2844687f1ffeab295fe675c3813314342a0092c7897c602ceebf04c275d94fb",
+      "bytes": 5448
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/source/reader-scope-disclosure.json",
+      "sha256": "79be1f8c0402c37d8171c4fa2a3b843cd171f93c2c9ec1792ffd185d7c681c31",
+      "bytes": 52534
+    },
+    "editorScope": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/source/editor-scope.json",
+      "sha256": "326434d44f1373433c888af418218467bfd1f4672d9924ff31c6eda74f256b48",
+      "bytes": 1442
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/source/caption-integrity-review.json",
+      "sha256": "db950e2372270d102a0e05c3c0df94362347e1647c1251f1d405b64dd3909698",
+      "bytes": 3377
+    },
+    "intervalReview": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/source/interval-review.json",
+      "sha256": "a98ab294d5a25d8de08af4b5407708504b376d7403cadd9d8f5213a43d67dcb0",
+      "bytes": 47773
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/validation/reviewer-availability.json",
+      "sha256": "4d6d2e171a4e2bd245521afa1180a4565fc80ab993266408560da8a81f607092",
+      "bytes": 239
+    },
+    "baseline": {
+      "path": ".assessment-cache/baseline-compatibility/run.json",
+      "sha256": "75bf4d3a4c474d9a7199c26eb111f21c37677fe545f9d49e0214e353c2ca9f11",
+      "bytes": 3574
+    },
+    "readiness": {
+      "path": ".assessment-cache/ready.json",
+      "sha256": "d1e113ee56bddb61ad8fc6cc6d59325997aae535aeb80cd8ff37a851e4d212a3",
+      "bytes": 1252
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-kHuQ3muibqk/intake-current.json",
+      "sha256": "56ad201bd6e61593429cfb74f06c320269e37e9af41ca7ec9c5568a91e5547f7",
+      "bytes": 205
+    },
+    "transcriptCheck": {
+      "path": ".assessment-cache/intake-kHuQ3muibqk/transcript-check.json",
+      "sha256": "326d20754a400aef91d3d5eb81b253b040863ef54404a343d74ce7f156cb526c",
+      "bytes": 1038
+    },
+    "scopeTests": {
+      "path": ".assessment-cache/intake-kHuQ3muibqk/scope-tests.log",
+      "sha256": "88692fa3c3df8e54be495b0aec6f4b7b2b8708b1bd0ab2172286272e31f774ff",
+      "bytes": 1336
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/authorization.json",
+      "sha256": "dd4db284d380742c24eb4ba50d77643fff429d7b08dd9be6361dd25a30f041e0",
+      "bytes": 5522
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/manifest.json",
+      "sha256": "96e6530400438303ea5c6bef5b9a032050281f9bf102912596fbbfead6bbc9c0",
+      "bytes": 10817
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/source/source-lock.json",
+      "sha256": "297909e2fd66b2e38aa9aa5c10cf27e661a412e91a4f9fce69ae8f106aff68f4",
+      "bytes": 57198
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/inventory/inventory.json",
+      "sha256": "af99b617f867b7f9e0c10ea7228b378a187ecd07982836de712eaace4735135f",
+      "bytes": 145976
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/judgments/judgment-packet.json",
+      "sha256": "90b1bd0a8bcf8b7e2e21f2e178dacb2b4e7f8f0f1b199e87ead4e0231b8fda67",
+      "bytes": 4985
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/judgments/execution.json",
+      "sha256": "6c1a3174b016e0ea51023544defb43329f5046f8aadcee7f86a594b5c77a14e6",
+      "bytes": 6170
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/judgments/pass-a/output.json",
+      "sha256": "88bdf374e52a998a023c5f2d72c1267cc333dd74b625061dec73d019ee541e9e",
+      "bytes": 52814
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/judgments/pass-b/output.json",
+      "sha256": "6000cd3183191ed093dd85d9e424575d98898c4944583d4f1272d6fc8e4505fc",
+      "bytes": 47461
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/disagreements/disagreements.json",
+      "sha256": "29ac1f38095f841a5ca3030d6fac08219dbd32126c24a81a1aa23cb1c8eceda1",
+      "bytes": 11079
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/audio/audio-verification.json",
+      "sha256": "ebe9edd6212d9861bdf403f78fc3976998f11312d2210b5eb15eedc6fc94bdee",
+      "bytes": 2405
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/adjudication/packet.json",
+      "sha256": "7c785a3c5915d4d254fc68849d8e8dfb087d6ec6695cf6d728e39f3acb9c6b0c",
+      "bytes": 23784
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/adjudication/output.json",
+      "sha256": "4862e6bf5123d070cd713c0c581745e8d1d6ce1b7cfddaaeadd2b486b6f6005c",
+      "bytes": 3058
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/final-ledger/final-ledger.json",
+      "sha256": "ae7c15eeaf4abfdc772392f155568792cb6d1ce29f6ae409153fb879f02916f7",
+      "bytes": 314626
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/score-pass/input.json",
+      "sha256": "d38ca87128cc778a46d0cc3359d51eb6b283f2296eb66c64b65db702631fcfa5",
+      "bytes": 959
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/score-pass/output.json",
+      "sha256": "95c59e05402a335961253b2b663d1fe8f4afff4596d9604a61df39cca22208b7",
+      "bytes": 22373
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/score-pass/attestation.json",
+      "sha256": "406508d4401d6676d17f52174d22ec3a451a2d0224708be9e5c57053479c48e0",
+      "bytes": 827
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/output.json",
+      "sha256": "c98dc5294b5602e4b834f105f2d20af7f54a2ed22e39df480c08ce7a66308497",
+      "bytes": 78870
+    },
+    "events": {
+      "path": ".assessment-cache/captions/kHuQ3muibqk/events.json",
+      "sha256": "ce60e7bdf191ba8639cb4c375a489c54291c6049bbba6165410e1aef1de55847",
+      "bytes": 207082
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/kHuQ3muibqk/transcript.txt",
+      "sha256": "5843fb29e0eae7bff7d74b64ccdc594f837f6e203f1746f54d121b8efd45367c",
+      "bytes": 83842
+    },
+    "publicationContentParityAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/content-parity-audit.json",
+      "sha256": "b88a9b11fa35362b19c3930b431bfec6c322fe36f0fe6f7e3ffe9a18527b293d",
+      "bytes": 6409
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/correction-rhetorical-tags.json",
+      "sha256": "e8e10107c35e86435a86d5d89d495385f475519126502600811d06b2cba553d4",
+      "bytes": 2924
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "2aa391dda63ba35651abb7b51fa63a40ff9fbeb51994743d00785a89fb05ee73",
+      "bytes": 19585
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "75c8fc4ff347d38b6c16ee8dbe95581d517ceffc52c3bbe4f27aa5613cd20be4",
+      "bytes": 5771
+    },
+    "postRhetoricalTagRendering": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/rendering/post-rhetorical-tag-audit.json",
+      "sha256": "d6884c7c74cd3203e194b8416259b7af18f0fb8b8c49a4f0782e872fca714ef3",
+      "bytes": 2746
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "325",
+    "debateId": "dyer-arianus-orthodox-god-knowledge-2021",
+    "sections": [
+      {
+        "sectionId": "argument-and-burden",
+        "title": "The argument, alternatives, and initial burden",
+        "weightPercent": 16,
+        "sides": {
+          "pro": {
+            "score": 80,
+            "moves": [
+              {
+                "moveId": "dyer-orders-transcendental-case",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 66,
+                  "responsiveness": 86,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 76
+                },
+                "score": 79
+              },
+              {
+                "moveId": "dyer-paradigm-stands-together",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 87,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 77
+                },
+                "score": 81
+              },
+              {
+                "moveId": "dyer-forms-bridge-objection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 84,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 57
+                },
+                "score": 73
+              },
+              {
+                "moveId": "dyer-corrects-fallibility-concession",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 92,
+                  "evidenceWarrant": 88,
+                  "responsiveness": 95,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 94,
+                  "calibrationCharity": 93
+                },
+                "score": 90
+              }
+            ]
+          },
+          "con": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "arianus-states-necessity-burden",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 86,
+                  "responsiveness": 92,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 93
+                },
+                "score": 90
+              },
+              {
+                "moveId": "arianus-forms-alternative-test",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 90,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 91
+                },
+                "score": 85
+              },
+              {
+                "moveId": "arianus-coherentist-reply-to-guest",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 76,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 86,
+                  "relevanceBurden": 70,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 81
+                },
+                "score": 75
+              },
+              {
+                "moveId": "arianus-human-reasoning-challenge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 85,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 58
+                },
+                "score": 78
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "certainty-and-necessity",
+        "title": "Certainty, necessity, and rival exclusion",
+        "weightPercent": 16,
+        "sides": {
+          "pro": {
+            "score": 82,
+            "moves": [
+              {
+                "moveId": "dyer-contingent-error-versus-categories",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 88,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 84
+                },
+                "score": 85
+              },
+              {
+                "moveId": "dyer-denial-removes-knowledge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 71,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 81,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 66
+                },
+                "score": 72
+              },
+              {
+                "moveId": "dyer-qualified-paradigm-concession",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 95,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 92
+                },
+                "score": 90
+              },
+              {
+                "moveId": "dyer-immediate-divine-knowledge",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 92,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 86
+                },
+                "score": 82
+              }
+            ]
+          },
+          "con": {
+            "score": 90,
+            "moves": [
+              {
+                "moveId": "arianus-necessity-justification-demand",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 93,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 92
+                },
+                "score": 89
+              },
+              {
+                "moveId": "arianus-demands-rival-exclusion",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 94,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 93,
+                  "calibrationCharity": 94
+                },
+                "score": 90
+              },
+              {
+                "moveId": "arianus-conditional-rival-refutation-test",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 87,
+                  "responsiveness": 94,
+                  "relevanceBurden": 96,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 95
+                },
+                "score": 92
+              },
+              {
+                "moveId": "arianus-denies-learning-allegation",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 86,
+                  "responsiveness": 94,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 93,
+                  "calibrationCharity": 95
+                },
+                "score": 89
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "rival-frameworks-and-internal-critique",
+        "title": "Rival frameworks and internal critique",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "dyer-distinguishes-paradigm-from-placeholder",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 92,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 84
+                },
+                "score": 85
+              },
+              {
+                "moveId": "dyer-defines-internal-critique",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 93,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 86
+                },
+                "score": 86
+              }
+            ]
+          },
+          "con": {
+            "score": 82,
+            "moves": [
+              {
+                "moveId": "arianus-proposes-naturalist-ultimate",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 85,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 89
+                },
+                "score": 79
+              },
+              {
+                "moveId": "arianus-physical-substance-test",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 88,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 88
+                },
+                "score": 80
+              },
+              {
+                "moveId": "arianus-internal-critique-charity",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 90,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 91
+                },
+                "score": 87
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "universals-and-necessity",
+        "title": "Universals, logoi, and created necessity",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "dyer-universals-created-reflections",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 86,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 83
+                },
+                "score": 81
+              },
+              {
+                "moveId": "dyer-created-order-necessity",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 89,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 86
+                },
+                "score": 84
+              },
+              {
+                "moveId": "dyer-logoi-universals-distinction",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 89,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 83
+                },
+                "score": 83
+              }
+            ]
+          },
+          "con": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "arianus-contingency-pressure-on-universals",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 92,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 91
+                },
+                "score": 87
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "creation-time-and-freedom",
+        "title": "Creation, time, and divine freedom",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "dyer-creation-energy-distinction",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 87,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 83
+                },
+                "score": 82
+              },
+              {
+                "moveId": "dyer-time-begins-with-actualization",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 93,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 88
+                },
+                "score": 88
+              },
+              {
+                "moveId": "dyer-free-choice-constrained-content",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 93,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 89
+                },
+                "score": 88
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "arianus-atemporal-creation-problem",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 89,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 86
+                },
+                "score": 82
+              },
+              {
+                "moveId": "arianus-free-creation-question",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 91,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 92
+                },
+                "score": 87
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "truth-knowledge-and-analogy",
+        "title": "Truth, dependence, and analogical language",
+        "weightPercent": 13,
+        "sides": {
+          "pro": {
+            "score": 82,
+            "moves": [
+              {
+                "moveId": "dyer-truth-grounded-in-logos",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 89,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 85
+                },
+                "score": 82
+              },
+              {
+                "moveId": "dyer-affirms-truth-dependence",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 97,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 97,
+                  "calibrationCharity": 92
+                },
+                "score": 88
+              },
+              {
+                "moveId": "dyer-analogical-predication-reply",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 96,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 93,
+                  "calibrationCharity": 89
+                },
+                "score": 90
+              },
+              {
+                "moveId": "dyer-p-or-not-p-response",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 59,
+                  "responsiveness": 79,
+                  "relevanceBurden": 77,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 68
+                },
+                "score": 71
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "arianus-binary-truth-dependence",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 89,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 86
+                },
+                "score": 84
+              },
+              {
+                "moveId": "arianus-reflection-dependence-objection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 94,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 93
+                },
+                "score": 90
+              },
+              {
+                "moveId": "arianus-analogy-literal-account-objection",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 86,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 76
+                },
+                "score": 79
+              },
+              {
+                "moveId": "arianus-p-or-not-p-challenge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 90,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 87
+                },
+                "score": 87
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "distinctions-simplicity-and-trinity",
+        "title": "Distinctions, simplicity, and Trinitarian coherence",
+        "weightPercent": 10,
+        "sides": {
+          "pro": {
+            "score": 75,
+            "moves": [
+              {
+                "moveId": "dyer-univocity-undermines-distinctions",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 76,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 90,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 64
+                },
+                "score": 76
+              },
+              {
+                "moveId": "dyer-real-distinction-reply",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 89,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 90
+                },
+                "score": 83
+              },
+              {
+                "moveId": "dyer-cappadocian-simplicity-contrast",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 71,
+                  "relevanceBurden": 71,
+                  "precisionClarity": 68,
+                  "calibrationCharity": 56
+                },
+                "score": 67
+              },
+              {
+                "moveId": "dyer-strict-identity-modal-collapse",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 83,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 74,
+                  "calibrationCharity": 62
+                },
+                "score": 73
+              }
+            ]
+          },
+          "con": {
+            "score": 88,
+            "moves": [
+              {
+                "moveId": "arianus-requests-external-contradiction",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 92,
+                  "evidenceWarrant": 85,
+                  "responsiveness": 96,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 93,
+                  "calibrationCharity": 95
+                },
+                "score": 92
+              },
+              {
+                "moveId": "arianus-reports-simplicity-counterargument",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 88,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 92
+                },
+                "score": 82
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 82.33,
+        "burdenCompletionAdjustment": 0,
+        "score": 82
+      },
+      "con": {
+        "weightedSectionMean": 85.76,
+        "burdenCompletionAdjustment": 0,
+        "score": 86
+      }
+    },
+    "winner": "con",
+    "winningMargin": 4,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0.25,
+      "maximumDistance": 1,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 44,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

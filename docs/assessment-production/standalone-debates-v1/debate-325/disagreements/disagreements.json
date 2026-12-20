@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "325",
+  "debateId": "dyer-arianus-orthodox-god-knowledge-2021",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "dyer-forms-bridge-objection:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "dyer-forms-bridge-objection",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 57,
+          "rationale": "Calling Platonism 'really flimsy' and impossible is materially overconfident given the compressed treatment of possible variants."
+        },
+        "option-b": {
+          "value": 67,
+          "rationale": "calling the system flimsy and impossible exceeds the support supplied in this move."
+        }
+      }
+    },
+    {
+      "disputeId": "arianus-physical-substance-test:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "arianus-physical-substance-test",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 52,
+          "rationale": "No explanatory account connects the proposed physical substance to intelligibility, which limits it as a developed rival."
+        },
+        "option-b": {
+          "value": 61,
+          "rationale": "the stipulated substance lacks an account of categories, so it functions better as a diagnostic test than as rival evidence."
+        }
+      }
+    },
+    {
+      "disputeId": "arianus-human-reasoning-challenge:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "arianus-human-reasoning-challenge",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "Arianus fairly identifies the theonomous position, but his closing claim treats Dyer’s limited fallibility distinction as a broader concession than Dyer made."
+        },
+        "option-b": {
+          "value": 58,
+          "rationale": "Arianus fairly distinguishes autonomous and theonomous reasoning at first, but then attributes a concession Dyer had not made, materially weakening his representation."
+        }
+      }
+    },
+    {
+      "disputeId": "arianus-p-or-not-p-challenge:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "arianus-p-or-not-p-challenge",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 14,
+        "moveScoreDelta": 1,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "The logical form is self-supporting, though its applicability depends on precisely specifying P and the mode of predication."
+        },
+        "option-b": {
+          "value": 84,
+          "rationale": "The formal P-or-not-P structure supplies the relevant warrant for Arianus’s clarification; the remaining dispute concerns how its predicate applies to God."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Pro’s distinct completion question is whether Dyer established that the integrated preconditions of knowledge require the Eastern Orthodox God uniquely, including exclusion of coherent rivals. The successes and gaps bearing on that question are already scored in the identified Pro and Con moves, so an adjustment would duplicate them.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-orthodox-necessity",
+              "pro-integrated-paradigm",
+              "pro-created-uncreated-account",
+              "pro-rival-critique"
+            ],
+            "completionCriterion": "Establish the Eastern Orthodox paradigm as the uniquely coherent ground of knowledge’s integrated preconditions while answering the developed rival and internal-coherence challenges.",
+            "relatedMoveIds": [
+              "dyer-orders-transcendental-case",
+              "dyer-paradigm-stands-together",
+              "dyer-denial-removes-knowledge",
+              "dyer-qualified-paradigm-concession",
+              "dyer-logoi-universals-distinction",
+              "dyer-univocity-undermines-distinctions"
+            ],
+            "distinctConsequence": "No separate Pro completion consequence remains beyond the already rated uniqueness, integration, created–uncreated, and rival-critique performance.",
+            "alreadyCapturedBy": [
+              "dyer-orders-transcendental-case",
+              "dyer-denial-removes-knowledge",
+              "dyer-qualified-paradigm-concession",
+              "dyer-univocity-undermines-distinctions"
+            ],
+            "counterfactual": "If those move ratings had not captured whether the Orthodox ground was uniquely established, a separate completion adjustment could have represented that debate-wide consequence."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted: Pro’s successes and remaining uniqueness gaps are already represented in the locked move ratings.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No uncaptured debate-wide completion criterion remains beyond the scored moves.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct consequence remains that would avoid rescoring individual moves.",
+            "alreadyCapturedBy": [
+              "judgments"
+            ],
+            "counterfactual": "Changing the move-level performance would change the ratings, not justify a separate adjustment."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Con’s distinct completion question is whether Arianus showed that Orthodox necessity remains unproven by preserving a coherent-possibility test and exposing unresolved justification or internal-coherence gaps, without owing a complete rival worldview. Those consequences are already scored in his challenges and Dyer’s replies, so no separate adjustment is warranted.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-necessity-unproven",
+              "con-rival-possibility",
+              "con-internal-coherence",
+              "con-justification-standard"
+            ],
+            "completionCriterion": "Show that the asserted Orthodox necessity remains unestablished because a relevant rival possibility or unresolved internal or justificatory problem survives the exchange.",
+            "relatedMoveIds": [
+              "arianus-demands-rival-exclusion",
+              "arianus-conditional-rival-refutation-test",
+              "arianus-internal-critique-charity",
+              "arianus-contingency-pressure-on-universals",
+              "arianus-reflection-dependence-objection",
+              "arianus-requests-external-contradiction"
+            ],
+            "distinctConsequence": "No separate Con completion consequence remains beyond the already rated alternative tests, internal pressures, and demands for non-question-begging justification.",
+            "alreadyCapturedBy": [
+              "arianus-demands-rival-exclusion",
+              "arianus-conditional-rival-refutation-test",
+              "arianus-reflection-dependence-objection",
+              "arianus-requests-external-contradiction"
+            ],
+            "counterfactual": "If the move ratings had not captured whether Arianus left necessity unproven without adopting a positive rival burden, a distinct completion adjustment could have done so."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted: Con’s rival tests and unresolved challenges are already represented in the locked move ratings.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No uncaptured debate-wide completion criterion remains beyond the scored moves.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct consequence remains that would avoid rescoring individual moves.",
+            "alreadyCapturedBy": [
+              "judgments"
+            ],
+            "counterfactual": "Changing the move-level performance would change the ratings, not justify a separate adjustment."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 44,
+    "disputesExtracted": 6,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/inventory/inventory.json",
+      "sha256": "af99b617f867b7f9e0c10ea7228b378a187ecd07982836de712eaace4735135f"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/judgments/pass-a/output.json",
+      "sha256": "88bdf374e52a998a023c5f2d72c1267cc333dd74b625061dec73d019ee541e9e"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/judgments/pass-b/output.json",
+      "sha256": "6000cd3183191ed093dd85d9e424575d98898c4944583d4f1272d6fc8e4505fc"
+    }
+  }
+}

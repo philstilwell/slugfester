@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "325",
+  "debateId": "dyer-arianus-orthodox-god-knowledge-2021",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/inventory/inventory.json",
+      "sha256": "af99b617f867b7f9e0c10ea7228b378a187ecd07982836de712eaace4735135f",
+      "bytes": 145976
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/score-pass/output.json",
+      "sha256": "95c59e05402a335961253b2b663d1fe8f4afff4596d9604a61df39cca22208b7",
+      "bytes": 22373
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/skeleton.json",
+      "sha256": "e8ddea3ed2e657b7b47ee377e0739603319849326aee78bb552b189ceb53a9b8",
+      "bytes": 16069
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
