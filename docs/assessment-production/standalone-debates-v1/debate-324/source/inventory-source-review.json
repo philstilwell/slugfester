@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "324",
+  "debateId": "johnson-bayer-roots-of-morality-2024",
+  "videoId": "c6R_1rawpqo",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-324/manifest.json",
+      "sha256": "dcbfd536dfd3e0e0586c2f1a84fb9ad42c5aad900b74a6542c205fe6b1703f6f",
+      "bytes": 10862
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-324/authorization.json",
+      "sha256": "5d06afaf598f88e449c0d070b96900e97a53173d41156f69ab0045498fbabd56",
+      "bytes": 5709
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-324/source/source-lock.json",
+      "sha256": "63a8b1804c2f988996705d39ddf16329a322334d5ecfaef03ee3b9e776c0984d",
+      "bytes": 23304
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-c6R_1rawpqo/full-indexed-transcript.txt",
+      "sha256": "1780de81668f4acab46f23d1ed46a1c16c713b5e28b9b24dfcabf54369414958",
+      "bytes": 157203
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-324/source/assessment-source-notes.md",
+      "sha256": "5554e4219ae59b568e956f163d8707d45acaadb2aa06514036c0857125b16635",
+      "bytes": 10697
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-324/inventory/inventory.json",
+      "sha256": "6f60e1ba8ec005b97f8da4c9b0533428442f9a5780ac95deaed95570dc0b561d",
+      "bytes": 156041
+    }
+  },
+  "review": {
+    "coverageAndGaps": "I read all 3,198 timed events and checked the full recording through 8499.78 seconds. The pauses around microphone handling, the delayed monitor, applause between speeches and the closing poll add no omitted argument. The two failed deliveries were recovered by splitting the unheard intervals. There is no remaining unheard interval or pending request.",
+    "speakerAnchors": "Bayer opens with a hypothetical about a woman escaping and later identifies the example as his. Johnson comments on the delay after applause and thanks Bayer, then repeatedly identifies his own theory of divine love. I followed the contrasting voices through named challenges and later answers. The quieter voice reading questions is separate. Johnson and Bayer return to the son hypothetical across intervening questions and Bayer speaks last before the poll.",
+    "audioMethod": "I listened to the original audio through the audio-review helper in 42 delivered windows and recorded each finding immediately. Source SHA-256 3081d2cd6afe85362a991ee27a8da40f7ac94a6a067fb15595e31a42fe071bfc. I cross-checked the indexed text and the voice and context notes in caption-integrity-review.json against the selected premises, reply links and qualifications, including the complete sentences about commands and life chosen for quotation.",
+    "issues": [
+      {
+        "location": "Whole recording, especially mixed captions 1993, 2282, 2345, 2370, 2410, 2456, 2491, 2650, 2744, 2924–25, 3063, 3106, 3144; both speakers and moderator",
+        "finding": "One display event can end a turn and begin the next. The repeated audience prompts and brief interjections do not transfer any burden. The poll is outside both arguments.",
+        "basis": "The quieter question reader addresses the principals. The two voices resume their own examples. The final applause follows Bayer, and neither applause nor poll supplies an answer.",
+        "action": "narrowed",
+        "instruction": "Only the speaker’s own argument after a handoff counts. In a mixed caption exclude the other voice even if display time overlaps. Use only clean attributable words in quotations. No transfer of a prompt, reported claim, counterfactual or attributed position to another speaker. No credit, penalty, concession or missing-reply inference from any exclusion, timing limit, technical problem or source defect.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "con-command-arbitrariness-challenge",
+          "pro-divine-love-measuring-stick",
+          "pro-purpose-generates-obligation",
+          "pro-image-grounds-worth-rights",
+          "pro-faith-as-evidential-trust",
+          "pro-organism-relative-subjectivity-objection",
+          "pro-aspiration-obligation-objection",
+          "con-objectivity-as-rational-method",
+          "con-woman-defiance-challenge",
+          "con-trust-versus-revelatory-faith",
+          "pro-perfect-nature-constrains-commands",
+          "pro-conscience-reflection-and-command",
+          "pro-evolutionary-contingency-objection",
+          "pro-first-good-regress",
+          "con-normativity-from-life-requirements",
+          "con-life-self-sustaining-end",
+          "con-relational-not-subjective",
+          "con-evolved-capacity-not-evolved-belief",
+          "pro-moral-experience-centers-relationships",
+          "con-distinctively-human-life-clarification",
+          "pro-survival-to-virtue-bridge-challenge",
+          "pro-woman-justice-response",
+          "pro-refuses-evil-command-and-analogizes",
+          "con-relationships-as-life-values",
+          "con-rights-through-production-and-trade",
+          "pro-intrinsic-worth-and-union",
+          "pro-trust-under-orders-analogy",
+          "con-independent-recognition-dilemma",
+          "pro-intrinsic-good-final-answer",
+          "con-learned-good-for-final-reply"
+        ]
+      },
+      {
+        "location": "Both principals, names and attributions throughout, including Bayer 78–98, 1189–1201, 2972–3013 and Johnson 672–705, 2650–2682",
+        "finding": "Speech recognition fragments names including Rand, Copan, Nietzsche and several authors. Several passages describe third parties’ claims.",
+        "basis": "Affiliations, complete spoken examples and the contrast between citation and endorsement locate the inferences. Leave corrupted spelling, restarts and unverified reference details out.",
+        "action": "narrowed",
+        "instruction": "The English captions are automatic. Keep them intact. Exclude garbled names, source locations, restarts, duplicated syllables, applause and echo from quoted evidence. Use the surrounding confirmed argument only. Single-letter n is Nietzsche in the question at 7864 seconds. IR Rand and related variants refer to Ayn Rand. Do not assess outside authors independently or assume the truth of cited claims.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "con-command-arbitrariness-challenge",
+          "pro-divine-love-measuring-stick",
+          "pro-purpose-generates-obligation",
+          "pro-image-grounds-worth-rights",
+          "pro-faith-as-evidential-trust",
+          "pro-organism-relative-subjectivity-objection",
+          "pro-aspiration-obligation-objection",
+          "con-woman-defiance-challenge",
+          "con-trust-versus-revelatory-faith",
+          "pro-perfect-nature-constrains-commands",
+          "pro-conscience-reflection-and-command",
+          "pro-evolutionary-contingency-objection",
+          "pro-first-good-regress",
+          "con-life-self-sustaining-end",
+          "con-evolved-capacity-not-evolved-belief",
+          "pro-moral-experience-centers-relationships",
+          "con-distinctively-human-life-clarification",
+          "pro-survival-to-virtue-bridge-challenge",
+          "pro-woman-justice-response",
+          "pro-refuses-evil-command-and-analogizes",
+          "con-relationships-as-life-values",
+          "con-rights-through-production-and-trade",
+          "pro-intrinsic-worth-and-union",
+          "pro-trust-under-orders-analogy",
+          "con-independent-recognition-dilemma",
+          "pro-intrinsic-good-final-answer",
+          "con-learned-good-for-final-reply"
+        ]
+      },
+      {
+        "location": "Bayer 332–397, 1080–1168 and 2377–2409",
+        "finding": "The caption reads 7 and2. The woman is an illustrative case. The description of a perfect being occurs within an objection to a hypothetical defense.",
+        "basis": "The chapter numbers sound like seven and twenty but no comparison depends on them. Bayer explicitly acknowledges that Isaac was spared and later calls the woman's story hypothetical.",
+        "action": "narrowed",
+        "instruction": "Bayer contrasts rational courage with obedience. The woman is a hypothetical, not a claim that her inspiration remained an atheist. At 354 the mangled chapter numbers must not support a criticism or quotation. Abraham’s willingness, not the completed act, is in issue. Bayer’s criticisms of commands and faith are not admissions by Johnson.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "con-command-arbitrariness-challenge",
+          "pro-faith-as-evidential-trust",
+          "con-woman-defiance-challenge",
+          "con-trust-versus-revelatory-faith",
+          "pro-perfect-nature-constrains-commands",
+          "pro-conscience-reflection-and-command",
+          "con-distinctively-human-life-clarification",
+          "pro-woman-justice-response",
+          "pro-refuses-evil-command-and-analogizes",
+          "pro-trust-under-orders-analogy",
+          "con-independent-recognition-dilemma"
+        ]
+      },
+      {
+        "location": "Johnson 544–643, 704–767 and 805–880",
+        "finding": "The time link lands during an account of culturally variable practices. The virus and a drug altering beliefs illustrate cases, not assertions made by Bayer.",
+        "basis": "Johnson follows the greetings with explicit rejection of subjectivism by both speakers. His comparison of rival explanations separates duties from judging an act good.",
+        "action": "narrowed",
+        "instruction": "Johnson at 1557 seconds reports a relative practice before rejecting subjectivism. Do not give either side that position. His pills and grasshopper comparisons are hypotheticals. He distinguishes goodness by resemblance, obligation by purpose and awareness, and worth and rights by image. Both reflection and command can inform duties.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "pro-divine-love-measuring-stick",
+          "pro-purpose-generates-obligation",
+          "pro-image-grounds-worth-rights",
+          "pro-organism-relative-subjectivity-objection",
+          "pro-aspiration-obligation-objection",
+          "con-objectivity-as-rational-method",
+          "con-woman-defiance-challenge",
+          "pro-perfect-nature-constrains-commands",
+          "pro-conscience-reflection-and-command",
+          "pro-first-good-regress",
+          "con-normativity-from-life-requirements",
+          "con-life-self-sustaining-end",
+          "con-relational-not-subjective",
+          "pro-moral-experience-centers-relationships",
+          "pro-woman-justice-response",
+          "pro-refuses-evil-command-and-analogizes",
+          "con-rights-through-production-and-trade",
+          "pro-intrinsic-worth-and-union",
+          "pro-intrinsic-good-final-answer",
+          "con-learned-good-for-final-reply"
+        ]
+      },
+      {
+        "location": "Johnson 906–944, especially 931",
+        "finding": "The raw words aspiring is an objective reverse the audible negation.",
+        "basis": "Johnson says aspiring isn’t objective and immediately calls aspiration subjective. His question about means versus a chosen end survives without the erroneous text.",
+        "action": "corrected",
+        "instruction": "At event 931 Johnson says aspiring ISN’T objective. The caption reverses the sense. Use his surrounding contrast between subjective aspiration and objective means, never quote the error or infer inconsistency. His lines about atheists and evolution are conditional and often attributed.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "pro-organism-relative-subjectivity-objection",
+          "pro-aspiration-obligation-objection",
+          "con-objectivity-as-rational-method",
+          "pro-evolutionary-contingency-objection",
+          "con-normativity-from-life-requirements",
+          "con-relational-not-subjective",
+          "con-evolved-capacity-not-evolved-belief",
+          "con-distinctively-human-life-clarification",
+          "pro-survival-to-virtue-bridge-challenge"
+        ]
+      },
+      {
+        "location": "Johnson 1283–1373, especially 1337",
+        "finding": "The garble came can't command could invert Johnson's constraint on what God could command.",
+        "basis": "He audibly says cannot in contracted form, denies commands determine goodness and names several routes to awareness. His answer to the son question confirms the constraint.",
+        "action": "corrected",
+        "instruction": "At 1337 Johnson says God cannot command evil. The garbled restart cannot be quoted or treated as permission. He denies that commands or thoughts make actions good. The child and conscience example concerns moral knowledge. Distinguish the first cause analogy from the further comparison of moral foundations.",
+        "affectedMoveIds": [
+          "con-command-arbitrariness-challenge",
+          "pro-divine-love-measuring-stick",
+          "pro-purpose-generates-obligation",
+          "pro-faith-as-evidential-trust",
+          "con-objectivity-as-rational-method",
+          "con-trust-versus-revelatory-faith",
+          "pro-perfect-nature-constrains-commands",
+          "pro-conscience-reflection-and-command",
+          "pro-first-good-regress",
+          "con-life-self-sustaining-end",
+          "pro-refuses-evil-command-and-analogizes",
+          "pro-trust-under-orders-analogy",
+          "con-independent-recognition-dilemma",
+          "pro-intrinsic-good-final-answer"
+        ]
+      },
+      {
+        "location": "Bayer 1644–1695, 1749–1782",
+        "finding": "A caption prints thoughts for oughts. Mutation, selection and the content of a belief play distinct roles.",
+        "basis": "The audible transition to norms follows a conditional about what an organism needs to do if it is to remain alive. The subsequent denial of programming and the bee contrast distinguish the claims.",
+        "action": "corrected",
+        "instruction": "Bayer says values and oughts in the life argument around 4485 seconds. Exclude the mistranscribed thoughts. He argues that a self-sustaining process ends a regress and that relational need not mean dependent on belief. Mutation may be unpredictable in his account, which distinguishes selection of minds from inherited judgments.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "pro-divine-love-measuring-stick",
+          "pro-purpose-generates-obligation",
+          "pro-organism-relative-subjectivity-objection",
+          "pro-aspiration-obligation-objection",
+          "con-objectivity-as-rational-method",
+          "pro-evolutionary-contingency-objection",
+          "pro-first-good-regress",
+          "con-normativity-from-life-requirements",
+          "con-life-self-sustaining-end",
+          "con-relational-not-subjective",
+          "con-evolved-capacity-not-evolved-belief",
+          "con-distinctively-human-life-clarification",
+          "pro-survival-to-virtue-bridge-challenge",
+          "pro-refuses-evil-command-and-analogizes",
+          "con-relationships-as-life-values",
+          "con-rights-through-production-and-trade",
+          "pro-intrinsic-good-final-answer",
+          "con-learned-good-for-final-reply"
+        ]
+      },
+      {
+        "location": "Johnson 1794–1989, Bayer 1993–2110, both at 2602–2682",
+        "finding": "Johnson’s reported robot view and fictional dialogue could be mistaken for what Bayer claims or what Johnson endorses.",
+        "basis": "Bayer repudiates bare persistence, identifies character and choice as elements of human life and later explicitly rejects materialism. Johnson acknowledges learning this.",
+        "action": "narrowed",
+        "instruction": "Johnson’s robot language interprets a rival case and includes a film quotation. Do not credit the film script as his argument. His examples of cheating and invasion are questions. Bayer’s closing contrasts bare persistence with chosen growth in character. Bayer does not embrace materialism. Johnson later acknowledges that clarification.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "pro-image-grounds-worth-rights",
+          "con-woman-defiance-challenge",
+          "pro-evolutionary-contingency-objection",
+          "con-normativity-from-life-requirements",
+          "con-evolved-capacity-not-evolved-belief",
+          "pro-moral-experience-centers-relationships",
+          "con-distinctively-human-life-clarification",
+          "pro-survival-to-virtue-bridge-challenge",
+          "pro-woman-justice-response",
+          "con-relationships-as-life-values",
+          "con-rights-through-production-and-trade",
+          "pro-intrinsic-worth-and-union"
+        ]
+      },
+      {
+        "location": "Johnson, approximately 5799 seconds, closing",
+        "finding": "The raw phrase suggests subjective moral truth. The audio does not reliably separate the subjective from this objective.",
+        "basis": "An earlier emphatic restatement and subsequent conditional make his position clear independently. No quotation, contradiction or credit depends on the ambiguous phrase.",
+        "action": "excluded",
+        "instruction": "In Johnson’s closing around 5799 seconds the sound does not securely distinguish this objective from the subjective. Exclude that phrase, all quotation from it and any claim of reversal. His explicit objective moral truth before it and no-God conditional are clear. Retain his agreement about the ideal alongside his denial of the bridge.",
+        "affectedMoveIds": [
+          "pro-divine-love-measuring-stick",
+          "pro-aspiration-obligation-objection",
+          "pro-first-good-regress",
+          "pro-moral-experience-centers-relationships",
+          "con-distinctively-human-life-clarification",
+          "pro-survival-to-virtue-bridge-challenge"
+        ]
+      },
+      {
+        "location": "Johnson and Bayer 2282–2455, 3019–3105",
+        "finding": "The woman's case and command hypothetical receive answers in later turns. The general analogy could be detached from the other two proposed lessons.",
+        "basis": "Johnson expressly returns to both questions and predicts what Bayer might say. Bayer returns to tested trust and asks how an apparent command would be judged. Keep the independent-knowledge question distinct from a claim about the ultimate ground.",
+        "action": "narrowed",
+        "instruction": "Read answers through the end. Johnson answers both the woman and the son challenge at 2410–2455. His account of what Bayer would say is hypothetical. His later trust analogy retains two other possible lessons and rejects actual child sacrifice. Bayer objects that a tested general and a voice have different credentials. Distinguish knowing from grounding.",
+        "affectedMoveIds": [
+          "con-life-grounded-virtue",
+          "con-command-arbitrariness-challenge",
+          "pro-divine-love-measuring-stick",
+          "pro-faith-as-evidential-trust",
+          "con-woman-defiance-challenge",
+          "con-trust-versus-revelatory-faith",
+          "pro-perfect-nature-constrains-commands",
+          "pro-conscience-reflection-and-command",
+          "con-distinctively-human-life-clarification",
+          "pro-woman-justice-response",
+          "pro-refuses-evil-command-and-analogizes",
+          "pro-trust-under-orders-analogy",
+          "con-independent-recognition-dilemma"
+        ]
+      },
+      {
+        "location": "Johnson and Bayer 2686–2865",
+        "finding": "The first cause argument has a narrower conclusion than the proposed historical case. Bayer restarts the Hume comparison.",
+        "basis": "Johnson expressly calls the initial conclusion generic and proposes miracles as the additional test. Exclude abandoned formulations. Bayer questions the inference even on direct observation.",
+        "action": "narrowed",
+        "instruction": "Johnson grants only a generic conclusion to the first cause case if sound. His comparison of miracle evidence is a proposed further argument. Bayer restarts the Hume discussion. Do not score the abandoned wording, uncertain references or a name as evidence of confusion.",
+        "affectedMoveIds": [
+          "pro-divine-love-measuring-stick",
+          "pro-faith-as-evidential-trust",
+          "con-objectivity-as-rational-method",
+          "con-trust-versus-revelatory-faith",
+          "pro-conscience-reflection-and-command",
+          "pro-first-good-regress",
+          "con-life-self-sustaining-end",
+          "con-independent-recognition-dilemma"
+        ]
+      },
+      {
+        "location": "Bayer and Johnson 2871–2964 and 3119–3183",
+        "finding": "The closing rights discussion and the final good-for exchange qualify earlier arguments. A question is repeated and Johnson's response begins after it.",
+        "basis": "Bayer explicitly returns to rights. Johnson accepts some benefits while denying they exhaust love. He acknowledges benefits to both in the final answer and denies utility is required. Bayer has the last word.",
+        "action": "narrowed",
+        "instruction": "At 2871–2923 Bayer answers the deferred rights question, including strangers as potential partners. Johnson’s only-if gloss is a challenge, not a concession. Johnson acknowledges benefits and adds worth and union. In the final answer he says yes to both possible beneficiaries while denying utility is necessary. Bayer speaks last. Unequal time and unanswered outside questions establish no avoidance.",
+        "affectedMoveIds": [
+          "pro-divine-love-measuring-stick",
+          "pro-image-grounds-worth-rights",
+          "pro-organism-relative-subjectivity-objection",
+          "pro-first-good-regress",
+          "con-life-self-sustaining-end",
+          "con-relational-not-subjective",
+          "pro-moral-experience-centers-relationships",
+          "con-distinctively-human-life-clarification",
+          "pro-survival-to-virtue-bridge-challenge",
+          "con-relationships-as-life-values",
+          "con-rights-through-production-and-trade",
+          "pro-intrinsic-worth-and-union",
+          "pro-intrinsic-good-final-answer",
+          "con-learned-good-for-final-reply"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "con-life-grounded-virtue",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 243,
+        "endEvent": 284,
+        "startMs": 672120,
+        "endMs": 781519,
+        "respondsToIds": [],
+        "audioAndContext": "Bayer moves from the vaccine researcher fighting confirmation bias to first-hand thinking by the woman. He treats scientific and personal virtues as continuous through their relation to truth. The garbled name and broken phrase about action carry no weight. Playback records d80175b7-17a1-4f6e-98b0-5a4a3f008d24.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-command-arbitrariness-challenge",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 332,
+        "endEvent": 418,
+        "startMs": 910639,
+        "endMs": 1119480,
+        "respondsToIds": [],
+        "audioAndContext": "Bayer expressly says Isaac was spared, then asks what willingness and praise imply. His anticipated appeal to perfect nature prompts his own challenge about value to an indestructible God. No argument turns on a chapter number. Playback records 7ecb3e88-f685-48d7-8449-665c81feb96b, cbabc899-a39f-47b8-81cb-abc5db4f0219.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-divine-love-measuring-stick",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 700,
+        "endEvent": 720,
+        "startMs": 1888760,
+        "endMs": 1948279,
+        "respondsToIds": [],
+        "audioAndContext": "Johnson names the three persons before comparing behavior to their love with his measuring stick. The orphanage and harmful lie apply opposite sides of this comparison, independently of his historical attributions. Playback records f8ede54c-cfcc-4f47-b1c6-2a92c0c6a1bc, b2ff6d94-2598-443a-94a7-1695efdfdfc6.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-purpose-generates-obligation",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 725,
+        "endEvent": 755,
+        "startMs": 1954600,
+        "endMs": 2037799,
+        "respondsToIds": [],
+        "audioAndContext": "Johnson changes from judging resemblance to how we come under duties. Created fellowship, direct instructions and indirect awareness follow in sequence. The parent comparison concerns authority, not the creation of goodness. Playback records b2ff6d94-2598-443a-94a7-1695efdfdfc6.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-image-grounds-worth-rights",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 755,
+        "endEvent": 767,
+        "startMs": 2032080,
+        "endMs": 2070760,
+        "respondsToIds": [],
+        "audioAndContext": "Johnson expressly changes to worth, then rights. The scope extends through the list ending in the unborn. The image and purpose are his proposed ground, separate from the earlier explanation of duty. Playback records b2ff6d94-2598-443a-94a7-1695efdfdfc6.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-faith-as-evidential-trust",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 782,
+        "endEvent": 803,
+        "startMs": 2106480,
+        "endMs": 2173280,
+        "respondsToIds": [],
+        "audioAndContext": "Johnson speaks about his own wife after contrasting warranted faith with blind faith and applies the analogy to Christ. The later discussion of different uses of faith confirms his limited intended meaning. Playback records b2ff6d94-2598-443a-94a7-1695efdfdfc6, 9f1ab3a8-cba2-4d80-8dbd-4e20c4b3e63f.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-organism-relative-subjectivity-objection",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 831,
+        "endEvent": 890,
+        "startMs": 2241000,
+        "endMs": 2403359,
+        "respondsToIds": [
+          "con-life-grounded-virtue"
+        ],
+        "audioAndContext": "Johnson answers the appeal to biological good behind Bayer’s scientist example. He switches perspective to the virus and then imagines changed preferences under a drug. The proposed consequence belongs to Johnson, with no acceptance by Bayer. Playback records 9f1ab3a8-cba2-4d80-8dbd-4e20c4b3e63f, 74399884-e360-47b2-bf82-1fa3df4d9909. Earlier reply evidence d80175b7-17a1-4f6e-98b0-5a4a3f008d24.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-aspiration-obligation-objection",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 899,
+        "endEvent": 952,
+        "startMs": 2423000,
+        "endMs": 2557040,
+        "respondsToIds": [
+          "con-life-grounded-virtue"
+        ],
+        "audioAndContext": "Johnson grants an excellent goal for argument’s sake after questioning the objectivity of the goal. The audible negative before objective and the immediate restatement separate an aspiration from required steps. He challenges a duty to seek that excellence. Playback records 470e05e3-4cfc-4233-b0d4-cdf902abbe8c. Earlier reply evidence d80175b7-17a1-4f6e-98b0-5a4a3f008d24.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "con-objectivity-as-rational-method",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 998,
+        "endEvent": 1040,
+        "startMs": 2688280,
+        "endMs": 2820200,
+        "respondsToIds": [],
+        "audioAndContext": "Bayer’s voice returns after the clicker transition. He first accepts facts independent of belief, then uses journalism and interpretation to locate objectivity in how a person reaches judgments, contrasting emotional reaction. Playback records 2438cc04-6a81-4c6a-be84-24a649164d9d.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-woman-defiance-challenge",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 1090,
+        "endEvent": 1120,
+        "startMs": 2955960,
+        "endMs": 3045319,
+        "respondsToIds": [
+          "pro-divine-love-measuring-stick"
+        ],
+        "audioAndContext": "Bayer reprises his own woman example and contrasts pride with Abraham’s humility. His question about the bearing of divine love on her escape precedes Johnson’s actual answer. It does not establish a permanent omission or a historical claim. Playback records e30bb2f6-9909-4ee4-af34-ec0c2ac86bf3. Earlier reply evidence f8ede54c-cfcc-4f47-b1c6-2a92c0c6a1bc, b2ff6d94-2598-443a-94a7-1695efdfdfc6.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-trust-versus-revelatory-faith",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 1213,
+        "endEvent": 1278,
+        "startMs": 3274520,
+        "endMs": 3440359,
+        "respondsToIds": [
+          "pro-faith-as-evidential-trust"
+        ],
+        "audioAndContext": "Bayer restates the reasoning about loved ones to contest it. He allows reliance on a known parent’s track record, then asks what can be observed about a higher being and the Trinity. His reconstruction is his objection to Johnson’s analogy. Playback records 67f76340-df02-4a3f-bfd9-878165d4df9f, f84e0a45-714f-4c08-84b8-8c74a45d4f42. Earlier reply evidence b2ff6d94-2598-443a-94a7-1695efdfdfc6, 9f1ab3a8-cba2-4d80-8dbd-4e20c4b3e63f.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-perfect-nature-constrains-commands",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 1328,
+        "endEvent": 1353,
+        "startMs": 3573520,
+        "endMs": 3641520,
+        "respondsToIds": [
+          "con-command-arbitrariness-challenge"
+        ],
+        "audioAndContext": "Johnson explicitly denies that God could order evil while answering arbitrariness. The audible negative and his subsequent nature distinction confirm the intact sentence about commands not making something good or bad. No reliance on the garbled restart. Playback records f84e0a45-714f-4c08-84b8-8c74a45d4f42, a4eb030f-399b-4438-a792-42df22c15eb0. Earlier reply evidence 7ecb3e88-f685-48d7-8449-665c81feb96b, cbabc899-a39f-47b8-81cb-abc5db4f0219.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "pro-conscience-reflection-and-command",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 1354,
+        "endEvent": 1373,
+        "startMs": 3639039,
+        "endMs": 3693240,
+        "respondsToIds": [
+          "con-objectivity-as-rational-method",
+          "con-trust-versus-revelatory-faith"
+        ],
+        "audioAndContext": "Johnson lists reflection, science and conscience after treating commands as one route to awareness. This responds to Bayer’s method and evidence questions without equating knowing with making something good. The earlier child example explains his use of conscience. Playback records a4eb030f-399b-4438-a792-42df22c15eb0. Earlier reply evidence 2438cc04-6a81-4c6a-be84-24a649164d9d, 67f76340-df02-4a3f-bfd9-878165d4df9f, f84e0a45-714f-4c08-84b8-8c74a45d4f42.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-evolutionary-contingency-objection",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 1374,
+        "endEvent": 1432,
+        "startMs": 3690799,
+        "endMs": 3841279,
+        "respondsToIds": [
+          "con-objectivity-as-rational-method"
+        ],
+        "audioAndContext": "Johnson turns to a conditional objection about changed moral beliefs. He uses bees and attributed claims about selection to question the reliability of a method under the hypothesis. These are not Bayer’s admissions about himself or his beliefs. Playback records a4eb030f-399b-4438-a792-42df22c15eb0, c5057f27-9022-41a8-be30-dff4203deed4. Earlier reply evidence 2438cc04-6a81-4c6a-be84-24a649164d9d.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-first-good-regress",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 1495,
+        "endEvent": 1555,
+        "startMs": 3988640,
+        "endMs": 4149359,
+        "respondsToIds": [
+          "con-life-grounded-virtue"
+        ],
+        "audioAndContext": "Johnson explicitly shifts from first cause to first good. He asks why survival is good and compares two possible endpoints. His hypothetical response on Bayer’s behalf is neither a concession nor the later answer Bayer actually gives. Playback records cb279d9d-c11a-45c5-995f-3023071adac9. Earlier reply evidence d80175b7-17a1-4f6e-98b0-5a4a3f008d24.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-normativity-from-life-requirements",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 1644,
+        "endEvent": 1676,
+        "startMs": 4418840,
+        "endMs": 4514760,
+        "respondsToIds": [
+          "pro-purpose-generates-obligation",
+          "pro-aspiration-obligation-objection"
+        ],
+        "audioAndContext": "Bayer first describes scientific norms and then what action is required if an organism is to stay alive. He audibly says oughts. His intact statement about life making values possible grounds the response about obligation and aspiration. It leaves the conditional in place. Playback records 6beff900-5f13-44e7-be45-a9dc9c8ba56a, 247de60e-c17a-4e91-a8a1-8992c122ca56. Earlier reply evidence b2ff6d94-2598-443a-94a7-1695efdfdfc6, 470e05e3-4cfc-4233-b0d4-cdf902abbe8c.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "con-life-self-sustaining-end",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 1681,
+        "endEvent": 1736,
+        "startMs": 4523960,
+        "endMs": 4677840,
+        "respondsToIds": [
+          "pro-first-good-regress",
+          "pro-divine-love-measuring-stick"
+        ],
+        "audioAndContext": "Bayer asks what nutrition and growth are good for, answers with more life and calls it self-reinforcing. His further objection about a God without needs reaches both the ultimate-good comparison and divine love. He returns to this in the symmetry answer. Playback records 247de60e-c17a-4e91-a8a1-8992c122ca56, 00ad38ed-b206-4836-bdb1-571f14175566. Earlier reply evidence cb279d9d-c11a-45c5-995f-3023071adac9, f8ede54c-cfcc-4f47-b1c6-2a92c0c6a1bc, b2ff6d94-2598-443a-94a7-1695efdfdfc6.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-relational-not-subjective",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 1699,
+        "endEvent": 1731,
+        "startMs": 4575440,
+        "endMs": 4663960,
+        "respondsToIds": [
+          "pro-organism-relative-subjectivity-objection"
+        ],
+        "audioAndContext": "In the same sustained voice Bayer explicitly objects to equating relativity to an organism with dependence on opinion. He compares weight and appropriate sunlight for a plant. That distinction answers the vaccine objection separately from what ends the regress. Playback records 247de60e-c17a-4e91-a8a1-8992c122ca56. Earlier reply evidence 9f1ab3a8-cba2-4d80-8dbd-4e20c4b3e63f, 74399884-e360-47b2-bf82-1fa3df4d9909.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-evolved-capacity-not-evolved-belief",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 1751,
+        "endEvent": 1782,
+        "startMs": 4713239,
+        "endMs": 4806140,
+        "respondsToIds": [
+          "pro-evolutionary-contingency-objection"
+        ],
+        "audioAndContext": "Bayer directly identifies the evolution objection, allows an unpredictable mutation, and distinguishes a mind able to discover from feelings fixed in advance. His return to programming in the audience discussion confirms the reply to the bee example. Playback records 00ad38ed-b206-4836-bdb1-571f14175566. Earlier reply evidence a4eb030f-399b-4438-a792-42df22c15eb0, c5057f27-9022-41a8-be30-dff4203deed4.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-moral-experience-centers-relationships",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 1921,
+        "endEvent": 1988,
+        "startMs": 5162880,
+        "endMs": 5330520,
+        "respondsToIds": [],
+        "audioAndContext": "Johnson resumes his own voice of argument with the invitation to reflect again after the film dialogue. He allows attention to self but emphasizes effects on relationships, then connects family and fellowship to created purpose. No credit for the script. Playback records d062a251-ca17-4704-9ba8-06591aba83e5, 62a6a648-3401-470f-a184-f53793955489.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-distinctively-human-life-clarification",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 2021,
+        "endEvent": 2071,
+        "startMs": 5412760,
+        "endMs": 5542400,
+        "respondsToIds": [
+          "pro-moral-experience-centers-relationships"
+        ],
+        "audioAndContext": "Bayer takes up the survival-machine interpretation with human movement, growth in character and chosen effort. Integrated mental and physical goods answer the reduction to persistence. He later explicitly rejects materialism. Playback records 62a6a648-3401-470f-a184-f53793955489, b1ea15e0-54fc-4648-a13c-935814d5c563. Earlier reply evidence d062a251-ca17-4704-9ba8-06591aba83e5, 62a6a648-3401-470f-a184-f53793955489.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-survival-to-virtue-bridge-challenge",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 2118,
+        "endEvent": 2149,
+        "startMs": 5657480,
+        "endMs": 5745600,
+        "respondsToIds": [
+          "con-normativity-from-life-requirements",
+          "con-distinctively-human-life-clarification"
+        ],
+        "audioAndContext": "After mentioning the echo Johnson names Bayer and grants substantial agreement on the ideal. The bridge objection questions the path from survival requirements to integrity and justice, even with Bayer’s richer account. Exclude the later unclear phrase entirely. Playback records 2c0b012b-b08f-4bb8-87d7-bc7b72bf43ac. Earlier reply evidence 6beff900-5f13-44e7-be45-a9dc9c8ba56a, 247de60e-c17a-4e91-a8a1-8992c122ca56, 62a6a648-3401-470f-a184-f53793955489, b1ea15e0-54fc-4648-a13c-935814d5c563.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-woman-justice-response",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 2414,
+        "endEvent": 2428,
+        "startMs": 6458440,
+        "endMs": 6497159,
+        "respondsToIds": [
+          "con-woman-defiance-challenge"
+        ],
+        "audioAndContext": "Johnson takes over after Bayer’s discussion of wiser elders. He returns to the woman and explains why escape or resistance resembles justice and love regardless of the attackers’ religion. Only the answer counts, with no dependence on the identity of the inspiration. Playback records c5010ebb-502c-4e72-b0e2-f017d5baa824. Earlier reply evidence e30bb2f6-9909-4ee4-af34-ec0c2ac86bf3.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-refuses-evil-command-and-analogizes",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 2429,
+        "endEvent": 2455,
+        "startMs": 6494400,
+        "endMs": 6564920,
+        "respondsToIds": [
+          "con-command-arbitrariness-challenge"
+        ],
+        "audioAndContext": "Johnson makes a separate turn back to the earlier direct challenge about his son. He says he could not be convinced a perfect God issued such an order. His parallel with flourishing is explicitly a prediction of what Bayer might say. Playback records c5010ebb-502c-4e72-b0e2-f017d5baa824. Earlier reply evidence 7ecb3e88-f685-48d7-8449-665c81feb96b, cbabc899-a39f-47b8-81cb-abc5db4f0219.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-relationships-as-life-values",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 2871,
+        "endEvent": 2903,
+        "startMs": 7611880,
+        "endMs": 7698480,
+        "respondsToIds": [
+          "pro-moral-experience-centers-relationships"
+        ],
+        "audioAndContext": "After the joint relationships question Bayer returns to human psychology and explains why loved people embody one’s values. This answers the suggestion that relationships fall outside his view, before the distinct freedom argument. Playback records dba6d6fa-eadd-4dfd-a2c1-d6dec90f5e77. Earlier reply evidence d062a251-ca17-4704-9ba8-06591aba83e5, 62a6a648-3401-470f-a184-f53793955489.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-rights-through-production-and-trade",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 2904,
+        "endEvent": 2923,
+        "startMs": 7696159,
+        "endMs": 7746239,
+        "respondsToIds": [
+          "pro-image-grounds-worth-rights"
+        ],
+        "audioAndContext": "Bayer explicitly returns to the deferred rights topic within that answer. He broadens from friends to potential contributions by strangers and connects production and exchange to leaving them free. It is an alternative to image-based rights. Playback records dba6d6fa-eadd-4dfd-a2c1-d6dec90f5e77, 7bde5568-28fc-49be-8d9a-697abeb098c4. Earlier reply evidence b2ff6d94-2598-443a-94a7-1695efdfdfc6.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-intrinsic-worth-and-union",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 2925,
+        "endEvent": 2964,
+        "startMs": 7746599,
+        "endMs": 7860159,
+        "respondsToIds": [
+          "con-rights-through-production-and-trade",
+          "con-relationships-as-life-values"
+        ],
+        "audioAndContext": "After a brief procedural interruption Johnson objects to what he reads as valuing people solely for service. He acknowledges benefits before distinguishing worth and union with his wife. It is his challenge to both parts of Bayer’s answer, not Bayer’s own only-if claim. Playback records 7bde5568-28fc-49be-8d9a-697abeb098c4. Earlier reply evidence dba6d6fa-eadd-4dfd-a2c1-d6dec90f5e77, 7bde5568-28fc-49be-8d9a-697abeb098c4.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-trust-under-orders-analogy",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 3019,
+        "endEvent": 3062,
+        "startMs": 8007880,
+        "endMs": 8123960,
+        "respondsToIds": [
+          "con-command-arbitrariness-challenge"
+        ],
+        "audioAndContext": "Johnson answers the renewed Abraham question by offering an additional possible lesson about soldiers learning trust in training. He expressly keeps the earlier lessons about substitution and divine sacrifice and denies a requirement to carry out the killing. Playback records eaa19567-a6a2-4faf-ac95-9dc92486597e. Earlier reply evidence 7ecb3e88-f685-48d7-8449-665c81feb96b, cbabc899-a39f-47b8-81cb-abc5db4f0219.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-independent-recognition-dilemma",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 3063,
+        "endEvent": 3105,
+        "startMs": 8121480,
+        "endMs": 8221599,
+        "respondsToIds": [
+          "pro-trust-under-orders-analogy",
+          "pro-refuses-evil-command-and-analogizes"
+        ],
+        "audioAndContext": "Bayer comes in on trusting without understanding. He distinguishes experience of a commander from hearing a voice, then names Johnson and returns to the refusal and its basis. His conditional asks how evil can be known, without settling what grounds it. Playback records eaa19567-a6a2-4faf-ac95-9dc92486597e, e9cc7c78-1575-4bdd-aee1-4600d2994849. Earlier reply evidence eaa19567-a6a2-4faf-ac95-9dc92486597e, c5010ebb-502c-4e72-b0e2-f017d5baa824.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-intrinsic-good-final-answer",
+        "speaker": "Adam Lloyd Johnson",
+        "side": "pro",
+        "startEvent": 3119,
+        "endEvent": 3143,
+        "startMs": 8275359,
+        "endMs": 8348040,
+        "respondsToIds": [
+          "con-life-self-sustaining-end",
+          "con-relational-not-subjective"
+        ],
+        "audioAndContext": "Johnson asks to hear the last question again. His yes to both beneficiaries precedes denial that usefulness is necessary. His return to the measure of goodness contests both Bayer’s regress answer and the need for a relation to a beneficiary. Playback records e9cc7c78-1575-4bdd-aee1-4600d2994849. Earlier reply evidence 247de60e-c17a-4e91-a8a1-8992c122ca56, 00ad38ed-b206-4836-bdb1-571f14175566.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-learned-good-for-final-reply",
+        "speaker": "Ben Bayer",
+        "side": "con",
+        "startEvent": 3144,
+        "endEvent": 3183,
+        "startMs": 8345559,
+        "endMs": 8440840,
+        "respondsToIds": [
+          "pro-intrinsic-good-final-answer"
+        ],
+        "audioAndContext": "Bayer takes the last turn by welcoming the question and distinguishing perception from subjective experience. He first suggests a childhood pattern, then generalizes about learning good for and challenges intrinsic goodness without such a basis. Applause and polling follow, with no further reply. Playback records e9cc7c78-1575-4bdd-aee1-4600d2994849, ce8dd1a7-f5b2-4fd2-8f89-6d25ea1a804b. Earlier reply evidence e9cc7c78-1575-4bdd-aee1-4600d2994849.",
+        "disposition": "narrowed"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}
