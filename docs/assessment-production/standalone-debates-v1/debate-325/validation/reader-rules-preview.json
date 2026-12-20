@@ -1,0 +1,109 @@
+{
+  "debateNumber": "325",
+  "debateId": "dyer-arianus-orthodox-god-knowledge-2021",
+  "videoId": "kHuQ3muibqk",
+  "at": "2026-12-20T21:09:47.895Z",
+  "status": "reviewed-before-ledger",
+  "preview": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-325/validation/reader-preview/run.json",
+    "sha256": "2edebd28f325643ad64f508ce1f837dec56f245fbdf9f9caf82d38b7eb930734",
+    "bytes": 67333
+  },
+  "publication": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-325/publication/output.json",
+    "sha256": "c98dc5294b5602e4b834f105f2d20af7f54a2ed22e39df480c08ce7a66308497",
+    "bytes": 78870
+  },
+  "capacity": {
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "sections": [
+      {
+        "sectionId": "argument-and-burden",
+        "pro": 4,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Four rows per side are authorized because the opening burden, integrated-paradigm clarification, Forms alternative and bridge reply, coherentist response, human-reasoning challenge, and fallibility correction each have different source targets and cannot be merged without losing who answered whom."
+      },
+      {
+        "sectionId": "certainty-and-necessity",
+        "pro": 4,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Four rows per side are authorized because contingent certainty, the 343–348 rival-exclusion question, necessity justification, whole-paradigm falsification, qualified concession, and immediate divine knowledge are separate arguments with nonoverlapping boundaries."
+      },
+      {
+        "sectionId": "rival-frameworks-and-internal-critique",
+        "pro": 2,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "The Rival frameworks and internal critique section remains below the four-row limit for both sides."
+      },
+      {
+        "sectionId": "universals-and-necessity",
+        "pro": 3,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "The Universals, logoi, and created necessity section remains below the four-row limit for both sides."
+      },
+      {
+        "sectionId": "creation-time-and-freedom",
+        "pro": 3,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "The Creation, time, and divine freedom section remains below the four-row limit for both sides."
+      },
+      {
+        "sectionId": "truth-knowledge-and-analogy",
+        "pro": 4,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Four rows per side are authorized because Logos summation, reflection versus dependence, literal content of analogy, and the P-or-not-P application are successive distinct disputes rather than repeated formulations."
+      },
+      {
+        "sectionId": "distinctions-simplicity-and-trinity",
+        "pro": 4,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Pro’s fourth row is authorized because the univocity answer, real-distinction comparison, Cappadocian historical contrast, and strict-identity modal-collapse inference are independently assessable lines with distinct premises."
+      }
+    ],
+    "allSectionsWithinCapacity": true,
+    "allFourthRowsPreauthorized": true
+  },
+  "standalone": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-325/validation/check-parity/run.json",
+    "sha256": "8fe08d1a542af069e9b5b28477292972320cd82ac86b3d0db1d78320ca9af4c1",
+    "bytes": 67092
+  },
+  "ledgerDependentIssues": [
+    "debates.324.sections.0.exchanges: must contain no more than 3 items",
+    "debates.324.sections.0.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "debates.324.sections.1.exchanges: must contain no more than 3 items",
+    "debates.324.sections.1.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "debates.324.sections.2.exchanges.2.pro: must be an object",
+    "debates.324.sections.3.exchanges.1.con: must be an object",
+    "debates.324.sections.3.exchanges.2.con: must be an object",
+    "debates.324.sections.4.exchanges.2.con: must be an object",
+    "debates.324.sections.5.exchanges: must contain no more than 3 items",
+    "debates.324.sections.5.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "debates.324.sections.6.exchanges: must contain no more than 3 items",
+    "debates.324.sections.6.exchanges.2.con: must be an object",
+    "debates.324.sections.6.exchanges.3.con: must be an object",
+    "debates.324.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "notes": "Ran the reader rules before the ledger exists. Matched every message in order against the frozen capacities and unique IDs. The six unpaired entries, three balanced and one one-sided four-row sections depend on ledger recognition. The production check must return zero issues after building the ledger."
+}

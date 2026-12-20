@@ -1,0 +1,110 @@
+import {readFileSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {fileURLToPath} from "node:url";
+import path from "node:path";
+import {validateStandalonePrimaryJudgment} from "../../../../../scripts/lib/assessment-production-standalone-debate-v1.mjs";
+// Inline this pure function in a new phase checker before its hash is frozen.
+// Return review prompts only. Never rewrite text or infer an assessment.
+export function draftReviewHints(phase, candidate) {
+  const hints = [];
+  const rows = phase === 'primary' ? candidate.judgments : candidate.moves;
+  const add = (field, why, indices, source = rows) => {
+    if (!indices.length) return;
+    const moveIds = indices.map(i => source[i]?.moveId).filter(Boolean);
+    hints.push({field, why, count: indices.length, firstRows: indices.slice(0, 5).map(i => i + 1),
+      ...(moveIds.length ? {moveIds} : {}),
+      ...(field === 'coverageAudit' ? {intervals: indices.map(i => [source[i].startEvent, source[i].endEvent])} : {})});
+  };
+  const matches = test => rows.flatMap((row, i) => test(row, i) ? [i] : []);
+  const words = text => text.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+  // Long shared passages catch templates even when names and labels differ.
+  // Thresholds only control what is highlighted for inspection.
+  function repeated(field, texts, minimum = Math.max(3, Math.ceil(rows.length / 4))) {
+    const groups = new Map();
+    for (const [i, text] of texts.entries()) {
+      const w = words(text ?? '').map(s => /^\d+$/.test(s) ? '#' : s);
+      for (let j = 0; j + 10 <= w.length; j++) {
+        const phrase = w.slice(j, j + 10).join(' ');
+        if (!groups.has(phrase)) groups.set(phrase, new Set());
+        groups.get(phrase).add(i);
+      }
+    }
+    const affected = new Set();
+    for (const group of groups.values()) {
+      if (group.size >= minimum) {
+        for (const i of group) affected.add(i);
+      }
+    }
+    add(field, 'Repeated explanation. Check whether the evidence is specific to each argument.', [...affected]);
+  }
+  if (phase === 'inventory') {
+    repeated('attributionRationale', rows.map(row => row.attributionRationale));
+    const ownership = new Map((candidate.moderatorContextAudit?.moves ?? [])
+      .map(m => [m.moveId, m.scoredClaimOwnership]));
+    for (const [field, get] of [
+      ['scoredClaimOwnership', m => ownership.get(m.moveId)],
+      ['sourceSpanSelectionRationale', m => m.sourceSpanSelectionRationale],
+      ['importanceRationale', m => m.importanceRationale],
+      ['burdenContact.rationale', m => m.burdenContact?.rationale],
+      ['responseComponents', m => m.responseComponents?.map(r =>
+        r.targetMoveId ? r.description?.replaceAll(r.targetMoveId, 'target') : r.description).join(' ')]
+    ]) repeated(field, rows.map(get), 3);
+    const spans = new Map(rows.map(m => [m.moveId, m.sourceSpan ?? m]));
+    const coverage = Array.isArray(candidate.coverageAudit) ? candidate.coverageAudit : [];
+    add('coverageAudit', 'Only other intervals are cited. Check the local argument, prompt and answer. Explain genuine repetition or exclusion without adding a move to satisfy this hint.',
+      coverage.flatMap((r, i) => Array.isArray(r.selectedMoveIds) && r.selectedMoveIds.length &&
+        Number.isInteger(r.startEvent) && Number.isInteger(r.endEvent) &&
+        !r.selectedMoveIds.some(id => {
+          const span = spans.get(id);
+          return span && span.startEvent <= r.endEvent && span.endEvent >= r.startEvent;
+        }) ? [i] : []), coverage);
+    add('attributionRationale', 'Check quoted wording against the speaker’s actual words.',
+      matches(row => row.claim && (row.attributionRationale.includes('“' + row.claim + '”') ||
+                                    row.attributionRationale.includes('"' + row.claim + '"'))));
+  } else if (phase === 'primary') {
+    for (const key of Object.keys(rows[0]?.dimensions || {})) {
+      repeated(key, rows.map(row => row.dimensions[key].rationale));
+    }
+    add('dimensions', 'Check whether the speaker had a fair opportunity. A time limit, short turn or missing audio cannot itself reduce credit.',
+      matches(row => Object.values(row.dimensions).some(d =>
+        /\b(?:brevity|time (?:limit|constraint)s?|brief (?:answer|reply|response)|short (?:answer|reply|response)|cut (?:off|short)|(?:no|little) (?:opportunity|time) to (?:reply|respond)|(?:unclear|missing|garbled) (?:words|audio|captions?|transcript))\b/iu.test(d.rationale))));
+  } else if (phase === 'publication') {
+    // Rotating stock clauses can pass whole-critique frequency and length checks.
+    // Compare distinct moves, including the end of each sentence before the next heading.
+    const tails = new Map();
+    for (const [i, m] of rows.entries()) {
+      const parts = m.critique.split(/(?:Main strength|Main limitation|What remains to be shown|Why this score):/u);
+      for (const part of parts) {
+        const w = words(part.replace(/\b\d{1,3}\/100\b/g, ''));
+        if (w.length < 7) continue;
+        const tail = w.slice(-7).join(' ');
+        if (!tails.has(tail)) tails.set(tail, new Set());
+        tails.get(tail).add(i);
+      }
+    }
+    const boilerplate = new Set();
+    for (const group of tails.values()) if (group.size >= 3) for (const i of group) boilerplate.add(i);
+    add('critique', 'A sentence closing recurs on at least three cards. Check for rotated filler, unsupported burdens and automatic lengthening.', [...boilerplate].sort((a,b) => a-b));
+    repeated('critique', rows.map(m => m.critique), 3);
+    const endings = matches(row => /\b(?:earn(?:s|ing)?|merit(?:s|ing)?|warrant(?:s|ing)?|justif(?:ies|ying)|support(?:s|ing)?|receiv(?:es|ing))\s+(?:an?\s+)?\d{1,3}\/100[.!?]?\s*$/iu.test(row.critique));
+    if (endings.length >= Math.max(3, Math.ceil(rows.length / 3))) {
+      add('critique', 'Similar score endings. Explain what the evidence establishes and why the limitation matters.', endings);
+    }
+    add('words or critique', 'Check a repeated word in context.',
+      matches(row => [row.words, row.critique].some(t => /\b([a-z]+)\s+\1\b/iu.test(t))));
+  } else {
+    throw new Error('Expected inventory, primary or publication.');
+  }
+  return hints;
+}
+
+const dir=path.dirname(fileURLToPath(import.meta.url));
+const bytes=readFileSync(path.join(dir,"../inventory/inventory.json"));
+const inventory=JSON.parse(bytes);
+const pass=process.argv[2];
+const index=process.argv.indexOf("--debate");
+if(index<0||process.argv[index+1]!==inventory.debateNumber)throw Error("Explicit matching --debate required");
+if(!["pass-a","pass-b"].includes(pass))throw Error("Expected pass-a or pass-b argument");
+const candidate=JSON.parse(readFileSync(0,"utf8"));
+const result=validateStandalonePrimaryJudgment(candidate,inventory,{expectedPass:pass,expectedInventorySha256:createHash("sha256").update(bytes).digest("hex")});
+console.log(JSON.stringify({status:"passed-unsaved-primary-judgment-mechanics",result,reviewHints:draftReviewHints('primary',candidate),canonicalCandidateSha256:createHash("sha256").update(JSON.stringify(candidate)).digest("hex")},null,2));

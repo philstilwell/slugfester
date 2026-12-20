@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, local checks of the original audio and subscription reviews cost $0 extra. Estimate any new transcription before use. No paid calls or automatic retries planned."
+  },
+  "authorizedAt": "2026-12-20T19:55:38.863Z",
+  "userAuthorization": "Phil submitted https://www.youtube.com/watch?v=kHuQ3muibqk in the SLUGFESTER debate chat for verified publication, preserving all other runs.",
+  "repositoryBaseline": {
+    "head": "41e776ec92e94b7c69f1279b3b112b6e68fb4a27",
+    "originMain": "41e776ec92e94b7c69f1279b3b112b6e68fb4a27",
+    "branch": "codex/debate-kHuQ3muibqk",
+    "workingCopyRoot": "/private/tmp/slugfester-kHuQ3muibqk.CELaFE4P",
+    "cleanBeforeBranch": true,
+    "initialIntakeRevision": "61c8904ed022eb7cd08017fee0eea275fa455a93",
+    "preservationNote": "Isolated clean checkout advanced to include the independently published avatar before authorization. The shared project and other working copies remain untouched."
+  },
+  "identity": {
+    "debateNumber": "325",
+    "debateId": "dyer-arianus-orthodox-god-knowledge-2021",
+    "videoId": "kHuQ3muibqk",
+    "title": "Jay Dyer vs Darth Arianus — Is God Necessary for Knowledge? (2021)",
+    "label": "The Orthodox God and knowledge",
+    "motion": "Is the God of Eastern Orthodox Christianity necessary for knowledge?",
+    "pro": {
+      "speaker": "Jay Dyer",
+      "position": "Knowledge requires the God of Eastern Orthodox Christianity"
+    },
+    "con": {
+      "speaker": "Darth Arianus",
+      "position": "The case for that requirement remains unproven"
+    },
+    "eventYear": 2021,
+    "canonicalUrl": "https://www.youtube.com/watch?v=kHuQ3muibqk",
+    "sourceTitle": "Jay Dyer #debates Darth Arianus on God's existence and Christian theology",
+    "topicCategory": "logic-reason-presuppositions",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "kHuQ3muibqk",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Guest discussing Plato and revelation",
+        "Background and other room voices"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 2040,
+        "endMs": 4307379,
+        "durationMs": 4305339
+      },
+      "requiredReaderDisclosure": "We score only Jay Dyer and Darth Arianus, including their own replies to other speakers. A guest’s arguments about Plato, circular reasoning and revelation provide context only. We exclude background voices and the closing chat about other debates. Neither speaker receives credit or blame for someone else’s words or for a reply they had no opportunity to give.",
+      "scopeInterpretation": "Dyer defends a necessary condition for knowledge. Arianus tests whether Dyer can rule out alternatives and explain his own categories. He need not defend every view he raises as a possibility."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-325",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/dyer-arianus-orthodox-god-knowledge-2021.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/dyer-arianus-orthodox-god-knowledge-2021.js",
+    "generated site output for this addition"
+  ]
+}
