@@ -15477,5 +15477,52 @@ export const debateSummaries = [
         "title": "Scientific change, burden, and survivorship"
       }
     ]
+  },
+  {
+    "id": "white-aron-ra-biblical-secular-ethics-2026",
+    "number": "323",
+    "title": "James White vs Aron Ra — Biblical and Secular Ethics",
+    "year": 2026,
+    "label": "Biblical and secular ethics",
+    "date": "2026-12-20",
+    "duration": "1 hr 42 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JjAv2Cd3ihM",
+    "motion": "Which worldview can better inform us concerning ethics, the biblical or the secular?",
+    "summary": "Aron Ra’s secular account edged James White’s biblical case by offering more usable public guidance, though both left their deepest moral foundations contested.",
+    "topicCategory": "morality-ethics",
+    "sides": {
+      "pro": {
+        "name": "Biblical ethics gives firmer guidance through the character and authority of the Creator",
+        "speaker": "James White",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Secular ethics gives better guidance through human well-being and the prevention of unnecessary harm",
+        "speaker": "Aron Ra",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 75,
+      "con": 79,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Grounds of moral authority"
+      },
+      {
+        "title": "Human value and social cooperation"
+      },
+      {
+        "title": "Rights, law, and public power"
+      },
+      {
+        "title": "Scripture, interpretation, and authority"
+      },
+      {
+        "title": "Meaning, judgment, and conduct"
+      }
+    ]
   }
 ];

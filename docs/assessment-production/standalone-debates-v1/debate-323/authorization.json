@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Complete public English captions, original audio checked locally, independent subscription reviews. No paid call planned. Estimate and report any new cost before spending."
+  },
+  "authorizedAt": "2026-12-20T16:25:34.876Z",
+  "userAuthorization": "Phil submitted https://www.youtube.com/watch?v=JjAv2Cd3ihM under the standing project instructions for one YouTube link through verified publication.",
+  "repositoryBaseline": {
+    "head": "6e7c6ceefd61d48d714360db9590a871a5fbd464",
+    "originMain": "6e7c6ceefd61d48d714360db9590a871a5fbd464",
+    "branch": "codex/debate-JjAv2Cd3ihM",
+    "workingCopyRoot": "/private/tmp/slugfester-JjAv2Cd3ihM.qSYohKOT",
+    "cleanBeforeBranch": true,
+    "initialIntakeRevision": "65d99044900657991c19e308cc039f2ba4c6ac8b",
+    "preservationNote": "Advanced the untouched checkout to incorporate a separate avatar update. Rechecked intake, local readiness and compatibility."
+  },
+  "identity": {
+    "debateNumber": "323",
+    "debateId": "white-aron-ra-biblical-secular-ethics-2026",
+    "videoId": "JjAv2Cd3ihM",
+    "title": "James White vs Aron Ra — Biblical and Secular Ethics (2026)",
+    "label": "Biblical and secular ethics",
+    "motion": "Which worldview can better inform us concerning ethics, the biblical or the secular?",
+    "pro": {
+      "speaker": "James White",
+      "position": "Biblical ethics gives firmer guidance through the character and authority of the Creator"
+    },
+    "con": {
+      "speaker": "Aron Ra",
+      "position": "Secular ethics gives better guidance through human well-being and the prevention of unnecessary harm"
+    },
+    "eventYear": 2026,
+    "canonicalUrl": "https://www.youtube.com/watch?v=JjAv2Cd3ihM",
+    "sourceTitle": "Debate: James White vs. Aron Ra",
+    "topicCategory": "morality-ethics",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "JjAv2Cd3ihM",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Dean Holzer (moderator)",
+        "Howard Iverson and other hosts",
+        "Audience questioners and other incidental voices"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 537497,
+        "endMs": 7940619,
+        "durationMs": 7403122
+      },
+      "requiredReaderDisclosure": "We assess only James White and Aron Ra, including their own replies to audience questions. We exclude the hosts, moderator Dean Holzer, questioners and conversations during breaks. Questions provide context only. The format allowed shorter replies and sometimes no follow-up. Neither speaker loses credit for those limits or for unclear captions.",
+      "scopeInterpretation": "The moderator asks which worldview better informs ethics. White argues for the biblical view and Ra for the secular view. Compare the guidance each offers, including the grounds each claims for it. Do not impose an exclusive proof of all morality on either speaker. The window includes caption display tails. Only the marked formal turns count."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-323",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/white-aron-ra-biblical-secular-ethics-2026.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/white-aron-ra-biblical-secular-ethics-2026.js",
+    "generated site output for this addition"
+  ]
+}

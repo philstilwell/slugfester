@@ -1,0 +1,93 @@
+{
+  "debateNumber": "323",
+  "debateId": "white-aron-ra-biblical-secular-ethics-2026",
+  "videoId": "JjAv2Cd3ihM",
+  "phase": "local",
+  "base": "http://127.0.0.1:8323",
+  "started": "2026-12-20T17:39:16.438Z",
+  "finished": "2026-12-20T17:39:41.632Z",
+  "adapter": {
+    "path": ".assessment-cache/intake-JjAv2Cd3ihM/local/replay.js",
+    "bytes": 129842,
+    "sha256": "719fe1ef1c76d8f233dced9f7c8ff44a96341e050e89c5f5a6449ed1d00fd0f2"
+  },
+  "supplement": {
+    "path": ".assessment-cache/intake-JjAv2Cd3ihM/local/supplement.js",
+    "bytes": 1939,
+    "sha256": "ea40b69e7a01447858b7abb4999d5a24c67e5b70c8de040dbba4e533aa961937"
+  },
+  "calls": [
+    {
+      "task": "open",
+      "command": [
+        "playwright-cli",
+        "-s=sf323local",
+        "open",
+        "about:blank"
+      ],
+      "startedAt": "2026-12-20T17:39:16.678Z",
+      "endedAt": "2026-12-20T17:39:22.089Z",
+      "returnCode": 0,
+      "log": {
+        "path": ".assessment-cache/intake-JjAv2Cd3ihM/local/open.log",
+        "bytes": 227,
+        "sha256": "943c9d9a3d56130ca565b97335ea2a026422a2fdc732dd829c9dedd69f58c31a"
+      }
+    },
+    {
+      "task": "replay",
+      "command": [
+        "playwright-cli",
+        "-s=sf323local",
+        "run-code",
+        "--filename",
+        ".assessment-cache/intake-JjAv2Cd3ihM/local/replay.js",
+        "--raw"
+      ],
+      "startedAt": "2026-12-20T17:39:22.089Z",
+      "endedAt": "2026-12-20T17:39:38.462Z",
+      "returnCode": 0,
+      "log": {
+        "path": ".assessment-cache/intake-JjAv2Cd3ihM/local/replay.log",
+        "bytes": 20176,
+        "sha256": "3a7ae1bdb0c52c5d1f2439d815e8d258d4ca35732f6304912031f9e48b795a7a"
+      }
+    },
+    {
+      "task": "quotes",
+      "command": [
+        "playwright-cli",
+        "-s=sf323local",
+        "run-code",
+        "--filename",
+        ".assessment-cache/intake-JjAv2Cd3ihM/local/supplement.js",
+        "--raw"
+      ],
+      "startedAt": "2026-12-20T17:39:38.463Z",
+      "endedAt": "2026-12-20T17:39:40.908Z",
+      "returnCode": 0,
+      "log": {
+        "path": ".assessment-cache/intake-JjAv2Cd3ihM/local/quotes.log",
+        "bytes": 1628,
+        "sha256": "5621c112015527149a446fe57d17e2570cb443319ae12037ace50fd37a47ca6b"
+      }
+    },
+    {
+      "task": "close",
+      "command": [
+        "playwright-cli",
+        "-s=sf323local",
+        "close"
+      ],
+      "startedAt": "2026-12-20T17:39:40.909Z",
+      "endedAt": "2026-12-20T17:39:41.630Z",
+      "returnCode": 0,
+      "log": {
+        "path": ".assessment-cache/intake-JjAv2Cd3ihM/local/close.log",
+        "bytes": 29,
+        "sha256": "90f6950cab9068cc7cf487c84a0082dc4798c38704c98c4d36cd94d72d6e6d51"
+      }
+    }
+  ],
+  "serverExitCode": -15
+}
