@@ -1053,7 +1053,7 @@ export const interlocutorAvatars = [
   },
   {
     name: "Darth Arianus",
-    src: `${avatarBasePath}/darth-arianus.webp`,
+    src: `${avatarBasePath}/darth-arianus-v2.webp`,
     aliases: ["Darth Arianus"]
   }
 ];
