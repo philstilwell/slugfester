@@ -1,5 +1,5 @@
-import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=e5cc8716aa5163e9";
-import { topicCategoryDefinitions } from "./data/topics.js?v=e5cc8716aa5163e9";
+import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=4e5daa99aac2fda6";
+import { topicCategoryDefinitions } from "./data/topics.js?v=4e5daa99aac2fda6";
 
 export const SITE_URL = "https://slugfester.com";
 export const SITE_NAME = "Slugfester";
