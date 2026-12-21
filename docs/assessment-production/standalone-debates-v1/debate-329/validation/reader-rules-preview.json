@@ -1,0 +1,86 @@
+{
+  "debateNumber": "329",
+  "debateId": "rauser-jump-evidence-of-a-god-2024",
+  "videoId": "IjI0DsZpiwI",
+  "at": "2026-12-21T05:18:15.290Z",
+  "status": "reviewed-before-ledger",
+  "preview": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-329/validation/reader-preview/run.json",
+    "bytes": 74632,
+    "sha256": "1a2c6ba755a8030fc58ac7125094ba3d32606dd9faab679cb1c509865a284407"
+  },
+  "publication": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-329/publication/output.json",
+    "bytes": 71124,
+    "sha256": "8a3daa44cd7b760e94412b930c93a841f4960c440b57a250c323f3d8e77a919d"
+  },
+  "capacity": {
+    "totals": {
+      "pro": 18,
+      "con": 21,
+      "absoluteDifference": 3
+    },
+    "sections": [
+      {
+        "sectionId": "opening-model-and-underdetermination",
+        "pro": 1,
+        "con": 3,
+        "absoluteDifference": 2
+      },
+      {
+        "sectionId": "minimal-creator-and-prayer",
+        "pro": 4,
+        "con": 4,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "necessary-properties-and-logic",
+        "pro": 3,
+        "con": 4,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "knowledge-definition-and-communication",
+        "pro": 2,
+        "con": 2,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "other-minds-and-solipsism",
+        "pro": 4,
+        "con": 3,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "correspondence-probability-and-basic-belief",
+        "pro": 2,
+        "con": 2,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "foundationalism-and-religious-belief",
+        "pro": 2,
+        "con": 3,
+        "absoluteDifference": 1
+      }
+    ]
+  },
+  "standalone": {
+    "status": "passed",
+    "sections": 7,
+    "moves": 39
+  },
+  "ledgerDependentIssues": [
+    "- debates.328.sections.0.exchanges.1.pro: must be an object",
+    "- debates.328.sections.0.exchanges.2.pro: must be an object",
+    "- debates.328.sections.1.exchanges: must contain no more than 3 items",
+    "- debates.328.sections.1.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.328.sections.2.exchanges: must contain no more than 3 items",
+    "- debates.328.sections.2.exchanges.3.pro: must be an object",
+    "- debates.328.sections.4.exchanges: must contain no more than 3 items",
+    "- debates.328.sections.4.exchanges.3.con: must be an object",
+    "- debates.328.sections.6.exchanges.2.pro: must be an object",
+    "- debates.328.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "notes": "Only the absence of the ledger and the resulting legacy layout rules appear. Matched each missing partner and the fourth row against the original authorization and every selected move. The production check must pass after the ledger is generated."
+}
