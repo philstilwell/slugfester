@@ -1064,8 +1064,7 @@ export const interlocutorAvatars = [
   },
   {
     name: "Jack Shannon",
-    src: "/assets/debate-gloves.png",
-    placeholder: true,
+    src: `${avatarBasePath}/jack-shannon.webp`,
     aliases: ["Jack Shannon"]
   }
 ];
