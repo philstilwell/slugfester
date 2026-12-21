@@ -1,5 +1,5 @@
-import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=a1eba52727112fac";
-import { topicCategoryDefinitions } from "./data/topics.js?v=a1eba52727112fac";
+import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=eab2e7a92ffaf9af";
+import { topicCategoryDefinitions } from "./data/topics.js?v=eab2e7a92ffaf9af";
 
 export const SITE_URL = "https://slugfester.com";
 export const SITE_NAME = "Slugfester";
@@ -109,8 +109,7 @@ function debateTopicTitle(debate) {
 
   if (Number.isFinite(firstParticipantIndex)) {
     if (firstParticipantIndex <= 4) {
-      const colonIndex = title.indexOf(":");
-      if (colonIndex >= 0) topic = title.slice(colonIndex + 1);
+      topic = title.match(/(?:\s+[—–]\s+|:\s*)(.+)$/u)?.[1] || "";
     } else {
       topic = title.slice(0, firstParticipantIndex);
     }
@@ -138,7 +137,29 @@ function debateSearchTitle(debate, participantsBySide = {}) {
   const speakers = `${proNames.length ? speakerSummary(proNames) : speakerLabel(debate.sides.pro.speaker)} vs ${conNames.length ? speakerSummary(conNames) : speakerLabel(debate.sides.con.speaker)}`;
   const yearSuffix = debateYear(debate) ? ` · ${debateYear(debate)}` : "";
   const topicBudget = Math.max(16, 66 - speakers.length - 3 - yearSuffix.length);
-  return `${compactTitlePart(debateTopicTitle(debate), topicBudget)} — ${speakers}${yearSuffix}`;
+  const topic = debateTopicTitle(debate);
+  const shortTopic = topic.length > topicBudget && debate.label && debate.label.length <= topicBudget
+    ? debate.label : compactTitlePart(topic, topicBudget);
+  return `${shortTopic} — ${speakers}${yearSuffix}`;
+}
+
+function debateSearchDescription(debate) {
+  const { pro, con } = debate.sides;
+  const matchup = `${pro.speaker} vs ${con.speaker}`;
+  if (debate.assessmentFormat === "team") {
+    return compactText(`${debate.label} — ${matchup}. Compare the scored arguments and replies.`, 165);
+  }
+  const scorecard = `Read the scorecard for ${matchup} on “${debate.label}”.`;
+  // Prefer a complete debate-specific question or summary within the site's snippet budget.
+  const candidates = [
+    `${debate.motion} Compare the arguments from ${pro.speaker} and ${con.speaker}.`,
+    debate.motion,
+    debate.summary,
+    `${scorecard} Compare the arguments, replies and sources.`,
+    scorecard
+  ];
+  return candidates.find((text) => text && text.length >= 60 && text.length <= 165)
+    || compactText(`Explore the arguments, replies and sources in Slugfester’s scorecard for debate ${debate.number} on ${debate.label}.`);
 }
 
 function personIdentityJsonLd(name, imagePath = "") {
@@ -499,7 +520,7 @@ export function debateSeo(debate, participantsBySide = {}) {
   return {
     title: pageTitle(debateSearchTitle(debate, participantsBySide)),
     heading: debateTitleWithYear(debate),
-    description: compactText(`${debateSearchTitle(debate, participantsBySide)}. ${debate.motion} Read the argument scores, critiques and original sources.`),
+    description: debateSearchDescription(debate),
     canonicalPath: debatePath(debate),
     imagePath: DEFAULT_IMAGE,
     imageAlt: `${debateNumberLabel(debate)} scorecard: ${debateTitleWithYear(debate)}`,
