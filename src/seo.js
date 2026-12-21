@@ -1,5 +1,5 @@
-import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=e2a96fea9b6bd2a1";
-import { topicCategoryDefinitions } from "./data/topics.js?v=e2a96fea9b6bd2a1";
+import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=eab2e7a92ffaf9af";
+import { topicCategoryDefinitions } from "./data/topics.js?v=eab2e7a92ffaf9af";
 
 export const SITE_URL = "https://slugfester.com";
 export const SITE_NAME = "Slugfester";
@@ -146,6 +146,9 @@ function debateSearchTitle(debate, participantsBySide = {}) {
 function debateSearchDescription(debate) {
   const { pro, con } = debate.sides;
   const matchup = `${pro.speaker} vs ${con.speaker}`;
+  if (debate.assessmentFormat === "team") {
+    return compactText(`${debate.label} — ${matchup}. Compare the scored arguments and replies.`, 165);
+  }
   const scorecard = `Read the scorecard for ${matchup} on “${debate.label}”.`;
   // Prefer a complete debate-specific question or summary within the site's snippet budget.
   const candidates = [
