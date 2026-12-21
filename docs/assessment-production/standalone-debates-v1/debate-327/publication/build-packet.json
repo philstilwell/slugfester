@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "327",
+  "debateId": "shannon-jump-reasons-for-belief-2024",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/inventory/inventory.json",
+      "sha256": "90efd103f6e01f87ea78f8f0f89eee0e4c4d18cc73329bb6e7a632183ac2c20a",
+      "bytes": 141716
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/score-pass/output.json",
+      "sha256": "af96e62ef3392ce6236da24df7cce03a035bfd9e61c90dc4bf723aed68ba9def",
+      "bytes": 20296
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/publication/skeleton.json",
+      "sha256": "f4faaf6e5a9769be4facffd565c5f685ca92af8d01c9a0ba9b83260667f619d2",
+      "bytes": 14981
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

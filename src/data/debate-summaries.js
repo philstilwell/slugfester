@@ -15677,5 +15677,58 @@ export const debateSummaries = [
         "title": "Possibility, severity, and final burdens"
       }
     ]
+  },
+  {
+    "id": "shannon-jump-reasons-for-belief-2024",
+    "number": "327",
+    "title": "Jack Shannon vs Tom Jump — Is There a Good Reason to Believe in God?",
+    "year": 2024,
+    "label": "Reasons to believe in God",
+    "date": "2026-12-20",
+    "duration": "1 hr 28 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=WAYtsTGRqtg",
+    "motion": "Is there a good reason to believe in God?",
+    "summary": "Jack Shannon offered experiential, scriptural, moral, and historical reasons for God, while Tom Jump’s comparative reality tests and objections earned the stronger assessment.",
+    "topicCategory": "god-theism-atheism",
+    "sides": {
+      "pro": {
+        "name": "There are good reasons to believe in God",
+        "speaker": "Jack Shannon",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The reasons offered do not justify belief in God",
+        "speaker": "Tom Jump",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 72,
+      "con": 86,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Grounds of belief and epistemic starting points"
+      },
+      {
+        "title": "Public evidence and natural explanation"
+      },
+      {
+        "title": "Intuition, morality, and presuppositions"
+      },
+      {
+        "title": "Suffering, freedom, and divine goodness"
+      },
+      {
+        "title": "Regeneration and scriptural recognition"
+      },
+      {
+        "title": "Comparative methods for identifying reality"
+      },
+      {
+        "title": "Prophecy, history, and final foundations"
+      }
+    ]
   }
 ];
