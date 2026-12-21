@@ -1,0 +1,96 @@
+{
+  "debateId": "schieber-giunta-divine-hiddenness-2017",
+  "debateNumber": "328",
+  "videoId": "dEi8ciadhR8",
+  "at": "2026-12-21T04:49:06.163Z",
+  "status": "reader-rules-reviewed-before-adapter",
+  "publication": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/output.json",
+    "sha256": "3fad4929ee53e0024bf4cd2abaa2835e8ec00d81ebb7e486fc1886a20553c94c",
+    "bytes": 55577
+  },
+  "preview": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-328/validation/reader-preview/run.json",
+    "sha256": "b85005921f18532b259f8d6422f140ab6b7851aa7f7b4764f6cc88b0bef04c51",
+    "bytes": 74589
+  },
+  "capacity": {
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "sections": [
+      {
+        "sectionId": "deductive-hiddenness-case",
+        "pro": 3,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches four selected rows in this section."
+      },
+      {
+        "sectionId": "openness-and-relationship",
+        "pro": 2,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches four selected rows in this section."
+      },
+      {
+        "sectionId": "improper-and-developing-relationships",
+        "pro": 1,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "The four Con rows are independently assessable: present or temporary impropriety, later abandonment, stipulated permanent impropriety, and marriage/previously unmet biological-parent analogies. None is a recap of another."
+      },
+      {
+        "sectionId": "divine-capacity-freedom-and-persuasion",
+        "pro": 3,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches four selected rows in this section."
+      },
+      {
+        "sectionId": "relationship-goods-and-timing",
+        "pro": 3,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches four selected rows in this section."
+      },
+      {
+        "sectionId": "broader-goods-and-divine-attributes",
+        "pro": 1,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "Neither side reaches four selected rows in this section."
+      }
+    ],
+    "allSectionsWithinCapacity": true,
+    "allFourthRowsPreauthorized": true
+  },
+  "standalone": {
+    "status": "passed",
+    "moves": 28,
+    "sections": 6
+  },
+  "ledgerDependentIssues": [
+    "- debates.327.sections.0.exchanges.1.con: must be an object",
+    "- debates.327.sections.0.exchanges.2.con: must be an object",
+    "- debates.327.sections.2.exchanges: must contain no more than 3 items",
+    "- debates.327.sections.2.exchanges.1.pro: must be an object",
+    "- debates.327.sections.2.exchanges.2.pro: must be an object",
+    "- debates.327.sections.2.exchanges.3.pro: must be an object",
+    "- debates.327.sections.3.exchanges.2.con: must be an object",
+    "- debates.327.sections.5.exchanges.1.pro: must be an object",
+    "- debates.327.sections.5.exchanges.2.pro: must be an object",
+    "- debates.327.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "notes": "The preview has no ledger yet. Its fallback layout requires both sides on each row and caps each section at three rows. I matched every reported issue to an actual single-sided row, the authorized fourth row, or the pending ledger. After registration, the full production validator must pass."
+}

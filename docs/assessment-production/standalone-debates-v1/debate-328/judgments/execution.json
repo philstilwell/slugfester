@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0-standalone-judgment-execution",
+  "status": "complete-and-schema-valid",
+  "debateNumber": 328,
+  "debateId": "schieber-giunta-divine-hiddenness-2017",
+  "execution": {
+    "model": "gpt-5.6-sol",
+    "displayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "freshContextPerPass": true,
+    "forkTurns": "none",
+    "inventorySha256": "9ba80a34fada1fd9f3d862df02581bbb5ce9c1ecd2ddadf9742cb6ee8a2c649a",
+    "sharedReader": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/workflow/primary/reader.txt",
+      "sha256": "df53c0ffc6f5a7d65ab04d559ea969233b848da77bff6f14b14d9391302362e9",
+      "bytes": 269023
+    },
+    "sourceInputs": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/contract.md",
+        "sha256": "d0ede3dc370612bd9d075c9bed420d267d601bff95b575565051c75dfffcb16a",
+        "bytes": 6911
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/judgment-packet.json",
+        "sha256": "cf8377b33323225155f69704b7a3dd64926072c5ef24582d5c6da897c3c2c877",
+        "bytes": 4988
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/inventory/inventory.json",
+        "sha256": "9ba80a34fada1fd9f3d862df02581bbb5ce9c1ecd2ddadf9742cb6ee8a2c649a",
+        "bytes": 125150
+      },
+      {
+        "path": "docs/reassessment-rubric-v2.1.md",
+        "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+        "bytes": 6634
+      },
+      {
+        "path": ".assessment-cache/intake-dEi8ciadhR8/full-indexed-transcript.txt",
+        "sha256": "c93d54cd8044ebe85d6e9b9500bf80a307dcd995dda7a4989c0b957e05f11ed9",
+        "bytes": 92502
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/source/assessment-source-notes.md",
+        "sha256": "8c7e7f4668c1e359f7cc3e01805c3214ae7019aabd12a797a738c3cec35b24fe",
+        "bytes": 8412
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/source/source-lock.json",
+        "sha256": "e7771da0c550dcf36be76b9d7a5b4a15529acd80a96ea529090a2f358cae476e",
+        "bytes": 24562
+      }
+    ],
+    "independent": true,
+    "mutuallyBlind": true
+  },
+  "passes": [
+    {
+      "agent": "/root/primarya328",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-a/output.json",
+      "outputSha256": "0b0938d46acb486546530d2f54add4da28664b211c31fc6c3b1ed1ebf6b3f664",
+      "judgmentCount": 28,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-a/execution-plan.json",
+        "sha256": "84eb14a4194feee69f1a705cc6e3350b36b647771d49e4809d6bc06b77356b59",
+        "bytes": 8458
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-328/workflow/primary/reader.txt",
+          "sha256": "df53c0ffc6f5a7d65ab04d559ea969233b848da77bff6f14b14d9391302362e9",
+          "bytes": 269023
+        }
+      ],
+      "writablePath": "/private/tmp/slugfester-dEi8ciadhR8.swq1grPE/docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-a/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-a/execution.json",
+        "sha256": "49b0999cd01e52f1e8f89617a07127f809d74c6255fd2ff1bbe95222966ca313",
+        "bytes": 12068
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-a/execution-isolation-review.json",
+        "sha256": "af809d78a367e5c8825e535213f02355b9f1751a7e4fba6b1e63c08f71423626",
+        "bytes": 1410
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-a/source-eligibility-review.json",
+        "sha256": "3eb277646450d3f14f8912000bdc893124379062e654d05414ebe77c220c4444",
+        "bytes": 2921
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0,
+      "pass": "pass-a"
+    },
+    {
+      "agent": "/root/primaryb328",
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-b/output.json",
+      "outputSha256": "0da03cefd96ee38c94cf5ce901124b9dc539a8a2e3c825c3efbc9078b1d654db",
+      "judgmentCount": 28,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-b/execution-plan.json",
+        "sha256": "120f298ba91b1c91b4fe3e1f329a8473921c62d7e22ccb289c1079b7dccafd0f",
+        "bytes": 8458
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-328/workflow/primary/reader.txt",
+          "sha256": "df53c0ffc6f5a7d65ab04d559ea969233b848da77bff6f14b14d9391302362e9",
+          "bytes": 269023
+        }
+      ],
+      "writablePath": "/private/tmp/slugfester-dEi8ciadhR8.swq1grPE/docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-b/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-b/execution.json",
+        "sha256": "f98e448bb533333b0cd229bd848c21d384433023f8ad0ab2df30a3938217e2d3",
+        "bytes": 9472
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-b/execution-isolation-review.json",
+        "sha256": "772837fd055cb68b8a2b874fdd0d0a4e2b9094e8c2f83131a261994bb5a9edac",
+        "bytes": 1372
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-328/judgments/pass-b/source-eligibility-review.json",
+        "sha256": "110c128ddaa36b2d31c38077f1bb2439eb6d120429281a39371b5cbb769bba8c",
+        "bytes": 2912
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0,
+      "pass": "pass-b"
+    }
+  ],
+  "directIncrementalCostUsd": 0
+}

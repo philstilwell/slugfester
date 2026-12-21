@@ -151937,6 +151937,491 @@ export const debates = [
         ]
       }
     }
+  },
+  {
+    "number": "328",
+    "id": "schieber-giunta-divine-hiddenness-2017",
+    "date": "2026-12-20",
+    "title": "Justin Schieber vs Blake Giunta — Does Nonresistant Nonbelief Rule Out a Perfectly Loving God? (2017)",
+    "label": "Divine hiddenness",
+    "topicCategory": "evil-suffering-hiddenness",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dEi8ciadhR8",
+    "duration": "41 min",
+    "motion": "Does nonresistant nonbelief rule out a perfectly loving God?",
+    "assessmentModel": "5.6 Sol",
+    "assessmentRubric": "Slugfester Reassessment Rubric v2",
+    "sourceNote": "We score only Justin Schieber and Blake Giunta, including their replies to host Justin Brierley. His questions and examples provide context only. This edited episode omits Giunta’s closing recap. We exclude introductions, promotions and unclear speech. Neither guest gains or loses points for the cuts or for replies time did not allow. We checked YouTube’s automatic captions against the recording. The discussion runs from 2:16 to 1:00:32, with breaks excluded. We summarize the arguments and quote each guest in his own words. Two AI reviewers assessed the exchange independently, a third resolved disagreements and software calculated the totals. All three used the same model and may share biases.",
+    "scoringNote": "Scores are AI-generated estimates of argumentative performance, rather than judgments about worldview truth; the separate AI Contribution does not affect these scores.",
+    "sides": {
+      "pro": {
+        "name": "Nonresistant nonbelief rules out a perfectly loving God",
+        "speaker": "Justin Schieber",
+        "color": "teal"
+      },
+      "con": {
+        "name": "A perfectly loving God could allow nonresistant nonbelief",
+        "speaker": "Blake Giunta",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 79,
+      "winner": "tie"
+    },
+    "summary": "Schieber argues that perfect love excludes sincere nonbelief when a person is open to God. Giunta argues that loving delay may sometimes protect freedom or relationship. Neither establishes the decisive comparison, leaving a 79–79 tie.",
+    "quotes": {
+      "pro": {
+        "text": "if God exists there would be no non-resistant non-believers",
+        "context": "Schieber states the conclusion of his argument in shorthand. In context, “God” means the perfectly loving God under discussion, not every possible kind of deity."
+      },
+      "con": {
+        "text": "God is perfectly loving but he's also perfectly just",
+        "context": "Giunta says love is not God's only relevant quality. He argues that disclosure may also need to respect justice, freedom, and other goods."
+      }
+    },
+    "sections": [
+      {
+        "sectionId": "deductive-hiddenness-case",
+        "title": "The universal hiddenness deduction",
+        "timebox": "2:54–39:12",
+        "score": {
+          "pro": 82,
+          "con": 85
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-hiddenness-deduction",
+              "time": "2:54",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Schieber argues that perfect love would ensure actual belief whenever a person is open to God, making nonresistant nonbelief incompatible with such a God.",
+              "critique": "Main strength: Schieber presents a clear deduction: perfect love always remains open to relationship, such openness would give a nonresistant person actual belief, and sincere nonbelievers therefore count against God's existence. Main limitation: The second premise carries most of the dispute because loving availability might permit delayed belief when delay protects some important feature of the person's eventual response. What remains to be shown: Schieber must establish that perfect love gives every receptive person enough evidence for belief, not merely that God remains willing to relate after preparation. Why this score: The valid structure and explicit premises make the argument easy to test, but the connection between perfect love and present belief still needs a defense that excludes justified delay, so 81/100 reflects a strong framework with a disputed foundation.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-possibility-burden",
+              "time": "8:22",
+              "score": 85,
+              "role": "Reply",
+              "words": "Giunta replies that Schieber’s universal claim fails if even one believable situation allows perfect love and nonresistant nonbelief to coexist for a time.",
+              "critique": "Main strength: Giunta correctly identifies the burden created by Schieber's universal premise, since one coherent case of lovingly permitted nonbelief would show that perfect love does not always produce belief. Main limitation: Listing imaginable reasons for delay is insufficient because a counterexample must remain consistent with unsurpassable personal love toward the particular individual who lacks belief. What remains to be shown: Giunta needs one carefully specified case in which delay substantially benefits that person, cannot be replaced by truthful but limited disclosure, and lasts no longer than the stated reason requires. Why this score: The burden analysis deserves 85/100 because it precisely explains what a counterexample must accomplish without pretending that an abstract possibility proves an actual divine reason, leaving each proposed case to stand or fall on its details.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-hiddenness-conclusion",
+              "time": "5:16",
+              "score": 87,
+              "role": "Argument for this side",
+              "words": "Schieber combines perfect love’s alleged guarantee of belief with the existence of sincerely open nonbelievers, concluding that no perfectly loving God exists.",
+              "critique": "Main strength: Schieber's conclusion follows deductively if perfect love guarantees belief for every nonresistant person and at least one sincere, open nonbeliever actually exists today. Main limitation: Deductive success does not supply evidence for those premises, especially the claim that perfect love excludes every temporary delay and the judgment that particular people are genuinely nonresistant. What remains to be shown: Schieber must defend both the substantive theological claim about love and the independent factual claim about nonbelievers rather than relying on the logical force of the final step. Why this score: The conclusion earns 87/100 for completing the argument cleanly and introducing no new premise, while the remaining deduction reflects its complete dependence on earlier claims whose truth, unlike the inference itself, remains substantially contested.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-universal-burden-growing-relation",
+              "time": "37:13",
+              "score": 79,
+              "role": "Reply",
+              "words": "Schieber accepts his claim’s universal reach, rejects belief in a morally deficient substitute, and says valuable relationship can grow without complete moral agreement.",
+              "critique": "Main strength: Schieber accepts that his claim concerns everyone and explains that relationship with God could grow despite continued disagreement about morality, so perfect harmony is not required at the beginning. Main limitation: His alternatives overlook a person who accurately recognizes God yet remains unwilling to submit, and he does not show that divine explanation would move every sincere listener toward relationship. What remains to be shown: Schieber must explain why openness to belief and some relationship eventually produces the developing bond he describes when belief, affection, worship, trust, and submission can separate. Why this score: By answering the universal challenge and lowering the required starting point to continued growth, the reply makes important progress, but its incomplete alternatives and unsupported confidence in persuasion hold the evaluation at 79/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "openness-and-relationship",
+        "title": "Openness to belief and to relationship",
+        "timebox": "4:32–44:10",
+        "score": {
+          "pro": 74,
+          "con": 82
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-nonresistance-openness",
+              "time": "4:32",
+              "score": 79,
+              "role": "Argument for this side",
+              "words": "Schieber defines nonresistance as open-mindedness toward both belief in God and relationship with God, then says reasonable nonbelievers of that kind exist.",
+              "critique": "Main strength: Schieber limits the argument to people who are sincerely open both to believing that God exists and to beginning some relationship, rather than counting every nonbeliever as evidence. Main limitation: His observation that many reasonable people fit that description cannot reveal whether a particular person's inward hesitation amounts to subtle resistance, uncertainty, or honest lack of evidence. What remains to be shown: Schieber needs a credible basis for identifying at least one person who actually lacks belief without resisting either truth or relationship, while acknowledging the difficulty of judging private motives. Why this score: The careful definition protects the argument from obvious counterexamples and earns 79/100, but applying it to real people remains the weak point because outward sincerity does not conclusively establish the two forms of openness.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-relation-rejection",
+              "time": "8:57",
+              "score": 82,
+              "role": "Reply",
+              "words": "Giunta distinguishes openness to belief from readiness for relationship, arguing that belief may not serve love’s relational purpose when someone would immediately reject God.",
+              "critique": "Main strength: Giunta separates willingness to believe from willingness to relate, observing that a person might learn God exists and immediately reject relationship, so disclosure does not guarantee Schieber's desired outcome. Main limitation: Even rejected disclosure could support later growth or benefit the person in ways beyond producing an immediate friendship, so God's loving reason to reveal may not disappear. What remains to be shown: Giunta needs a coherent case where delay is better for the individual than truthful disclosure, without needing to prove that such people actually exist or would reject God permanently. Why this score: The distinction directly exposes a gap between belief and relationship and therefore warrants 82/100, while the missing comparison between prompt disclosure and beneficial delay prevents the example from settling what love would choose.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-resistance-or-wrong-object",
+              "time": "43:43",
+              "score": 67,
+              "role": "Reply",
+              "words": "Schieber says someone rejecting God after adequate disclosure either resists relationship or mistakes a morally abhorrent being for God, so the example misses his target.",
+              "critique": "Main strength: Schieber correctly observes that rejecting a cruel or morally defective being would not be rejection of the perfectly good God considered by the hiddenness argument. Main limitation: His two alternatives overlook someone who understands the proposed God accurately yet withholds trust or submission for reasons that do not obviously amount to resistance against relationship. What remains to be shown: Schieber must explain what adequate revelation would communicate and why a continuing refusal after such revelation should count as resistance under his original definition rather than sincere moral judgment. Why this score: The mistaken object distinction is relevant and logically sound, but classifying every informed refusal as resistance could exclude counterexamples by definition instead of answering them, which makes 67/100 appropriate for an insightful yet incomplete response.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-proper-creator-relation",
+              "time": "35:52",
+              "score": 82,
+              "role": "Reply",
+              "words": "Giunta argues that belief and even friendship can fall short of willing submission within the creator-creature relationship, so one such person could defeat Schieber’s universal claim.",
+              "critique": "Main strength: Giunta distinguishes belief that God exists, willingness to be God's friend, and acceptance of the creator and creature relationship that he thinks God properly seeks. Main limitation: He does not fully explain what makes that relationship proper, why partial friendship would have insufficient value, or whether a person can sincerely welcome belief while rejecting every fitting response. What remains to be shown: Giunta must establish that this combination of openness and refusal is coherent, then explain how withholding belief improves the person's position compared with truthful disclosure and patient relationship. Why this score: The distinctions directly challenge Schieber's universal claim and show that belief need not secure the desired relationship, but the missing comparison between disclosure and delay leaves a substantial burden and fixes the result at 82/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "improper-and-developing-relationships",
+        "title": "Improper relationships and possible maturation",
+        "timebox": "9:33–30:21",
+        "score": {
+          "pro": 82,
+          "con": 79
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-relationship-can-mature",
+              "time": "23:45",
+              "score": 82,
+              "role": "Reply",
+              "words": "Schieber compares divine love with patient parenting, arguing that imperfect motives can be corrected inside relationship and may make shared growth richer than hidden preparation.",
+              "critique": "Main strength: Schieber gives a concrete, psychologically familiar model of loving patience in which parents remain present despite a child’s selfish motives and use the relationship itself to guide maturity. Main limitation: The comparison credibly supports gradual growth from temporary immaturity, but it does not answer Giunta’s separate case where the relationship is stipulated to remain improper permanently. What remains to be shown: Schieber must explain why the parental pattern appropriately applies to divine love and why beginning relationship is preferable whenever motives are defective, without extending a developmental example beyond its reach. Why this score: The answer directly reverses Giunta’s preparation argument by making relationship the setting for correction, and its concrete developmental mechanism is persuasive for temporary defects, while the untouched permanent case holds it to 82/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-improper-relationship",
+              "time": "9:33",
+              "score": 81,
+              "role": "Reply",
+              "words": "Giunta argues that immediate belief could begin a selfish, distrustful, or otherwise improper relationship, while preparation during temporary hiddenness might make later relationship healthier.",
+              "critique": "Main strength: Giunta names recognizable obstacles to a healthy relationship, including distrust, jealousy, self-importance, reward seeking, fear of punishment, and resistance to moral change. Main limitation: These examples explain how relationship could begin badly, but they do not establish that preparation during nonbelief would work better than patient correction after honest disclosure. What remains to be shown: A persuasive case would identify a person whose fear makes unmistakable revelation feel threatening, describe how ordinary experience could reduce that fear, and explain why quieter disclosure would not work. Why this score: Someone who would interpret revelation only as a threat of punishment makes delay worth considering and helps justify 81/100, yet Giunta must still show that absence would alleviate the fear more effectively than patient relationship.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "con-abandonment-divorce",
+              "time": "12:20",
+              "score": 75,
+              "role": "Reply",
+              "words": "Giunta argues that God might withhold belief from someone who would begin a proper relationship but later abandon it permanently, making the relationship resemble lasting divorce.",
+              "critique": "Main strength: Giunta separates bad starting motives from a relationship that God knows will end permanently, asking whether eventual abandonment could make the entire relationship harmful to the loving party. Main limitation: The divorce comparison does not establish that years of genuine communion would be worse than no relationship, especially from the human participant's perspective. What remains to be shown: Giunta must compare the good experienced before abandonment with the later pain and explain why perfect love would choose to prevent both rather than allow the valuable period. Why this score: The example presents a distinct challenge to the assumption that present readiness settles everything, but its central claim that permanent future separation outweighs earlier communion remains unsupported, so 75/100 recognizes the issue without accepting the conclusion.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "con-perpetual-case-clarified",
+              "time": "27:36",
+              "score": 82,
+              "role": "Reply",
+              "words": "Giunta clarifies that his strongest example concerns a relationship that would remain improper forever, so Schieber’s appeal to development does not answer that example.",
+              "critique": "Main strength: Giunta correctly observes that Schieber answered a case of temporary immaturity, whereas Giunta's proposed person remains distrustful or unwilling to submit throughout the relationship. Main limitation: Defining the refusal as permanent blocks Schieber's developmental response, but it does not show that such constancy is psychologically possible under unlimited interaction with a perfectly loving God. What remains to be shown: Giunta needs a reason why sincere openness to belief could coexist with lifelong relational refusal even after complete patience, understanding, and opportunities for trust. Why this score: The clarification succeeds against the specific parental answer because growth cannot solve a condition stipulated never to change, but the stipulation itself lacks support in practice, producing a strong local reply rather than a complete counterexample at 82/100.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "con-parental-marital-analogy",
+              "time": "29:14",
+              "score": 75,
+              "role": "Reply",
+              "words": "Giunta counters Schieber’s parental comparison with marriage and a previously unmet biological parent, arguing that foreknown exploitation can sometimes justify declining to begin relationship.",
+              "critique": "Main strength: Giunta shows that different loving relationships create different duties by moving from Schieber's parental example to marriage, where a partner interested only in money can justify refusing the proposal. Main limitation: Giunta then corrects his own parental comparison to a biological parent who has never met the child, but neither human case clearly matches a creator's responsibility toward a person. What remains to be shown: Giunta must explain whether creating someone gives God a duty to make relationship possible even when that person has poor motives, and how that duty compares with parental or marital obligations. Why this score: The analogies effectively challenge Schieber's assumption that parental patience settles every relationship, but uncertainty about God's obligations toward someone he created keeps this comparison from supporting more than 75/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "divine-capacity-freedom-and-persuasion",
+        "title": "Divine reason-giving, persuasion, and freedom",
+        "timebox": "30:21–43:05",
+        "score": {
+          "pro": 77,
+          "con": 82
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-perfect-revelation-not-deficient",
+              "time": "30:21",
+              "score": 68,
+              "role": "Reply",
+              "words": "Schieber argues that a revelation portraying God as morally deficient would disclose the wrong being, not the perfectly good God considered in the debate.",
+              "critique": "Main strength: Schieber distinguishes the perfectly good God under discussion from a powerful being who is actually cruel or dishonest, since revelation of the latter would concern a different object of belief. Main limitation: Giunta's case concerns someone who encounters the real God but judges God's goodness incorrectly, so identifying a genuinely bad deity as the wrong object does not answer the observer's doubt. What remains to be shown: Schieber must explain how perfect revelation enables a sincere person to recognize goodness when the person's moral judgment remains precisely what is disputed. Why this score: The distinction about God's actual identity prevents the argument from changing subjects and deserves recognition, but it does not resolve how a morally uncertain recipient interprets complete truthful disclosure, leaving the response incomplete at 68/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-goodness-proof-and-freedom",
+              "time": "34:01",
+              "score": 80,
+              "role": "Reply",
+              "words": "Giunta replies that visible good deeds would not prove perfect goodness, and making belief unavoidable could still threaten a person's freedom to respond.",
+              "critique": "Main strength: Giunta separates evidence of good conduct from proof of perfect character and warns that overwhelming certainty could affect how freely a person considers and responds to God. Main limitation: He presents the alternatives too narrowly because God might give strong, gradual reasons for belief without making every judgment unavoidable or removing the person's freedom to distrust and refuse. What remains to be shown: Giunta must explain why evidence suited to the individual could not support reasonable trust while leaving affection, moral agreement, worship, and relationship genuinely open. Why this score: The reply identifies two serious gaps in Schieber's proposal, but its contrast between continued uncertainty and psychological compulsion overlooks less forceful disclosure, so 80/100 recognizes a powerful objection that has not excluded the most plausible alternative.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-divine-moral-pedagogy",
+              "time": "31:51",
+              "score": 79,
+              "role": "Reply",
+              "words": "Schieber conditionally argues that, if a disputed moral teaching is true, relationship with God could help a believer understand the reasons connecting it to goodness.",
+              "critique": "Main strength: Schieber gives moral learning a concrete role, proposing that relationship with God could help someone understand how a morally difficult command connects with broader ethical reasons for calling it good. Main limitation: His example concerning homosexuality is conditional, and even a complete explanation would not ensure that the learner agrees, obeys, or worships God. What remains to be shown: Schieber must demonstrate that belief makes this moral conversation better than honest inquiry beforehand, particularly when a person understands the reasons but continues to reject the conclusion. Why this score: The proposal earns 79/100 for showing how instruction and disagreement could coexist within relationship, while the unresolved comparison with inquiry before belief and the absence of any promised agreement keep it from establishing Schieber's broader claim.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-conviction-without-worship",
+              "time": "34:46",
+              "score": 84,
+              "role": "Reply",
+              "words": "Giunta imagines a new believer accepting that God's command is morally right while still disliking it and refusing worship, so belief does not settle relationship.",
+              "critique": "Main strength: Giunta distinguishes intellectual conviction from affection, obedience, and worship by imagining a new believer who accepts that God's command is right while still disliking it and refusing devotion. Main limitation: The example proves that belief need not create immediate worship, but it does not indicate whether continuing relationship and deeper understanding would eventually alter the person's response. What remains to be shown: Giunta should explain how long this divided condition might persist and why allowing belief during that period would be worse than withholding it. Why this score: The case decisively blocks any simple equation between believing and worshiping, which supports 84/100, although the unknown duration of the refusal and the possible effect of continued relationship prevent the example from becoming a complete defense of hiddenness.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-reasons-not-force",
+              "time": "42:08",
+              "score": 80,
+              "role": "Reply",
+              "words": "Schieber argues that God can give reasons without forcing belief, and that understanding a moral claim differs from agreeing with or liking it.",
+              "critique": "Main strength: Schieber distinguishes understanding reasons from being forced to accept them and separately notes that intellectual understanding does not guarantee moral agreement, willing obedience, affection, or worship. Main limitation: This shows that explanation and freedom can coexist, but it does not specify what evidence God would provide or why every sincere person could recognize it as adequate. What remains to be shown: Schieber must describe disclosure strong enough to support belief while preserving disagreement and refusal, then explain why that disclosure would succeed across the people covered by his universal claim. Why this score: The distinctions answer Giunta's concern that instruction automatically controls its recipient and deserve 80/100, but the form and reliability of the proposed revelation remain too uncertain to establish that belief would always follow.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "relationship-goods-and-timing",
+        "title": "Relationship goods and the timing of disclosure",
+        "timebox": "13:32–56:19",
+        "score": {
+          "pro": 77,
+          "con": 71
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-lewis-does-not-explain",
+              "time": "50:16",
+              "score": 80,
+              "role": "Reply",
+              "words": "Schieber says Lewis's beneficial conversion story does not explain why his earlier sincere nonbelief was needed, even if the later experience produced real good.",
+              "critique": "Main strength: Schieber identifies the deficiency in the Lewis example because a valuable conversion story does not by itself explain why the earlier period of sincere nonbelief was necessary. Main limitation: He does not examine which features of Lewis's relationship might depend on that particular history, so his response challenges Giunta without offering a developed alternative account. What remains to be shown: Schieber need not prove that every benefit was equally available sooner, but he should test whether the claimed goods required divine silence rather than struggle and discovery after belief. Why this score: Separating later benefit from earlier necessity correctly returns the burden of explanation to Giunta and merits 80/100, while Schieber's limited discussion of other possible paths prevents the challenge from doing more than exposing an unanswered step.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-relationship-distribution",
+              "time": "13:32",
+              "score": 72,
+              "role": "Reply",
+              "words": "Giunta says that, for all we know, revealing God to one person might lead several others to reject relationship, making selective disclosure better overall.",
+              "critique": "Main strength: Giunta carefully says “for all we know” and offers a qualified comparative possibility in which revealing God to one person leads several people to reject relationship freely. Main limitation: He provides no credible explanatory mechanism, evidence, or estimate showing that this distribution is more likely than the opposite result, where disclosure encourages wider recognition and relationship. What remains to be shown: For example, Giunta could explain how one convert's domineering public behavior in a close family might drive two relatives away from God and why selective disclosure would reduce that particular danger. Why this score: Considering effects beyond one seeker is relevant and earns 72/100, but an acknowledged possibility carries little weight until the argument gives some reason to expect the favorable pattern rather than merely imagine it.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-divine-relationship-greatest-good",
+              "time": "54:32",
+              "score": 77,
+              "role": "Reply",
+              "words": "Schieber argues that relationship with God is the greatest relational good and can include continued joint inquiry after belief, so discovery need not be lost.",
+              "critique": "Main strength: Schieber compares the proposed value of searching under uncertainty with what he regards as the greater good of knowing God, while allowing inquiry and discovery to continue after belief through direct acquaintance and conversation. Main limitation: Calling divine relationship the greatest good assumes the ranking under dispute rather than showing why earlier disclosure would create more value in this person's life. What remains to be shown: Schieber should explain how belief improves shared inquiry and why that improvement outweighs any independence, struggle, or discovery that depends on uncertainty. Why this score: The proposal offers a coherent picture in which relationship and exploration reinforce each other, which earns 77/100, but its central ranking of the competing goods receives insufficient independent defense to decide the comparison in Schieber's favor.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-delayed-conversion-quality",
+              "time": "14:44",
+              "score": 75,
+              "role": "Reply",
+              "words": "Using a proposal analogy, Giunta argues that waiting and seeking may deepen appreciation, so a finite delay could improve the quality of an enduring relationship.",
+              "critique": "Main strength: Giunta's proposal example makes delay concrete by comparing conversion with anticipation that can deepen appreciation for a later relationship intended to endure throughout life. Main limitation: The analogy assumes that hiddenness improves the eventual bond, but people awaiting a proposal already know one another, whereas the nonbeliever remains unsure whether God exists at all. What remains to be shown: Giunta must identify a lasting emotional or moral quality produced by delayed belief and explain why the same maturity could not develop through patience, struggle, and discovery after relationship begins. Why this score: The example clearly illustrates how finite delay might have genuine relational value and therefore earns 75/100, but the difference between waiting for a known person and seeking an uncertain God leaves the claimed improvement unsupported.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-open-seeker-contradiction",
+              "time": "55:38",
+              "score": 75,
+              "role": "Argument for this side",
+              "words": "Replying to the host's suggestion that struggle may be necessary, Schieber says hiding from someone open and perhaps seeking relationship conflicts with perfect love.",
+              "critique": "Main strength: Schieber concentrates on someone who is open and perhaps actively seeking, arguing that perfect love should not abandon such a person without sufficient evidence to initiate a relationship with God. Main limitation: The host, not Giunta, supplied the suggestion that struggle might be necessary, and Schieber does not exclude every substantial relationship good such struggle might serve. What remains to be shown: Schieber should explain why a loving God could not permit a limited interval of uncertainty while providing a receptive seeker meaningful guidance toward appropriately timed belief and relationship. Why this score: The argument earns 75/100 because it states the fundamental conflict for loving hiddenness and forces the defense to justify continued absence, although its force depends on the contested assumption that perfect love always provides belief.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-lewis-relational-quality-reply",
+              "time": "51:30",
+              "score": 67,
+              "role": "Reply",
+              "words": "Giunta says Lewis's manner of conversion may have enriched his relationship with God, though the presenter supplied the biographical details used to illustrate the claim.",
+              "critique": "Main strength: Giunta suggests that the manner of Lewis's conversion could shape the quality of his later relationship with God, which is more relevant than treating the biography as merely memorable. Main limitation: The presenter supplied the biographical details, and Giunta does not identify which lasting feature of Lewis's relationship resulted from prior nonbelief or required divine hiddenness. What remains to be shown: Giunta needs to connect the conversion path to one durable relational improvement and explain why an equally personal process of discovery after belief could not produce it. Why this score: The answer improves on biography alone by identifying relationship quality as the intended benefit, but it never demonstrates that delayed belief caused or uniquely enabled that quality, so 67/100 reflects an interesting possibility with insufficient explanatory support.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "broader-goods-and-divine-attributes",
+        "title": "Broader goods and divine attributes",
+        "timebox": "16:20–58:43",
+        "score": {
+          "pro": 81,
+          "con": 72
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-discovery-after-belief",
+              "time": "47:08",
+              "score": 81,
+              "role": "Reply",
+              "words": "Schieber grants that discovery is valuable but argues that deeper acquaintance and continued exploration after belief can preserve and even improve that good.",
+              "critique": "Main strength: Schieber accepts that discovery matters and argues that learning who God is could continue, broaden, and deepen after the person already believes that God exists. Main limitation: He assumes discovery within relationship would be more valuable without carefully comparing it with the distinctive experience of moving from sincere uncertainty to recognition. What remains to be shown: Schieber should identify which discoveries become richer after belief and explain whether their added personal and relational value equals or exceeds what disappears when uncertainty ends. Why this score: Preserving discovery inside an acknowledged relationship gives Schieber a plausible comparative answer and supports 81/100, but his claim that the resulting exploration is better remains a comparative judgment about degree rather than a demonstrated advantage over Giunta's account.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-broader-goods",
+              "time": "16:20",
+              "score": 72,
+              "role": "Reply",
+              "words": "Giunta lists several goods that hiddenness might support, including freer choice, justice, mercy, learning, seeking, and human cooperation, rather than relying on one benefit.",
+              "critique": "Main strength: Giunta broadens the defense beyond one story by identifying possible considerations such as freer choice, justice, mercy, learning, active seeking, and meaningful cooperation among people. Main limitation: The catalogue nowhere explains, for example, what justice requires that would make God withhold belief from a sincere seeker, or why well supported belief would obstruct that requirement. What remains to be shown: Giunta should trace at least the strongest examples from God's apparent absence through a credible process to a particular concrete benefit, then compare that benefit with the serious personal cost imposed on sincere nonbelievers. Why this score: Considering several distinct goods prevents the debate from relying on a single outcome and warrants 72/100, but their combined force remains insubstantial when none has been shown to depend on nonbelief.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "con-human-bond-through-introduction",
+              "time": "52:31",
+              "score": 75,
+              "role": "Reply",
+              "words": "Giunta argues that introducing another person to God can create an eternal human bond, a claim he presents independently of the host's uncertain biographical illustration.",
+              "critique": "Main strength: Giunta identifies a concrete human benefit by arguing that introducing another person to God can create an enduring, even eternal, bond between its participants. Main limitation: This claim stands independently of the host's uncertain biographical illustration, yet it does not show why God must remain hidden before one person can meaningfully help another. What remains to be shown: Giunta should explain why people could not still introduce each other to deeper knowledge of God, offer moral guidance, and share discovery if God's existence were already reasonably clear. Why this score: The proposed bond is understandable and potentially important across an entire life, which earns 75/100, but its value comes from shared participation and personal guidance rather than demonstrably from delayed belief, leaving the claimed connection to hiddenness unsupported.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "con-multiple-goods-and-justice",
+              "time": "56:37",
+              "score": 71,
+              "role": "Reply",
+              "words": "Giunta combines cooperation with freedom, justice, mercy, and a Christian account of moral perfection, but does not explain why these goods require withheld belief.",
+              "critique": "Main strength: Giunta places human cooperation among several proposed goods, including freedom, justice, mercy, and the specifically Christian hope that free persons can eventually become morally perfect. Main limitation: Saying that God is completely loving and just does not explain why sincere, open people must lack belief, and reconciling freedom with moral perfection addresses a separate philosophical problem. What remains to be shown: Giunta must connect withheld disclosure to a particular good and explain why a world with openly acknowledged divine relationship could not preserve freedom, moral growth, justice, and mercy. Why this score: The broad theological picture resists reducing divine action to one purpose and deserves 71/100, but it supplies no specific reason for withholding belief rather than pursuing the same valuable goods within a known relationship.",
+              "tags": []
+            }
+          }
+        ]
+      }
+    ],
+    "overall": {
+      "pro": {
+        "score": 79,
+        "strengths": [
+          "Schieber lays out a clear deduction and keeps the conclusion conditional on two disputed claims: perfect love makes God available, and some sincere nonbelievers are genuinely open to relationship.",
+          "He shows that belief does not automatically produce affection, worship, obedience, or moral agreement, which gives God room to teach and pursue relationship without controlling the response.",
+          "His strongest replies repeatedly ask why searching, discovery, cooperation, and moral growth would require nonbelief when those goods could continue after a person knows God exists."
+        ],
+        "blunders": [
+          {
+            "text": "Schieber sometimes treats lasting unwillingness as either resistance or belief in the wrong kind of God, which leaves Giunta's distinction between belief and a proper relationship insufficiently answered.",
+            "links": []
+          },
+          {
+            "text": "Several replies assume that ideal divine reasons would be understandable and persuasive to every sincere person without explaining how revelation could reliably achieve that result while preserving disagreement.",
+            "links": []
+          }
+        ]
+      },
+      "con": {
+        "score": 79,
+        "strengths": [
+          "Giunta recognizes that Schieber's universal claim can be challenged by one coherent case in which loving delay is possible, without needing to prove that God exists or that all hiddenness is justified.",
+          "He carefully separates belief from friendship, trust, affection, worship, and willing submission, preventing the debate from treating awareness of God as a completed relationship.",
+          "His strongest examples distinguish a temporary lack of readiness from permanent rejection and imagine a believer who accepts God's moral authority while still freely refusing worship."
+        ],
+        "blunders": [
+          {
+            "text": "Giunta's claims about effects on several people and improved later relationship remain possible stories rather than supported explanations of how hiddenness produces those benefits.",
+            "links": []
+          },
+          {
+            "text": "His final list of freedom, justice, mercy, learning, seeking, and cooperation does not show that these goods require withholding belief or outweigh the cost to a sincere nonbeliever.",
+            "links": []
+          }
+        ]
+      }
+    },
+    "logicalExtension": {
+      "pro": {
+        "finalArgument": {
+          "thesis": "Perfect love would not leave a sincerely open person without belief when truthful disclosure can preserve freedom, growth, and every identified benefit of seeking.",
+          "premises": [
+            "A nonresistant person is sincerely open to true belief and some developing relationship, even if affection, submission, worship, or complete moral agreement has not yet formed.",
+            "Perfect love need not create a finished friendship immediately, but it normally makes the truth needed to begin a relationship reasonably available.",
+            "Giving understandable reasons does not force affection, worship, agreement, or obedience, so disclosure can leave the person's important responses free.",
+            "Seeking, cooperation, correction, and discovery can continue after belief, often through the richer process of learning about someone whose existence is already known.",
+            "A proposed exception succeeds only if its benefit truly requires nonbelief and could not be preserved through a less obstructive form of disclosure."
+          ],
+          "conclusion": "The absence of any identified necessary good does not prove that none exists, but it gives justified reason to conclude that a perfectly loving God would provide belief to a sincerely open person."
+        },
+        "newArguments": [
+          {
+            "title": "Use the least obstructive path",
+            "text": "Perfect love should pursue a worthwhile goal in the way that least obstructs relationship. If moral growth requires struggle, God could permit struggle after giving enough evidence for belief. If freedom requires room for refusal, God could reveal his existence without forcing affection, agreement, obedience, or worship. A delay is not justified merely because someone can imagine a benefit from it. The defense must show that the benefit depends on nonbelief and cannot be achieved through a form of contact that leaves relationship possible. This principle turns the debate toward a direct comparison between hiddenness and available alternatives."
+          },
+          {
+            "title": "Evidence matched to honest openness",
+            "text": "A person's openness can change over time, so loving availability need not mean constant spectacle or irresistible proof. God could provide evidence suited to a person's sincere willingness to know the truth whenever that willingness is present. Such evidence would make honest recognition possible without deciding what the person feels, values, or chooses afterward. This argument avoids demanding that God always feel equally present to everyone. It asks only why an open person would lack evidence sufficient for belief when quieter, personally suited disclosure could preserve both freedom and the possibility of relationship."
+          }
+        ]
+      },
+      "con": {
+        "finalArgument": {
+          "thesis": "Perfect love could permit a limited period of sincere nonbelief if earlier disclosure would harm the person's ability to enter a free and proper relationship, and gentler alternatives would not prevent that harm.",
+          "premises": [
+            "Belief that God exists differs from trust, affection, worship, obedience, and willing participation in the kind of relationship God may seek.",
+            "A universal claim that love never permits hiddenness fails if one coherent person would be sincerely open to belief yet not ready to respond to God freely and properly.",
+            "Ordinary experience and human relationships might sometimes prepare a person to assess authority, trust, and commitment without the pressure created by unmistakable divine disclosure.",
+            "Relational unreadiness alone does not make delay loving, because a defense must also explain how nonbelief helps, why earlier limited disclosure would fail, and how the person's interests remain protected.",
+            "Any delay must be finite, proportionate to the expected benefit, and accompanied by genuine opportunities for the person to move toward truth."
+          ],
+          "conclusion": "A temporary case of nonresistant nonbelief is compatible with perfect love only when a specific, person-centered reason makes delayed disclosure necessary and proportionate."
+        },
+        "newArguments": [
+          {
+            "title": "Preparing for unpressured trust",
+            "text": "The manner and timing of disclosure may affect how freely a vulnerable person evaluates divine authority. Someone accustomed to domination might experience unmistakable revelation as pressure to submit before being able to distinguish trust from fear. A loving God could first use ordinary moral experience and safe human relationships to help that person develop the ability to judge authority reflectively. This possibility does not show that knowledge destroys freedom, and unreadiness alone does not justify hiding. It succeeds only if the preparation genuinely requires temporary nonbelief and a gentler disclosure could not protect the person's deliberation equally well."
+          },
+          {
+            "title": "Benefits must protect the seeker",
+            "text": "Benefits to other people cannot by themselves justify withholding relationship from a person who is sincerely ready for it. A loving delay must substantially benefit that seeker or prevent a serious harm to the seeker's freedom, while preserving real opportunities to recognize and answer God. One person's nonbelief cannot be justified merely because it produces several conversions, an inspiring broadcast, or a memorable story for others. Each delay therefore needs a reason centered on the affected person's good, together with an explanation of why earlier disclosure would cause harm and why the period of uncertainty remains proportionate."
+          }
+        ]
+      }
+    }
   }
 ];
 
