@@ -1,0 +1,464 @@
+{
+  "schemaVersion": "2.0-isolated-worker-execution-plan",
+  "status": "frozen-before-execution",
+  "phase": "rhetorical-adjudication",
+  "debateNumber": "328",
+  "debateId": "schieber-giunta-divine-hiddenness-2017",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "allowedInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/workflow/rhetorical-adjudication/reader.txt",
+      "sha256": "e4ebbb52a5bb2acbf572f909f8c775405c848b2fca7d44014268aa9b7d24cfb4",
+      "bytes": 263182
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/contract.md",
+      "sha256": "11bbb029aaa0b49a2fa7b94d4ae51830323a7035cc28bbc146b8b8113f21bb4e",
+      "bytes": 4983
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "205ee9139d0e425eb7121310a8ea52e86a80695c1ec5c5be5d9c64af526a0c3c",
+      "bytes": 10063
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "d0cbebb499f894f05e1e6454e1b929ab2325db2f792d50480cdb597660deba7f",
+      "bytes": 125339
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "a8185ca8a95c93f043c0bc0e30174d2fe792120d796464c123e240b40de8d82f",
+      "bytes": 4402
+    },
+    {
+      "path": ".assessment-cache/intake-dEi8ciadhR8/full-indexed-transcript.txt",
+      "sha256": "c93d54cd8044ebe85d6e9b9500bf80a307dcd995dda7a4989c0b957e05f11ed9",
+      "bytes": 92502
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/source/assessment-source-notes.md",
+      "sha256": "8c7e7f4668c1e359f7cc3e01805c3214ae7019aabd12a797a738c3cec35b24fe",
+      "bytes": 8412
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/source/source-lock.json",
+      "sha256": "e7771da0c550dcf36be76b9d7a5b4a15529acd80a96ea529090a2f358cae476e",
+      "bytes": 24562
+    }
+  ],
+  "toolInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/check-review.mjs",
+      "sha256": "f11157345994b855c6e7b3e81c4743361b371e56f713b2688362114a62b42af9",
+      "bytes": 3437
+    },
+    {
+      "path": "scripts/standalone-workflow.mjs",
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc",
+      "bytes": 5880
+    },
+    {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "sha256": "7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7",
+      "bytes": 20524
+    },
+    {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f",
+      "bytes": 6020
+    },
+    {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e",
+      "bytes": 6247
+    },
+    {
+      "path": "docs/assessment-production-workflow.md",
+      "sha256": "4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5",
+      "bytes": 7006
+    },
+    {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+      "bytes": 6634
+    },
+    {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315",
+      "bytes": 2669
+    },
+    {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f",
+      "bytes": 8857
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666",
+      "bytes": 4896
+    },
+    {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a",
+      "bytes": 49735
+    },
+    {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d",
+      "bytes": 44028
+    },
+    {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6",
+      "bytes": 13666
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "sha256": "e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456",
+      "bytes": 87464
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7",
+      "bytes": 13277
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505",
+      "bytes": 16005
+    },
+    {
+      "path": "scripts/validate-debates.mjs",
+      "sha256": "23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b",
+      "bytes": 91601
+    },
+    {
+      "path": "package.json",
+      "sha256": "b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1",
+      "bytes": 65592
+    },
+    {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba",
+      "bytes": 1331
+    },
+    {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1",
+      "bytes": 3037
+    },
+    {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70",
+      "bytes": 5778
+    },
+    {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "sha256": "eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec",
+      "bytes": 8369
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2",
+      "bytes": 3702
+    },
+    {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "sha256": "f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8",
+      "bytes": 6923
+    },
+    {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07",
+      "bytes": 8154
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "205ee9139d0e425eb7121310a8ea52e86a80695c1ec5c5be5d9c64af526a0c3c",
+      "bytes": 10063
+    }
+  ],
+  "packet": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-328/workflow/rhetorical-adjudication/packet.json",
+    "sha256": "77eb3f6d5dfd38f1cf203e3986d493eaea382dce59348edcaac3aba1017a118f",
+    "bytes": 277706
+  },
+  "fullReadRequiredForAllAllowedInputs": true,
+  "toolSourceReadRequired": false,
+  "validationParameters": {
+    "mode": "anonymous-adjudication",
+    "debateNumber": "328",
+    "debateId": "schieber-giunta-divine-hiddenness-2017",
+    "sourcePacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "d0cbebb499f894f05e1e6454e1b929ab2325db2f792d50480cdb597660deba7f",
+      "bytes": 125339
+    },
+    "catalogSnapshot": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "a8185ca8a95c93f043c0bc0e30174d2fe792120d796464c123e240b40de8d82f",
+      "bytes": 4402
+    },
+    "candidates": [
+      {
+        "moveId": "pro-hiddenness-conclusion",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The final step explicitly depends on earlier premises and follows from them, rather than covertly inserting the conclusion into a premise.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "pro-universal-burden-growing-relation",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The morally deficient object distinction directly addresses whether Giunta's case concerns belief in the perfectly good God, so it does not divert to an unrelated issue.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "con-abandonment-divorce",
+        "type": "bias",
+        "label": "Scope neglect",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "The divorce comparison weighs final abandonment without proportionally considering years of genuine relationship and benefit.",
+            "rationale": "The judgment focuses on the painful ending while underweighting the duration, quantity, and magnitude of earlier relational goods."
+          }
+        ]
+      },
+      {
+        "moveId": "con-perpetual-case-clarified",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "context": null,
+            "rationale": "Stipulating permanence makes the possibility demanding, but it does not directly assume the hiddenness conclusion that the example is offered to test."
+          }
+        ]
+      },
+      {
+        "moveId": "pro-perfect-revelation-not-deficient",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "The reply substitutes revelation of an actually deficient deity for the challenge of sincerely misjudging the real God.",
+            "rationale": "That shift addresses a related object-of-belief issue while leaving persistent mistaken judgment of a perfectly good God insufficiently answered."
+          }
+        ]
+      },
+      {
+        "moveId": "con-goodness-proof-and-freedom",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "context": null,
+            "rationale": "Giunta asks what could persuade without coercion, but does not infer that persuasion is impossible merely because no answer has been proved."
+          }
+        ]
+      },
+      {
+        "moveId": "pro-divine-moral-pedagogy",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "context": null,
+            "rationale": "The universal effectiveness of reasons is unsupported, yet it is offered as a substantive psychological premise rather than covertly restating the conclusion."
+          }
+        ]
+      },
+      {
+        "moveId": "con-relationship-distribution",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "context": null,
+            "rationale": "The scenario is explicitly a qualified possibility against a universal entailment, not a claim that the favorable distribution must actually be true."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Giunta relies on our inability to determine free-will consequences to keep an optimal hiddenness distribution evidentially live, without positive support favoring it over the opposite outcome.",
+            "context": "Our inability to trace every free-will consequence is used to support an optimal hiddenness distribution without positive evidence."
+          }
+        ]
+      },
+      {
+        "moveId": "pro-divine-relationship-greatest-good",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "The reply assumes immediate divine relationship outranks competing discovery goods when that comparative ranking is disputed.",
+            "rationale": "The asserted ranking performs the decisive argumentative work while being the very comparative value claim that still requires support."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Schieber assumes the disputed ranking that immediate divine relationship is the greatest relational good, then uses that same ranking to defeat the proposed benefits of delay.",
+            "context": "The disputed claim that immediate divine relationship is greatest is assumed to prove it outweighs every proposed benefit of delay."
+          }
+        ]
+      },
+      {
+        "moveId": "con-delayed-conversion-quality",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "The proposal analogy assumes delayed uncertainty improves relationship quality instead of showing that hiddenness produces that gain.",
+            "rationale": "The example builds its desired causal benefit into the setup, so the conclusion is indirectly contained in the unsupported premise."
+          }
+        ]
+      },
+      {
+        "moveId": "pro-open-seeker-contradiction",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "Calling delay a direct contradiction assumes perfect love requires immediate disclosure despite the disputed possibility of loving delay.",
+            "rationale": "The move reasserts the central contested entailment from unsurpassable love to no temporary hiddenness without independently excluding permission goods."
+          },
+          {
+            "decision": "rejected",
+            "rationale": "This move restates and applies Schieber's central perfect-love premise, but the critique identifies missing exclusion of limited uncertainty rather than circular support for that premise.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "con-lewis-relational-quality-reply",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "The reply assumes Lewis’s prior hiddenness enriched his divine relationship without identifying the lasting feature it caused.",
+            "rationale": "The claimed relational improvement is the point needing proof, yet it is embedded in the example as an assumed result."
+          }
+        ]
+      },
+      {
+        "moveId": "pro-discovery-after-belief",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "The response assumes discovery after belief is more valuable than discovery through uncertainty without making the comparison.",
+            "rationale": "Its conclusion depends on a comparative ranking that is asserted as a premise even though that ranking is precisely disputed."
+          }
+        ]
+      },
+      {
+        "moveId": "con-broader-goods",
+        "type": "fallacy",
+        "label": "Appeal to authority",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Giunta mentions published work while presenting the goods as possibilities, but he does not treat any author's status as settling that hiddenness secures those goods.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "con-broader-goods",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "Listing justice, mercy, freedom, learning, and cooperation replaces an explanation of why any requires withheld belief.",
+            "rationale": "The related goods draw attention away from the specific causal challenge and leave the original question insufficiently answered."
+          }
+        ]
+      },
+      {
+        "moveId": "con-human-bond-through-introduction",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "The attractive human bond does not explain why divine existence must remain unclear for meaningful introduction or guidance.",
+            "rationale": "The reply emphasizes a related benefit while leaving unanswered whether that benefit depends on the hiddenness under dispute."
+          }
+        ]
+      },
+      {
+        "moveId": "con-multiple-goods-and-justice",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "context": "A general freedom and moral-perfection problem replaces the missing link between withheld belief and any proposed good.",
+            "rationale": "The synthesis turns to a separate theological tension without showing how it answers the specific challenge about sincere nonbelief."
+          }
+        ]
+      }
+    ],
+    "expectedCandidateCount": 17,
+    "outputSchemaBounds": {
+      "decisions": {
+        "minItems": 17,
+        "maxItems": 17
+      }
+    }
+  },
+  "outputPath": "/private/tmp/slugfester-dEi8ciadhR8.swq1grPE/docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "portableOutputPath": "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "allowedOutputPaths": [
+    "/private/tmp/slugfester-dEi8ciadhR8.swq1grPE/docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/adjudication/output.json"
+  ],
+  "checker": [
+    "/opt/homebrew/Cellar/node/25.9.0_3/bin/node",
+    "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/check-review.mjs",
+    "--debate",
+    "328",
+    "--packet",
+    "docs/assessment-production/standalone-debates-v1/debate-328/publication/rhetorical-tag-review-1/adjudication/packet.json"
+  ],
+  "attempts": 1,
+  "retries": 0,
+  "directIncrementalCostUsd": 0,
+  "instructions": "Read this plan and the entire reader.txt including shared blocks. Never open peer outputs. Run the pinned checker without rereading its implementation. Authenticate reading before authoring. Keep candidates in memory; handoff holds approved candidate bytes in memory until the controller supplies authenticated source/editorial release. Only that release writes the first submission. A saved failure consumes its attempt. No autonomous retry.",
+  "isolation": "Fresh fork-none subscription context; protocol isolation, not an operating-system sandbox.",
+  "packetMetrics": {
+    "originalBytes": 270263,
+    "readerBytes": 263182,
+    "sharedBlocks": 1,
+    "completeDocuments": 7,
+    "losslessRoundTrip": true
+  }
+}

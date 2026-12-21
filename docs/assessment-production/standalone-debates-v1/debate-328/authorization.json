@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, local checks of the original audio and subscription reviews cost $0 extra. Estimate any new transcription before use. No paid calls or automatic retries planned."
+  },
+  "authorizedAt": "2026-12-21T03:40:15.136Z",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=dEi8ciadhR8 for the standing single-video publication workflow.",
+  "repositoryBaseline": {
+    "head": "fe7d31de7206affe69e6743baaa35119d6cba967",
+    "originMain": "fe7d31de7206affe69e6743baaa35119d6cba967",
+    "branch": "codex/debate-dEi8ciadhR8",
+    "workingCopyRoot": "/private/tmp/slugfester-dEi8ciadhR8.swq1grPE",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate checkout from the confirmed remote main revision. No other run or local checkout modified."
+  },
+  "identity": {
+    "debateNumber": "328",
+    "debateId": "schieber-giunta-divine-hiddenness-2017",
+    "videoId": "dEi8ciadhR8",
+    "title": "Justin Schieber vs Blake Giunta — Does Nonresistant Nonbelief Rule Out a Perfectly Loving God? (2017)",
+    "label": "Divine hiddenness",
+    "motion": "Does nonresistant nonbelief rule out a perfectly loving God?",
+    "pro": {
+      "speaker": "Justin Schieber",
+      "position": "Nonresistant nonbelief rules out a perfectly loving God"
+    },
+    "con": {
+      "speaker": "Blake Giunta",
+      "position": "A perfectly loving God could allow nonresistant nonbelief"
+    },
+    "eventYear": 2017,
+    "canonicalUrl": "https://www.youtube.com/watch?v=dEi8ciadhR8",
+    "sourceTitle": "RA004: Debate: Schieber and Giunta on Divine Hiddenness",
+    "topicCategory": "evil-suffering-hiddenness",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "dEi8ciadhR8",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Justin Brierley"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 136740,
+        "endMs": 3632000,
+        "durationMs": 3495260
+      },
+      "requiredReaderDisclosure": "We score only Justin Schieber and Blake Giunta, including their replies to host Justin Brierley. His questions and examples provide context only. This edited episode omits Giunta’s closing recap. We exclude introductions, promotions and unclear speech. Neither guest gains or loses points for the cuts or for replies time did not allow. We checked YouTube’s automatic captions against the recording.",
+      "scopeInterpretation": "Schieber defends the hiddenness argument against a perfectly loving God. Giunta challenges that argument without bearing a separate burden to prove theism."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-328",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/schieber-giunta-divine-hiddenness-2017.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/schieber-giunta-divine-hiddenness-2017.js",
+    "src/data/interlocutor-bios.js",
+    "src/data/interlocutors.js",
+    "generated site output for this addition"
+  ]
+}

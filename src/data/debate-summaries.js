@@ -15730,5 +15730,55 @@ export const debateSummaries = [
         "title": "Prophecy, history, and final foundations"
       }
     ]
+  },
+  {
+    "id": "schieber-giunta-divine-hiddenness-2017",
+    "number": "328",
+    "title": "Justin Schieber vs Blake Giunta — Does Nonresistant Nonbelief Rule Out a Perfectly Loving God?",
+    "year": 2017,
+    "label": "Divine hiddenness",
+    "date": "2026-12-20",
+    "duration": "41 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dEi8ciadhR8",
+    "motion": "Does nonresistant nonbelief rule out a perfectly loving God?",
+    "summary": "Schieber argues that perfect love excludes sincere nonbelief when a person is open to God. Giunta argues that loving delay may sometimes protect freedom or relationship. Neither establishes the decisive comparison, leaving a 79–79 tie.",
+    "topicCategory": "evil-suffering-hiddenness",
+    "sides": {
+      "pro": {
+        "name": "Nonresistant nonbelief rules out a perfectly loving God",
+        "speaker": "Justin Schieber",
+        "color": "teal"
+      },
+      "con": {
+        "name": "A perfectly loving God could allow nonresistant nonbelief",
+        "speaker": "Blake Giunta",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 79,
+      "winner": "tie"
+    },
+    "sections": [
+      {
+        "title": "The universal hiddenness deduction"
+      },
+      {
+        "title": "Openness to belief and to relationship"
+      },
+      {
+        "title": "Improper relationships and possible maturation"
+      },
+      {
+        "title": "Divine reason-giving, persuasion, and freedom"
+      },
+      {
+        "title": "Relationship goods and the timing of disclosure"
+      },
+      {
+        "title": "Broader goods and divine attributes"
+      }
+    ]
   }
 ];

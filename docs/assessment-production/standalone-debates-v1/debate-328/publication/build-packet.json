@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "328",
+  "debateId": "schieber-giunta-divine-hiddenness-2017",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/inventory/inventory.json",
+      "sha256": "9ba80a34fada1fd9f3d862df02581bbb5ce9c1ecd2ddadf9742cb6ee8a2c649a",
+      "bytes": 125150
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/score-pass/output.json",
+      "sha256": "356eabd40b019285453c73ab6509ac1e9d2d4d9342b52d25e014dd8be108159c",
+      "bytes": 14984
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/skeleton.json",
+      "sha256": "dc84c67beb4a5887bdbd35147f248af125688facbf95b2e9a72d4b2133cb61a8",
+      "bytes": 11255
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-328/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

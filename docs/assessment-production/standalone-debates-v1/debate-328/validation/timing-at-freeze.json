@@ -1,0 +1,102 @@
+{
+  "trackedWallMs": 4150501,
+  "summedIntervalMs": 4641670,
+  "summedWorkMs": 2801063,
+  "waitingWallMs": 1560384,
+  "byStageAndKind": {
+    "adjudication/active": {
+      "wallMs": 46798,
+      "summedMs": 46798
+    },
+    "adjudication/wait": {
+      "wallMs": 141866,
+      "summedMs": 141866
+    },
+    "assemble-ledger/active": {
+      "wallMs": 226,
+      "summedMs": 226
+    },
+    "rhetorical/active": {
+      "wallMs": 167187,
+      "summedMs": 185809
+    },
+    "build-adapter/active": {
+      "wallMs": 164,
+      "summedMs": 164
+    },
+    "score/active": {
+      "wallMs": 8953,
+      "summedMs": 8953
+    },
+    "integration/active": {
+      "wallMs": 31499,
+      "summedMs": 31499
+    },
+    "primary/repair": {
+      "wallMs": 226632,
+      "summedMs": 281097
+    },
+    "publication/active": {
+      "wallMs": 329751,
+      "summedMs": 329751
+    },
+    "disagreements/active": {
+      "wallMs": 215,
+      "summedMs": 215
+    },
+    "primary/active": {
+      "wallMs": 143503,
+      "summedMs": 143503
+    },
+    "inventory/wait": {
+      "wallMs": 417009,
+      "summedMs": 417009
+    },
+    "inventory/repair": {
+      "wallMs": 482462,
+      "summedMs": 482462
+    },
+    "inventory/active": {
+      "wallMs": 199421,
+      "summedMs": 199421
+    },
+    "judgment-packet/active": {
+      "wallMs": 192,
+      "summedMs": 192
+    },
+    "primary/wait": {
+      "wallMs": 231114,
+      "summedMs": 408109
+    },
+    "adjudication/repair": {
+      "wallMs": 46037,
+      "summedMs": 46037
+    },
+    "score-once/active": {
+      "wallMs": 219,
+      "summedMs": 219
+    },
+    "rhetorical/wait": {
+      "wallMs": 240542,
+      "summedMs": 343770
+    },
+    "rhetorical/repair": {
+      "wallMs": 50268,
+      "summedMs": 50268
+    },
+    "publication/wait": {
+      "wallMs": 529853,
+      "summedMs": 529853
+    },
+    "publication/repair": {
+      "wallMs": 994449,
+      "summedMs": 994449
+    }
+  },
+  "openIntervals": [
+    "catalogue-integration"
+  ],
+  "untrackedTimeNotAttributed": true,
+  "asOf": "2026-12-21T04:49:29.290Z",
+  "qualification": "The catalogue timer remained open when ledger registration froze the record and prevented its stop event. It remains unchanged. This summary is capped at the recorded completion of the distribution check, which finished integration. Independent browser and release receipts supply subsequent times. Later open-ended timer values would overstate integration."
+}
