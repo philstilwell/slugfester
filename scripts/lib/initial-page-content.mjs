@@ -12,7 +12,7 @@ import { avatarsForSpeakerText } from "../../src/data/interlocutors.js";
 import { topicCategoryDefinitions, creatorTheismScopeNote } from "../../src/data/topics.js";
 import { topicPreviewText } from "../../src/data/topic-preview.js";
 import { referenceDefinitions, referenceFromUrl } from "../../src/data/references.js";
-import { debatePath, debateTitleWithYear, interlocutorPath, topicPath } from "../../src/seo.js";
+import { debatePath, debateTitleWithYear, interlocutorPath, referencePath, topicPath } from "../../src/seo.js";
 import { readerScopeLanguage } from "./reader-scope-language.mjs";
 
 const escape = (value = "") => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
@@ -38,6 +38,16 @@ function cards(records, { neutral = false } = {}) {
   </article>`).join("");
 }
 
+function assessedTagLinks(tags = []) {
+  const links = [];
+  for (const tag of tags) {
+    const ref = referenceFromUrl(tag.url);
+    const definition = ref && referenceDefinitions[ref.type]?.[ref.slug];
+    if (definition) links.push(`<a href="${referencePath(ref.type, ref.slug)}">${escape(definition.label)}</a>`);
+  }
+  return links.length ? `<p>Tagged as ${links.join(", ")}.</p>` : "";
+}
+
 function debateContent(debate) {
   return `${renderBiggestGapSummary(debate)}<section><h2>Question and assessment context</h2>${paragraph(debate.motion)}${paragraph(readerScopeLanguage(debate.sourceNote))}${paragraph(readerScopeLanguage(debate.scoringNote))}${paragraph(assessmentAiRoles)}
     <p><a href="${escape(debate.youtubeUrl)}">Watch the original debate</a></p>${(debate.additionalSources || []).map((source) => `<p><a href="${escape(source.url)}">${escape(source.label)}</a></p>`).join("")}</section>
@@ -48,7 +58,7 @@ function debateContent(debate) {
     ${debate.sections.map((section, index) => `<section id="assessed-section-${index + 1}"><h3>${escape(section.title)}</h3>${paragraph(section.timebox)}
       ${["pro", "con"].map((key) => {
         const move = section.exchanges.find((exchange) => exchange[key])?.[key];
-        return `<h4>${escape(debate.sides[key].speaker)} — section score ${escape(section.score[key])}/100</h4>${move ? `${paragraph(move.words)}${renderResponseOpportunity(debate, move, key)}<p class="critique-text">${renderCritiqueText(move.critique)}</p>` : paragraph("No separate assessed move is recorded for this side in this section.")}`;
+        return `<h4>${escape(debate.sides[key].speaker)} — section score ${escape(section.score[key])}/100</h4>${move ? `${paragraph(move.words)}${renderResponseOpportunity(debate, move, key)}<p class="critique-text">${renderCritiqueText(move.critique)}</p>${assessedTagLinks(move.tags)}` : paragraph("No separate assessed move is recorded for this side in this section.")}`;
       }).join("")}</section>`).join("")}</section>`;
 }
 

@@ -106,6 +106,7 @@ const canonicalOwners = new Map();
 const titleOwners = new Map();
 const descriptionOwners = new Map();
 const browserAssetVersions = new Set();
+const crawlableLinks = new Map();
 sitemapUrls.forEach((urlString) => {
   const url = new URL(urlString);
   const file = fileForPathname(url.pathname);
@@ -190,7 +191,13 @@ sitemapUrls.forEach((urlString) => {
   } else {
     const heading = decodeAttribute(fallback.match(/<h1(?:\s[^>]*)?>([^<]+)<\/h1>/)?.[1] || "");
     const summary = decodeAttribute(fallback.match(/<p>([^<]+)<\/p>/)?.[1] || "");
-    const links = [...fallback.matchAll(/<a href="([^"]+)">/g)];
+    const links = [...fallback.matchAll(/<a\b[^>]*?\shref="([^"]+)"[^>]*>/gi)];
+    const destinations = new Set();
+    for (const [, href] of links) {
+      const target = new URL(decodeAttribute(href), url);
+      if (target.origin === SITE_URL) destinations.add(target.pathname);
+    }
+    crawlableLinks.set(url.pathname, destinations);
     if (heading.length < 2) fail(`${url.pathname} fallback is missing a useful H1`);
     if (summary.length < 50) fail(`${url.pathname} fallback summary is too short`);
     if (links.length < 5) fail(`${url.pathname} fallback has fewer than 5 crawlable links`);
@@ -259,6 +266,17 @@ sitemapUrls.forEach((urlString) => {
     }
   }
 });
+
+// Only rendered anchor links count toward discovery from the homepage.
+const reachable = new Set(["/"]);
+for (const path of reachable) {
+  for (const target of crawlableLinks.get(path) || []) {
+    if (crawlableLinks.has(target)) reachable.add(target);
+  }
+}
+for (const path of expectedPaths) {
+  if (!reachable.has(path)) fail(`${path} has no crawlable link path from the homepage`);
+}
 
 if (browserAssetVersions.size !== 1) fail("Public pages disagree on the browser asset version");
 const browserVersion = [...browserAssetVersions][0];
