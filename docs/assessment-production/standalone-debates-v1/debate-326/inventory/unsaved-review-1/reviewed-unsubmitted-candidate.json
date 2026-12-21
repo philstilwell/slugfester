@@ -1,0 +1,1127 @@
+{
+  "motion": "Is moral realism true?",
+  "routes": [
+    {
+      "side": "pro",
+      "speaker": "Apollo",
+      "bridges": [
+        {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "description": "Show that stance-independent moral facts are coherent and better supported than their denial."
+        },
+        {
+          "bridgeId": "pro-semantic-coherence",
+          "tier": "central",
+          "description": "Show that ordinary moral language and intuitions fit stance-independent normativity better than motivation-indexed semantics."
+        },
+        {
+          "bridgeId": "pro-explanatory-evidence",
+          "tier": "subsidiary",
+          "description": "Show that convergence, progress, and valence evidence are expected if moral realism is true."
+        }
+      ]
+    },
+    {
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "bridges": [
+        {
+          "bridgeId": "con-realism-false",
+          "tier": "motion",
+          "description": "Show that moral realism is incoherent or less plausible than an anti-realist account."
+        },
+        {
+          "bridgeId": "con-semantic-opacity",
+          "tier": "central",
+          "description": "Show that moral concepts are opaque and convention-dependent rather than tracking stance-independent facts."
+        },
+        {
+          "bridgeId": "con-parsimony-collapse",
+          "tier": "subsidiary",
+          "description": "Show that anti-realism explains moral practice with fewer commitments and that minimal realism collapses into appraisal relativism."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "coherence-and-desert",
+      "title": "Coherence, desert, and normative meaning",
+      "weightPercent": 20,
+      "rationale": "Establishes the initial incoherence burden and the meaning of normativity that structures the debate."
+    },
+    {
+      "sectionId": "convention-and-transparency",
+      "title": "Convention, motivation, and conceptual transparency",
+      "weightPercent": 25,
+      "rationale": "Tests whether the negative account matches ordinary linguistic practice and whether moral concepts are transparent."
+    },
+    {
+      "sectionId": "disagreement-progress-and-parsimony",
+      "title": "Disagreement, progress, and explanatory parsimony",
+      "weightPercent": 25,
+      "rationale": "Compares the explanatory reach and costs of realist and anti-realist accounts."
+    },
+    {
+      "sectionId": "valence-and-minimal-realism",
+      "title": "Valence, reduction, and minimal realism",
+      "weightPercent": 15,
+      "rationale": "Examines whether valence-based facts distinguish realism from appraisal relativism."
+    },
+    {
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "title": "Mindless worlds, nonhuman cases, and closing burdens",
+      "weightPercent": 15,
+      "rationale": "Uses counterfactual truth conditions and the final replies to test each side's central commitments."
+    }
+  ],
+  "moves": [
+    {
+      "moveId": "con-desert-incoherence-outline",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "coherence-and-desert",
+      "moveKind": "constructive",
+      "claim": "Moral realism is allegedly incoherent through desert realism, with a probabilistic fallback.",
+      "warrant": "Desert realism treats intrinsic facts as constituting what agents deserve, and its falsity is said to follow from the incoherence.",
+      "inference": "If the desert-grounded structure fails, moral realism is undermined logically or probabilistically.",
+      "startEvent": 35,
+      "endEvent": 52,
+      "sourceSpanSelectionRationale": "Events 35–52 begin and end on Darth Arianus's clear floor and retain the stated reason for “Moral realism is allegedly incoherent through desert realism, with a probabilistic fallbac” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 35, the D-coded voice continues the Darth Arianus argument about coherence and desert through event 52.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Moral realism is allegedly incoherent through desert realism, with a probabilistic fallback. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "The move contacts con-realism-false by advancing the route through its claim that moral realism is allegedly incoherent through desert realism, with a probabilistic fallback."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "pro-demands-explicit-contradiction",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "coherence-and-desert",
+      "moveKind": "reply",
+      "claim": "A claim of logical incoherence requires an explicit proposition and its negation.",
+      "warrant": "Apollo asks for the alleged A and not-A jointly entailed by moral realism rather than accepting a general argument outline.",
+      "inference": "Failure to state both limbs leaves the classical-logic disjunct unestablished.",
+      "startEvent": 93,
+      "endEvent": 107,
+      "sourceSpanSelectionRationale": "Events 93–107 begin and end on Apollo's clear floor and retain the stated reason for “A claim of logical incoherence requires an explicit proposition and its negation.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [
+        "what do you think the contradiction would be"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 93, the P-coded voice continues the Apollo argument about coherence and desert through event 107.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: A claim of logical incoherence requires an explicit proposition and its negation. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "The move contacts pro-realism-truth by supporting the route through its claim that a claim of logical incoherence requires an explicit proposition and its negation."
+      },
+      "respondsToIds": [
+        "con-desert-incoherence-outline"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-desert-incoherence-outline",
+          "description": "Answers “Moral realism is allegedly incoherent through desert realism, with a probabilistic fallback.” by arguing instead that a claim of logical incoherence requires an explicit proposition and its negation."
+        }
+      ]
+    },
+    {
+      "moveId": "con-states-desert-grounding-pair",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "coherence-and-desert",
+      "moveKind": "reply",
+      "claim": "The proposed pair is that a normative moral fact about X is grounded in desert and that no such grounded fact obtains.",
+      "warrant": "Arianus presents the positive and negative limbs as the contradiction Apollo requested.",
+      "inference": "The paired claims are offered as the logical form of the desert incoherence case.",
+      "startEvent": 144,
+      "endEvent": 151,
+      "sourceSpanSelectionRationale": "Events 144–151 begin and end on Darth Arianus's clear floor and retain the stated reason for “The proposed pair is that a normative moral fact about X is grounded in desert and that no” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 144, the D-coded voice continues the Darth Arianus argument about coherence and desert through event 151.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: The proposed pair is that a normative moral fact about X is grounded in desert and that no such grounded fact obtains. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "The move contacts con-realism-false by advancing the route through its claim that the proposed pair is that a normative moral fact about x is grounded in desert and that no such grounded fact obtains."
+      },
+      "respondsToIds": [
+        "pro-demands-explicit-contradiction"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-demands-explicit-contradiction",
+          "description": "Answers “A claim of logical incoherence requires an explicit proposition and its negation.” by arguing instead that the proposed pair is that a normative moral fact about x is grounded in desert and that no such grounded fact obtains."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-distinguishes-epistemic-and-moral-norms",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "coherence-and-desert",
+      "moveKind": "reply",
+      "claim": "Normative action guidance is not automatically ethical because epistemic guidance also uses ought-language.",
+      "warrant": "Ordinary advice about what one should believe can be normative without alleging immorality.",
+      "inference": "Arianus must distinguish moral merit from other rule-guided justification before desert can ground moral facts.",
+      "startEvent": 175,
+      "endEvent": 189,
+      "sourceSpanSelectionRationale": "Events 175–189 begin and end on Apollo's clear floor and retain the stated reason for “Normative action guidance is not automatically ethical because epistemic guidance also use” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 175, the P-coded voice continues the Apollo argument about coherence and desert through event 189.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 2,
+      "importanceRationale": "Importance 2: Normative action guidance is not automatically ethical because epistemic guidance also uses ought-language. This supports a distinct subsidiary step in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "The move contacts pro-semantic-coherence by supporting the route through its claim that normative action guidance is not automatically ethical because epistemic guidance also uses ought-language."
+      },
+      "respondsToIds": [
+        "con-states-desert-grounding-pair"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-states-desert-grounding-pair",
+          "description": "Answers “The proposed pair is that a normative moral fact about X is grounded in desert and that no such grounded fact obtains.” by arguing instead that normative action guidance is not automatically ethical because epistemic guidance also uses ought-language."
+        }
+      ]
+    },
+    {
+      "moveId": "con-rules-make-justification-normative",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "coherence-and-desert",
+      "moveKind": "reply",
+      "claim": "Conditions of justification are rules, so being in or out of accord with them is normative.",
+      "warrant": "An agent acting outside a justification rule set is described as irrational and out of accord.",
+      "inference": "Rule-governed standards explain normativity without collapsing it into ethics.",
+      "startEvent": 352,
+      "endEvent": 371,
+      "sourceSpanSelectionRationale": "Events 352–371 begin and end on Darth Arianus's clear floor and retain the stated reason for “Conditions of justification are rules, so being in or out of accord with them is normative” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [
+        "the conditions of justification are going to be rules"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 352, the D-coded voice continues the Darth Arianus argument about coherence and desert through event 371.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 2,
+      "importanceRationale": "Importance 2: Conditions of justification are rules, so being in or out of accord with them is normative. This supports a distinct subsidiary step in the section.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "The move contacts con-semantic-opacity by advancing the route through its claim that conditions of justification are rules, so being in or out of accord with them is normative."
+      },
+      "respondsToIds": [
+        "pro-distinguishes-epistemic-and-moral-norms"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-distinguishes-epistemic-and-moral-norms",
+          "description": "Answers “Normative action guidance is not automatically ethical because epistemic guidance also uses ought-language.” by arguing instead that conditions of justification are rules, so being in or out of accord with them is normative."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-majority-motivation-counterexample",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "convention-and-transparency",
+      "moveKind": "constructive",
+      "claim": "Even widespread motivation toward an action would not make ordinary speakers judge it normatively justified.",
+      "warrant": "The clear majority-motivation hypothetical isolates motivation from conventional moral judgment.",
+      "inference": "That divergence is evidence that normative justification is not semantically indexed to motivation.",
+      "startEvent": 714,
+      "endEvent": 754,
+      "sourceSpanSelectionRationale": "Events 714–754 begin and end on Apollo's clear floor and retain the stated reason for “Even widespread motivation toward an action would not make ordinary speakers judge it norm” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 714, the P-coded voice continues the Apollo argument about convention and transparency through event 754.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Even widespread motivation toward an action would not make ordinary speakers judge it normatively justified. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "The move contacts pro-semantic-coherence by supporting the route through its claim that even widespread motivation toward an action would not make ordinary speakers judge it normatively justified."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "con-community-norms-block-motivation-case",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "convention-and-transparency",
+      "moveKind": "reply",
+      "claim": "Community norms can reject an action even when an individual's motivations support it.",
+      "warrant": "Conventional practices are communal and can conflict with an agent's private values while leaving relative justification intelligible.",
+      "inference": "The counterexample does not contradict a convention-based semantics.",
+      "startEvent": 755,
+      "endEvent": 777,
+      "sourceSpanSelectionRationale": "Events 755–777 begin and end on Darth Arianus's clear floor and retain the stated reason for “Community norms can reject an action even when an individual's motivations support it.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 755, the D-coded voice continues the Darth Arianus argument about convention and transparency through event 777.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Community norms can reject an action even when an individual's motivations support it. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "The move contacts con-semantic-opacity by advancing the route through its claim that community norms can reject an action even when an individual's motivations support it."
+      },
+      "respondsToIds": [
+        "pro-majority-motivation-counterexample"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-majority-motivation-counterexample",
+          "description": "Answers “Even widespread motivation toward an action would not make ordinary speakers judge it normatively justified.” by arguing instead that community norms can reject an action even when an individual's motivations support it."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-bachelor-analogy-for-semantic-expectation",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "convention-and-transparency",
+      "moveKind": "reply",
+      "claim": "Transparent concepts generate predictable judgments, as with an unmarried man and bachelorhood.",
+      "warrant": "If speakers understand a term's ordinary meaning, their judgments should track its stipulated application.",
+      "inference": "Failure of parallel motivation-based moral judgments counts against the proposed semantics.",
+      "startEvent": 919,
+      "endEvent": 972,
+      "sourceSpanSelectionRationale": "Events 919–972 begin and end on Apollo's clear floor and retain the stated reason for “Transparent concepts generate predictable judgments, as with an unmarried man and bachelor” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 919, the P-coded voice continues the Apollo argument about convention and transparency through event 972.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 2,
+      "importanceRationale": "Importance 2: Transparent concepts generate predictable judgments, as with an unmarried man and bachelorhood. This supports a distinct subsidiary step in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "The move contacts pro-semantic-coherence by supporting the route through its claim that transparent concepts generate predictable judgments, as with an unmarried man and bachelorhood."
+      },
+      "respondsToIds": [
+        "con-community-norms-block-motivation-case"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-community-norms-block-motivation-case",
+          "description": "Answers “Community norms can reject an action even when an individual's motivations support it.” by arguing instead that transparent concepts generate predictable judgments, as with an unmarried man and bachelorhood."
+        }
+      ]
+    },
+    {
+      "moveId": "con-moral-concepts-less-transparent",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "convention-and-transparency",
+      "moveKind": "reply",
+      "claim": "Moral concepts are substantially less transparent than the bachelor concept.",
+      "warrant": "Moral concepts exhibit wider incommensurability and depend more on agents' epistemic access.",
+      "inference": "The bachelor analogy does not establish equivalent semantic expectations in morality.",
+      "startEvent": 977,
+      "endEvent": 1050,
+      "sourceSpanSelectionRationale": "Events 977–1050 begin and end on Darth Arianus's clear floor and retain the stated reason for “Moral concepts are substantially less transparent than the bachelor concept.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 977, the D-coded voice continues the Darth Arianus argument about convention and transparency through event 1050.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Moral concepts are substantially less transparent than the bachelor concept. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "The move contacts con-semantic-opacity by advancing the route through its claim that moral concepts are substantially less transparent than the bachelor concept."
+      },
+      "respondsToIds": [
+        "pro-bachelor-analogy-for-semantic-expectation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-bachelor-analogy-for-semantic-expectation",
+          "description": "Answers “Transparent concepts generate predictable judgments, as with an unmarried man and bachelorhood.” by arguing instead that moral concepts are substantially less transparent than the bachelor concept."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-general-transparency-induction",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "convention-and-transparency",
+      "moveKind": "reply",
+      "claim": "Everyday concepts are generally transparent, so treating moral concepts as an exception requires support.",
+      "warrant": "Arianus grants transparency in everyday language while asserting a moral-domain exception.",
+      "inference": "The generalization creates an inductive burden against unsupported moral opacity.",
+      "startEvent": 1115,
+      "endEvent": 1135,
+      "sourceSpanSelectionRationale": "Events 1115–1135 begin and end on Apollo's clear floor and retain the stated reason for “Everyday concepts are generally transparent, so treating moral concepts as an exception re” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 1115, the P-coded voice continues the Apollo argument about convention and transparency through event 1135.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Everyday concepts are generally transparent, so treating moral concepts as an exception requires support. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "The move contacts pro-semantic-coherence by supporting the route through its claim that everyday concepts are generally transparent, so treating moral concepts as an exception requires support."
+      },
+      "respondsToIds": [
+        "con-moral-concepts-less-transparent"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-moral-concepts-less-transparent",
+          "description": "Answers “Moral concepts are substantially less transparent than the bachelor concept.” by arguing instead that everyday concepts are generally transparent, so treating moral concepts as an exception requires support."
+        }
+      ]
+    },
+    {
+      "moveId": "con-opacity-from-disagreement-and-verbal-disputes",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-parsimony",
+      "moveKind": "constructive",
+      "claim": "Moral opacity is supported by widespread disagreement, verbal disputes, and limited theoretical progress.",
+      "warrant": "Unlike productive empirical disagreements, metaethical disputes repeatedly concern what moral language refers to.",
+      "inference": "A domain with persistent verbal dispute and little progress is less likely to track stance-independent facts.",
+      "startEvent": 1985,
+      "endEvent": 2139,
+      "sourceSpanSelectionRationale": "Events 1985–2139 begin and end on Darth Arianus's clear floor and retain the stated reason for “Moral opacity is supported by widespread disagreement, verbal disputes, and limited theore” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 1985, the D-coded voice continues the Darth Arianus argument about disagreement progress and parsimony through event 2139.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Moral opacity is supported by widespread disagreement, verbal disputes, and limited theoretical progress. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "The move contacts con-semantic-opacity by advancing the route through its claim that moral opacity is supported by widespread disagreement, verbal disputes, and limited theoretical progress."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "pro-factual-disagreement-does-not-show-conceptual-opacity",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "disagreement-progress-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Disagreement about facts does not entail lack of conceptual understanding.",
+      "warrant": "People can understand flatness while disagreeing about whether an object is flat.",
+      "inference": "Moral disagreement likewise does not by itself establish opaque moral concepts.",
+      "startEvent": 2140,
+      "endEvent": 2204,
+      "sourceSpanSelectionRationale": "Events 2140–2204 begin and end on Apollo's clear floor and retain the stated reason for “Disagreement about facts does not entail lack of conceptual understanding.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 2140, the P-coded voice continues the Apollo argument about disagreement progress and parsimony through event 2204.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Disagreement about facts does not entail lack of conceptual understanding. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "The move contacts pro-explanatory-evidence by supporting the route through its claim that disagreement about facts does not entail lack of conceptual understanding."
+      },
+      "respondsToIds": [
+        "con-opacity-from-disagreement-and-verbal-disputes"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-opacity-from-disagreement-and-verbal-disputes",
+          "description": "Answers “Moral opacity is supported by widespread disagreement, verbal disputes, and limited theoretical progress.” by arguing instead that disagreement about facts does not entail lack of conceptual understanding."
+        }
+      ]
+    },
+    {
+      "moveId": "con-convergence-outweighed-and-progress-limited",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Some moral convergence is outweighed by broader disagreement and does not establish theoretical fruitfulness.",
+      "warrant": "A few shared judgments coexist with many contested issues, while moral disputes often remain verbal and empirically regressive.",
+      "inference": "Localized agreement does not warrant stance-independent ontology.",
+      "startEvent": 2321,
+      "endEvent": 2474,
+      "sourceSpanSelectionRationale": "Events 2321–2474 begin and end on Darth Arianus's clear floor and retain the stated reason for “Some moral convergence is outweighed by broader disagreement and does not establish theore” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 2321, the D-coded voice continues the Darth Arianus argument about disagreement progress and parsimony through event 2474.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Some moral convergence is outweighed by broader disagreement and does not establish theoretical fruitfulness. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "The move contacts con-parsimony-collapse by advancing the route through its claim that some moral convergence is outweighed by broader disagreement and does not establish theoretical fruitfulness."
+      },
+      "respondsToIds": [
+        "pro-factual-disagreement-does-not-show-conceptual-opacity"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-factual-disagreement-does-not-show-conceptual-opacity",
+          "description": "Answers “Disagreement about facts does not entail lack of conceptual understanding.” by arguing instead that some moral convergence is outweighed by broader disagreement and does not establish theoretical fruitfulness."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-convergence-and-historical-progress",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "disagreement-progress-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Moral convergence and historical changes provide evidence of progress and fruitfulness.",
+      "warrant": "Apollo cites broad condemnation of multiple practices and changes in equality and abolition as examples.",
+      "inference": "Progress and convergence undercut the claim that moral discourse is merely unfruitful verbal dispute.",
+      "startEvent": 2482,
+      "endEvent": 2591,
+      "sourceSpanSelectionRationale": "Events 2482–2591 begin and end on Apollo's clear floor and retain the stated reason for “Moral convergence and historical changes provide evidence of progress and fruitfulness.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 2482, the P-coded voice continues the Apollo argument about disagreement progress and parsimony through event 2591.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Moral convergence and historical changes provide evidence of progress and fruitfulness. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "The move contacts pro-explanatory-evidence by supporting the route through its claim that moral convergence and historical changes provide evidence of progress and fruitfulness."
+      },
+      "respondsToIds": [
+        "con-convergence-outweighed-and-progress-limited"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-convergence-outweighed-and-progress-limited",
+          "description": "Answers “Some moral convergence is outweighed by broader disagreement and does not establish theoretical fruitfulness.” by arguing instead that moral convergence and historical changes provide evidence of progress and fruitfulness."
+        }
+      ]
+    },
+    {
+      "moveId": "con-prediction-not-post-hoc-accommodation",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Listing later improvements is accommodation, not predictive success.",
+      "warrant": "A fruitful theory should specify expectations before observing the data rather than select favorable historical cases afterward.",
+      "inference": "The convergence examples do not by themselves raise realism's probability.",
+      "startEvent": 2645,
+      "endEvent": 2784,
+      "sourceSpanSelectionRationale": "Events 2645–2784 begin and end on Darth Arianus's clear floor and retain the stated reason for “Listing later improvements is accommodation, not predictive success.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 2645, the D-coded voice continues the Darth Arianus argument about disagreement progress and parsimony through event 2784.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Listing later improvements is accommodation, not predictive success. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "The move contacts con-parsimony-collapse by advancing the route through its claim that listing later improvements is accommodation, not predictive success."
+      },
+      "respondsToIds": [
+        "pro-convergence-and-historical-progress"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-convergence-and-historical-progress",
+          "description": "Answers “Moral convergence and historical changes provide evidence of progress and fruitfulness.” by arguing instead that listing later improvements is accommodation, not predictive success."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-evolution-and-utilitarian-predictions",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "disagreement-progress-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Realism can offer probabilistic expectations through evolution and utilitarian accounts.",
+      "warrant": "Evolved cognitive equipment and utilitarian consequences can make convergence on certain judgments more expected.",
+      "inference": "The negative cannot dismiss realism for lacking prediction merely because some evidence was already known.",
+      "startEvent": 2785,
+      "endEvent": 2924,
+      "sourceSpanSelectionRationale": "Events 2785–2924 begin and end on Apollo's clear floor and retain the stated reason for “Realism can offer probabilistic expectations through evolution and utilitarian accounts.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 2785, the P-coded voice continues the Apollo argument about disagreement progress and parsimony through event 2924.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Realism can offer probabilistic expectations through evolution and utilitarian accounts. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "The move contacts pro-explanatory-evidence by supporting the route through its claim that realism can offer probabilistic expectations through evolution and utilitarian accounts."
+      },
+      "respondsToIds": [
+        "con-prediction-not-post-hoc-accommodation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-prediction-not-post-hoc-accommodation",
+          "description": "Answers “Listing later improvements is accommodation, not predictive success.” by arguing instead that realism can offer probabilistic expectations through evolution and utilitarian accounts."
+        }
+      ]
+    },
+    {
+      "moveId": "con-anti-realist-reduction-is-more-parsimonious",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Evolutionary and social evidence is equally explained by stance-dependent appraisal without extra moral properties.",
+      "warrant": "Pain, pleasure, cooperation, and social fitness can be grounded in psychology and communal aims.",
+      "inference": "If anti-realism explains the evidence without an external moral property, moral naturalism adds no needed explanation.",
+      "startEvent": 2989,
+      "endEvent": 3077,
+      "sourceSpanSelectionRationale": "Events 2989–3077 begin and end on Darth Arianus's clear floor and retain the stated reason for “Evolutionary and social evidence is equally explained by stance-dependent appraisal withou” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 2989, the D-coded voice continues the Darth Arianus argument about disagreement progress and parsimony through event 3077.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Evolutionary and social evidence is equally explained by stance-dependent appraisal without extra moral properties. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "The move contacts con-parsimony-collapse by advancing the route through its claim that evolutionary and social evidence is equally explained by stance-dependent appraisal without extra moral properties."
+      },
+      "respondsToIds": [
+        "pro-evolution-and-utilitarian-predictions"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-evolution-and-utilitarian-predictions",
+          "description": "Answers “Realism can offer probabilistic expectations through evolution and utilitarian accounts.” by arguing instead that evolutionary and social evidence is equally explained by stance-dependent appraisal without extra moral properties."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-valence-can-be-stance-independent",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "valence-and-minimal-realism",
+      "moveKind": "constructive",
+      "claim": "Valence facts can ground objective favorability or disfavorability independent of an agent's stance.",
+      "warrant": "Holding a goal fixed, an otherwise identical option without pain is preferable to one with pain.",
+      "inference": "A minimal realist can reduce moral facts to valence while retaining stance-independent truth makers.",
+      "startEvent": 3225,
+      "endEvent": 3306,
+      "sourceSpanSelectionRationale": "Events 3225–3306 begin and end on Apollo's clear floor and retain the stated reason for “Valence facts can ground objective favorability or disfavorability independent of an agent” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 3225, the P-coded voice continues the Apollo argument about valence and minimal realism through event 3306.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Valence facts can ground objective favorability or disfavorability independent of an agent's stance. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "The move contacts pro-realism-truth by supporting the route through its claim that valence facts can ground objective favorability or disfavorability independent of an agent's stance."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "con-minimal-realism-collapses-to-appraiser-relativism",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "valence-and-minimal-realism",
+      "moveKind": "reply",
+      "claim": "The proposed valence account lacks a symmetry breaker from appraiser relativism.",
+      "warrant": "Favorability relations can depend on evolved appraisal while epistemic reasons remain independent and moral reasons remain stance-dependent.",
+      "inference": "Without co-extensional moral facts beyond appraisal, the minimal realist account collapses into relativism.",
+      "startEvent": 3427,
+      "endEvent": 3582,
+      "sourceSpanSelectionRationale": "Events 3427–3582 begin and end on Darth Arianus's clear floor and retain the stated reason for “The proposed valence account lacks a symmetry breaker from appraiser relativism.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 3427, the D-coded voice continues the Darth Arianus argument about valence and minimal realism through event 3582.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: The proposed valence account lacks a symmetry breaker from appraiser relativism. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "The move contacts con-parsimony-collapse by advancing the route through its claim that the proposed valence account lacks a symmetry breaker from appraiser relativism."
+      },
+      "respondsToIds": [
+        "pro-valence-can-be-stance-independent"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-valence-can-be-stance-independent",
+          "description": "Answers “Valence facts can ground objective favorability or disfavorability independent of an agent's stance.” by arguing instead that the proposed valence account lacks a symmetry breaker from appraiser relativism."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-mindless-world-conditional-challenge",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "moveKind": "constructive",
+      "claim": "A moral conditional can appear true even in a world with no actual minds or stances.",
+      "warrant": "Apollo stipulates a mindless world and asks whether a conditional about agents, if they existed, retains moral truth.",
+      "inference": "If such a proposition can be true, moral facts need not depend on actual stances.",
+      "startEvent": 3583,
+      "endEvent": 3657,
+      "sourceSpanSelectionRationale": "Events 3583–3657 begin and end on Apollo's clear floor and retain the stated reason for “A moral conditional can appear true even in a world with no actual minds or stances.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 3583, the P-coded voice continues the Apollo argument about mindless worlds and closing burdens through event 3657.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: A moral conditional can appear true even in a world with no actual minds or stances. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "The move contacts pro-realism-truth by supporting the route through its claim that a moral conditional can appear true even in a world with no actual minds or stances."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "con-truth-makers-require-minds",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "moveKind": "reply",
+      "claim": "Without minds, the proposed moral conditional is not true on Arianus's semantics.",
+      "warrant": "Moral sentences require truth makers involving desires, valences, or stances; absent those, the proposition lacks the needed basis.",
+      "inference": "The mindless-world case does not force stance-independent realism.",
+      "startEvent": 3658,
+      "endEvent": 3668,
+      "sourceSpanSelectionRationale": "Events 3658–3668 begin and end on Darth Arianus's clear floor and retain the stated reason for “Without minds, the proposed moral conditional is not true on Arianus's semantics.” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 3658, the D-coded voice continues the Darth Arianus argument about mindless worlds and closing burdens through event 3668.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: Without minds, the proposed moral conditional is not true on Arianus's semantics. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "The move contacts con-realism-false by advancing the route through its claim that without minds, the proposed moral conditional is not true on arianus's semantics."
+      },
+      "respondsToIds": [
+        "pro-mindless-world-conditional-challenge"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-mindless-world-conditional-challenge",
+          "description": "Answers “A moral conditional can appear true even in a world with no actual minds or stances.” by arguing instead that without minds, the proposed moral conditional is not true on arianus's semantics."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-conscious-nonhuman-intuition",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "moveKind": "reply",
+      "claim": "Ordinary judgment condemns harm to conscious nonhumans even if they are not biologically human.",
+      "warrant": "The nonhumans are stipulated to have experiences and be epistemically indiscernible from humans apart from taxonomy.",
+      "inference": "This intuition pressures a semantics tied specifically to human minds or conventions.",
+      "startEvent": 3669,
+      "endEvent": 3851,
+      "sourceSpanSelectionRationale": "Events 3669–3851 begin and end on Apollo's clear floor and retain the stated reason for “Ordinary judgment condemns harm to conscious nonhumans even if they are not biologically h” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 3669, the P-coded voice continues the Apollo argument about mindless worlds and closing burdens through event 3851.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 2,
+      "importanceRationale": "Importance 2: Ordinary judgment condemns harm to conscious nonhumans even if they are not biologically human. This supports a distinct subsidiary step in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "The move contacts pro-semantic-coherence by supporting the route through its claim that ordinary judgment condemns harm to conscious nonhumans even if they are not biologically human."
+      },
+      "respondsToIds": [
+        "con-truth-makers-require-minds"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-truth-makers-require-minds",
+          "description": "Answers “Without minds, the proposed moral conditional is not true on Arianus's semantics.” by arguing instead that ordinary judgment condemns harm to conscious nonhumans even if they are not biologically human."
+        }
+      ]
+    },
+    {
+      "moveId": "con-desire-semantics-handles-nonhumans",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "moveKind": "reply",
+      "claim": "A desire- and appraisal-based semantics can apply to conscious nonhumans without positing stance-independent morality.",
+      "warrant": "The case includes desires, pain, and disapproval that can ground evaluative language even when no humans exist.",
+      "inference": "The intuition is compatible with anti-realism and does not uniquely support realism.",
+      "startEvent": 3715,
+      "endEvent": 3799,
+      "sourceSpanSelectionRationale": "Events 3715–3799 begin and end on Darth Arianus's clear floor and retain the stated reason for “A desire- and appraisal-based semantics can apply to conscious nonhumans without positing ” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 3715, the D-coded voice continues the Darth Arianus argument about mindless worlds and closing burdens through event 3799.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: A desire- and appraisal-based semantics can apply to conscious nonhumans without positing stance-independent morality. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "The move contacts con-realism-false by advancing the route through its claim that a desire- and appraisal-based semantics can apply to conscious nonhumans without positing stance-independent morality."
+      },
+      "respondsToIds": [
+        "pro-conscious-nonhuman-intuition"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-conscious-nonhuman-intuition",
+          "description": "Answers “Ordinary judgment condemns harm to conscious nonhumans even if they are not biologically human.” by arguing instead that a desire- and appraisal-based semantics can apply to conscious nonhumans without positing stance-independent morality."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-possibility-undercuts-incoherence-claim",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "moveKind": "reply",
+      "claim": "A probabilistic emotive interpretation concedes logical possibility and cannot establish that realism is incoherent.",
+      "warrant": "If ordinary judgments might refer to stance-independent facts, the claim that realism violates both coherence disjuncts is not secured.",
+      "inference": "The negative must separate a likelihood case from a necessity claim.",
+      "startEvent": 4045,
+      "endEvent": 4091,
+      "sourceSpanSelectionRationale": "Events 4045–4091 begin and end on Apollo's clear floor and retain the stated reason for “A probabilistic emotive interpretation concedes logical possibility and cannot establish t” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 4045, the P-coded voice continues the Apollo argument about mindless worlds and closing burdens through event 4091.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: A probabilistic emotive interpretation concedes logical possibility and cannot establish that realism is incoherent. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "The move contacts pro-realism-truth by supporting the route through its claim that a probabilistic emotive interpretation concedes logical possibility and cannot establish that realism is incoherent."
+      },
+      "respondsToIds": [
+        "con-desire-semantics-handles-nonhumans"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-desire-semantics-handles-nonhumans",
+          "description": "Answers “A desire- and appraisal-based semantics can apply to conscious nonhumans without positing stance-independent morality.” by arguing instead that a probabilistic emotive interpretation concedes logical possibility and cannot establish that realism is incoherent."
+        }
+      ]
+    },
+    {
+      "moveId": "con-probability-test-is-internal-to-pro-standard",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "moveKind": "reply",
+      "claim": "The probability comparison is an internal test using Apollo's standards, not a concession in Arianus's own necessity case.",
+      "warrant": "Calling an act weird is more naturally explained by desires and emotive attitudes than stance-independent normativity.",
+      "inference": "The intuition does not raise realism's probability and creates no contradiction in the negative position.",
+      "startEvent": 4092,
+      "endEvent": 4142,
+      "sourceSpanSelectionRationale": "Events 4092–4142 begin and end on Darth Arianus's clear floor and retain the stated reason for “The probability comparison is an internal test using Apollo's standards, not a concession ” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 4092, the D-coded voice continues the Darth Arianus argument about mindless worlds and closing burdens through event 4142.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: The probability comparison is an internal test using Apollo's standards, not a concession in Arianus's own necessity case. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "The move contacts con-realism-false by advancing the route through its claim that the probability comparison is an internal test using apollo's standards, not a concession in arianus's own necessity case."
+      },
+      "respondsToIds": [
+        "pro-possibility-undercuts-incoherence-claim"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-possibility-undercuts-incoherence-claim",
+          "description": "Answers “A probabilistic emotive interpretation concedes logical possibility and cannot establish that realism is incoherent.” by arguing instead that the probability comparison is an internal test using apollo's standards, not a concession in arianus's own necessity case."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-final-coherence-recap",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "mindless-worlds-and-closing-burdens",
+      "moveKind": "reply",
+      "claim": "The negative never derives both desert limbs and its motivation semantics conflicts with ordinary usage.",
+      "warrant": "Apollo reconnects the explicit-contradiction demand with the transparency and convergence arguments.",
+      "inference": "The classical-logic and conventional-language paths therefore do not establish realism's incoherence.",
+      "startEvent": 4403,
+      "endEvent": 4516,
+      "sourceSpanSelectionRationale": "Events 4403–4516 begin and end on Apollo's clear floor and retain the stated reason for “The negative never derives both desert limbs and its motivation semantics conflicts with o” without adjacent repetition or cross-talk.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "At event 4403, the P-coded voice continues the Apollo argument about mindless worlds and closing burdens through event 4516.",
+      "audioVerificationReason": "No residual ownership uncertainty is indicated for this clear single-speaker span.",
+      "importance": 3,
+      "importanceRationale": "Importance 3: The negative never derives both desert limbs and its motivation semantics conflicts with ordinary usage. This directly controls a principal burden in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "The move contacts pro-realism-truth by supporting the route through its claim that the negative never derives both desert limbs and its motivation semantics conflicts with ordinary usage."
+      },
+      "respondsToIds": [
+        "con-probability-test-is-internal-to-pro-standard"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-probability-test-is-internal-to-pro-standard",
+          "description": "Answers “The probability comparison is an internal test using Apollo's standards, not a concession in Arianus's own necessity case.” by arguing instead that the negative never derives both desert limbs and its motivation semantics conflicts with ordinary usage."
+        }
+      ]
+    }
+  ],
+  "coverageAudit": [
+    {
+      "startEvent": 0,
+      "endEvent": 34,
+      "selectedMoveIds": [],
+      "rationale": "Recording setup and Apollo's framing introduce the motion and burden question but do not yet supply a complete load-bearing argument."
+    },
+    {
+      "startEvent": 35,
+      "endEvent": 458,
+      "selectedMoveIds": [
+        "con-desert-incoherence-outline",
+        "pro-demands-explicit-contradiction",
+        "con-states-desert-grounding-pair",
+        "pro-distinguishes-epistemic-and-moral-norms",
+        "con-rules-make-justification-normative"
+      ],
+      "rationale": "The opening establishes the desert incoherence claim, the demand for explicit contradictory limbs, and the extended clarification of normative rule guidance; broken and illustrative clauses are omitted."
+    },
+    {
+      "startEvent": 459,
+      "endEvent": 918,
+      "selectedMoveIds": [
+        "pro-majority-motivation-counterexample",
+        "con-community-norms-block-motivation-case"
+      ],
+      "rationale": "The motivation and community-norm exchange is represented by the clear majority case and reply; the extended quarrel, overlaps, and connection check are excluded."
+    },
+    {
+      "startEvent": 919,
+      "endEvent": 1984,
+      "selectedMoveIds": [
+        "pro-bachelor-analogy-for-semantic-expectation",
+        "con-moral-concepts-less-transparent",
+        "pro-general-transparency-induction"
+      ],
+      "rationale": "The bachelor analogy, opacity answer, and general-transparency induction capture this repeated round; disconnected repetitions and unresolved talk-over are omitted."
+    },
+    {
+      "startEvent": 1985,
+      "endEvent": 2474,
+      "selectedMoveIds": [
+        "con-opacity-from-disagreement-and-verbal-disputes",
+        "pro-factual-disagreement-does-not-show-conceptual-opacity",
+        "con-convergence-outweighed-and-progress-limited"
+      ],
+      "rationale": "The disagreement, verbal-dispute, conceptual-versus-factual distinction, and convergence reply are all represented without the disclaimed personal illustration."
+    },
+    {
+      "startEvent": 2475,
+      "endEvent": 2988,
+      "selectedMoveIds": [
+        "pro-convergence-and-historical-progress",
+        "con-prediction-not-post-hoc-accommodation",
+        "pro-evolution-and-utilitarian-predictions"
+      ],
+      "rationale": "After the brief charger handoff, the progress examples, accommodation objection, and proposed predictive resources form a complete paired exchange."
+    },
+    {
+      "startEvent": 2989,
+      "endEvent": 3426,
+      "selectedMoveIds": [
+        "con-anti-realist-reduction-is-more-parsimonious",
+        "pro-valence-can-be-stance-independent"
+      ],
+      "rationale": "The anti-realist evolutionary reduction and Apollo's stance-independent valence alternative capture the local explanatory contrast; repeated parsimony recaps are not separate moves."
+    },
+    {
+      "startEvent": 3427,
+      "endEvent": 3582,
+      "selectedMoveIds": [
+        "con-minimal-realism-collapses-to-appraiser-relativism"
+      ],
+      "rationale": "Arianus develops the distinct collapse objection; Apollo's short clarifications are incorporated as context rather than duplicated as another move."
+    },
+    {
+      "startEvent": 3583,
+      "endEvent": 3857,
+      "selectedMoveIds": [
+        "pro-mindless-world-conditional-challenge",
+        "con-truth-makers-require-minds",
+        "pro-conscious-nonhuman-intuition",
+        "con-desire-semantics-handles-nonhumans"
+      ],
+      "rationale": "Both counterfactual cases and the separate answers are retained, while mixed interruptions and graphic phrasing are not featured."
+    },
+    {
+      "startEvent": 3858,
+      "endEvent": 4044,
+      "selectedMoveIds": [],
+      "rationale": "This interval substantially repeats the collapse and weirdness dispute amid cross-talk; the later clear turns supply the assessable versions."
+    },
+    {
+      "startEvent": 4045,
+      "endEvent": 4142,
+      "selectedMoveIds": [
+        "pro-possibility-undercuts-incoherence-claim",
+        "con-probability-test-is-internal-to-pro-standard"
+      ],
+      "rationale": "The later distinct turns preserve Apollo's possibility inference and Arianus's internal-probability-test response without relying on the broken overlap."
+    },
+    {
+      "startEvent": 4143,
+      "endEvent": 4402,
+      "selectedMoveIds": [],
+      "rationale": "Turn-taking dispute is followed by extended recapitulation of the nonhuman, emotive, and collapse arguments already selected; Arianus's effective closing is accounted for as a return rather than a duplicate row."
+    },
+    {
+      "startEvent": 4403,
+      "endEvent": 4516,
+      "selectedMoveIds": [
+        "pro-final-coherence-recap"
+      ],
+      "rationale": "Apollo's closing recap is retained for its synthesis of the contradiction and semantic burdens; evaluative rhetoric and the inconsistent polarity are disregarded."
+    }
+  ],
+  "speakerAttributionReview": {
+    "method": "Attribution follows clear P/D floor codes, direct address, and continuity across handoffs; mixed M spans and excluded X intervals are not used for ownership.",
+    "handoffs": "The selected moves begin and end on clear single-speaker turns. Connection checks, server-mute disputes, and third-voice logistics remain outside selected spans.",
+    "mixedSpans": "Mixed spans were tested in the motivation dispute and late weirdness exchange; their overlapping words were excluded in favor of later clear restatements.",
+    "residualUncertainty": "No selected move has residual attribution uncertainty; audio verification remains appropriate for any later quotation production."
+  },
+  "selectionBalanceAudit": {
+    "thresholds": {
+      "totalAbsoluteDifference": 3,
+      "sectionAbsoluteDifference": 2
+    },
+    "totals": {
+      "pro": 13,
+      "con": 13,
+      "absoluteDifference": 0
+    },
+    "sections": [
+      {
+        "sectionId": "coherence-and-desert",
+        "pro": 2,
+        "con": 3,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "convention-and-transparency",
+        "pro": 3,
+        "con": 2,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "disagreement-progress-and-parsimony",
+        "pro": 3,
+        "con": 4,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "valence-and-minimal-realism",
+        "pro": 1,
+        "con": 1,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "mindless-worlds-and-closing-burdens",
+        "pro": 4,
+        "con": 3,
+        "absoluteDifference": 1
+      }
+    ],
+    "rationaleRequired": false,
+    "rationale": "Selections are numerically balanced overall and no section reaches the stated asymmetry threshold."
+  },
+  "publicationCapacityAudit": {
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "sections": [
+      {
+        "sectionId": "coherence-and-desert",
+        "pro": 2,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "All rows are ordinary selections below the per-side maximum."
+      },
+      {
+        "sectionId": "convention-and-transparency",
+        "pro": 3,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "All rows are ordinary selections below the per-side maximum."
+      },
+      {
+        "sectionId": "disagreement-progress-and-parsimony",
+        "pro": 3,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "The fourth con row is distinct and nonmergeable: it advances a separate parsimony reduction after the opacity, convergence, and prediction exchanges."
+      },
+      {
+        "sectionId": "valence-and-minimal-realism",
+        "pro": 1,
+        "con": 1,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "All rows are ordinary selections below the per-side maximum."
+      },
+      {
+        "sectionId": "mindless-worlds-and-closing-burdens",
+        "pro": 4,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "The fourth pro row is distinct and nonmergeable: the final recap independently synthesizes the opening contradiction burden after the mindless-world, nonhuman, and possibility arguments."
+      }
+    ],
+    "allSectionsWithinCapacity": true,
+    "allFourthRowsPreauthorized": true
+  }
+}

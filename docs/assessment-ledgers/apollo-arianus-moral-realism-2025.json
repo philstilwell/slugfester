@@ -1,0 +1,988 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "326",
+  "debateId": "apollo-arianus-moral-realism-2025",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/captions.srv3.xml",
+      "sha256": "476dce68cd05f9751e8bfe8c7bb1712d17d97bbc23eb6549e93ac60ac7f80f8f",
+      "bytes": 1116087
+    },
+    "events": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/events.json",
+      "sha256": "24c9ac8c333f6d917db57b8b47d09425cb100b538fa3463df24fb9194611cdf4",
+      "bytes": 485720
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/transcript.txt",
+      "sha256": "b74a65e7e1fd422c8b28c4b3e50a2961e5e6dfcf5f4aecd85d8b38ab8b721d67",
+      "bytes": 207326
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/manifest.json",
+      "sha256": "17a4c304cd97eb1b8a272ccd3a57976b018e290476303599fd79588ec52ec1d6",
+      "bytes": 966
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/authorization.json",
+      "sha256": "90be4991fcfc3020b82c7b1241603fd3b5572fc8e4d0db9f1dafe88bb689e74b",
+      "bytes": 3681
+    },
+    "baseline": {
+      "path": ".assessment-cache/baseline-compatibility/run.json",
+      "sha256": "370417158914a605a4ba28a2bf4dd04590fbb5a08e67f38fec8a9ef41eb0b38a",
+      "bytes": 3576
+    },
+    "readiness": {
+      "path": ".assessment-cache/ready.json",
+      "sha256": "2d1e742fcfecf637c0c52843b15bed7f81f01bdad081832637c00b4d78edb850",
+      "bytes": 1252
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/intake-current.json",
+      "sha256": "20c8f9e5a3345e61b31f8a2b3cc0789e7b78cd6a1e9096474a1e392e67de7e46",
+      "bytes": 205
+    },
+    "allocation": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/allocation.json",
+      "sha256": "8de6b12e04f289480bfc27453184f387d07daf7f7a38aa59cc5248a49f3a0bf2",
+      "bytes": 210
+    },
+    "transcriptCheck": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/integrity.json",
+      "sha256": "13696fc4cd428cd68f2e5d35d5c9a16b755aa12f7585627c2403e2d8f4515921",
+      "bytes": 1380
+    },
+    "riskMap": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/risk-map.json",
+      "sha256": "582d2f4a58a8e2454a83c5ddb915c098cf9675d0db4d5661f3d1ef6483e8be8e",
+      "bytes": 2976
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/full-indexed-transcript.txt",
+      "sha256": "54ac3b89443b074c01c8e82cb01e5bc4ece1ed7dce7dd15373745539494c0131",
+      "bytes": 267446
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/assessment-source-notes.md",
+      "sha256": "8e59a53b52a0440f71fff7892761d3d0cdff00f8c93eae9e22c90c51c10a486b",
+      "bytes": 8385
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/source-lock.json",
+      "sha256": "fd58cde583ce3ae9be20d50e29627ea4a86d3b21a8aa7d6bc91860a18e0c4d56",
+      "bytes": 16766
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/reader-scope-disclosure.json",
+      "sha256": "5f6f394926ab4642a6968df8c9012060f527308ce365f888ffa8348a2a35705a",
+      "bytes": 14077
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/caption-integrity-review.json",
+      "sha256": "9cc1efebdd420b3439032849a4d832ab27b1b3c848f9835cfe9020c4230d2f68",
+      "bytes": 3242
+    },
+    "intervalReview": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/interval-review.json",
+      "sha256": "e8d6b4e5bf6e684cd720e226d5e3bb373a63f21c86292d5ac4dee34705363454",
+      "bytes": 14663
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/authorization.json",
+      "sha256": "90be4991fcfc3020b82c7b1241603fd3b5572fc8e4d0db9f1dafe88bb689e74b",
+      "bytes": 3681
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/manifest.json",
+      "sha256": "44f46f2307c15108d61ec5bf0fd9c324eab1632ff5d74c273fee6175834866d6",
+      "bytes": 10517
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/source-lock.json",
+      "sha256": "fd58cde583ce3ae9be20d50e29627ea4a86d3b21a8aa7d6bc91860a18e0c4d56",
+      "bytes": 16766
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/inventory/inventory.json",
+      "sha256": "18b9a9ff07908f2c508da5a16c9049a19b4ff8432029f7917ee1cb43b9668df2",
+      "bytes": 175852
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/judgments/judgment-packet.json",
+      "sha256": "ca35da7a4111b690da7a25550085c7f804f425015108747b5e849a2b6a5b8b04",
+      "bytes": 4869
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/judgments/execution.json",
+      "sha256": "7230c9f74b18ef73a255b13e9f5a4c0422a8fe777254e552b0b1454ef71ecbb1",
+      "bytes": 6163
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/judgments/pass-a/output.json",
+      "sha256": "397cf7661da6e878e79717e6517ddae6d509af0384738528d309d3de18dc7891",
+      "bytes": 60708
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/judgments/pass-b/output.json",
+      "sha256": "a665e2e17953ff4af6b7a166edc28246e4ac0ba418ff41123a6aa3af851f787c",
+      "bytes": 51107
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/disagreements/disagreements.json",
+      "sha256": "3e4ca41a4511e2eaeb7727075963a868ae000458af51bc7a023bfde88ae4d08d",
+      "bytes": 14634
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/audio/audio-verification.json",
+      "sha256": "df7b4180b4f08b835d6b89d4a9ded0b48537861f69fada762bff986f1b63b2af",
+      "bytes": 2364
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/adjudication/packet.json",
+      "sha256": "c2b92beb8c5b8e4899eb512f1f408a27d2dfb1534110210480bdbfed56d9d52c",
+      "bytes": 42664
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/adjudication/output.json",
+      "sha256": "10c0f0b476785c0977efcb37e1b1a549e177a9f49dffddb180984cb527f15653",
+      "bytes": 6723
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/final-ledger/final-ledger.json",
+      "sha256": "3218408927f2ae5a6442c833d1239ba80c0cb72698a01a8ac9f81e9dfb3b6082",
+      "bytes": 378288
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/score-pass/input.json",
+      "sha256": "b93df0c79ca898ea41d88be9bb6adb977f3d7fb52d57402b11eb1043efdcb33d",
+      "bytes": 952
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/score-pass/output.json",
+      "sha256": "07b73d62c560cfbae3616b531b8059882cf5985342710048aab6e1e85d5cc0ee",
+      "bytes": 23862
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/score-pass/attestation.json",
+      "sha256": "88622c8e05801e75e9c0089a36be4e1043cd52b7e73669ce90fa2eeab3e1904c",
+      "bytes": 820
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/publication/output.json",
+      "sha256": "7fdcea1b91fc62682149edc6675aa825ad565b60712f9e5c0e8beb1949ad8560",
+      "bytes": 82064
+    },
+    "events": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/events.json",
+      "sha256": "24c9ac8c333f6d917db57b8b47d09425cb100b538fa3463df24fb9194611cdf4",
+      "bytes": 485720
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/transcript.txt",
+      "sha256": "b74a65e7e1fd422c8b28c4b3e50a2961e5e6dfcf5f4aecd85d8b38ab8b721d67",
+      "bytes": 207326
+    },
+    "publicationContentParityAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/publication/content-parity-audit.json",
+      "sha256": "064562e423d8777cb28db99aaf5ce77ebf144c213507daf4e3ff091cbcb86ec2",
+      "bytes": 6225
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/publication/correction-rhetorical-tags.json",
+      "sha256": "2c6eadb3903d38a3ee87c68ce13ea53e0c1cdc6b562a006b4748a51e1219cdde",
+      "bytes": 2955
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "668dad9bfa795fee9aad7602cdf631218adc5b60e86a4a93e559a832a113cbfe",
+      "bytes": 22877
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "040d2e0b688bbd0018ecacf697bfff8c7ca7e1f13207b17ce46471a20ee3ba5b",
+      "bytes": 5757
+    },
+    "postRhetoricalTagRendering": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/rendering/post-rhetorical-tag-audit.json",
+      "sha256": "c9c88b87417fd05f1d254776f3dcdab1effc166795eafbabb77bbb35e5979853",
+      "bytes": 2604
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "326",
+    "debateId": "apollo-arianus-moral-realism-2025",
+    "sections": [
+      {
+        "sectionId": "coherence-and-desert",
+        "title": "Coherence and the desert pair",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "pro-demands-the-alleged-contradiction",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 91,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 85
+                },
+                "score": 87
+              }
+            ]
+          },
+          "con": {
+            "score": 74,
+            "moves": [
+              {
+                "moveId": "con-desert-and-probability-outline",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 55,
+                  "responsiveness": 80,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 81
+                },
+                "score": 72
+              },
+              {
+                "moveId": "con-logic-and-language-coherence-test",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 80,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 72,
+                  "calibrationCharity": 75
+                },
+                "score": 72
+              },
+              {
+                "moveId": "con-states-desert-grounded-pair",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 59,
+                  "responsiveness": 88,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 83
+                },
+                "score": 75
+              },
+              {
+                "moveId": "con-distinguishes-belief-merit-from-action-merit",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 81,
+                  "relevanceBurden": 73,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 80
+                },
+                "score": 77
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "normativity-motivation-and-convention",
+        "title": "Normativity, motivation, and convention",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 80,
+            "moves": [
+              {
+                "moveId": "pro-separates-justification-from-epistemic-ought",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 85,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 85
+                },
+                "score": 79
+              },
+              {
+                "moveId": "pro-tests-majority-motivation-against-moral-judgment",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 87,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 75
+                },
+                "score": 80
+              }
+            ]
+          },
+          "con": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "con-justification-rules-supply-normativity",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 86,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 81
+                },
+                "score": 79
+              },
+              {
+                "moveId": "con-reduces-motivational-guidance-to-hypothetical-norms",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 80,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 80
+                },
+                "score": 76
+              },
+              {
+                "moveId": "con-separates-private-motivation-from-communal-convention",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 85,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 83
+                },
+                "score": 81
+              },
+              {
+                "moveId": "con-keeps-community-and-agent-standards-distinct",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 76,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 83
+                },
+                "score": 78
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "definitions-exceptions-and-parsimony",
+        "title": "Definitions, exceptions, and parsimony",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 79,
+            "moves": [
+              {
+                "moveId": "pro-bachelor-analogy-for-semantic-expectation",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 86,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 79
+                },
+                "score": 80
+              },
+              {
+                "moveId": "pro-contested-application-not-bare-definition",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 89,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 83
+                },
+                "score": 84
+              },
+              {
+                "moveId": "pro-inductive-cost-of-moral-opacity-exception",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 84,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 69
+                },
+                "score": 74
+              },
+              {
+                "moveId": "pro-necessary-posits-are-not-excess-cost",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 66,
+                  "responsiveness": 84,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 77
+                },
+                "score": 78
+              }
+            ]
+          },
+          "con": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "con-denies-symmetry-with-transparent-bachelor-concept",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 85,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 82
+                },
+                "score": 79
+              },
+              {
+                "moveId": "con-conceptual-criterion-is-not-circular-argument",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 71,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 67
+                },
+                "score": 73
+              },
+              {
+                "moveId": "con-opacity-does-not-by-itself-add-theoretical-kinds",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 87,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 82
+                },
+                "score": 81
+              },
+              {
+                "moveId": "con-constructivism-avoids-external-mathematical-facts",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 85,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 77
+                },
+                "score": 78
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "disagreement-convergence-and-progress",
+        "title": "Disagreement, convergence, and progress",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "pro-factual-disagreement-can-use-clear-concepts",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 88,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 83
+                },
+                "score": 84
+              },
+              {
+                "moveId": "pro-convergence-and-primitivity-undercut-opacity",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 87,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 81
+                },
+                "score": 80
+              },
+              {
+                "moveId": "pro-offers-moral-change-as-conditional-progress-evidence",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 86,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 78
+                },
+                "score": 78
+              },
+              {
+                "moveId": "pro-disputes-relative-weight-of-disagreement",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 87,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 84
+                },
+                "score": 80
+              }
+            ]
+          },
+          "con": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "con-verbal-dispute-supports-moral-opacity",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 82,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 77,
+                  "calibrationCharity": 72
+                },
+                "score": 76
+              },
+              {
+                "moveId": "con-some-convergence-does-not-outweigh-disagreement",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 87,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 83
+                },
+                "score": 77
+              },
+              {
+                "moveId": "con-adds-limited-progress-to-verbal-dispute",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 88,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 82
+                },
+                "score": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "prediction-reduction-and-realist-difference",
+        "title": "Prediction, reduction, and the realist difference",
+        "weightPercent": 18,
+        "sides": {
+          "pro": {
+            "score": 74,
+            "moves": [
+              {
+                "moveId": "pro-evolutionary-access-can-expect-convergence",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 56,
+                  "responsiveness": 86,
+                  "relevanceBurden": 77,
+                  "precisionClarity": 74,
+                  "calibrationCharity": 75
+                },
+                "score": 73
+              },
+              {
+                "moveId": "pro-utilitarian-and-nonnovel-evidence-replies",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 71,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 82,
+                  "relevanceBurden": 75,
+                  "precisionClarity": 68,
+                  "calibrationCharity": 65
+                },
+                "score": 71
+              },
+              {
+                "moveId": "pro-valence-can-ground-objective-disfavor",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 86,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 87
+                },
+                "score": 77
+              },
+              {
+                "moveId": "pro-identifies-independent-reasons-with-normative-facts",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 81,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 81
+                },
+                "score": 75
+              }
+            ]
+          },
+          "con": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "con-distinguishes-prediction-from-accommodation",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 90,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 82
+                },
+                "score": 84
+              },
+              {
+                "moveId": "con-novelty-primary-not-exclusive",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 90,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 88
+                },
+                "score": 83
+              },
+              {
+                "moveId": "con-stance-dependent-reduction-explains-evolutionary-data",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 90,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 87
+                },
+                "score": 83
+              },
+              {
+                "moveId": "con-collapse-depends-on-appraisal-grounding",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 88,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 87
+                },
+                "score": 82
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "counterfactual-truth-and-nonhumans",
+        "title": "Counterfactual truth and conscious nonhumans",
+        "weightPercent": 13,
+        "sides": {
+          "pro": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "pro-mindless-world-presents-two-truth-horns",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 86,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 85
+                },
+                "score": 82
+              },
+              {
+                "moveId": "pro-conscious-nonhuman-consequence-challenge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 85,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 74
+                },
+                "score": 79
+              },
+              {
+                "moveId": "pro-film-case-tests-species-restriction",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 87,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 86
+                },
+                "score": 82
+              }
+            ]
+          },
+          "con": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "con-mindless-conditional-is-not-true",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 89,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 83
+                },
+                "score": 80
+              },
+              {
+                "moveId": "con-nonhuman-desires-can-support-evaluative-language",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 88,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 84
+                },
+                "score": 81
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "possibility-severity-and-final-burdens",
+        "title": "Possibility, severity, and final burdens",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 80,
+            "moves": [
+              {
+                "moveId": "pro-infers-possibility-from-probabilistic-language",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 68,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 65,
+                  "relevanceBurden": 75,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 52
+                },
+                "score": 67
+              },
+              {
+                "moveId": "pro-distinguishes-facts-about-worlds-from-their-contents",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 89,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 83
+                },
+                "score": 83
+              },
+              {
+                "moveId": "pro-severity-and-impact-distinguish-moral-condemnation",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 87,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 81
+                },
+                "score": 81
+              },
+              {
+                "moveId": "pro-closing-denies-derivation-of-both-limbs",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 88,
+                  "responsiveness": 91,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 86
+                },
+                "score": 90
+              }
+            ]
+          },
+          "con": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "con-weirdness-likely-expresses-emotive-attitude",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 84,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 82
+                },
+                "score": 77
+              },
+              {
+                "moveId": "con-probability-test-is-internal-not-concession",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 93,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 87
+                },
+                "score": 88
+              },
+              {
+                "moveId": "con-grants-severity-difference-but-keeps-emotive-grounding",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 90,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 88
+                },
+                "score": 83
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 80.04,
+        "burdenCompletionAdjustment": 0,
+        "score": 80
+      },
+      "con": {
+        "weightedSectionMean": 79.33,
+        "burdenCompletionAdjustment": 0,
+        "score": 79
+      }
+    },
+    "winner": "pro",
+    "winningMargin": 1,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0.25,
+      "maximumDistance": 1,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 46,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, local checks of the original audio and subscription reviews cost $0 extra. Estimate any new transcription before use. No paid calls or automatic retries planned."
+  },
+  "authorizedAt": "2026-12-20T23:18:51.207Z",
+  "userAuthorization": "Phil requested processing of https://www.youtube.com/watch?v=dyi0z7VakK8 using Apollo in this debate chat, with other work left undisturbed.",
+  "repositoryBaseline": {
+    "head": "44219b69e935ec76211f627e7a1cea0892394734",
+    "originMain": "44219b69e935ec76211f627e7a1cea0892394734",
+    "branch": "codex/debate-dyi0z7VakK8",
+    "workingCopyRoot": "/private/tmp/slugfester-dyi0z7VakK8.kohxGcEn",
+    "cleanBeforeBranch": true,
+    "initialIntakeRevision": "44219b69e935ec76211f627e7a1cea0892394734",
+    "preservationNote": "Separate checkout at verified upstream with existing profiles. No changes to another run."
+  },
+  "identity": {
+    "debateNumber": "326",
+    "debateId": "apollo-arianus-moral-realism-2025",
+    "videoId": "dyi0z7VakK8",
+    "title": "Apollo vs Darth Arianus — Is Moral Realism True? (2025)",
+    "label": "Moral realism",
+    "motion": "Is moral realism true?",
+    "pro": {
+      "speaker": "Apollo",
+      "position": "Moral realism is true"
+    },
+    "con": {
+      "speaker": "Darth Arianus",
+      "position": "Moral realism is false"
+    },
+    "eventYear": 2025,
+    "canonicalUrl": "https://www.youtube.com/watch?v=dyi0z7VakK8",
+    "sourceTitle": "Apollo vs Arianus | Meta-Ethics Debate (Pt 1)",
+    "topicCategory": "morality-ethics",
+    "dyadic": true,
+    "originalRecordingDyadic": true
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-326",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/apollo-arianus-moral-realism-2025.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/apollo-arianus-moral-realism-2025.js",
+    "generated site output for this addition"
+  ]
+}

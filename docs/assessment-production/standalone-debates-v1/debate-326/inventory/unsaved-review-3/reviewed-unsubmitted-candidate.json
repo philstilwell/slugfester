@@ -1,0 +1,1861 @@
+{
+  "motion": "Is moral realism true?",
+  "routes": [
+    {
+      "side": "pro",
+      "speaker": "Apollo",
+      "bridges": [
+        {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "description": "Show that stance-independent moral facts are coherent and better supported than their denial."
+        },
+        {
+          "bridgeId": "pro-semantic-coherence",
+          "tier": "central",
+          "description": "Show that ordinary moral language and intuitions fit stance-independent normativity better than motivation-indexed semantics."
+        },
+        {
+          "bridgeId": "pro-explanatory-evidence",
+          "tier": "subsidiary",
+          "description": "Show that convergence, progress, and valence evidence are expected if moral realism is true."
+        }
+      ]
+    },
+    {
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "bridges": [
+        {
+          "bridgeId": "con-realism-false",
+          "tier": "motion",
+          "description": "Show that moral realism is incoherent or less plausible than an anti-realist account."
+        },
+        {
+          "bridgeId": "con-semantic-opacity",
+          "tier": "central",
+          "description": "Show that moral concepts are opaque and convention-dependent rather than tracking stance-independent facts."
+        },
+        {
+          "bridgeId": "con-parsimony-collapse",
+          "tier": "subsidiary",
+          "description": "Show that anti-realism explains moral practice with fewer commitments and that minimal realism collapses into appraisal relativism."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "coherence-and-normative-meaning",
+      "title": "Coherence, desert, and normative meaning",
+      "weightPercent": 17,
+      "rationale": "Covers the announced incoherence test, proposed desert pair, and the early dispute over what makes guidance normative."
+    },
+    {
+      "sectionId": "motivation-and-conventional-use",
+      "title": "Motivation and conventional moral use",
+      "weightPercent": 13,
+      "rationale": "Tests agent-relative and communal motivation against expected ordinary judgments."
+    },
+    {
+      "sectionId": "definitions-exceptions-and-parsimony",
+      "title": "Definitions, exceptions, and parsimony",
+      "weightPercent": 14,
+      "rationale": "Separates definition from contested application and compares opacity with theoretical cost."
+    },
+    {
+      "sectionId": "disagreement-progress-and-prediction",
+      "title": "Disagreement, convergence, and progress",
+      "weightPercent": 16,
+      "rationale": "Compares factual and verbal disagreement with convergence and alleged moral progress."
+    },
+    {
+      "sectionId": "prediction-and-evidential-fit",
+      "title": "Prediction and evidential fit",
+      "weightPercent": 13,
+      "rationale": "Distinguishes accommodation, novelty, and rival probability-raising explanations."
+    },
+    {
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "title": "Reduction, valence, and counterfactual truth",
+      "weightPercent": 15,
+      "rationale": "Tests appraisal reduction, minimal realism, and truth conditions in worlds without human minds."
+    },
+    {
+      "sectionId": "possibility-severity-and-final-burdens",
+      "title": "Possibility, severity, and final burdens",
+      "weightPercent": 12,
+      "rationale": "Covers the late internal probability dispute, differences in evaluative impact, and the closing derivation objection."
+    }
+  ],
+  "moves": [
+    {
+      "moveId": "con-desert-and-probability-outline",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "coherence-and-normative-meaning",
+      "moveKind": "constructive",
+      "claim": "Arianus announces an intended desert-based incoherence challenge and a fallback probabilistic challenge that does not depend on establishing incoherence.",
+      "warrant": "He defines desert realism as intrinsic facts about what agents deserve, but does not yet supply the promised derivation.",
+      "inference": "The opening creates two negative routes whose premises and force must be assessed separately.",
+      "startEvent": 35,
+      "endEvent": 52,
+      "sourceSpanSelectionRationale": "Arianus takes the negative at 35, identifies both intended routes, and completes the fallback qualification at 52 before Apollo requests definitions.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The speaker identifies his side, calls the outline his argument, and describes what he intends it to show.",
+      "audioVerificationReason": "The closing caption is garbled after “moral realism”; only the clear contrast between an incoherence route and a fallback probability route is retained.",
+      "importance": 3,
+      "importanceRationale": "This fixes the negative’s two announced burdens without treating the outline as a completed proof.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "Both announced routes are offered as ways to challenge the truth of moral realism."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "con-logic-and-language-coherence-test",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "coherence-and-normative-meaning",
+      "moveKind": "constructive",
+      "claim": "Arianus tests coherence by consistency with classical logic and with conventional linguistic practice.",
+      "warrant": "He connects the linguistic part to the normative or deontic force ordinarily carried by claims about what someone deserves.",
+      "inference": "Apollo can test the negative account against either formal consistency or the use of its moral terms; the later exchange confirms that one satisfied condition is enough.",
+      "startEvent": 68,
+      "endEvent": 82,
+      "sourceSpanSelectionRationale": "The answer begins when Arianus states his semantic criteria and ends after his explanation of linguistic consistency. Apollo’s disjunction question and Arianus’s short confirmation at 83–92 are left to coverage rather than made extra rows.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus answers Apollo’s request for criteria and illustrates the answer with his own use of desert language.",
+      "audioVerificationReason": "The connective before the linguistic criterion is clear enough to preserve two criteria, but this span alone does not establish whether Arianus meant a conjunction or disjunction.",
+      "importance": 3,
+      "importanceRationale": "These are the standards used throughout the later contradiction and ordinary-language disputes.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "The test specifies what the negative must establish to call realism incoherent."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "pro-demands-the-alleged-contradiction",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "coherence-and-normative-meaning",
+      "moveKind": "reply",
+      "claim": "Apollo asks for the proposition and its negation allegedly entailed by moral realism before the parties move to broader arguments about falsity.",
+      "warrant": "He relies on Arianus’s intervening confirmation that satisfying either the logic condition or the usage condition would suffice for coherence.",
+      "inference": "Without the explicit pair, the negative has not yet shown that realism fails the classical-logic route to coherence.",
+      "startEvent": 114,
+      "endEvent": 143,
+      "sourceSpanSelectionRationale": "Apollo resumes the request for A and not-A at 114, explains why the first disjunct matters, and stops at 143 immediately before Arianus states the proposed pair.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo says he wants the pair first, restates the criterion he attributes to Arianus, and postpones the separate falsity arguments.",
+      "audioVerificationReason": "The final reference is captioned “moralism”; the inventory treats it only as Apollo’s contrast between incoherence and later arguments against realism.",
+      "importance": 3,
+      "importanceRationale": "The move turns the agreed logical standard into a concrete production burden for the negative.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "It tests whether realism can remain coherent under the negative’s own classical-logic condition."
+      },
+      "respondsToIds": [
+        "con-logic-and-language-coherence-test"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-logic-and-language-coherence-test",
+          "description": "Apollo accepts the two-part test and isolates the contradiction needed to defeat its classical-logic branch."
+        }
+      ]
+    },
+    {
+      "moveId": "con-states-desert-grounded-pair",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "coherence-and-normative-meaning",
+      "moveKind": "reply",
+      "claim": "Arianus proposes a pair concerning whether a normative moral fact about X is grounded in X deserving something.",
+      "warrant": "One limb affirms such a desert-grounded normative fact and the other denies that such a desert-grounded normative fact obtains.",
+      "inference": "The pair supplies the requested form, while leaving the derivation of both limbs from moral realism for the argument that was not presented in this turn.",
+      "startEvent": 144,
+      "endEvent": 151,
+      "sourceSpanSelectionRationale": "Arianus begins with “I’ll take the proposition” at 144 and completes the negative limb at 151. Apollo changes the subject to the meaning of desert at 152.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The answer follows Apollo’s request and uses Arianus’s earlier desert terminology rather than Apollo’s characterization of it.",
+      "audioVerificationReason": "The automatic captions repeat “that” in the negative limb; the inventory preserves the desert scope without repairing the source into a more formal proposition.",
+      "importance": 3,
+      "importanceRationale": "This is the only explicit candidate contradiction supplied in response to Apollo’s logical challenge.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "The pair is offered as the formal core of the desert-based incoherence route."
+      },
+      "respondsToIds": [
+        "pro-demands-the-alleged-contradiction"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-demands-the-alleged-contradiction",
+          "description": "Arianus answers the request by stating affirmative and negative desert-grounding limbs, without yet defending their entailment."
+        }
+      ]
+    },
+    {
+      "moveId": "con-distinguishes-belief-merit-from-action-merit",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "motivation-and-conventional-use",
+      "moveKind": "constructive",
+      "claim": "Arianus distinguishes epistemic merit concerning justified beliefs from moral merit concerning actions performed in the world.",
+      "warrant": "He describes epistemic warrant through conditions on belief, then reserves the moral application for action rather than belief.",
+      "inference": "The common language of merit does not by itself erase the distinction between epistemic and moral normativity.",
+      "startEvent": 190,
+      "endEvent": 210,
+      "sourceSpanSelectionRationale": "Arianus begins his requested comparison at 190, completes the belief side, and ends after applying moral merit to actions at 210. Apollo then tests the distinction with ordinary advice.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The speaker explicitly contrasts “epistemic normativity” with “moral norms” and marks the latter as actions, not beliefs.",
+      "audioVerificationReason": "The word rendered as “rewarding” is not needed for the inventory; the clear belief/action contrast carries the move.",
+      "importance": 2,
+      "importanceRationale": "This distinction becomes the target of Apollo’s later example about what someone should believe.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It supplies Arianus’s proposed semantic division between two uses of normative merit."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "pro-separates-justification-from-epistemic-ought",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "motivation-and-conventional-use",
+      "moveKind": "reply",
+      "claim": "Apollo argues that being justified in a belief is not identical to the epistemic claim that one should hold it.",
+      "warrant": "In the ordinary advice example, facts relevant to knowledge can make belief epistemically meritorious, while the ought claim concerns what to believe given that justificatory position.",
+      "inference": "Arianus’s belief/action division does not settle what makes epistemic guidance normative.",
+      "startEvent": 236,
+      "endEvent": 258,
+      "sourceSpanSelectionRationale": "Apollo begins after both speakers agree the advice is not strictly ethical, develops the distinction, and completes it at 258 before Arianus offers his two-part answer.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo agrees with Arianus’s answer, then states what he thinks the advice demonstrates and contrasts justification with what one should believe.",
+      "audioVerificationReason": "Event 244 contains an unreliable caption arrow, but the surrounding Apollo turn remains continuous and the inventory excludes the broken wording.",
+      "importance": 2,
+      "importanceRationale": "The move directly tests whether the proposed epistemic/moral distinction explains normativity rather than merely classifying its subject matter.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "It uses ordinary ought-language to test the negative’s account of normative meaning."
+      },
+      "respondsToIds": [
+        "con-distinguishes-belief-merit-from-action-merit"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-distinguishes-belief-merit-from-action-merit",
+          "description": "Apollo accepts that belief advice is not moral but argues that Arianus still owes an account of its normative ought."
+        }
+      ]
+    },
+    {
+      "moveId": "con-justification-rules-supply-normativity",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "coherence-and-normative-meaning",
+      "moveKind": "reply",
+      "claim": "Arianus locates epistemic normativity in the rules or constraints that constitute justification.",
+      "warrant": "An agent outside those standards is out of accord with the relevant rule set and can be described as irrational on that account.",
+      "inference": "A separate moral property is unnecessary for epistemic ought-language to be genuinely normative.",
+      "startEvent": 352,
+      "endEvent": 371,
+      "sourceSpanSelectionRationale": "Arianus opens by answering that conditions of justification are rules, illustrates being out of accord, and ends by inviting Apollo’s alternative account at 371.",
+      "quoteEligibleExactSpans": [
+        "the conditions of justification are going to be rules"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus speaks hypothetically about himself acting irrationally and identifies the rule-based account as the one he takes to be normative.",
+      "audioVerificationReason": "The repeated phrase “nothing you said this far” is rhetorical repetition; the selected claim rests on the intact rule-following explanation.",
+      "importance": 2,
+      "importanceRationale": "This answers Apollo’s demand for what makes epistemic guidance normative and supports later talk of motivational constraints.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It gives a rule-based account of normative usage without appealing to stance-independent moral facts."
+      },
+      "respondsToIds": [
+        "pro-separates-justification-from-epistemic-ought"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-separates-justification-from-epistemic-ought",
+          "description": "Arianus answers that the ought is supplied by conformity to the standards constituting justification."
+        }
+      ]
+    },
+    {
+      "moveId": "con-reduces-motivational-guidance-to-hypothetical-norms",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "motivation-and-conventional-use",
+      "moveKind": "constructive",
+      "claim": "Arianus treats motivational guidance as hypothetical: what an agent should do depends on that agent’s desires or intentional prescriptions.",
+      "warrant": "He uses being motivated to drink water to connect a desire with a corresponding ought under the agent’s rule set.",
+      "inference": "Motivational justification can be normative without being an unconditional or stance-independent moral requirement.",
+      "startEvent": 468,
+      "endEvent": 486,
+      "sourceSpanSelectionRationale": "Arianus qualifies his earlier yes at 468, states the reduction to hypothetical descriptions, and completes the agent-relative assessment at 486 before a mixed fragment.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The speaker labels this “my current view,” gives his own water example, and repeatedly conditions the assessment on the agent’s desires.",
+      "audioVerificationReason": "The sentence trails off after event 486 and the mixed event 487 is excluded; only the completed desire-relative account is retained.",
+      "importance": 3,
+      "importanceRationale": "This is the negative account Apollo’s individual and majority motivation cases later challenge.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It supplies the stance-relative semantics proposed for motivational oughts."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "con-separates-private-motivation-from-communal-convention",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "motivation-and-conventional-use",
+      "moveKind": "constructive",
+      "claim": "Arianus distinguishes an individual’s hypothetical norms from the moral conventions of a community with shared values.",
+      "warrant": "A private motivation can conflict with the community’s conventional judgment about what is morally justified.",
+      "inference": "An agent-relative ought does not automatically determine the community-level moral verdict.",
+      "startEvent": 499,
+      "endEvent": 516,
+      "sourceSpanSelectionRationale": "Arianus starts his answer by invoking intersubjective facts at 499 and completes the contrast with communal moral justification at 516. Apollo’s next challenge starts at 517.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus explicitly says there is a separation between norms relating to an agent and conventional practices shared by a community.",
+      "audioVerificationReason": "The proper name and graphic setup are unnecessary to the reasoning and are omitted from the inventory description.",
+      "importance": 3,
+      "importanceRationale": "The distinction prevents Apollo’s later challenge from treating personal and communal motivation as the same standard.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It identifies two levels at which conventional moral language can evaluate motivation."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "pro-tests-majority-motivation-against-moral-judgment",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "motivation-and-conventional-use",
+      "moveKind": "reply",
+      "claim": "Apollo asks whether an action would become normatively justified merely because the vast majority were motivated toward it.",
+      "warrant": "He separates this majority case from the earlier case of one deviant individual and asks for the ordinary moral verdict under the stronger stipulation.",
+      "inference": "A negative answer would count against identifying normative justification with a preponderance of motivation.",
+      "startEvent": 714,
+      "endEvent": 754,
+      "sourceSpanSelectionRationale": "Apollo announces the substantive point at 714, reconstructs the two cases, and ends with the direct yes-or-no majority question at 754. Arianus answers at 755.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo refers to the unaddressed second disjunct of his own earlier question and restates it without relying on the excluded quarrel.",
+      "audioVerificationReason": "Several captions in the setup are rough, but events 741–754 clearly state the majority-motivation condition and request the moral verdict.",
+      "importance": 3,
+      "importanceRationale": "The case directly tests whether communal motivation is sufficient for the conventional normativity Arianus proposed.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "It compares the negative’s motivational semantics with the judgment speakers are expected to make."
+      },
+      "respondsToIds": [
+        "con-separates-private-motivation-from-communal-convention"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-separates-private-motivation-from-communal-convention",
+          "description": "Apollo changes the stipulated motivators from one individual to the majority so that appeal to an opposing community cannot answer the case unchanged."
+        }
+      ]
+    },
+    {
+      "moveId": "con-keeps-community-and-agent-standards-distinct",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "motivation-and-conventional-use",
+      "moveKind": "reply",
+      "claim": "Arianus answers that the action would not fit conventional norms, while maintaining that the individual can be justified relative to the individual’s own moral concept.",
+      "warrant": "He distinguishes the community’s judgment from the agent’s motivations rather than saying that a changed convention would preserve the same verdict.",
+      "inference": "The hypothetical does not yield a contradiction unless the different standards are first collapsed into one.",
+      "startEvent": 755,
+      "endEvent": 769,
+      "sourceSpanSelectionRationale": "Arianus begins with the requested negative answer at 755 and completes the agent-relative qualification at 769. The mixed event 770 and Apollo’s confirmation question are excluded.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus answers the yes-or-no question, then contrasts “his desires” and “his own concept of morality” with conventional norms.",
+      "audioVerificationReason": "The response is clear about the actual convention in the example; it does not audibly settle the different question of what happens after conventions change.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s direct answer to the strongest motivation challenge and preserves its personal/community qualification.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It defends the coherence of applying different conventional standards at different levels."
+      },
+      "respondsToIds": [
+        "pro-tests-majority-motivation-against-moral-judgment"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-tests-majority-motivation-against-moral-judgment",
+          "description": "Arianus denies the proposed moral verdict under the stated convention and resists treating that denial as inconsistent with agent-relative justification."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-bachelor-analogy-for-semantic-expectation",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "motivation-and-conventional-use",
+      "moveKind": "reply",
+      "claim": "Apollo argues that a transparent ordinary concept yields predictable judgments in stipulated cases.",
+      "warrant": "Speakers who understand bachelor as unmarried man should classify an stipulated unmarried male accordingly.",
+      "inference": "If normative justification were transparently indexed to motivation, analogous stipulated motivation cases should elicit the corresponding moral judgment.",
+      "startEvent": 927,
+      "endEvent": 968,
+      "sourceSpanSelectionRationale": "Apollo introduces the bachelor case at 927 and finishes the contrast with moral justification at 968; the clipped continuation beginning at 969 is excluded.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo marks the passage as his example and explicitly compares its expected linguistic judgment with the ethical case.",
+      "audioVerificationReason": "The identity of the illustrative officeholder is not independently verified and is immaterial; only the stipulated unmarried-man structure is used.",
+      "importance": 3,
+      "importanceRationale": "The analogy supplies Apollo’s central observable test for Arianus’s appeal to conventional semantics.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "It asks whether the proposed moral meaning produces the judgments expected from a transparent concept."
+      },
+      "respondsToIds": [
+        "con-keeps-community-and-agent-standards-distinct"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-keeps-community-and-agent-standards-distinct",
+          "description": "Apollo argues that a genuine semantic relation should remain detectable in a clean stipulation rather than disappear behind competing standards."
+        }
+      ]
+    },
+    {
+      "moveId": "con-denies-symmetry-with-transparent-bachelor-concept",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "definitions-exceptions-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Arianus denies that moral concepts have the same transparency as the bachelor concept.",
+      "warrant": "He says agents vary widely in their access to and use of moral concepts, so an outlier’s judgment need not track the communal concept clearly.",
+      "inference": "The bachelor analogy does not establish the same expected response in the moral domain.",
+      "startEvent": 978,
+      "endEvent": 1019,
+      "sourceSpanSelectionRationale": "Arianus begins his answer to the bachelor comparison at 978 and completes the claimed domain difference at 1019. His subsequent return to communal standards is not needed for this reply.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus repeats the bachelor example, calls it more transparent, and contrasts it with incommensurability in moral concepts.",
+      "audioVerificationReason": "The captioned word “synonyomy” is unstable; the inventory uses only the clear contrast in conceptual transparency.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s principal undercutter to Apollo’s semantic analogy.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It claims moral usage is too opaque for the bachelor-style expectation to apply."
+      },
+      "respondsToIds": [
+        "pro-bachelor-analogy-for-semantic-expectation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-bachelor-analogy-for-semantic-expectation",
+          "description": "Arianus challenges the analogy’s assumed equality of conceptual access across the two domains."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-contested-application-not-bare-definition",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "coherence-and-normative-meaning",
+      "moveKind": "reply",
+      "claim": "Apollo says his circularity objection concerns applying a contested motivation-based standard to actual moral usage, not defining a term.",
+      "warrant": "The claim that ordinary normativity is indexed to intersubjective motivation is itself under dispute and has not received independent support.",
+      "inference": "Repeating conceptual conditions cannot establish that those conditions describe the linguistic practice being tested.",
+      "startEvent": 1465,
+      "endEvent": 1487,
+      "sourceSpanSelectionRationale": "Apollo begins after the excluded moderation dispute, denies that he called definitions question-begging, and identifies the contested application by 1487 before turning to induction.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo explicitly corrects Arianus’s report of his objection and distinguishes a proposition about usage from a mere definition.",
+      "audioVerificationReason": "The phrase around event 1473 is clipped, but the repeated contrast between definition and application is clear enough for this limited claim.",
+      "importance": 3,
+      "importanceRationale": "This prevents the central usage objection from being answered as though it rejected all conceptual definitions.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "It places the evidential burden on whether Arianus’s standard matches actual conventional use."
+      },
+      "respondsToIds": [
+        "con-denies-symmetry-with-transparent-bachelor-concept"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-denies-symmetry-with-transparent-bachelor-concept",
+          "description": "Apollo argues that asserting special moral conditions does not independently show that speakers use the concept that way."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-inductive-cost-of-moral-opacity-exception",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "definitions-exceptions-and-parsimony",
+      "moveKind": "constructive",
+      "claim": "Apollo treats ordinary conceptual transparency as inductive evidence against an unsupported moral-domain exception.",
+      "warrant": "If most conversational concepts are transparent, excluding normative justification from that pattern requires an additional, independently supported proposition.",
+      "inference": "Absent such support, moral opacity is less probable and carries an explanatory cost.",
+      "startEvent": 1494,
+      "endEvent": 1523,
+      "sourceSpanSelectionRationale": "Apollo starts with the admitted transparency generalization at 1494 and completes the exception-and-parsimony argument at 1523. Arianus then answers the conceptual-standard objection.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo refers to the generalization Arianus granted and states the evidential consequence he draws from it.",
+      "audioVerificationReason": "The caption at 1505 is malformed, so it is excluded from the quotation candidate and does not supply the inference.",
+      "importance": 3,
+      "importanceRationale": "This is Apollo’s independent probabilistic reason for transparency, separate from the bachelor analogy.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It compares how economically the rival accounts fit the admitted general pattern."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "con-conceptual-criterion-is-not-circular-argument",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "definitions-exceptions-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Arianus distinguishes stating a concept’s conditions from using a circular argument for a conclusion.",
+      "warrant": "Question-begging, on his account, occurs when an argument assumes its conclusion without independent support; simply giving necessary and sufficient conditions is not yet that argument.",
+      "inference": "Apollo must identify circular support in the application rather than treating any conceptual criterion as question-begging.",
+      "startEvent": 1524,
+      "endEvent": 1549,
+      "sourceSpanSelectionRationale": "Arianus begins with the specific-standard objection at 1524 and completes his definition-versus-argument distinction at 1549 before moving to opacity and theoretical inflation.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus directly names Apollo’s question-begging charge, defines the error, and contrasts it with giving conceptual conditions.",
+      "audioVerificationReason": "The beauty illustration begins after this bounded point and is omitted; no uncertain proper name is needed.",
+      "importance": 3,
+      "importanceRationale": "The reply addresses Apollo’s application-circularity charge without yet answering the separate inductive exception cost.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It defends the legitimacy of specifying moral conceptual criteria before their application is assessed."
+      },
+      "respondsToIds": [
+        "pro-contested-application-not-bare-definition"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-contested-application-not-bare-definition",
+          "description": "Arianus denies that stating the governing conditions is itself a circular inference, while leaving the application dispute open."
+        }
+      ]
+    },
+    {
+      "moveId": "con-opacity-does-not-by-itself-add-theoretical-kinds",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "definitions-exceptions-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Arianus argues that limited conceptual access does not by itself multiply a theory’s kinds or laws.",
+      "warrant": "He compares moral opacity with difficult mathematical concepts: revision and limited access can occur without the explanation positing a new kind merely for that opacity.",
+      "inference": "Apollo has not shown that calling moral concepts opaque incurs the particular theoretical cost alleged.",
+      "startEvent": 1749,
+      "endEvent": 1782,
+      "sourceSpanSelectionRationale": "Arianus begins by asking for the probability-raising link at 1749 and completes the morality comparison at 1782. The following details about why people misunderstand are a separate extension.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus frames the point as a challenge to Apollo’s inflation claim and carries the mathematical comparison back to moral propositions.",
+      "audioVerificationReason": "Technical terminology in the captions is unstable; the move retains only the clear distinction between epistemic opacity and adding theoretical structure.",
+      "importance": 3,
+      "importanceRationale": "This directly answers the claimed parsimony penalty attached to Apollo’s inductive exception argument.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "It denies that opacity alone is an extra ontological or theoretical posit."
+      },
+      "respondsToIds": [
+        "pro-inductive-cost-of-moral-opacity-exception"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-inductive-cost-of-moral-opacity-exception",
+          "description": "Arianus challenges the step from an exception to an increase in theoretical kinds."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-necessary-posits-are-not-excess-cost",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "definitions-exceptions-and-parsimony",
+      "moveKind": "reply",
+      "claim": "Apollo argues that parsimony penalizes unnecessary commitments, not every commitment a theory requires to explain its evidence.",
+      "warrant": "He says mathematical realism’s posits are not excessive merely because constructivism describes fewer kinds; dispensability must be shown.",
+      "inference": "Counting additional realist commitments does not settle the comparison without showing that they add no needed explanation.",
+      "startEvent": 1852,
+      "endEvent": 1878,
+      "sourceSpanSelectionRationale": "Apollo begins by recalling his earlier explicit qualification at 1852 and finishes the necessary-versus-unnecessary distinction at 1878 before returning to semantic transparency.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo emphasizes that he denied unnecessary inflation, not all realist posits, and asks Arianus to identify the allegedly dispensable addition.",
+      "audioVerificationReason": "The captioned technical word for kinds is unclear; the inventory relies on Apollo’s clear necessary/unnecessary distinction.",
+      "importance": 3,
+      "importanceRationale": "This supplies the criterion governing the later mathematical and moral parsimony comparisons.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It requires the negative to show explanatory redundancy rather than merely a larger inventory."
+      },
+      "respondsToIds": [
+        "con-opacity-does-not-by-itself-add-theoretical-kinds"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-opacity-does-not-by-itself-add-theoretical-kinds",
+          "description": "Apollo agrees that counting alone is insufficient and insists that the disputed commitments be shown unnecessary."
+        }
+      ]
+    },
+    {
+      "moveId": "con-constructivism-avoids-external-mathematical-facts",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-prediction",
+      "moveKind": "reply",
+      "claim": "Arianus says mathematical realism adds external truth-making facts that constructivism can omit while retaining the convention.",
+      "warrant": "The constructivist explains mathematical practice through the devised scheme, whereas the realist adds facts outside that scheme to ground its truth.",
+      "inference": "Unless those external facts do extra explanatory work, the realist model is less economical.",
+      "startEvent": 1985,
+      "endEvent": 2011,
+      "sourceSpanSelectionRationale": "Arianus opens his numbered response at 1985, contrasts the two mathematical accounts, and completes the inflation claim at 2011 before changing to moral transparency.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus contrasts what the constructivist and realist posit and identifies the external addition he regards as unnecessary.",
+      "audioVerificationReason": "The captions render the technical adjective inconsistently; the clear convention-versus-external-fact comparison is sufficient.",
+      "importance": 2,
+      "importanceRationale": "The mathematical comparison supplies the model for Arianus’s later moral parsimony argument.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "It illustrates how an anti-realist explanation could retain practice while omitting external facts."
+      },
+      "respondsToIds": [
+        "pro-necessary-posits-are-not-excess-cost"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-necessary-posits-are-not-excess-cost",
+          "description": "Arianus identifies the external grounding facts as the addition he thinks constructivism does not need."
+        }
+      ]
+    },
+    {
+      "moveId": "con-verbal-dispute-supports-moral-opacity",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-prediction",
+      "moveKind": "constructive",
+      "claim": "Arianus argues that persistent moral disagreement, conceptual revision, and verbal dispute support opacity rather than transparency.",
+      "warrant": "He contrasts metaethical debate about what moral language refers to with domains where shared concepts yield clearer theoretical progress.",
+      "inference": "If moral concepts were transparent, less revision and less dispute over their very reference would be expected.",
+      "startEvent": 2097,
+      "endEvent": 2139,
+      "sourceSpanSelectionRationale": "Arianus introduces the verbal-dispute principle at 2097 and applies it through the expectation of less disagreement at 2139. Apollo’s answer begins at 2140.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus names the principle he is using, applies it to morality, and states the comparative expectation in his own terms.",
+      "audioVerificationReason": "The named source of the principle is not independently verified and is omitted; the argument’s stated conditional remains clear.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s main empirical reason for moral opacity, distinct from the earlier stipulation of semantic criteria.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It gives disagreement and verbal dispute as observable indicators of opaque moral concepts."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "pro-factual-disagreement-can-use-clear-concepts",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "disagreement-progress-and-prediction",
+      "moveKind": "reply",
+      "claim": "Apollo argues that people can understand a concept while disagreeing about which factual description of the world is correct.",
+      "warrant": "Disagreement over the earth’s shape can persist even when disputants understand flatness and non-flatness.",
+      "inference": "Moral disagreement does not by itself establish disagreement about the meaning of moral concepts.",
+      "startEvent": 2161,
+      "endEvent": 2204,
+      "sourceSpanSelectionRationale": "Apollo introduces the nonmoral comparison at 2161, separates factual access from conceptual understanding, and completes the example at 2204 before turning to convergence.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo presents the shape example as his counterexample and explicitly distinguishes conceptual facts from facts external to the concept.",
+      "audioVerificationReason": "No historical assertion about the example is treated as verified; only its stipulated logical structure is used.",
+      "importance": 3,
+      "importanceRationale": "The move attacks the inference from widespread disagreement to conceptual opacity.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It offers a competing explanation of disagreement compatible with conceptual transparency."
+      },
+      "respondsToIds": [
+        "con-verbal-dispute-supports-moral-opacity"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-verbal-dispute-supports-moral-opacity",
+          "description": "Apollo denies that disagreement identifies its source and distinguishes factual error from conceptual opacity."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-convergence-and-primitivity-undercut-opacity",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "disagreement-progress-and-prediction",
+      "moveKind": "reply",
+      "claim": "Apollo pairs moral convergence with the possibility that irreducible moral vocabulary is semantically primitive.",
+      "warrant": "Shared judgments supply the symmetry to Arianus’s appeal to disagreement, while primitive terms can resist reduction without being meaningless or opaque.",
+      "inference": "The observed linguistic data do not uniquely favor the negative’s opacity explanation.",
+      "startEvent": 2216,
+      "endEvent": 2255,
+      "sourceSpanSelectionRationale": "Apollo begins with examples of moral convergence at 2216, then offers semantic primitivity, and ends his two undercutters at 2255 before returning to mathematical parsimony.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo labels convergence as the counterpart to divergence and separately states what semantic primitivity would explain.",
+      "audioVerificationReason": "Graphic examples are not reproduced; the inventory retains only the convergence relation and the primitive-term alternative.",
+      "importance": 3,
+      "importanceRationale": "This supplies two distinct undercutters to the claim that dispute and irreducibility indicate opacity.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It shows that the negative’s cited data have transparent or realist-compatible explanations."
+      },
+      "respondsToIds": [
+        "con-verbal-dispute-supports-moral-opacity"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-verbal-dispute-supports-moral-opacity",
+          "description": "Apollo counters divergence with convergence and offers semantic primitivity as an alternative explanation of irreducibility."
+        }
+      ]
+    },
+    {
+      "moveId": "con-some-convergence-does-not-outweigh-disagreement",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-prediction",
+      "moveKind": "reply",
+      "claim": "Arianus accepts convergence on some judgments but argues that it is outweighed by broader and persistent moral disagreement.",
+      "warrant": "A small set of widely shared verdicts coexists with many disputes over contested practices and institutions.",
+      "inference": "The selected agreements do not establish that moral concepts generally are transparent.",
+      "startEvent": 2321,
+      "endEvent": 2352,
+      "sourceSpanSelectionRationale": "Arianus begins by examining Apollo’s convergence claim at 2321 and ends when he adds verbal dispute as a further condition at 2352.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus expressly grants the convergent cases before comparing their scope with the disagreements he lists.",
+      "audioVerificationReason": "No exact prevalence claim is preserved; the move records only Arianus’s qualitative weighing of agreement and disagreement.",
+      "importance": 3,
+      "importanceRationale": "This is the direct answer to Apollo’s convergence symmetry rather than to the separate flatness example.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It argues that the balance of moral usage still supports opacity despite limited agreement."
+      },
+      "respondsToIds": [
+        "pro-convergence-and-primitivity-undercut-opacity"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-convergence-and-primitivity-undercut-opacity",
+          "description": "Arianus grants the cited convergence but disputes its representativeness and weight."
+        }
+      ]
+    },
+    {
+      "moveId": "con-adds-limited-progress-to-verbal-dispute",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "disagreement-progress-and-prediction",
+      "moveKind": "reply",
+      "claim": "Arianus’s opacity argument relies on a conjunction of disagreement, verbal dispute, and limited empirical or theoretical progress.",
+      "warrant": "He contrasts substantive scientific disputes with fields where competing schemes repeatedly redescribe terms without comparable progress in tracking a shared subject.",
+      "inference": "Mere disagreement is not his full indicator; the absence of fruitfulness is meant to strengthen the opacity inference.",
+      "startEvent": 2353,
+      "endEvent": 2418,
+      "sourceSpanSelectionRationale": "Arianus begins the physics comparison at 2353 and completes the conjunction at 2418. The disclaimed personal illustration that follows is excluded.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus explicitly says he did not rely on disagreement alone and then names the additional progress conditions.",
+      "audioVerificationReason": "Technical examples are noisy and not independently verified; the inventory retains the clearly stated conjunctive structure only.",
+      "importance": 3,
+      "importanceRationale": "This qualification prevents Apollo’s factual-disagreement example from answering a weaker version of the negative’s case.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It states the fuller observable pattern Arianus treats as evidence of opacity."
+      },
+      "respondsToIds": [
+        "pro-factual-disagreement-can-use-clear-concepts"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-factual-disagreement-can-use-clear-concepts",
+          "description": "Arianus accepts that disagreement alone can occur with clear concepts but adds verbal and progress conditions to distinguish his moral case."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-offers-moral-change-as-conditional-progress-evidence",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "disagreement-progress-and-prediction",
+      "moveKind": "reply",
+      "claim": "Apollo argues conditionally that, if convergence and improvement indicate fruitfulness, historical moral changes provide evidence of such progress.",
+      "warrant": "He cites shifts concerning equality, abolition, decolonization, and condemnation of practices formerly more accepted.",
+      "inference": "Arianus cannot infer no fruitfulness solely from persistent disagreement without accounting for these apparent improvements.",
+      "startEvent": 2482,
+      "endEvent": 2539,
+      "sourceSpanSelectionRationale": "Apollo begins his answer to the fruitfulness claim at 2482, gives several change examples, and states their conditional evidential role by 2539 before contesting relative counts.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo repeatedly frames the examples as indications of progress and explicitly conditions their force on Arianus’s stated fruitfulness standard.",
+      "audioVerificationReason": "The historical examples are not treated as independently verified; the move records their role in Apollo’s argument only.",
+      "importance": 3,
+      "importanceRationale": "This is the affirmative’s direct answer to the limited-progress component of the opacity case.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It offers apparent progress as evidence that moral inquiry can be fruitful."
+      },
+      "respondsToIds": [
+        "con-adds-limited-progress-to-verbal-dispute"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-adds-limited-progress-to-verbal-dispute",
+          "description": "Apollo disputes the claimed lack of fruitfulness by pointing to changes he treats as moral improvement."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-disputes-relative-weight-of-disagreement",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "prediction-and-evidential-fit",
+      "moveKind": "reply",
+      "claim": "Apollo denies that Arianus has shown disagreement to be more extensive or evidentially weightier than convergence.",
+      "warrant": "He lists further categories of shared condemnation and demands a comparison rather than an assertion that divergence dominates.",
+      "inference": "Without a justified weighting, the disagreement evidence does not select opacity over transparency.",
+      "startEvent": 2544,
+      "endEvent": 2579,
+      "sourceSpanSelectionRationale": "Apollo begins by challenging the unproven no-fruitfulness claim at 2544, expands the convergence comparison, and reaches his demand for relative evidence at 2579.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo explicitly accepts that disagreement exists but contests Arianus’s comparative claim and supplies the counter-list himself.",
+      "audioVerificationReason": "No exact tally is adopted because both the captions and later exchange contest the counts.",
+      "importance": 2,
+      "importanceRationale": "This preserves the quantitative burden in the agreement-disagreement comparison without treating either list as verified.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It requires the negative to establish why divergence is the stronger indicator."
+      },
+      "respondsToIds": [
+        "con-some-convergence-does-not-outweigh-disagreement"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-some-convergence-does-not-outweigh-disagreement",
+          "description": "Apollo challenges the asserted outweighing relation rather than denying the existence of disagreement."
+        }
+      ]
+    },
+    {
+      "moveId": "con-distinguishes-prediction-from-accommodation",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "prediction-and-evidential-fit",
+      "moveKind": "reply",
+      "claim": "Arianus distinguishes a theory’s predictive success from selecting favorable examples after those outcomes are known.",
+      "warrant": "A fruitful account should make a result expected under the hypothesis; merely redescribing later changes as progress accommodates the data.",
+      "inference": "Apollo’s historical examples need a theory-linked expectation before they support realism.",
+      "startEvent": 2645,
+      "endEvent": 2689,
+      "sourceSpanSelectionRationale": "Arianus begins his numbered answer at 2645, defines the prediction/accommodation distinction, and completes its application to Apollo’s examples at 2689.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus states what he means by empirical fruitfulness and directly contrasts prediction with Apollo’s after-the-fact examples.",
+      "audioVerificationReason": "The captioned word “predict” is clear; no disputed historical detail or exact count is needed.",
+      "importance": 3,
+      "importanceRationale": "This changes the issue from whether improvement occurred to whether realism made it expected.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "It asks what explanatory or predictive work the realist hypothesis adds."
+      },
+      "respondsToIds": [
+        "pro-offers-moral-change-as-conditional-progress-evidence"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-offers-moral-change-as-conditional-progress-evidence",
+          "description": "Arianus argues that calling observed changes progress does not show that realism predicted them."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-evolutionary-access-can-expect-convergence",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "prediction-and-evidential-fit",
+      "moveKind": "reply",
+      "claim": "Apollo proposes that improving evolved cognitive capacities can make later moral convergence more expected on realism.",
+      "warrant": "He compares moral intuitions becoming better acquainted with objective facts to improving epistemic equipment in empirical inquiry.",
+      "inference": "Evolutionary explanation is not automatically anti-realist; it can be coupled with realism to predict more accurate judgments over time.",
+      "startEvent": 2798,
+      "endEvent": 2857,
+      "sourceSpanSelectionRationale": "Apollo begins offering the evolutionary case at 2798, develops the analogy with empirical inquiry, and completes the claimed expectation at 2857 before changing to mathematical communities.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo marks the account as a possible realist case and repeatedly states the direction from evolution to increasingly accurate intuitions.",
+      "audioVerificationReason": "Neuroscientific details in the captions are uncertain and are not retained; the evolutionary-access structure is clear.",
+      "importance": 3,
+      "importanceRationale": "This supplies the theory-linked expectation Arianus requested rather than relying only on retrospective examples.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It gives realism a proposed mechanism connecting inquiry over time with convergence."
+      },
+      "respondsToIds": [
+        "con-distinguishes-prediction-from-accommodation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-distinguishes-prediction-from-accommodation",
+          "description": "Apollo answers the demand for expectation by proposing evolved improvement in access to objective moral facts."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-utilitarian-and-nonnovel-evidence-replies",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "prediction-and-evidential-fit",
+      "moveKind": "reply",
+      "claim": "Apollo adds that utilitarian realism can expect convergence on harmful acts and that evidence need not be novel to raise a hypothesis’s probability.",
+      "warrant": "He defines prediction through the conditional probability of evidence given a hypothesis and distinguishes novel discovery from already-known evidence that still discriminates between views.",
+      "inference": "Arianus cannot exclude the convergence cases merely because they were not forecast before observation.",
+      "startEvent": 2876,
+      "endEvent": 2934,
+      "sourceSpanSelectionRationale": "Apollo begins the utilitarian example at 2876, states the conditional-probability direction, and finishes the non-novelty distinction at 2934 before summarizing.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo names utilitarianism as his example and then explicitly defines the evidential relation he intends by “prediction.”",
+      "audioVerificationReason": "The numerical threshold in the caption is not needed; the inventory preserves only the stated direction from hypothesis to expected data.",
+      "importance": 3,
+      "importanceRationale": "This is a separate answer to an exclusive-novelty reading and must not be merged with the evolutionary mechanism.",
+      "burdenContact": {
+        "bridgeId": "pro-explanatory-evidence",
+        "tier": "subsidiary",
+        "rationale": "It supplies a second realist-compatible expectation and clarifies what counts as evidence."
+      },
+      "respondsToIds": [
+        "con-distinguishes-prediction-from-accommodation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-distinguishes-prediction-from-accommodation",
+          "description": "Apollo accepts the need for probability-raising evidence but denies that such evidence must be temporally novel."
+        }
+      ]
+    },
+    {
+      "moveId": "con-novelty-primary-not-exclusive",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "prediction-and-evidential-fit",
+      "moveKind": "reply",
+      "claim": "Arianus clarifies that novelty is a primary marker of predictive success, not the only possible marker.",
+      "warrant": "He rejects Apollo’s attribution of an exclusive novelty requirement before addressing the proposed evolutionary account.",
+      "inference": "The dispute should concern comparative explanatory success, not whether non-novel evidence is categorically inadmissible.",
+      "startEvent": 2989,
+      "endEvent": 2997,
+      "sourceSpanSelectionRationale": "Arianus begins his response at 2989 and completes the novelty clarification at 2997. His separate reductionist answer starts at 2998.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus explicitly says “never” to the exclusive attribution and restates novelty as primary rather than exhaustive.",
+      "audioVerificationReason": "The clarification is short and intelligible; no uncertain technical term is needed.",
+      "importance": 2,
+      "importanceRationale": "This prevents the later reduction argument from being assessed against a novelty claim Arianus disavows.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "It narrows the evidential standard the negative is actually defending."
+      },
+      "respondsToIds": [
+        "pro-utilitarian-and-nonnovel-evidence-replies"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-utilitarian-and-nonnovel-evidence-replies",
+          "description": "Arianus accepts that novelty is not exclusive while retaining it as an important sign of predictive success."
+        }
+      ]
+    },
+    {
+      "moveId": "con-stance-dependent-reduction-explains-evolutionary-data",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "reply",
+      "claim": "Arianus says evolutionary and social evidence is compatible with realism but equally explainable through stance-dependent appraisal, pleasure, pain, and shared goals.",
+      "warrant": "Cooperation, survival, and evolved behavior can be explained by psychology and communal aims without adding an external moral property.",
+      "inference": "If the added property contributes no further explanation, parsimony supports the narrower conclusion against moral naturalism.",
+      "startEvent": 2998,
+      "endEvent": 3077,
+      "sourceSpanSelectionRationale": "Arianus begins by allowing the proposed compatibility at 2998, develops the appraisal reduction, and states the expressly narrowed moral-naturalism conclusion at 3077.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus distinguishes compatibility from comparative explanation and labels the stance-dependent appraisal view as the alternative he favors.",
+      "audioVerificationReason": "Several captions render “valence” inconsistently; the clear references to pleasure, pain, psychology, and stances support the bounded claim.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s substantive answer to the evolutionary account and sets up Apollo’s valence response.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "It argues that anti-realism explains the cited data without an additional moral-natural property."
+      },
+      "respondsToIds": [
+        "pro-evolutionary-access-can-expect-convergence"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-evolutionary-access-can-expect-convergence",
+          "description": "Arianus grants compatibility but denies that the evolutionary data favor realism over a stance-dependent reduction."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-valence-can-ground-objective-disfavor",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "reply",
+      "claim": "Apollo argues that a minimal realist can reduce moral explanation to valence while treating pain as objectively disfavored.",
+      "warrant": "Holding the goal fixed, the tattoo example compares achieving it with pain against achieving the same result without pain.",
+      "inference": "Preference for the painless route can be explained by a stance-independent feature of pain rather than by the agent’s attitude alone.",
+      "startEvent": 3261,
+      "endEvent": 3306,
+      "sourceSpanSelectionRationale": "Apollo introduces the fixed-goal tattoo comparison at 3261, develops the stance-independent explanation, and completes it at 3306 before a conflicting captioned tail.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo presents the comparison as a realist reply and repeatedly distinguishes the pain itself from attitudes toward it.",
+      "audioVerificationReason": "The tail at 3307 conflicts with the clear preceding claim and is excluded, as required by the source notes.",
+      "importance": 3,
+      "importanceRationale": "This is the affirmative’s direct symmetry breaker against Arianus’s stance-dependent reduction.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "It proposes a stance-independent truth maker within a natural valence account."
+      },
+      "respondsToIds": [
+        "con-stance-dependent-reduction-explains-evolutionary-data"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-stance-dependent-reduction-explains-evolutionary-data",
+          "description": "Apollo accepts reduction to valence but denies that the reduced property must itself be stance-dependent."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-minimal-account-is-illustrative-not-full-position",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "constructive",
+      "claim": "Apollo distances himself from the minimal valence account and remains agnostic about the precise grounding relation.",
+      "warrant": "He presents the account as a version of minimal realism used to test Arianus’s reduction, not as a complete statement of his own realism.",
+      "inference": "Arianus may challenge that illustrative account, but its unresolved grounding details cannot be treated as concessions by Apollo’s broader position.",
+      "startEvent": 3437,
+      "endEvent": 3475,
+      "sourceSpanSelectionRationale": "Apollo begins by clarifying the intended truth makers at 3437, states his agnosticism and disclaimer, and completes the minimal account at 3475 before Arianus responds.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo says “this is not even my kind of realism” and identifies the view as minimal realism while explaining its limited use.",
+      "audioVerificationReason": "The captions around competing labels are noisy; the disclaimer and agnosticism are clear and are the only qualifications retained.",
+      "importance": 2,
+      "importanceRationale": "The qualification controls the scope of Arianus’s later collapse objection.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "It prevents an illustrative minimal account from exhausting the affirmative’s motion-level case."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "con-collapse-depends-on-appraisal-grounding",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "reply",
+      "claim": "Arianus argues conditionally that, if the moral facts reduce to appraisal and valence without further co-extensional moral facts, minimal realism collapses into appraisal relativism.",
+      "warrant": "He allows stance-independent epistemic reasons while denying that they become stance-independent moral truth makers; the moral appraisal remains grounded in preferences or stances.",
+      "inference": "The minimal account needs a moral fact beyond appraisal to remain substantively realist.",
+      "startEvent": 3519,
+      "endEvent": 3582,
+      "sourceSpanSelectionRationale": "Arianus resumes after the mixed interruption at 3519, distinguishes epistemic reasons from moral facts, and completes the conditional collapse at 3582 before Apollo changes to mindless worlds.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus identifies appraiser relativism as his position and repeatedly conditions the collapse on how the favorability relation is grounded.",
+      "audioVerificationReason": "The technical word “co-extensionality” is captioned consistently enough for scope, but no exact quotation is nominated.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s focused answer to the minimal account, not a claim that Apollo granted its reduction premise.",
+      "burdenContact": {
+        "bridgeId": "con-parsimony-collapse",
+        "tier": "subsidiary",
+        "rationale": "It states the condition under which the proposed realist difference disappears."
+      },
+      "respondsToIds": [
+        "pro-valence-can-ground-objective-disfavor",
+        "pro-minimal-account-is-illustrative-not-full-position"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-valence-can-ground-objective-disfavor",
+          "description": "Arianus denies that favorability supplies a moral truth maker unless it is grounded beyond appraisal."
+        },
+        {
+          "targetMoveId": "pro-minimal-account-is-illustrative-not-full-position",
+          "description": "The reply targets only the illustrative minimal reduction and does not claim to refute every realist account."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-mindless-world-presents-two-truth-horns",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "reply",
+      "claim": "Apollo argues that a moral conditional about possible agents creates two horns in a world with no actual minds: it is not true because truth makers are absent, or it remains true independently of actual stances.",
+      "warrant": "He distinguishes the false antecedent and qualifies the first horn as at least ‘not true’ if a nonbinary logic is used.",
+      "inference": "Either answer exposes what Arianus takes the truth conditions of counterfactual moral propositions to be.",
+      "startEvent": 3641,
+      "endEvent": 3656,
+      "sourceSpanSelectionRationale": "After Arianus’s clarification at 3638–3640, Apollo states both alternatives from 3641 through 3656. The mixed realism comment at 3657–3659 is excluded.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo says what Arianus would have to answer to remain consistent and carefully distinguishes false from not true before stating the realism horn.",
+      "audioVerificationReason": "The earlier long setup is summarized only to identify the mindless-world condition; this span contains the complete two-horn inference.",
+      "importance": 3,
+      "importanceRationale": "The move tests whether moral truth depends on actually existing human minds rather than merely possible agents.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "The second horn identifies a route to moral truth independent of actual stances."
+      },
+      "respondsToIds": [
+        "con-collapse-depends-on-appraisal-grounding"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-collapse-depends-on-appraisal-grounding",
+          "description": "Apollo shifts from reduction within actual appraisal to whether any moral proposition can remain true when no appraisers exist."
+        }
+      ]
+    },
+    {
+      "moveId": "con-mindless-conditional-is-not-true",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "reply",
+      "claim": "Arianus takes the first horn: the moral conditional is not true in the stipulated world without human minds.",
+      "warrant": "His designated truth makers require a world containing at least some human minds for those moral propositions to make sense on his account.",
+      "inference": "He rejects the move from a false-antecedent conditional to stance-independent moral truth.",
+      "startEvent": 3660,
+      "endEvent": 3668,
+      "sourceSpanSelectionRationale": "Arianus begins his answer at 3660, says the proposition would not be true, and completes the human-mind truth-maker condition at 3668. Apollo then draws a consequence.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus says “I would say no” and explains the counterfactual truth makers he has designated.",
+      "audioVerificationReason": "The answer specifically says human minds; the inventory does not broaden it to all minds or all possible appraisers.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s explicit selection between Apollo’s two horns.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "It preserves the negative’s stance-dependent truth conditions in the mindless-world case."
+      },
+      "respondsToIds": [
+        "pro-mindless-world-presents-two-truth-horns"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-mindless-world-presents-two-truth-horns",
+          "description": "Arianus rejects the realism horn and accepts that the proposition is not true without the required human truth makers."
+        }
+      ]
+    },
+    {
+      "moveId": "con-nonhuman-desires-can-support-evaluative-language",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "reply",
+      "claim": "Arianus says a world of conscious nonhumans can still use evaluative language through the desires and aversions present in that world.",
+      "warrant": "Even without humans, the nonhuman agents’ experiences and preferences allow moral vocabulary to be replaced or interpreted through what they desire and disapprove.",
+      "inference": "Condemnation in the nonhuman case does not require stance-independent moral facts.",
+      "startEvent": 3715,
+      "endEvent": 3731,
+      "sourceSpanSelectionRationale": "Arianus begins his answer at 3715 and completes the claim that no stance-independent truth is required at 3731. The mixed overlap at 3732–3735 is excluded.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus answers Apollo’s nonhuman case by referring to the desires “people have in that world” and explicitly denies the required independent truth.",
+      "audioVerificationReason": "The source uses “people” loosely for the stipulated agents; the inventory preserves the nonhuman-world context rather than changing the ontology.",
+      "importance": 3,
+      "importanceRationale": "The move explains how the negative handles conscious nonhumans after requiring human minds in the prior, wholly mindless case.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It offers desire-based semantics for evaluative language in the altered world."
+      },
+      "respondsToIds": [
+        "pro-mindless-world-presents-two-truth-horns"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-mindless-world-presents-two-truth-horns",
+          "description": "Arianus distinguishes a truly mindless world from a nonhuman world that still contains desires and experience."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-film-case-tests-species-restriction",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "reduction-valence-and-counterfactual-truth",
+      "moveKind": "reply",
+      "claim": "Apollo argues that ordinary condemnation extends to a conscious nonhuman character, making biological species membership an implausible restriction.",
+      "warrant": "His film case holds experience and apparent psychology fixed while varying whether the victim is human.",
+      "inference": "The judgment appears to track conscious harm rather than the existence of human minds as such.",
+      "startEvent": 3801,
+      "endEvent": 3851,
+      "sourceSpanSelectionRationale": "Apollo begins by rejecting the human-mind qualification at 3801, gives the film case, and ends after limiting the intuition’s role at 3851. The mixed dispute that follows is excluded.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo says “I don’t agree,” supplies the fictional example, and distinguishes its intuitive force from his further argument.",
+      "audioVerificationReason": "The character and franchise labels are not independently verified; the stipulated conscious nonhuman structure alone is retained.",
+      "importance": 3,
+      "importanceRationale": "This directly tests whether Arianus’s truth-maker requirement is about minds capable of experience or the human species.",
+      "burdenContact": {
+        "bridgeId": "pro-semantic-coherence",
+        "tier": "central",
+        "rationale": "It compares the negative’s restriction with an ordinary application of moral language."
+      },
+      "respondsToIds": [
+        "con-nonhuman-desires-can-support-evaluative-language"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-nonhuman-desires-can-support-evaluative-language",
+          "description": "Apollo agrees the nonhuman has desires but argues that ordinary speakers treat the resulting judgment as moral condemnation, not merely desire-reporting."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-identifies-independent-reasons-with-normative-facts",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "possibility-severity-and-final-burdens",
+      "moveKind": "reply",
+      "claim": "Apollo identifies stance-independent moral reasons with stance-independent normative facts and treats normative facts as descriptive facts about the ethical domain.",
+      "warrant": "On that framing, granting independent moral reasons would already grant the kind of fact his realism requires.",
+      "inference": "Arianus cannot distinguish the positions merely by allowing independent reasons while denying independent moral facts unless he explains a different relation between them.",
+      "startEvent": 3932,
+      "endEvent": 3941,
+      "sourceSpanSelectionRationale": "Apollo begins with the conditional alternative at 3932, states his reasons-to-facts identification, and completes the claimed lack of distinction at 3941.",
+      "quoteEligibleExactSpans": [
+        "I take normative facts to be a subset of descriptive facts"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo marks the identification as what he takes the terms to mean and draws the consequence for the disagreement between their views.",
+      "audioVerificationReason": "The caption at 3932 alternates dependent and independent in the setup; the clear statement at 3933–3936 controls the inventory.",
+      "importance": 3,
+      "importanceRationale": "The move states Apollo’s proposed realist distinction before the late semantic probability exchange.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "It identifies the stance-independent fact Apollo says the negative account lacks."
+      },
+      "respondsToIds": [
+        "con-collapse-depends-on-appraisal-grounding"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-collapse-depends-on-appraisal-grounding",
+          "description": "Apollo contests the claimed collapse by treating independent moral reasons themselves as realist normative facts."
+        }
+      ]
+    },
+    {
+      "moveId": "con-weirdness-likely-expresses-emotive-attitude",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "possibility-severity-and-final-burdens",
+      "moveKind": "constructive",
+      "claim": "Arianus says ordinary judgments that conduct is weird or inappropriate are more likely expressions of disgust or disapproval than references to stance-independent normativity.",
+      "warrant": "He grounds the evaluative language in the speaker’s emotions and attitudes toward the action.",
+      "inference": "Apollo’s intuition does not by itself raise the probability of realism over an emotivist or other anti-realist account.",
+      "startEvent": 3974,
+      "endEvent": 3994,
+      "sourceSpanSelectionRationale": "Arianus begins the probability question at 3974 and completes the emotive comparison at 3994. Apollo takes the floor at 3995.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus asks what explains the judgment and answers in terms of what most speakers are likely expressing.",
+      "audioVerificationReason": "The mild illustrative example is not repeated; the intact probabilistic contrast between emotion and independent normativity is retained.",
+      "importance": 3,
+      "importanceRationale": "This is the actual premise targeted by Apollo’s following possibility argument.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It supplies an anti-realist semantic explanation of the evaluative intuition."
+      },
+      "respondsToIds": [],
+      "responseComponents": []
+    },
+    {
+      "moveId": "pro-infers-possibility-from-probabilistic-language",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "possibility-severity-and-final-burdens",
+      "moveKind": "reply",
+      "claim": "Apollo infers that Arianus’s merely probabilistic emotive explanation leaves open the possibility that some judgments refer to stance-independent facts.",
+      "warrant": "A likely interpretation is not a demonstration that the realist interpretation is logically impossible.",
+      "inference": "That opening is incompatible with using this semantic point by itself to establish realism’s incoherence.",
+      "startEvent": 4045,
+      "endEvent": 4079,
+      "sourceSpanSelectionRationale": "Apollo begins after the excluded muting discussion at 4045, reconstructs the two coherence criteria, and completes the possibility challenge at 4079 before the captions break.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo attributes the probability claim to Arianus and explicitly labels the possibility conclusion as his own inference from it.",
+      "audioVerificationReason": "The broken tail after 4079 is excluded; the inventory does not treat Apollo’s inferred possibility as an admission by Arianus.",
+      "importance": 3,
+      "importanceRationale": "The move separates a probability argument against realism from the stronger opening claim of incoherence.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "It argues that the negative’s late semantic case does not exclude coherent realism."
+      },
+      "respondsToIds": [
+        "con-weirdness-likely-expresses-emotive-attitude"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-weirdness-likely-expresses-emotive-attitude",
+          "description": "Apollo accepts that the emotive reading may be likely but denies that likelihood rules out realist reference."
+        }
+      ]
+    },
+    {
+      "moveId": "con-probability-test-is-internal-not-concession",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "possibility-severity-and-final-burdens",
+      "moveKind": "reply",
+      "claim": "Arianus denies that his probability comparison concedes realism within his own incoherence case.",
+      "warrant": "He says he temporarily grants Apollo’s coherence standard to ask what would make the intuition more expected on realism than on anti-realism.",
+      "inference": "An internal comparison under Apollo’s assumptions does not commit Arianus to the possibility claim Apollo attributes to him.",
+      "startEvent": 4092,
+      "endEvent": 4140,
+      "sourceSpanSelectionRationale": "Arianus begins his answer at 4092, identifies the internal grant and probability question, and completes the denial of contradiction at 4140 before the mixed overlap.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus repeatedly distinguishes “Apollo’s standards” from his own and calls the exercise an internal critique.",
+      "audioVerificationReason": "The caption at 4120 omits a negative; the source notes control the reading that Arianus denies contradicting himself.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s direct answer to the alleged possibility concession.",
+      "burdenContact": {
+        "bridgeId": "con-realism-false",
+        "tier": "motion",
+        "rationale": "It preserves the negative’s stronger opening position while allowing an internal probabilistic test."
+      },
+      "respondsToIds": [
+        "pro-infers-possibility-from-probabilistic-language"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-infers-possibility-from-probabilistic-language",
+          "description": "Arianus rejects the inference from arguing under Apollo’s grant to accepting that grant as his own position."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-distinguishes-facts-about-worlds-from-their-contents",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "possibility-severity-and-final-burdens",
+      "moveKind": "reply",
+      "claim": "Apollo distinguishes a moral fact about a possible world from a moral fact contained within that world.",
+      "warrant": "A proposition can describe what would be true of a world without the truth maker being one of the minds or stances existing inside that world.",
+      "inference": "Arianus’s requirement that actual mental items inhabit the described world does not automatically answer the counterfactual challenge.",
+      "startEvent": 4188,
+      "endEvent": 4200,
+      "sourceSpanSelectionRationale": "Apollo begins the world-content distinction at 4188 and completes it at 4200 before moving to the separate comparison between kinds of weirdness.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo explicitly contrasts a fact “about this world” with the mental properties included in it and presents that contrast as his answer.",
+      "audioVerificationReason": "The captions are rough but repeatedly preserve the about/in distinction; no uncertain example wording is quoted.",
+      "importance": 3,
+      "importanceRationale": "This is Apollo’s modal reply and is independent of his following severity objection.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "It offers a way counterfactual moral truth could outrun actual stances within the described world."
+      },
+      "respondsToIds": [
+        "con-probability-test-is-internal-not-concession"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-probability-test-is-internal-not-concession",
+          "description": "Apollo returns from the dialectical-status dispute to the truth conditions of the original possible-world case."
+        }
+      ]
+    },
+    {
+      "moveId": "con-grants-severity-difference-but-keeps-emotive-grounding",
+      "side": "con",
+      "speaker": "Darth Arianus",
+      "sectionId": "possibility-severity-and-final-burdens",
+      "moveKind": "reply",
+      "claim": "Arianus grants that severe moral condemnation has greater impact than mild social disapproval but says both can still be grounded in disgust.",
+      "warrant": "A difference in degree or consequence does not by itself establish a different stance-independent truth maker.",
+      "inference": "Apollo’s severity distinction does not defeat the emotive explanation without an additional grounding argument.",
+      "startEvent": 4252,
+      "endEvent": 4279,
+      "sourceSpanSelectionRationale": "Arianus begins his final answer at 4252, expressly grants the impact difference, and completes the shared-disgust response at 4279 before returning to the broader collapse dispute.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Arianus says one judgment has more significant impact, then identifies the phenomenal basis he thinks both judgments share.",
+      "audioVerificationReason": "The mild illustrative comparison is omitted; only the explicit grant and shared-grounding claim are retained.",
+      "importance": 3,
+      "importanceRationale": "This is the negative’s focused answer to Apollo’s separate severity objection, not an omnibus closing summary.",
+      "burdenContact": {
+        "bridgeId": "con-semantic-opacity",
+        "tier": "central",
+        "rationale": "It defends the emotive account against a difference-in-degree objection."
+      },
+      "respondsToIds": [
+        "pro-infers-possibility-from-probabilistic-language"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "pro-infers-possibility-from-probabilistic-language",
+          "description": "Arianus maintains that the relevant evaluative reaction can remain emotive even when its practical impact is much greater."
+        }
+      ]
+    },
+    {
+      "moveId": "pro-closing-denies-derivation-of-both-limbs",
+      "side": "pro",
+      "speaker": "Apollo",
+      "sectionId": "possibility-severity-and-final-burdens",
+      "moveKind": "reply",
+      "claim": "Apollo closes by denying that Arianus derived both desert-grounded limbs from moral realism.",
+      "warrant": "He corrects his wording from epistemic to normative facts and distinguishes stating the pair from showing that realism entails each member.",
+      "inference": "The original classical-logic route remains incomplete even if the later semantic and probabilistic disputes are set aside.",
+      "startEvent": 4422,
+      "endEvent": 4440,
+      "sourceSpanSelectionRationale": "Apollo begins the contradiction recap at 4422, makes the epistemic-to-normative correction, and completes the entailment objection at 4440 before broader evaluative summary.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Apollo explicitly identifies this as his closing account of the opening argument and corrects his own terminology while restating the missing step.",
+      "audioVerificationReason": "The later inconsistent polarity at 4444 is outside the span; no incomplete caption ending in “entailed” is quoted.",
+      "importance": 3,
+      "importanceRationale": "This returns the final affirmative burden comparison to the exact logical gap identified at the start.",
+      "burdenContact": {
+        "bridgeId": "pro-realism-truth",
+        "tier": "motion",
+        "rationale": "It argues that the negative did not establish the contradiction needed to rule realism incoherent."
+      },
+      "respondsToIds": [
+        "con-states-desert-grounded-pair"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "con-states-desert-grounded-pair",
+          "description": "Apollo accepts that a pair was stated but denies that Arianus showed both limbs follow from moral realism."
+        }
+      ]
+    }
+  ],
+  "coverageAudit": [
+    {
+      "startEvent": 0,
+      "endEvent": 34,
+      "selectedMoveIds": [],
+      "rationale": "Recording setup and Apollo’s framing establish the motion and ask whether the negative route is logical or probabilistic; no complete argument is selected."
+    },
+    {
+      "startEvent": 35,
+      "endEvent": 67,
+      "selectedMoveIds": [
+        "con-desert-and-probability-outline"
+      ],
+      "rationale": "Arianus’s two-route outline is selected. Apollo’s request for definitions at 53–67 is a procedural clarification that leads to the next move."
+    },
+    {
+      "startEvent": 68,
+      "endEvent": 113,
+      "selectedMoveIds": [
+        "con-logic-and-language-coherence-test"
+      ],
+      "rationale": "Arianus’s two coherence criteria are selected. Apollo asks whether they are disjunctive at 83–89 and Arianus confirms at 90–92; coverage preserves that sequence without rating two short clarifications separately. Apollo’s first contradiction request and Arianus’s proposal to present the whole argument lead into the fuller request at 114."
+    },
+    {
+      "startEvent": 114,
+      "endEvent": 189,
+      "selectedMoveIds": [
+        "pro-demands-the-alleged-contradiction",
+        "con-states-desert-grounded-pair"
+      ],
+      "rationale": "Apollo’s reasoned demand for A and not-A and Arianus’s desert-grounded pair are selected. The subsequent definition of desert and Apollo’s question about epistemic versus moral guidance prepare the comparison at 190."
+    },
+    {
+      "startEvent": 190,
+      "endEvent": 351,
+      "selectedMoveIds": [
+        "con-distinguishes-belief-merit-from-action-merit",
+        "pro-separates-justification-from-epistemic-ought"
+      ],
+      "rationale": "Arianus’s belief/action distinction and Apollo’s justification-versus-ought reply are selected. Arianus’s longer answer at 259–281 and Apollo’s broken/reported examples refine the same dispute; they are represented later by the rule-based answer rather than separate rows."
+    },
+    {
+      "startEvent": 352,
+      "endEvent": 458,
+      "selectedMoveIds": [
+        "con-justification-rules-supply-normativity"
+      ],
+      "rationale": "Arianus’s rule-constituted account of epistemic normativity is selected. The later quaddition and beauty illustrations explain constraint and hyperintensional grounding but add no separate burden."
+    },
+    {
+      "startEvent": 459,
+      "endEvent": 555,
+      "selectedMoveIds": [
+        "con-reduces-motivational-guidance-to-hypothetical-norms",
+        "con-separates-private-motivation-from-communal-convention"
+      ],
+      "rationale": "Arianus’s hypothetical motivational norms and personal/community distinction are selected. Apollo’s questions and the clipped graphic example set up the later majority test."
+    },
+    {
+      "startEvent": 556,
+      "endEvent": 625,
+      "selectedMoveIds": [],
+      "rationale": "The source marks this interval as an excluded floor dispute. No claim, concession, or missing reply is inferred from it."
+    },
+    {
+      "startEvent": 626,
+      "endEvent": 783,
+      "selectedMoveIds": [
+        "pro-tests-majority-motivation-against-moral-judgment",
+        "con-keeps-community-and-agent-standards-distinct"
+      ],
+      "rationale": "Apollo’s clear majority-motivation challenge and Arianus’s answer preserving community/agent standards are selected. Their later restatements return to the same standards."
+    },
+    {
+      "startEvent": 784,
+      "endEvent": 918,
+      "selectedMoveIds": [],
+      "rationale": "Mixed overlap, reciprocal accusations, Arianus’s extended conventionalist defense, and a connection check occur here. The assessable semantic issue is retained through the later bachelor analogy and opacity answer."
+    },
+    {
+      "startEvent": 919,
+      "endEvent": 1050,
+      "selectedMoveIds": [
+        "pro-bachelor-analogy-for-semantic-expectation",
+        "con-denies-symmetry-with-transparent-bachelor-concept"
+      ],
+      "rationale": "Apollo’s bachelor analogy and Arianus’s denial of equal transparency are selected with clipped ends removed."
+    },
+    {
+      "startEvent": 1051,
+      "endEvent": 1464,
+      "selectedMoveIds": [],
+      "rationale": "Apollo develops the general-transparency induction and Arianus asserts a moral exception; disconnection causes Apollo to repeat the argument. The clearer application and inductive-cost formulations at 1465–1523 are selected instead. Talk-over about definitions and moderation remains excluded."
+    },
+    {
+      "startEvent": 1465,
+      "endEvent": 1984,
+      "selectedMoveIds": [
+        "pro-contested-application-not-bare-definition",
+        "pro-inductive-cost-of-moral-opacity-exception",
+        "con-conceptual-criterion-is-not-circular-argument",
+        "con-opacity-does-not-by-itself-add-theoretical-kinds",
+        "pro-necessary-posits-are-not-excess-cost"
+      ],
+      "rationale": "Apollo’s application-circularity and exception-cost arguments, Arianus’s answers about conceptual criteria and theoretical kinds, and Apollo’s necessary-posit reply are selected as distinct burdens."
+    },
+    {
+      "startEvent": 1985,
+      "endEvent": 2474,
+      "selectedMoveIds": [
+        "con-constructivism-avoids-external-mathematical-facts",
+        "con-verbal-dispute-supports-moral-opacity",
+        "pro-factual-disagreement-can-use-clear-concepts",
+        "pro-convergence-and-primitivity-undercut-opacity",
+        "con-some-convergence-does-not-outweigh-disagreement",
+        "con-adds-limited-progress-to-verbal-dispute"
+      ],
+      "rationale": "The mathematical constructivism comparison, the disagreement/opacity argument, Apollo’s factual-disagreement and convergence/primitivity replies, and Arianus’s separate convergence and limited-progress answers are selected. The disclaimed personal illustration is omitted."
+    },
+    {
+      "startEvent": 2475,
+      "endEvent": 2784,
+      "selectedMoveIds": [
+        "pro-offers-moral-change-as-conditional-progress-evidence",
+        "pro-disputes-relative-weight-of-disagreement",
+        "con-distinguishes-prediction-from-accommodation"
+      ],
+      "rationale": "After the charger handoff, Apollo’s conditional progress case and weighting challenge and Arianus’s prediction/accommodation distinction are selected. The parties’ disputed example counts are not treated as facts."
+    },
+    {
+      "startEvent": 2785,
+      "endEvent": 3077,
+      "selectedMoveIds": [
+        "pro-evolutionary-access-can-expect-convergence",
+        "pro-utilitarian-and-nonnovel-evidence-replies",
+        "con-novelty-primary-not-exclusive",
+        "con-stance-dependent-reduction-explains-evolutionary-data"
+      ],
+      "rationale": "Apollo’s evolutionary expectation and separate utilitarian/non-novel evidence arguments, Arianus’s novelty clarification, and the stance-dependent reduction reply are selected."
+    },
+    {
+      "startEvent": 3078,
+      "endEvent": 3426,
+      "selectedMoveIds": [
+        "pro-valence-can-ground-objective-disfavor"
+      ],
+      "rationale": "Arianus expands the reduction and parsimony case; Apollo answers mathematical-community comparisons and corrects his conclusion to an attack on coherence. The distinct fixed-goal valence answer at 3261–3306 is selected; repeated mathematical exchanges are accounted for without extra rows."
+    },
+    {
+      "startEvent": 3427,
+      "endEvent": 3582,
+      "selectedMoveIds": [
+        "pro-minimal-account-is-illustrative-not-full-position",
+        "con-collapse-depends-on-appraisal-grounding"
+      ],
+      "rationale": "Apollo’s limited minimal-realist clarification and disclaimer and Arianus’s conditional collapse argument are selected."
+    },
+    {
+      "startEvent": 3583,
+      "endEvent": 3857,
+      "selectedMoveIds": [
+        "pro-mindless-world-presents-two-truth-horns",
+        "con-mindless-conditional-is-not-true",
+        "con-nonhuman-desires-can-support-evaluative-language",
+        "pro-film-case-tests-species-restriction"
+      ],
+      "rationale": "Apollo’s two mindless-world horns, Arianus’s human-mind answer, the desire-based nonhuman reply, and Apollo’s film-case objection are selected. Opposing interjections and mixed spans are excluded."
+    },
+    {
+      "startEvent": 3858,
+      "endEvent": 4044,
+      "selectedMoveIds": [
+        "pro-identifies-independent-reasons-with-normative-facts",
+        "con-weirdness-likely-expresses-emotive-attitude"
+      ],
+      "rationale": "Apollo identifies independent reasons with normative facts and Arianus gives the later clear emotive-probability explanation. Cross-talk over the word weird and muting logistics are omitted."
+    },
+    {
+      "startEvent": 4045,
+      "endEvent": 4142,
+      "selectedMoveIds": [
+        "pro-infers-possibility-from-probabilistic-language",
+        "con-probability-test-is-internal-not-concession"
+      ],
+      "rationale": "Apollo’s inferred possibility challenge and Arianus’s internal-critique answer are selected; the broken ending and mixed interruption are excluded."
+    },
+    {
+      "startEvent": 4143,
+      "endEvent": 4402,
+      "selectedMoveIds": [
+        "pro-distinguishes-facts-about-worlds-from-their-contents",
+        "con-grants-severity-difference-but-keeps-emotive-grounding"
+      ],
+      "rationale": "Apollo’s about-a-world distinction and Arianus’s focused severity answer are selected. Apollo’s separate severity setup and Arianus’s return to the already-selected collapse argument are covered as refinements, not new rows; turn-taking insults are excluded."
+    },
+    {
+      "startEvent": 4403,
+      "endEvent": 4516,
+      "selectedMoveIds": [
+        "pro-closing-denies-derivation-of-both-limbs"
+      ],
+      "rationale": "Apollo’s closing derivation objection is selected. His broader claims of victory and reports about the opponent do not replace the opponent’s actual qualifications."
+    }
+  ],
+  "speakerAttributionReview": {
+    "method": "Ownership was checked from self-positioning, direct answers, first-person examples, address, and the content carried across handoffs rather than from caption arrows.",
+    "handoffs": "Selected spans stop before the next speaker’s clear question or answer. Short clarification sequences at 83–92 remain in coverage, while M and X spans are not quoted or used as concessions.",
+    "mixedSpans": "Mixed events around 487, 770, 3657–3659, 3732–3735, 4002–4044, and 4141 onward were excluded or replaced by later distinct turns.",
+    "residualUncertainty": "No selected move has uncertain ownership. Automatic-caption uncertainty is identified separately in each move’s audioVerificationReason and limits wording rather than speaker identity."
+  },
+  "selectionBalanceAudit": {
+    "thresholds": {
+      "totalAbsoluteDifference": 3,
+      "sectionAbsoluteDifference": 2
+    },
+    "totals": {
+      "pro": 21,
+      "con": 24,
+      "absoluteDifference": 3
+    },
+    "sections": [
+      {
+        "sectionId": "coherence-and-normative-meaning",
+        "pro": 2,
+        "con": 4,
+        "absoluteDifference": 2
+      },
+      {
+        "sectionId": "motivation-and-conventional-use",
+        "pro": 3,
+        "con": 4,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "definitions-exceptions-and-parsimony",
+        "pro": 2,
+        "con": 3,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "disagreement-progress-and-prediction",
+        "pro": 3,
+        "con": 4,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "prediction-and-evidential-fit",
+        "pro": 3,
+        "con": 2,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "reduction-valence-and-counterfactual-truth",
+        "pro": 4,
+        "con": 4,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "possibility-severity-and-final-burdens",
+        "pro": 4,
+        "con": 3,
+        "absoluteDifference": 1
+      }
+    ],
+    "rationaleRequired": true,
+    "rationale": "The opening coherence section contains four con rows and two pro rows because the negative separately announces its routes, states its test, supplies the desert pair, and answers the epistemic-ought objection; Apollo’s short disjunction clarification is kept in coverage rather than added for numerical symmetry. Every other section differs by at most one."
+  },
+  "publicationCapacityAudit": {
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "sections": [
+      {
+        "sectionId": "coherence-and-normative-meaning",
+        "pro": 2,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Each fourth row addresses a distinct, nonmergeable burden identified in the section rationale and paired exchanges: setup/test/answer distinctions, separate disagreement conditions, counterfactual truth conditions, or final modal and semantic replies."
+      },
+      {
+        "sectionId": "motivation-and-conventional-use",
+        "pro": 3,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Each fourth row addresses a distinct, nonmergeable burden identified in the section rationale and paired exchanges: setup/test/answer distinctions, separate disagreement conditions, counterfactual truth conditions, or final modal and semantic replies."
+      },
+      {
+        "sectionId": "definitions-exceptions-and-parsimony",
+        "pro": 2,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "No side uses a fourth row in this section."
+      },
+      {
+        "sectionId": "disagreement-progress-and-prediction",
+        "pro": 3,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Each fourth row addresses a distinct, nonmergeable burden identified in the section rationale and paired exchanges: setup/test/answer distinctions, separate disagreement conditions, counterfactual truth conditions, or final modal and semantic replies."
+      },
+      {
+        "sectionId": "prediction-and-evidential-fit",
+        "pro": 3,
+        "con": 2,
+        "withinCapacity": true,
+        "fourthRowRequired": false,
+        "fourthRowAuthorized": true,
+        "rationale": "No side uses a fourth row in this section."
+      },
+      {
+        "sectionId": "reduction-valence-and-counterfactual-truth",
+        "pro": 4,
+        "con": 4,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Each fourth row addresses a distinct, nonmergeable burden identified in the section rationale and paired exchanges: setup/test/answer distinctions, separate disagreement conditions, counterfactual truth conditions, or final modal and semantic replies."
+      },
+      {
+        "sectionId": "possibility-severity-and-final-burdens",
+        "pro": 4,
+        "con": 3,
+        "withinCapacity": true,
+        "fourthRowRequired": true,
+        "fourthRowAuthorized": true,
+        "rationale": "Each fourth row addresses a distinct, nonmergeable burden identified in the section rationale and paired exchanges: setup/test/answer distinctions, separate disagreement conditions, counterfactual truth conditions, or final modal and semantic replies."
+      }
+    ],
+    "allSectionsWithinCapacity": true,
+    "allFourthRowsPreauthorized": true
+  }
+}

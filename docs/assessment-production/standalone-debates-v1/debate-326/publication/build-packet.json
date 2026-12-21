@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "326",
+  "debateId": "apollo-arianus-moral-realism-2025",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/inventory/inventory.json",
+      "sha256": "18b9a9ff07908f2c508da5a16c9049a19b4ff8432029f7917ee1cb43b9668df2",
+      "bytes": 175852
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/score-pass/output.json",
+      "sha256": "07b73d62c560cfbae3616b531b8059882cf5985342710048aab6e1e85d5cc0ee",
+      "bytes": 23862
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/publication/skeleton.json",
+      "sha256": "7c5dd4139926ba8d053727b6acd2d92c22a5a76986fa60b45c148a821c5dc79a",
+      "bytes": 16895
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

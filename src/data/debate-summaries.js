@@ -15624,5 +15624,58 @@ export const debateSummaries = [
         "title": "Distinctions, simplicity, and Trinitarian coherence"
       }
     ]
+  },
+  {
+    "id": "apollo-arianus-moral-realism-2025",
+    "number": "326",
+    "title": "Apollo vs Darth Arianus — Is Moral Realism True?",
+    "year": 2025,
+    "label": "Moral realism",
+    "date": "2026-12-20",
+    "duration": "2 hr 44 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dyi0z7VakK8",
+    "motion": "Is moral realism true?",
+    "summary": "Apollo and Darth Arianus debate whether moral truths hold independently of what anyone thinks or wants, with Apollo narrowly prevailing after the proposed contradiction remained underived.",
+    "topicCategory": "morality-ethics",
+    "sides": {
+      "pro": {
+        "name": "Moral realism is true",
+        "speaker": "Apollo",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Moral realism is false",
+        "speaker": "Darth Arianus",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 80,
+      "con": 79,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Coherence and the desert pair"
+      },
+      {
+        "title": "Normativity, motivation, and convention"
+      },
+      {
+        "title": "Definitions, exceptions, and parsimony"
+      },
+      {
+        "title": "Disagreement, convergence, and progress"
+      },
+      {
+        "title": "Prediction, reduction, and the realist difference"
+      },
+      {
+        "title": "Counterfactual truth and conscious nonhumans"
+      },
+      {
+        "title": "Possibility, severity, and final burdens"
+      }
+    ]
   }
 ];

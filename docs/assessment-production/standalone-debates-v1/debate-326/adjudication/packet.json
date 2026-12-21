@@ -1,0 +1,674 @@
+{
+  "schemaVersion": "1.0-standalone-dispute-adjudication-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-anonymous-dispute-only-packet",
+  "debateNumber": "326",
+  "debateId": "apollo-arianus-moral-realism-2025",
+  "assessmentModel": "5.6 Sol",
+  "reasoningEffort": "low",
+  "evidenceBoundary": {
+    "passIdentitiesUnavailable": true,
+    "calculatedTotalsUnavailable": true,
+    "winnerLabelsUnavailable": true,
+    "publicationProseUnavailable": true,
+    "otherDebatesUnavailable": true
+  },
+  "disputes": [
+    {
+      "disputeId": "con-keeps-community-and-agent-standards-distinct:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "con-keeps-community-and-agent-standards-distinct",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "Arianus answers the requested verdict and explains why even widespread motivation does not by itself replace the separate conventional standard at issue."
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "It gives the requested negative verdict and preserves agent relativity, but only partly explains why majority motivation does not control convention."
+        }
+      },
+      "moveEvidence": {
+        "moveId": "con-keeps-community-and-agent-standards-distinct",
+        "side": "con",
+        "speaker": "Darth Arianus",
+        "sectionId": "normativity-motivation-and-convention",
+        "moveKind": "reply",
+        "claim": "Arianus answers that the action would not fit conventional norms, while maintaining that the individual can be justified relative to the individual’s own moral concept.",
+        "warrant": "He distinguishes the community’s judgment from the agent’s motivations rather than saying that a changed convention would preserve the same verdict.",
+        "inference": "The hypothetical does not yield a contradiction unless the different standards are first collapsed into one.",
+        "sourceSpanSelectionRationale": "Arianus begins with the requested negative answer at 755 and completes the agent-relative qualification at 769. The mixed event 770 and Apollo’s confirmation question are excluded.",
+        "quoteEligibleExactSpans": [],
+        "attributionConfidence": "high",
+        "attributionRationale": "Arianus answers the yes-or-no question, then contrasts “his desires” and “his own concept of morality” with conventional norms.",
+        "audioVerificationReason": "The response is clear about the actual convention in the example; it does not audibly settle the different question of what happens after conventions change.",
+        "importance": 3,
+        "importanceRationale": "This is the negative’s direct answer to the strongest motivation challenge and preserves its personal/community qualification.",
+        "burdenContact": {
+          "bridgeId": "con-semantic-opacity",
+          "tier": "central",
+          "rationale": "It defends the coherence of applying different conventional standards at different levels."
+        },
+        "respondsToIds": [
+          "pro-tests-majority-motivation-against-moral-judgment"
+        ],
+        "responseComponents": [
+          {
+            "targetMoveId": "pro-tests-majority-motivation-against-moral-judgment",
+            "description": "Arianus denies the proposed moral verdict under the stated convention and resists treating that denial as inconsistent with agent-relative justification."
+          }
+        ],
+        "sourceSpan": {
+          "startEvent": 755,
+          "endEvent": 769,
+          "startMs": 1694240,
+          "endMs": 1730480,
+          "excerpt": ">> it wouldn't be consistent with like conventional norms so they would say no but just given like Jeffrey Dmer's concept right of like morality he would be justified I don't see like how is that inconsistent with like the criteria that I gave. Look, >> his desires, his desires, his motivations are inconsistent with like the linguistic and moral practices of like his day, right? But he's nevertheless justified given his own concept of morality, right? I just don't have to question his motivations."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-infers-possibility-from-probabilistic-language:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "pro-infers-possibility-from-probabilistic-language",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 64,
+          "rationale": "A probabilistic explanation does leave logical space for alternatives, but it does not follow that Arianus concedes realism within his own view rather than arguing internally."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "A nonexclusive likelihood claim leaves logical possibility open, but it need not concede Arianus’s own view."
+        }
+      },
+      "moveEvidence": {
+        "moveId": "pro-infers-possibility-from-probabilistic-language",
+        "side": "pro",
+        "speaker": "Apollo",
+        "sectionId": "possibility-severity-and-final-burdens",
+        "moveKind": "reply",
+        "claim": "Apollo infers that Arianus’s merely probabilistic emotive explanation leaves open the possibility that some judgments refer to stance-independent facts.",
+        "warrant": "Apollo treats Arianus’s use of “most likely” as leaving logical space for a non-emotive interpretation; Arianus does not grant that conclusion.",
+        "inference": "That opening is incompatible with using this semantic point by itself to establish realism’s incoherence.",
+        "sourceSpanSelectionRationale": "Apollo begins after the excluded muting discussion at 4045, reconstructs the coherence issue, and completes the possibility challenge at 4079. The stray negative at 4057 and the broken tail are not used.",
+        "quoteEligibleExactSpans": [],
+        "attributionConfidence": "high",
+        "attributionRationale": "Apollo attributes the probability claim to Arianus and explicitly labels the possibility conclusion as his own inference from it.",
+        "audioVerificationReason": "The broken tail after 4079 is excluded; the inventory does not treat Apollo’s inferred possibility as an admission by Arianus.",
+        "importance": 3,
+        "importanceRationale": "The move separates a probability argument against realism from the stronger opening claim of incoherence.",
+        "burdenContact": {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "rationale": "It argues that the negative’s late semantic case does not exclude coherent realism."
+        },
+        "respondsToIds": [
+          "con-weirdness-likely-expresses-emotive-attitude"
+        ],
+        "responseComponents": [
+          {
+            "targetMoveId": "con-weirdness-likely-expresses-emotive-attitude",
+            "description": "Apollo draws, rather than receives, the inference that a probabilistic emotive reading does not logically exclude realist reference."
+          }
+        ],
+        "sourceSpan": {
+          "startEvent": 4045,
+          "endEvent": 4079,
+          "startMs": 9223359,
+          "endMs": 9306479,
+          "excerpt": "demonstrate equity and fairness. So, the contradiction is you said originally that moral realism is incoherent. That's your position. And you gave two criteria for this claim. You said the first criteria was do you make that it is incoherent on the basis of thing is inconsistent with classical logic. So for something to beherence it either has to be the case that it is consistent with classical logic principles or it is something which does not share any conformity and conceptual conformity with conventional linguistic practices. Now, just a moment ago, before you started to spaz the out after realizing you had been blown the out, you said that it is most likely the case that things that people are referring to, by the way, are the types of things which are emotive expressions. And so, you're conceded to the possibility of them referring to, you could say, extremental facts, facts are not based off stances or minds. So that would be a possibility a concession to a possibility claim which would which would result in moral realism being coherent which is incompatible with your position. So if you're going to make that claim right first and foremost that's going to require a successful probabilistic argument which you've yet to give to any moment at any time at any"
+        }
+      }
+    },
+    {
+      "disputeId": "pro-infers-possibility-from-probabilistic-language:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "pro-infers-possibility-from-probabilistic-language",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 67,
+          "rationale": "Apollo accurately notices the nonexclusive wording, yet lacks support for treating a dialectical probability comparison as Arianus’s ontological commitment."
+        },
+        "option-b": {
+          "value": 64,
+          "rationale": "Apollo accurately notices 'most likely,' yet overlooks that Arianus may be arguing within Apollo’s assumptions."
+        }
+      },
+      "moveEvidence": {
+        "moveId": "pro-infers-possibility-from-probabilistic-language",
+        "side": "pro",
+        "speaker": "Apollo",
+        "sectionId": "possibility-severity-and-final-burdens",
+        "moveKind": "reply",
+        "claim": "Apollo infers that Arianus’s merely probabilistic emotive explanation leaves open the possibility that some judgments refer to stance-independent facts.",
+        "warrant": "Apollo treats Arianus’s use of “most likely” as leaving logical space for a non-emotive interpretation; Arianus does not grant that conclusion.",
+        "inference": "That opening is incompatible with using this semantic point by itself to establish realism’s incoherence.",
+        "sourceSpanSelectionRationale": "Apollo begins after the excluded muting discussion at 4045, reconstructs the coherence issue, and completes the possibility challenge at 4079. The stray negative at 4057 and the broken tail are not used.",
+        "quoteEligibleExactSpans": [],
+        "attributionConfidence": "high",
+        "attributionRationale": "Apollo attributes the probability claim to Arianus and explicitly labels the possibility conclusion as his own inference from it.",
+        "audioVerificationReason": "The broken tail after 4079 is excluded; the inventory does not treat Apollo’s inferred possibility as an admission by Arianus.",
+        "importance": 3,
+        "importanceRationale": "The move separates a probability argument against realism from the stronger opening claim of incoherence.",
+        "burdenContact": {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "rationale": "It argues that the negative’s late semantic case does not exclude coherent realism."
+        },
+        "respondsToIds": [
+          "con-weirdness-likely-expresses-emotive-attitude"
+        ],
+        "responseComponents": [
+          {
+            "targetMoveId": "con-weirdness-likely-expresses-emotive-attitude",
+            "description": "Apollo draws, rather than receives, the inference that a probabilistic emotive reading does not logically exclude realist reference."
+          }
+        ],
+        "sourceSpan": {
+          "startEvent": 4045,
+          "endEvent": 4079,
+          "startMs": 9223359,
+          "endMs": 9306479,
+          "excerpt": "demonstrate equity and fairness. So, the contradiction is you said originally that moral realism is incoherent. That's your position. And you gave two criteria for this claim. You said the first criteria was do you make that it is incoherent on the basis of thing is inconsistent with classical logic. So for something to beherence it either has to be the case that it is consistent with classical logic principles or it is something which does not share any conformity and conceptual conformity with conventional linguistic practices. Now, just a moment ago, before you started to spaz the out after realizing you had been blown the out, you said that it is most likely the case that things that people are referring to, by the way, are the types of things which are emotive expressions. And so, you're conceded to the possibility of them referring to, you could say, extremental facts, facts are not based off stances or minds. So that would be a possibility a concession to a possibility claim which would which would result in moral realism being coherent which is incompatible with your position. So if you're going to make that claim right first and foremost that's going to require a successful probabilistic argument which you've yet to give to any moment at any time at any"
+        }
+      }
+    },
+    {
+      "disputeId": "pro-infers-possibility-from-probabilistic-language:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "pro-infers-possibility-from-probabilistic-language",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 14,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 65,
+          "rationale": "The move presses the tension with the opening incoherence claim but misses Arianus’s distinction between his own case and a test under Apollo’s assumptions."
+        },
+        "option-b": {
+          "value": 79,
+          "rationale": "It targets the gap between a probability comparison and the stronger opening claim of incoherence."
+        }
+      },
+      "moveEvidence": {
+        "moveId": "pro-infers-possibility-from-probabilistic-language",
+        "side": "pro",
+        "speaker": "Apollo",
+        "sectionId": "possibility-severity-and-final-burdens",
+        "moveKind": "reply",
+        "claim": "Apollo infers that Arianus’s merely probabilistic emotive explanation leaves open the possibility that some judgments refer to stance-independent facts.",
+        "warrant": "Apollo treats Arianus’s use of “most likely” as leaving logical space for a non-emotive interpretation; Arianus does not grant that conclusion.",
+        "inference": "That opening is incompatible with using this semantic point by itself to establish realism’s incoherence.",
+        "sourceSpanSelectionRationale": "Apollo begins after the excluded muting discussion at 4045, reconstructs the coherence issue, and completes the possibility challenge at 4079. The stray negative at 4057 and the broken tail are not used.",
+        "quoteEligibleExactSpans": [],
+        "attributionConfidence": "high",
+        "attributionRationale": "Apollo attributes the probability claim to Arianus and explicitly labels the possibility conclusion as his own inference from it.",
+        "audioVerificationReason": "The broken tail after 4079 is excluded; the inventory does not treat Apollo’s inferred possibility as an admission by Arianus.",
+        "importance": 3,
+        "importanceRationale": "The move separates a probability argument against realism from the stronger opening claim of incoherence.",
+        "burdenContact": {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "rationale": "It argues that the negative’s late semantic case does not exclude coherent realism."
+        },
+        "respondsToIds": [
+          "con-weirdness-likely-expresses-emotive-attitude"
+        ],
+        "responseComponents": [
+          {
+            "targetMoveId": "con-weirdness-likely-expresses-emotive-attitude",
+            "description": "Apollo draws, rather than receives, the inference that a probabilistic emotive reading does not logically exclude realist reference."
+          }
+        ],
+        "sourceSpan": {
+          "startEvent": 4045,
+          "endEvent": 4079,
+          "startMs": 9223359,
+          "endMs": 9306479,
+          "excerpt": "demonstrate equity and fairness. So, the contradiction is you said originally that moral realism is incoherent. That's your position. And you gave two criteria for this claim. You said the first criteria was do you make that it is incoherent on the basis of thing is inconsistent with classical logic. So for something to beherence it either has to be the case that it is consistent with classical logic principles or it is something which does not share any conformity and conceptual conformity with conventional linguistic practices. Now, just a moment ago, before you started to spaz the out after realizing you had been blown the out, you said that it is most likely the case that things that people are referring to, by the way, are the types of things which are emotive expressions. And so, you're conceded to the possibility of them referring to, you could say, extremental facts, facts are not based off stances or minds. So that would be a possibility a concession to a possibility claim which would which would result in moral realism being coherent which is incompatible with your position. So if you're going to make that claim right first and foremost that's going to require a successful probabilistic argument which you've yet to give to any moment at any time at any"
+        }
+      }
+    },
+    {
+      "disputeId": "pro-infers-possibility-from-probabilistic-language:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "pro-infers-possibility-from-probabilistic-language",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 75,
+          "rationale": "The possibility point is relevant to separating incoherence from probability, though its motion-level force depends on the mistaken concession inference."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "Possibility would answer contradiction, but it would not establish the truth or probability of realism."
+        }
+      },
+      "moveEvidence": {
+        "moveId": "pro-infers-possibility-from-probabilistic-language",
+        "side": "pro",
+        "speaker": "Apollo",
+        "sectionId": "possibility-severity-and-final-burdens",
+        "moveKind": "reply",
+        "claim": "Apollo infers that Arianus’s merely probabilistic emotive explanation leaves open the possibility that some judgments refer to stance-independent facts.",
+        "warrant": "Apollo treats Arianus’s use of “most likely” as leaving logical space for a non-emotive interpretation; Arianus does not grant that conclusion.",
+        "inference": "That opening is incompatible with using this semantic point by itself to establish realism’s incoherence.",
+        "sourceSpanSelectionRationale": "Apollo begins after the excluded muting discussion at 4045, reconstructs the coherence issue, and completes the possibility challenge at 4079. The stray negative at 4057 and the broken tail are not used.",
+        "quoteEligibleExactSpans": [],
+        "attributionConfidence": "high",
+        "attributionRationale": "Apollo attributes the probability claim to Arianus and explicitly labels the possibility conclusion as his own inference from it.",
+        "audioVerificationReason": "The broken tail after 4079 is excluded; the inventory does not treat Apollo’s inferred possibility as an admission by Arianus.",
+        "importance": 3,
+        "importanceRationale": "The move separates a probability argument against realism from the stronger opening claim of incoherence.",
+        "burdenContact": {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "rationale": "It argues that the negative’s late semantic case does not exclude coherent realism."
+        },
+        "respondsToIds": [
+          "con-weirdness-likely-expresses-emotive-attitude"
+        ],
+        "responseComponents": [
+          {
+            "targetMoveId": "con-weirdness-likely-expresses-emotive-attitude",
+            "description": "Apollo draws, rather than receives, the inference that a probabilistic emotive reading does not logically exclude realist reference."
+          }
+        ],
+        "sourceSpan": {
+          "startEvent": 4045,
+          "endEvent": 4079,
+          "startMs": 9223359,
+          "endMs": 9306479,
+          "excerpt": "demonstrate equity and fairness. So, the contradiction is you said originally that moral realism is incoherent. That's your position. And you gave two criteria for this claim. You said the first criteria was do you make that it is incoherent on the basis of thing is inconsistent with classical logic. So for something to beherence it either has to be the case that it is consistent with classical logic principles or it is something which does not share any conformity and conceptual conformity with conventional linguistic practices. Now, just a moment ago, before you started to spaz the out after realizing you had been blown the out, you said that it is most likely the case that things that people are referring to, by the way, are the types of things which are emotive expressions. And so, you're conceded to the possibility of them referring to, you could say, extremental facts, facts are not based off stances or minds. So that would be a possibility a concession to a possibility claim which would which would result in moral realism being coherent which is incompatible with your position. So if you're going to make that claim right first and foremost that's going to require a successful probabilistic argument which you've yet to give to any moment at any time at any"
+        }
+      }
+    },
+    {
+      "disputeId": "pro-infers-possibility-from-probabilistic-language:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "pro-infers-possibility-from-probabilistic-language",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 73,
+          "rationale": "The possibility inference is understandable, but ‘concession’ blurs what the language permits with what the speaker endorses."
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "The possibility-versus-incoherence contrast is clear despite an overextended claim of concession."
+        }
+      },
+      "moveEvidence": {
+        "moveId": "pro-infers-possibility-from-probabilistic-language",
+        "side": "pro",
+        "speaker": "Apollo",
+        "sectionId": "possibility-severity-and-final-burdens",
+        "moveKind": "reply",
+        "claim": "Apollo infers that Arianus’s merely probabilistic emotive explanation leaves open the possibility that some judgments refer to stance-independent facts.",
+        "warrant": "Apollo treats Arianus’s use of “most likely” as leaving logical space for a non-emotive interpretation; Arianus does not grant that conclusion.",
+        "inference": "That opening is incompatible with using this semantic point by itself to establish realism’s incoherence.",
+        "sourceSpanSelectionRationale": "Apollo begins after the excluded muting discussion at 4045, reconstructs the coherence issue, and completes the possibility challenge at 4079. The stray negative at 4057 and the broken tail are not used.",
+        "quoteEligibleExactSpans": [],
+        "attributionConfidence": "high",
+        "attributionRationale": "Apollo attributes the probability claim to Arianus and explicitly labels the possibility conclusion as his own inference from it.",
+        "audioVerificationReason": "The broken tail after 4079 is excluded; the inventory does not treat Apollo’s inferred possibility as an admission by Arianus.",
+        "importance": 3,
+        "importanceRationale": "The move separates a probability argument against realism from the stronger opening claim of incoherence.",
+        "burdenContact": {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "rationale": "It argues that the negative’s late semantic case does not exclude coherent realism."
+        },
+        "respondsToIds": [
+          "con-weirdness-likely-expresses-emotive-attitude"
+        ],
+        "responseComponents": [
+          {
+            "targetMoveId": "con-weirdness-likely-expresses-emotive-attitude",
+            "description": "Apollo draws, rather than receives, the inference that a probabilistic emotive reading does not logically exclude realist reference."
+          }
+        ],
+        "sourceSpan": {
+          "startEvent": 4045,
+          "endEvent": 4079,
+          "startMs": 9223359,
+          "endMs": 9306479,
+          "excerpt": "demonstrate equity and fairness. So, the contradiction is you said originally that moral realism is incoherent. That's your position. And you gave two criteria for this claim. You said the first criteria was do you make that it is incoherent on the basis of thing is inconsistent with classical logic. So for something to beherence it either has to be the case that it is consistent with classical logic principles or it is something which does not share any conformity and conceptual conformity with conventional linguistic practices. Now, just a moment ago, before you started to spaz the out after realizing you had been blown the out, you said that it is most likely the case that things that people are referring to, by the way, are the types of things which are emotive expressions. And so, you're conceded to the possibility of them referring to, you could say, extremental facts, facts are not based off stances or minds. So that would be a possibility a concession to a possibility claim which would which would result in moral realism being coherent which is incompatible with your position. So if you're going to make that claim right first and foremost that's going to require a successful probabilistic argument which you've yet to give to any moment at any time at any"
+        }
+      }
+    },
+    {
+      "disputeId": "pro-infers-possibility-from-probabilistic-language:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "pro-infers-possibility-from-probabilistic-language",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 52,
+          "rationale": "Apollo represents Arianus’s probabilistic internal challenge as an admission, despite the debate’s earlier separation of incoherence and fallback probability routes."
+        },
+        "option-b": {
+          "value": 58,
+          "rationale": "Apollo reports an inferred possibility as Arianus’s concession before addressing the internal-critique qualification."
+        }
+      },
+      "moveEvidence": {
+        "moveId": "pro-infers-possibility-from-probabilistic-language",
+        "side": "pro",
+        "speaker": "Apollo",
+        "sectionId": "possibility-severity-and-final-burdens",
+        "moveKind": "reply",
+        "claim": "Apollo infers that Arianus’s merely probabilistic emotive explanation leaves open the possibility that some judgments refer to stance-independent facts.",
+        "warrant": "Apollo treats Arianus’s use of “most likely” as leaving logical space for a non-emotive interpretation; Arianus does not grant that conclusion.",
+        "inference": "That opening is incompatible with using this semantic point by itself to establish realism’s incoherence.",
+        "sourceSpanSelectionRationale": "Apollo begins after the excluded muting discussion at 4045, reconstructs the coherence issue, and completes the possibility challenge at 4079. The stray negative at 4057 and the broken tail are not used.",
+        "quoteEligibleExactSpans": [],
+        "attributionConfidence": "high",
+        "attributionRationale": "Apollo attributes the probability claim to Arianus and explicitly labels the possibility conclusion as his own inference from it.",
+        "audioVerificationReason": "The broken tail after 4079 is excluded; the inventory does not treat Apollo’s inferred possibility as an admission by Arianus.",
+        "importance": 3,
+        "importanceRationale": "The move separates a probability argument against realism from the stronger opening claim of incoherence.",
+        "burdenContact": {
+          "bridgeId": "pro-realism-truth",
+          "tier": "motion",
+          "rationale": "It argues that the negative’s late semantic case does not exclude coherent realism."
+        },
+        "respondsToIds": [
+          "con-weirdness-likely-expresses-emotive-attitude"
+        ],
+        "responseComponents": [
+          {
+            "targetMoveId": "con-weirdness-likely-expresses-emotive-attitude",
+            "description": "Apollo draws, rather than receives, the inference that a probabilistic emotive reading does not logically exclude realist reference."
+          }
+        ],
+        "sourceSpan": {
+          "startEvent": 4045,
+          "endEvent": 4079,
+          "startMs": 9223359,
+          "endMs": 9306479,
+          "excerpt": "demonstrate equity and fairness. So, the contradiction is you said originally that moral realism is incoherent. That's your position. And you gave two criteria for this claim. You said the first criteria was do you make that it is incoherent on the basis of thing is inconsistent with classical logic. So for something to beherence it either has to be the case that it is consistent with classical logic principles or it is something which does not share any conformity and conceptual conformity with conventional linguistic practices. Now, just a moment ago, before you started to spaz the out after realizing you had been blown the out, you said that it is most likely the case that things that people are referring to, by the way, are the types of things which are emotive expressions. And so, you're conceded to the possibility of them referring to, you could say, extremental facts, facts are not based off stances or minds. So that would be a possibility a concession to a possibility claim which would which would result in moral realism being coherent which is incompatible with your position. So if you're going to make that claim right first and foremost that's going to require a successful probabilistic argument which you've yet to give to any moment at any time at any"
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted because Apollo’s completed and incomplete burden work is already captured in the move ratings.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-realism-truth",
+              "pro-semantic-coherence",
+              "pro-explanatory-evidence"
+            ],
+            "completionCriterion": "Whether Apollo established coherent stance-independent moral truth and supported it better than the negative account.",
+            "relatedMoveIds": [
+              "pro-closing-denies-derivation-of-both-limbs",
+              "pro-evolutionary-access-can-expect-convergence",
+              "pro-distinguishes-facts-about-worlds-from-their-contents"
+            ],
+            "distinctConsequence": "No additional consequence remains distinct from the evaluated replies and constructive moves.",
+            "alreadyCapturedBy": [
+              "pro-closing-denies-derivation-of-both-limbs",
+              "pro-evolutionary-access-can-expect-convergence",
+              "pro-distinguishes-facts-about-worlds-from-their-contents"
+            ],
+            "counterfactual": "Removing the cited move ratings would create a gap, but with them included an adjustment would double count performance."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Apollo’s debate-wide burden was to support stance-independent moral truth while answering incoherence and anti-realist explanation. His strongest completion effects—the missing derivation of the desert contradiction, rival explanations of disagreement, and the distinction between truths about worlds and their contents—are already evaluated in the linked moves, so no separate adjustment is warranted.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-realism-truth",
+              "pro-semantic-coherence",
+              "pro-explanatory-evidence"
+            ],
+            "completionCriterion": "Show coherent and comparatively supported stance-independent moral truth across the live negative routes.",
+            "relatedMoveIds": [
+              "pro-demands-the-alleged-contradiction",
+              "pro-closing-denies-derivation-of-both-limbs",
+              "pro-factual-disagreement-can-use-clear-concepts",
+              "pro-distinguishes-facts-about-worlds-from-their-contents"
+            ],
+            "distinctConsequence": "No additional affirmative consequence remains after the linked logical, semantic, and explanatory moves are scored.",
+            "alreadyCapturedBy": [
+              "pro-demands-the-alleged-contradiction",
+              "pro-closing-denies-derivation-of-both-limbs",
+              "pro-factual-disagreement-can-use-clear-concepts",
+              "pro-distinguishes-facts-about-worlds-from-their-contents"
+            ],
+            "counterfactual": "Without those move-level effects Apollo would complete less of his burden, but that difference is already represented there."
+          }
+        }
+      },
+      "moveEvidence": null
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted because Arianus’s route completion and central gaps are already reflected in the move ratings.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-realism-false",
+              "con-semantic-opacity",
+              "con-parsimony-collapse"
+            ],
+            "completionCriterion": "Whether Arianus completed an incoherence or probability route and supplied a preferable anti-realist explanation.",
+            "relatedMoveIds": [
+              "con-states-desert-grounded-pair",
+              "con-stance-dependent-reduction-explains-evolutionary-data",
+              "con-probability-test-is-internal-not-concession"
+            ],
+            "distinctConsequence": "No additional consequence remains distinct from the scored failure of derivation and the evaluated explanatory replies.",
+            "alreadyCapturedBy": [
+              "con-states-desert-grounded-pair",
+              "con-stance-dependent-reduction-explains-evolutionary-data",
+              "con-probability-test-is-internal-not-concession"
+            ],
+            "counterfactual": "Without the cited judgments completion would be underrepresented, but adding an adjustment now would duplicate those effects."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Arianus’s debate-wide burden was to show realism incoherent or less plausible through semantic opacity and a more economical anti-realist account. His formal desert pair, internal probability test, evolutionary reduction, and conditional collapse of minimal realism are all evaluated in their linked moves; the uncompleted derivation and contested comparative evidence are likewise reflected there, leaving no distinct adjustment.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-realism-false",
+              "con-semantic-opacity",
+              "con-parsimony-collapse"
+            ],
+            "completionCriterion": "Establish incoherence or a comparatively stronger anti-realist explanation without conflating the two announced routes.",
+            "relatedMoveIds": [
+              "con-states-desert-grounded-pair",
+              "con-probability-test-is-internal-not-concession",
+              "con-stance-dependent-reduction-explains-evolutionary-data",
+              "con-collapse-depends-on-appraisal-grounding"
+            ],
+            "distinctConsequence": "No separate negative consequence remains beyond the scored formal, semantic, probability, and parsimony exchanges.",
+            "alreadyCapturedBy": [
+              "con-states-desert-grounded-pair",
+              "con-probability-test-is-internal-not-concession",
+              "con-stance-dependent-reduction-explains-evolutionary-data",
+              "con-collapse-depends-on-appraisal-grounding"
+            ],
+            "counterfactual": "Removing those move-level results would change Arianus’s burden completion, but their contribution is already scored directly."
+          }
+        }
+      },
+      "moveEvidence": null
+    }
+  ],
+  "sourceLocks": {
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/captions.srv3.xml",
+      "sha256": "476dce68cd05f9751e8bfe8c7bb1712d17d97bbc23eb6549e93ac60ac7f80f8f",
+      "bytes": 1116087
+    },
+    "events": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/events.json",
+      "sha256": "24c9ac8c333f6d917db57b8b47d09425cb100b538fa3463df24fb9194611cdf4",
+      "bytes": 485720
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/transcript.txt",
+      "sha256": "b74a65e7e1fd422c8b28c4b3e50a2961e5e6dfcf5f4aecd85d8b38ab8b721d67",
+      "bytes": 207326
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/dyi0z7VakK8/manifest.json",
+      "sha256": "17a4c304cd97eb1b8a272ccd3a57976b018e290476303599fd79588ec52ec1d6",
+      "bytes": 966
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/authorization.json",
+      "sha256": "90be4991fcfc3020b82c7b1241603fd3b5572fc8e4d0db9f1dafe88bb689e74b",
+      "bytes": 3681
+    },
+    "baseline": {
+      "path": ".assessment-cache/baseline-compatibility/run.json",
+      "sha256": "370417158914a605a4ba28a2bf4dd04590fbb5a08e67f38fec8a9ef41eb0b38a",
+      "bytes": 3576
+    },
+    "readiness": {
+      "path": ".assessment-cache/ready.json",
+      "sha256": "2d1e742fcfecf637c0c52843b15bed7f81f01bdad081832637c00b4d78edb850",
+      "bytes": 1252
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/intake-current.json",
+      "sha256": "20c8f9e5a3345e61b31f8a2b3cc0789e7b78cd6a1e9096474a1e392e67de7e46",
+      "bytes": 205
+    },
+    "allocation": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/allocation.json",
+      "sha256": "8de6b12e04f289480bfc27453184f387d07daf7f7a38aa59cc5248a49f3a0bf2",
+      "bytes": 210
+    },
+    "transcriptCheck": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/integrity.json",
+      "sha256": "13696fc4cd428cd68f2e5d35d5c9a16b755aa12f7585627c2403e2d8f4515921",
+      "bytes": 1380
+    },
+    "riskMap": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/risk-map.json",
+      "sha256": "582d2f4a58a8e2454a83c5ddb915c098cf9675d0db4d5661f3d1ef6483e8be8e",
+      "bytes": 2976
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-dyi0z7VakK8/full-indexed-transcript.txt",
+      "sha256": "54ac3b89443b074c01c8e82cb01e5bc4ece1ed7dce7dd15373745539494c0131",
+      "bytes": 267446
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/assessment-source-notes.md",
+      "sha256": "8e59a53b52a0440f71fff7892761d3d0cdff00f8c93eae9e22c90c51c10a486b",
+      "bytes": 8385
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/source-lock.json",
+      "sha256": "fd58cde583ce3ae9be20d50e29627ea4a86d3b21a8aa7d6bc91860a18e0c4d56",
+      "bytes": 16766
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/reader-scope-disclosure.json",
+      "sha256": "5f6f394926ab4642a6968df8c9012060f527308ce365f888ffa8348a2a35705a",
+      "bytes": 14077
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/caption-integrity-review.json",
+      "sha256": "9cc1efebdd420b3439032849a4d832ab27b1b3c848f9835cfe9020c4230d2f68",
+      "bytes": 3242
+    },
+    "intervalReview": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-326/source/interval-review.json",
+      "sha256": "e8d6b4e5bf6e684cd720e226d5e3bb373a63f21c86292d5ac4dee34705363454",
+      "bytes": 14663
+    }
+  },
+  "instructions": {
+    "selectExistingOptionOnly": true,
+    "permittedSelections": [
+      "option-a",
+      "option-b"
+    ],
+    "resolveEveryDisputeExactlyOnce": true,
+    "modelAuthoredTotalsForbidden": true
+  }
+}
