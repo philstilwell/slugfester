@@ -1061,6 +1061,12 @@ export const interlocutorAvatars = [
     src: `${avatarBasePath}/apollo.webp`,
     aliases: ["Apollo", "Apollo_tka"],
     wholeWords: true
+  },
+  {
+    name: "Jack Shannon",
+    src: "/assets/debate-gloves.png",
+    placeholder: true,
+    aliases: ["Jack Shannon"]
   }
 ];
 

@@ -1,0 +1,872 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "327",
+  "debateId": "shannon-jump-reasons-for-belief-2024",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/WAYtsTGRqtg/captions.srv3.xml",
+      "bytes": 546706,
+      "sha256": "b263b6074e704458a15754b350f4db2fd191db1e27248bc034b6fbec6bf0bddd"
+    },
+    "events": {
+      "path": ".assessment-cache/captions/WAYtsTGRqtg/events.json",
+      "bytes": 283410,
+      "sha256": "d40836ae7cfe57358897d4bf0ee35ec586cada42eab725e4721de00333b2ab40"
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/WAYtsTGRqtg/transcript.txt",
+      "bytes": 117689,
+      "sha256": "cc9377c2c8e646f3498377e4eaa934b604395175dd2d26c995bd77a6f945309c"
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/WAYtsTGRqtg/manifest.json",
+      "bytes": 991,
+      "sha256": "4fa133506c78323e4284d4ca56df1089f117876301c99319b2dc692c8e2166e7"
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-WAYtsTGRqtg/full-indexed-transcript.txt",
+      "bytes": 153707,
+      "sha256": "0aa9501098419651c126e9f1e2cc8d5d91b40be84a3c20a431e5588c885b14b3"
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/authorization.json",
+      "bytes": 3983,
+      "sha256": "87394d9b4dfbf69d7604465ba6a878a457cda3329f2bfc86bfe3eb144a1aa545"
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/source/source-lock.json",
+      "bytes": 5274,
+      "sha256": "ac69f7703626436db01a038f5a0192e4b47de17b8a78b1936d5660134fe80a08"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/source/assessment-source-notes.md",
+      "bytes": 8470,
+      "sha256": "303e0e9cb7d98c5c7889f700e9dc5c1ab4f7230b6fa108d1e64ba89b43818886"
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/source/reader-scope-disclosure.json",
+      "bytes": 2373,
+      "sha256": "9438f4dcf80cabc1818fe4109999788d555fd7712ef1fcefc01eec90e40bd39f"
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/source/caption-integrity-review.json",
+      "bytes": 4523,
+      "sha256": "d9a3e636d40b24d1d7bee0af83c4508ecd3486d9a22c8a0215918fc325ec91e4"
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/validation/reviewer-availability.json",
+      "bytes": 239,
+      "sha256": "4d6d2e171a4e2bd245521afa1180a4565fc80ab993266408560da8a81f607092"
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-WAYtsTGRqtg/intake.json",
+      "bytes": 205,
+      "sha256": "16059b3ae2a2dcbe7da565e1c692a80c738288e56eea71ea5163f05c446ee141"
+    },
+    "baseline": {
+      "path": ".assessment-cache/intake-WAYtsTGRqtg/baseline/run.json",
+      "bytes": 3599,
+      "sha256": "07f4c8f73fb08303871858fca0f3248363215c712d0f85203462f230b330f640"
+    },
+    "readiness": {
+      "path": ".assessment-cache/intake-WAYtsTGRqtg/doctor.json",
+      "bytes": 1252,
+      "sha256": "00ddbd868bcfc9a1a125b8b9decf986cc04b5b84c856d443388b96fbbf3fb354"
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/authorization.json",
+      "sha256": "87394d9b4dfbf69d7604465ba6a878a457cda3329f2bfc86bfe3eb144a1aa545",
+      "bytes": 3983
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/manifest.json",
+      "sha256": "7a793c2c22e0dd87a941323db24dd1776ac27c94c264a8ce2a10cb97081209cc",
+      "bytes": 9940
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/source/source-lock.json",
+      "sha256": "ac69f7703626436db01a038f5a0192e4b47de17b8a78b1936d5660134fe80a08",
+      "bytes": 5274
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/inventory/inventory.json",
+      "sha256": "90efd103f6e01f87ea78f8f0f89eee0e4c4d18cc73329bb6e7a632183ac2c20a",
+      "bytes": 141716
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/judgments/judgment-packet.json",
+      "sha256": "e21f3cc160f6f9c929ba58ac7861abf542f7cb7fa62e195c6b06ebddf8ee8a7f",
+      "bytes": 4937
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/judgments/execution.json",
+      "sha256": "c9debce2619388b217bcb3c8638f84ad49855123c32e5fe7294b524e6ce1fe50",
+      "bytes": 11193
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/judgments/pass-a/output.json",
+      "sha256": "0cc66eed7cea67773fdf38245737db41de16328c31bbd359638e4ba7a03ddbcb",
+      "bytes": 46870
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/judgments/pass-b/output.json",
+      "sha256": "b03cfe71d4a911e7edb32c98252b72c793394a905793eb5103664f028fc710b8",
+      "bytes": 45754
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/disagreements/disagreements.json",
+      "sha256": "a2545909b487c35586ccf97e1a4bc7da36f03ba4455ec29ca9fa0264ff5fd4a4",
+      "bytes": 13130
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/audio/audio-verification.json",
+      "sha256": "8086d163d76290c7e9d4cb2527432595bb6be2498566b299bcffbe8d49078463",
+      "bytes": 2516
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/adjudication/packet.json",
+      "sha256": "b10fe262bcd2da8c95bd6b563407b142855bf71d46555c5eb8884c836948058f",
+      "bytes": 56888
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/adjudication/output.json",
+      "sha256": "7e02ee3f9984561352e37ca6b097bfe2eddddb4ebb3b30c56aed37f732209bc6",
+      "bytes": 4999
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/final-ledger/final-ledger.json",
+      "sha256": "dd0a866d0e4bb4028fe2d54550e53420ff3fe2008ba53bef8caf7960efbf725e",
+      "bytes": 307726
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/score-pass/input.json",
+      "sha256": "eb4c9eefae3d287f19da863c02f7ecf3f09d3294e3e88967f5628046562d0403",
+      "bytes": 955
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/score-pass/output.json",
+      "sha256": "af96e62ef3392ce6236da24df7cce03a035bfd9e61c90dc4bf723aed68ba9def",
+      "bytes": 20296
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/score-pass/attestation.json",
+      "sha256": "56c62bf3159b0dd8911ca8efc7cfb0f59ed4fb5296b1402a0bfccf05dbbf4c87",
+      "bytes": 823
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/publication/output.json",
+      "sha256": "0eb8862bfc1105bf41b992e01fd317a43ac69d5558f6a8877f461acc88be2058",
+      "bytes": 74404
+    },
+    "events": {
+      "path": ".assessment-cache/captions/WAYtsTGRqtg/events.json",
+      "sha256": "d40836ae7cfe57358897d4bf0ee35ec586cada42eab725e4721de00333b2ab40",
+      "bytes": 283410
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/WAYtsTGRqtg/transcript.txt",
+      "sha256": "cc9377c2c8e646f3498377e4eaa934b604395175dd2d26c995bd77a6f945309c",
+      "bytes": 117689
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/publication/correction-rhetorical-tags.json",
+      "sha256": "4cbc3ae80afea1fd63e4312b81b1c96605dc051cff1e7a7c5cbe38f7ba70f8d5",
+      "bytes": 5922
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "3916b7e94269d86968b08e07bf8b44e8f24ea0e230843d914196a38a2109caed",
+      "bytes": 40871
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-327/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "9ff3ebaea39e3e72f195f4ba647a70aa2247c2adf467dcd11fb0c6236974b726",
+      "bytes": 5766
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "327",
+    "debateId": "shannon-jump-reasons-for-belief-2024",
+    "sections": [
+      {
+        "sectionId": "grounds-and-starting-points",
+        "title": "Grounds of belief and epistemic starting points",
+        "weightPercent": 17,
+        "sides": {
+          "pro": {
+            "score": 70,
+            "moves": [
+              {
+                "moveId": "shannon-regeneration-and-trust",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 53,
+                  "responsiveness": 78,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 75
+                },
+                "score": 72
+              },
+              {
+                "moveId": "shannon-creator-intelligibility",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 66,
+                  "evidenceWarrant": 56,
+                  "responsiveness": 75,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 69,
+                  "calibrationCharity": 68
+                },
+                "score": 68
+              }
+            ]
+          },
+          "con": {
+            "score": 88,
+            "moves": [
+              {
+                "moveId": "jump-imagination-reality-challenge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 90,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 87
+                },
+                "score": 87
+              },
+              {
+                "moveId": "jump-minimal-existence-start",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 91,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 88
+                },
+                "score": 88
+              },
+              {
+                "moveId": "jump-noninferential-cogito",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 89,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 86
+                },
+                "score": 88
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "public-evidence-and-natural-explanation",
+        "title": "Public evidence and natural explanation",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 71,
+            "moves": [
+              {
+                "moveId": "shannon-monolith-design-analogy",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 58,
+                  "responsiveness": 79,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 71
+                },
+                "score": 72
+              },
+              {
+                "moveId": "shannon-scripture-and-created-order",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 64,
+                  "evidenceWarrant": 50,
+                  "responsiveness": 74,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 69,
+                  "calibrationCharity": 62
+                },
+                "score": 65
+              },
+              {
+                "moveId": "shannon-christ-resurrection-and-growth",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 74,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 82,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 77
+                },
+                "score": 75
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "jump-observed-mechanism-for-dna",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 92,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 82
+                },
+                "score": 87
+              },
+              {
+                "moveId": "jump-first-mover-underdetermines-god",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 91,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 92
+                },
+                "score": 86
+              },
+              {
+                "moveId": "jump-testimony-insufficient-for-resurrection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 94,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 83
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "intuition-morality-and-presuppositions",
+        "title": "Intuition, morality, and presuppositions",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 76,
+            "moves": [
+              {
+                "moveId": "shannon-parity-of-intuitions",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 89,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 86
+                },
+                "score": 82
+              },
+              {
+                "moveId": "shannon-evidence-interpreted-through-presuppositions",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 71,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 82,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 70,
+                  "calibrationCharity": 74
+                },
+                "score": 72
+              }
+            ]
+          },
+          "con": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "jump-moral-naturalism-hypothesis",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 77,
+                  "relevanceBurden": 69,
+                  "precisionClarity": 71,
+                  "calibrationCharity": 85
+                },
+                "score": 72
+              },
+              {
+                "moveId": "jump-intuition-only-forms-hypothesis",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 85,
+                  "responsiveness": 94,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 95
+                },
+                "score": 91
+              },
+              {
+                "moveId": "jump-no-presupposition-and-method",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 89,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 78
+                },
+                "score": 83
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "suffering-freedom-and-divine-goodness",
+        "title": "Suffering, freedom, and divine goodness",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 69,
+            "moves": [
+              {
+                "moveId": "shannon-free-choice-challenge",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 89,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 85
+                },
+                "score": 79
+              },
+              {
+                "moveId": "shannon-agency-and-divine-standard",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 62,
+                  "evidenceWarrant": 49,
+                  "responsiveness": 70,
+                  "relevanceBurden": 73,
+                  "precisionClarity": 71,
+                  "calibrationCharity": 58
+                },
+                "score": 63
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "jump-suffering-conflicts-with-perfect-creator",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 82,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 89
+                },
+                "score": 81
+              },
+              {
+                "moveId": "jump-physical-limits-preserve-freedom",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 95,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 85
+                },
+                "score": 88
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "regeneration-and-scriptural-recognition",
+        "title": "Regeneration and scriptural recognition",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 70,
+            "moves": [
+              {
+                "moveId": "shannon-self-authenticating-scripture",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 59,
+                  "evidenceWarrant": 44,
+                  "responsiveness": 76,
+                  "relevanceBurden": 75,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 60
+                },
+                "score": 63
+              },
+              {
+                "moveId": "shannon-cumulative-authentication-case",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 53,
+                  "responsiveness": 82,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 76
+                },
+                "score": 71
+              },
+              {
+                "moveId": "shannon-universal-sense-versus-regeneration",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 54,
+                  "responsiveness": 90,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 70
+                },
+                "score": 76
+              }
+            ]
+          },
+          "con": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "jump-circularity-objection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 94,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 84
+                },
+                "score": 88
+              },
+              {
+                "moveId": "jump-false-intuition-comparison",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 90,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 88
+                },
+                "score": 85
+              },
+              {
+                "moveId": "jump-regeneration-needs-reality-test",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 95,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 90
+                },
+                "score": 88
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "comparative-reality-methods",
+        "title": "Comparative methods for identifying reality",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "shannon-intervening-steps-challenge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 95,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 93
+                },
+                "score": 89
+              },
+              {
+                "moveId": "shannon-scripture-as-standard",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 64,
+                  "evidenceWarrant": 48,
+                  "responsiveness": 82,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 67
+                },
+                "score": 68
+              },
+              {
+                "moveId": "shannon-prophecy-comparator-answer",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 74,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 89,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 70
+                },
+                "score": 75
+              }
+            ]
+          },
+          "con": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "jump-evil-deity-symmetry-test",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 95,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 90
+                },
+                "score": 90
+              },
+              {
+                "moveId": "jump-method-chain-to-god-verdict",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 93,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 74
+                },
+                "score": 80
+              },
+              {
+                "moveId": "jump-neutral-comparator-challenge",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 92,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 81
+                },
+                "score": 83
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "prophecy-history-and-final-foundations",
+        "title": "Prophecy, history, and final foundations",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 72,
+            "moves": [
+              {
+                "moveId": "shannon-prophecy-and-cohesive-pattern",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 56,
+                  "responsiveness": 92,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 74,
+                  "calibrationCharity": 74
+                },
+                "score": 74
+              },
+              {
+                "moveId": "shannon-consensus-revisability",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 53,
+                  "responsiveness": 79,
+                  "relevanceBurden": 68,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 84
+                },
+                "score": 73
+              },
+              {
+                "moveId": "shannon-logic-grounding-question",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 84,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 77
+                },
+                "score": 76
+              },
+              {
+                "moveId": "shannon-reason-and-worship-orientation",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 68,
+                  "evidenceWarrant": 47,
+                  "responsiveness": 71,
+                  "relevanceBurden": 66,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 73
+                },
+                "score": 66
+              }
+            ]
+          },
+          "con": {
+            "score": 88,
+            "moves": [
+              {
+                "moveId": "jump-specific-prophecy-request",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 96,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 95
+                },
+                "score": 91
+              },
+              {
+                "moveId": "jump-prophecy-selection-and-history-objection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 94,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 79
+                },
+                "score": 85
+              },
+              {
+                "moveId": "jump-logic-describes-not-grounds-existence",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 94,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 88
+                },
+                "score": 89
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 71.99,
+        "burdenCompletionAdjustment": 0,
+        "score": 72
+      },
+      "con": {
+        "weightedSectionMean": 85.98,
+        "burdenCompletionAdjustment": 0,
+        "score": 86
+      }
+    },
+    "winner": "con",
+    "winningMargin": 14,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0,
+      "maximumDistance": 0,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 39,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}
