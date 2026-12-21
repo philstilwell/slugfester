@@ -15780,5 +15780,58 @@ export const debateSummaries = [
         "title": "Broader goods and divine attributes"
       }
     ]
+  },
+  {
+    "id": "rauser-jump-evidence-of-a-god-2024",
+    "number": "329",
+    "title": "Randal Rauser vs Tom Jump — Is Evidence of a God Possible?",
+    "year": 2024,
+    "label": "Possible evidence of a god",
+    "date": "2026-12-20",
+    "duration": "1 hr 4 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=IjI0DsZpiwI",
+    "motion": "Is evidence of a god possible?",
+    "summary": "Rauser offered the stronger case that fallible knowledge of a modest god is possible, while Jump effectively challenged evidence for unlimited divine attributes.",
+    "topicCategory": "god-theism-atheism",
+    "sides": {
+      "pro": {
+        "name": "Fallible knowledge of a divine creator is possible",
+        "speaker": "Randal Rauser",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Evidence cannot establish the ultimate attributes of a god",
+        "speaker": "Tom Jump",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 84,
+      "con": 80,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Opening model and underdetermination"
+      },
+      {
+        "title": "Minimal creator, prayer, and cumulative profile"
+      },
+      {
+        "title": "Necessary properties and logic"
+      },
+      {
+        "title": "Knowledge and communication"
+      },
+      {
+        "title": "Other minds and solipsism"
+      },
+      {
+        "title": "Correspondence and probability"
+      },
+      {
+        "title": "Foundationalism and religious belief"
+      }
+    ]
   }
 ];

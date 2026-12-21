@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "1.0-standalone-debate-manifest",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "inputs-frozen-before-judgment",
+  "modelSettings": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "scoringControls": {
+    "dimensionDisagreementThreshold": 8,
+    "moveScoreDisagreementThreshold": 4,
+    "burdenAdjustmentDisagreementThreshold": 2,
+    "oneScorePass": true,
+    "scoreProtocolId": "standalone-v1-single-deterministic-score-pass"
+  },
+  "inventoryControls": {
+    "schemaVersion": "1.2-standalone-score-blind-inventory",
+    "uniqueSemanticSectionIdsRequired": true,
+    "selectionBalanceAuditRequired": true,
+    "publicationCapacityAuditRequired": true,
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "fourthRowPreauthorizationRequired": true,
+    "speakerAttributionReviewRequired": true,
+    "sourceExcerptTargetMaximumCharacters": 2200,
+    "longerCompleteArgumentRequiresRationale": true
+  },
+  "attemptLimits": {
+    "inventory": 1,
+    "primaryPerPass": 1,
+    "adjudication": 1,
+    "publication": 1,
+    "rhetoricalPerPass": 1,
+    "rhetoricalAdjudication": 1,
+    "automaticRetries": 0,
+    "publicationRepairWritableLeavesMaximum": 2,
+    "attemptsPerAuthorizedRepairShard": 1
+  },
+  "debateNumber": "329",
+  "debateId": "rauser-jump-evidence-of-a-god-2024",
+  "videoId": "IjI0DsZpiwI",
+  "frozenAt": "2026-12-21T03:48:56.632Z",
+  "controlLocks": {
+    "productionWorkflow": {
+      "path": "docs/assessment-production-workflow.md",
+      "bytes": 7006,
+      "sha256": "4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5"
+    },
+    "rubric": {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "bytes": 6634,
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c"
+    },
+    "publicationReadiness": {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "bytes": 2669,
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315"
+    },
+    "scoringWorkflow": {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "bytes": 8857,
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f"
+    },
+    "scoreStabilityPolicy": {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "bytes": 4896,
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666"
+    },
+    "scoreCalculator": {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "bytes": 49735,
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a"
+    },
+    "scoreDimensions": {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "bytes": 44028,
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d"
+    },
+    "sourceRenderer": {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "bytes": 13666,
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6"
+    },
+    "standaloneProtocolLibrary": {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "bytes": 49735,
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a"
+    },
+    "standaloneProtocolAuditor": {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "bytes": 87464,
+      "sha256": "e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456"
+    },
+    "contentParityAuditor": {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "bytes": 13277,
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7"
+    },
+    "rhetoricalTagAuditor": {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "bytes": 16005,
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505"
+    },
+    "productionValidator": {
+      "path": "scripts/validate-debates.mjs",
+      "bytes": 91601,
+      "sha256": "23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b"
+    },
+    "packageScripts": {
+      "path": "package.json",
+      "bytes": 65592,
+      "sha256": "b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1"
+    },
+    "activeScorePolicy": {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "bytes": 4896,
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666"
+    },
+    "activeScoreEvaluator": {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "bytes": 1331,
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba"
+    },
+    "activeScoreTest": {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "bytes": 3037,
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1"
+    },
+    "maintainedRunner": {
+      "path": "scripts/standalone-workflow.mjs",
+      "bytes": 5880,
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc"
+    },
+    "maintainedRunnerLibrary": {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "bytes": 20524,
+      "sha256": "7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7"
+    },
+    "memoryHandoff": {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "bytes": 6020,
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f"
+    },
+    "workerAuthenticator": {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "bytes": 6247,
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e"
+    },
+    "inventoryMechanics": {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "bytes": 5778,
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70"
+    },
+    "publicationChecker": {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "bytes": 8369,
+      "sha256": "eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec"
+    },
+    "activeNormativeScorePolicy": {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "bytes": 3702,
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2"
+    },
+    "publicationPreparation": {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "bytes": 6923,
+      "sha256": "f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8"
+    },
+    "editorScopeValidator": {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "bytes": 8154,
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07"
+    }
+  },
+  "sourceLocks": {
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/IjI0DsZpiwI/captions.srv3.xml",
+      "bytes": 474225,
+      "sha256": "6bbfc43888d598b707cc24fd9126f397e06e0ceec6d555ecea5b717f112962f7"
+    },
+    "events": {
+      "path": ".assessment-cache/captions/IjI0DsZpiwI/events.json",
+      "bytes": 199047,
+      "sha256": "fa2bfc60b439c16f1b7caf152f0ad6bf4c6a98c46bdb0abef1e84558b47b153a"
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/IjI0DsZpiwI/transcript.txt",
+      "bytes": 83645,
+      "sha256": "5a745bef2309f3b1d4ede8951f3d12f51946440f788b3854dd86f94e08a724fc"
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/IjI0DsZpiwI/manifest.json",
+      "bytes": 989,
+      "sha256": "90c24e0445be3e7dd714f2d75f86f59880294a2b22b98730fc63ecc4932a63ca"
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-IjI0DsZpiwI/full-indexed-transcript.txt",
+      "bytes": 108982,
+      "sha256": "d1f94d69425fcecd820adda1493454ae62fe8acc888bbf739bce0cea88401632"
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/authorization.json",
+      "bytes": 3860,
+      "sha256": "28a5c51ad2e845cadf0fcb275d85eeeec3978700559d5afaf100e9f9245f1b8d"
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/source/source-lock.json",
+      "bytes": 4579,
+      "sha256": "c59d9487c2b8e6133f1568373f571c46d6abdf32df7240fe0836091836d1df89"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/source/assessment-source-notes.md",
+      "bytes": 8302,
+      "sha256": "740f11b682f6750bf4673f8d53bde6fd37968d0edc6c18dd5e5dc64948b5a9c6"
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/source/reader-scope-disclosure.json",
+      "bytes": 2213,
+      "sha256": "5db129913d094ad578f049a206ed8262c27c253d429adf18b9bacedf0507352c"
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/source/caption-integrity-review.json",
+      "bytes": 3245,
+      "sha256": "508472af7ced414752c785357e7c0e6e19fcec622e4ee4f45ae18af6c2934d83"
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/validation/reviewer-availability.json",
+      "bytes": 239,
+      "sha256": "4d6d2e171a4e2bd245521afa1180a4565fc80ab993266408560da8a81f607092"
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-IjI0DsZpiwI/intake.json",
+      "bytes": 205,
+      "sha256": "6bc87d06356f5d19c9aeb65f72d809cea44fb0664e88e59e677bbf026243b131"
+    },
+    "baseline": {
+      "path": ".assessment-cache/intake-IjI0DsZpiwI/baseline/run.json",
+      "bytes": 3600,
+      "sha256": "ed5655c751401d1d062fff10c582e857d113b07eff818601b79c858162fdffc7"
+    },
+    "readiness": {
+      "path": ".assessment-cache/intake-IjI0DsZpiwI/ready.json",
+      "bytes": 1278,
+      "sha256": "10a06aca64ace7fe715a3194dbea2d64935d660ee8edb48e7102008ac95a2269"
+    }
+  }
+}

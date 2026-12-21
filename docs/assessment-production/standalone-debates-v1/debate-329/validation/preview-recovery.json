@@ -1,0 +1,47 @@
+{
+  "debateNumber": "329",
+  "debateId": "rauser-jump-evidence-of-a-god-2024",
+  "videoId": "IjI0DsZpiwI",
+  "at": "2026-12-21T05:20:09.287Z",
+  "preRegistration": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-329/validation/registered/run.json",
+    "bytes": 76426,
+    "sha256": "a7bf4c5c91c3031033ae205e38ef77c0c7e82e71c627a1a47d62b46fe0f14afc"
+  },
+  "preRegistrationFinding": "The initial register check correctly rejected an in-progress entry without its final hash. The full catalogue validation is required following local registration.",
+  "firstBrowserCheck": {
+    "path": ".assessment-cache/intake-IjI0DsZpiwI/browser-local1/failure.json",
+    "bytes": 7156,
+    "sha256": "084a8bf1d9ef9b4cc9d1674ccac1599efc4a01f6a11607c6a304cb87076c8e0b"
+  },
+  "aborted": "### Error\nError: failed resources: {\"actual\":[{\"url\":\"http://127.0.0.1:53382/assets/caricatures/justin-schieber.webp\",\"failure\":{\"errorText\":\"net::ERR_ABORTED\"}},{\"url\":\"http://127.0.0.1:53382/assets/caricatures/joel-settecase.webp\",\"failure\":{\"errorText\":\"net::ERR_ABORTED\"}},{\"url\":\"http://127.0.0.1:53382/assets/caricatures/william-lane-craig.webp\",\"failure\":{\"errorText\":\"net::ERR_ABORTED\"}},{\"url\":\"http://127.0.0.1:53382/assets/caricatures/michael-tooley.webp\",\"failure\":{\"errorText\":\"net::ERR_ABORTED\"}}],\"expected\":[]}",
+  "verifiedUnchangedPortraits": [
+    {
+      "path": "assets/caricatures/justin-schieber.webp",
+      "bytes": 60424,
+      "sha256": "bf466d8b394f3f504356bcd8124aa502270b8bdce64d51f53e3ba1ab472ba109"
+    },
+    {
+      "path": "assets/caricatures/joel-settecase.webp",
+      "bytes": 64492,
+      "sha256": "a31f1599cd1ad62a93d34358ea5794de675e586873d80883d1ff37704919678f"
+    },
+    {
+      "path": "assets/caricatures/william-lane-craig.webp",
+      "bytes": 25648,
+      "sha256": "4f6146a782bcf224902f91fc12d77c29b0677db8030ed625dbcc78de4ce318a7"
+    },
+    {
+      "path": "assets/caricatures/michael-tooley.webp",
+      "bytes": 55964,
+      "sha256": "c0febc24d24133f38cef5d7d861164ed94ff2667268a29ddb7d98a67b9eed660"
+    }
+  ],
+  "result": "Verified all four WebP files are present, match their committed bytes and decode at 512 by 512. Preserved the failed attempt, then replayed the complete unchanged checks in a fresh browser. Zero failed resources.",
+  "closed": true,
+  "localReplay": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-329/rendering/execution.json",
+    "bytes": 1169,
+    "sha256": "379e8f4b4f9986ce9c4b7a51874aa0bdaf9f435abb486acca6658412c7f31760"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "329",
+  "debateId": "rauser-jump-evidence-of-a-god-2024",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/inventory/inventory.json",
+      "sha256": "369601882a03259fd3d22df6e009a2c058fbccea43f8f440b6c3cd57529bf64e",
+      "bytes": 154705
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/score-pass/output.json",
+      "sha256": "75c2fce05818e0ea9afe2ce20cfce2da9092974a7f15e491186e366977769c18",
+      "bytes": 20569
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/publication/skeleton.json",
+      "sha256": "51f76f973c3ac0755a2c4f307b4431eae93b795d1d0454184786fcba7d9ba8f1",
+      "bytes": 14902
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-329/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
