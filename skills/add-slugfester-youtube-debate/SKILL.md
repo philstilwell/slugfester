@@ -29,6 +29,10 @@ Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, 
 
 ## Mandatory checks before scoring
 
+Read the complete timed transcript first. For new two-person debates, use the [listening plan](references/pre-score-source-review.md#plan-listening-by-exchange) to cover source risks, every proposed passage, its reply targets, prompts, quotations and surrounding context in as few separate listens as the evidence permits. Extend to continuous listening wherever needed. Reconcile every change before accepting the inventory.
+
+Before the first clip and after any interruption or chat condensation, use the [playback checkpoint](references/pre-score-source-review.md#playback-checkpoint) in the same checkout. Route every controller listening request through [audio-review.mjs](scripts/audio-review.mjs). Play only the range it releases. Save what you heard immediately, then continue from uncovered audio or a specific unresolved question. Never restart a pass because earlier messages disappeared.
+
 For every new debate, including authorized teams, [verify ownership and wording](references/pre-score-source-review.md) before judgment. Check all selected arguments and reply targets against audio and surrounding turns, regardless of confidence. Correct supported readings or narrow or exclude unreliable evidence and all dependent inferences. Preserve the original source. Stop if a material effect remains. Never reward or penalize a speaker for a source defect.
 
 Use the controller’s [source review helper](scripts/source-review.mjs) for judgment packets, primary and adjudication plans, ledger assembly and the single score call. It requires a recorded inventory review before judgments and a separate review of every rating and reason before calculation. Verify agreements as well as disputes. Preserve all standard checks and attempt limits. Never bypass failure with a direct runner call.
@@ -48,7 +52,9 @@ Use the controller’s [source review helper](scripts/source-review.mjs) for jud
 
 ## Efficient execution and completion
 
-Follow the [parallel schedule](references/efficient-execution.md#run-independent-work-together) from intake through deployment. Prepare draft warnings before freezing each new inventory, primary and writing checker. Give each reviewer only their own reading ranges and release them individually after authentication. Check for upstream changes before editing the shared catalogue and generating pages. Keep those checks outside blind contexts. Report the locked result and verified publication as separate milestones. Aim for an hour without cutting evidence, review, or release checks.
+Use the [first-draft checks](references/efficient-execution.md#reduce-avoidable-revisions) in each new two-person inventory, primary, adjudication and publication checker. Inspect risky exchanges first within the existing attempt. After score lock, give the writer the [speaking order and reply links](references/efficient-execution.md#prepare-the-writers-index) alongside the full evidence. Review warnings before holding a draft. Keep the complete independent checks even when no warning appears.
+
+Follow the [parallel schedule](references/efficient-execution.md#run-independent-work-together) from intake through deployment. Give each reviewer only their own reading ranges and release them individually after authentication. Check for upstream changes before editing the shared catalogue and generating pages. Keep those checks outside blind contexts. After interruption, resume at the first unfinished dependency using the recorded evidence. Report the locked result and verified publication as separate milestones. Aim for an hour without cutting evidence, review, or release checks.
 
 Use lossless role packets: each shared evidence block is present once and fully read, with reversible references where duplicated. Keep executable checker source hash-pinned as tool input; reviewers need its result and contract, not repeated implementation reads. Never compact by summarizing away source evidence or exposing peer judgments.
 
