@@ -1,0 +1,597 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "330",
+  "debateId": "jump-bonnell-objective-morality-2019",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "jump-defines-objective-abstract-properties:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-defines-objective-abstract-properties",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-initial-choice-comparison:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-initial-choice-comparison",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-ideal-voluntary-world:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-ideal-voluntary-world",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-pragmatic-restrictions-disappear-at-ideal:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-pragmatic-restrictions-disappear-at-ideal",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-probabilistic-convergence-warrant:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "jump-probabilistic-convergence-warrant",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "The move acknowledges Matrix-style uncertainty and presents a generalization as probable, showing meaningful caution relative to the limited evidence."
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "Jump repeatedly uses probabilistic language and acknowledges possible deception, but overstates how broadly the forced-choice intuition is shared."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-probabilistic-convergence-warrant:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-probabilistic-convergence-warrant",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-scientific-fallibility-parity:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-scientific-fallibility-parity",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-control-commonality-amid-disagreement:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-control-commonality-amid-disagreement",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-right-to-choose-is-standard:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "jump-right-to-choose-is-standard",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 63,
+          "rationale": "All designed worlds sharing permission to design supports commonality; it does not by itself establish opinion-independent moral status."
+        },
+        "option-b": {
+          "value": 54,
+          "rationale": "The shared permission to design is genuine within the hypothetical, yet the move offers no independent warrant that this invariant is objectively moral."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-right-to-choose-is-standard:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-right-to-choose-is-standard",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-intuition-as-access-not-fact:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-intuition-as-access-not-fact",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-model-neutral-on-ontology:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-model-neutral-on-ontology",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-commonality-across-moral-cases:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-commonality-across-moral-cases",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-victim-restriction-not-rock-agency:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-victim-restriction-not-rock-agency",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-affected-person-basis:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-affected-person-basis",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-immoral-intention-amoral-act:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-immoral-intention-amoral-act",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-comparative-systems-consistency:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-comparative-systems-consistency",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "low",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-degrees-and-harmful-coercion:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-degrees-and-harmful-coercion",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-parent-choice-and-harm-distinction:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-parent-choice-and-harm-distinction",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-morality-as-measurement:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-morality-as-measurement",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-determinism-with-compatibilist-range:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-determinism-with-compatibilist-range",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "jump-naturalistic-objectivity-without-god:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "jump-naturalistic-objectivity-without-god",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "It is logically correct that morality need not be supernatural or grounded in God to be objective, but that compatibility does not validate this particular choice model."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "Rejecting a supernatural requirement is coherent, but showing that God is unnecessary does not establish that this particular choice model is objectively moral."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-naturalistic-objectivity-without-god:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "jump-naturalistic-objectivity-without-god",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 57,
+          "rationale": "The move offers no new evidence for the standard beyond rejecting a theological requirement that Bonnell had not imposed."
+        },
+        "option-b": {
+          "value": 48,
+          "rationale": "The move supplies motivational context rather than new evidence for the standard; the claim that there are plenty of routes is unsupported here."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-naturalistic-objectivity-without-god:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "jump-naturalistic-objectivity-without-god",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "It responds to Bonnell's reference to ordinary immaterial conceptions, but only partly meets the descriptive-egoism classification."
+        },
+        "option-b": {
+          "value": 77,
+          "rationale": "He responds to the ordinary-usage point by defending the legitimacy of a naturalistic project, though not Bonnell’s descriptive-egoism classification in detail."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-naturalistic-objectivity-without-god:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "jump-naturalistic-objectivity-without-god",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 79,
+          "rationale": "It keeps open the motion-level possibility of god-independent objectivity, while doing little to complete the evidential bridge for the proposed account."
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "The claim remains relevant to the possibility motion but only modestly advances it beyond the earlier measurement account."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-naturalistic-objectivity-without-god:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "jump-naturalistic-objectivity-without-god",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 80,
+          "rationale": "The natural versus supernatural contrast is clear, though 'plenty of ways' is asserted without specification."
+        },
+        "option-b": {
+          "value": 79,
+          "rationale": "The god-independent scope and intended conclusion are clear, with no confusion between atheism and anti-realism."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-naturalistic-objectivity-without-god:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "jump-naturalistic-objectivity-without-god",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 73,
+          "rationale": "Jump presents his model as one way rather than the only possible objective morality, but his criticism of granting a supernatural requirement answers a weaker version of Bonnell's point."
+        },
+        "option-b": {
+          "value": 63,
+          "rationale": "Jump reasonably rejects an assumed supernatural monopoly, but saying this is one successful way overstates what the preceding argument has established."
+        }
+      }
+    },
+    {
+      "disputeId": "jump-naturalistic-objectivity-without-god:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "jump-naturalistic-objectivity-without-god",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted. Jump's establishment of a choice standard, its evidential limits, applications, and definitional retreat to measurement are already captured in the individual moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Establish an opinion-independent moral standard rather than only a descriptive preference scale.",
+            "relatedMoveIds": [
+              "jump-right-to-choose-is-standard",
+              "jump-morality-as-measurement",
+              "jump-demonstration-limit"
+            ],
+            "distinctConsequence": "Any remaining incompleteness concerns the same evidential and definitional bridges rated in the listed moves.",
+            "alreadyCapturedBy": [
+              "jump-right-to-choose-is-standard",
+              "jump-morality-as-measurement",
+              "jump-demonstration-limit"
+            ],
+            "counterfactual": "If those listed moves had independently established moral rather than merely descriptive objectivity, their move ratings would change rather than create a new adjustment."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "The pro route’s incomplete evidential and definitional bridges are already reflected in the move-level ratings; no distinct unscored debate-wide consequence remains.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-objective-choice-standard",
+              "pro-evidence-from-intuition",
+              "pro-ideal-world-application"
+            ],
+            "completionCriterion": "Completion would require a distinct unscored consequence for the pro debate-wide route, and none remains after move-level review.",
+            "relatedMoveIds": [
+              "jump-right-to-choose-is-standard",
+              "jump-probabilistic-convergence-warrant",
+              "jump-morality-as-measurement"
+            ],
+            "distinctConsequence": "No separate pro consequence exists beyond the specific strengths and gaps already captured in the judged moves.",
+            "alreadyCapturedBy": [
+              "jump-right-to-choose-is-standard",
+              "jump-probabilistic-convergence-warrant",
+              "jump-morality-as-measurement"
+            ],
+            "counterfactual": "Without duplicating those move-level judgments, the pro burden-completion adjustment would remain unchanged at zero."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted. Bonnell's preference alternative, public-resolution challenge, and morality-label objection are each scored where advanced and should not be counted again.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Show that preference and choice descriptions do not establish an opinion-independent moral fact.",
+            "relatedMoveIds": [
+              "bonnell-preferences-not-moral-ontology",
+              "bonnell-public-resolution-difference",
+              "bonnell-without-oughts-label-problem"
+            ],
+            "distinctConsequence": "The con route's cumulative force is the aggregation of objections already evaluated move by move, not an uncaptured consequence.",
+            "alreadyCapturedBy": [
+              "bonnell-preferences-not-moral-ontology",
+              "bonnell-public-resolution-difference",
+              "bonnell-without-oughts-label-problem"
+            ],
+            "counterfactual": "If the listed objections failed to expose the ontology or definition gaps, their individual ratings would fall rather than justify a distinct adjustment."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "The con route’s challenges to moral fact, public resolution, and the moral label are already reflected in the move-level ratings; no distinct unscored consequence remains.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-preference-not-moral-fact",
+              "con-disagreement-and-testability",
+              "con-definition-and-is-ought"
+            ],
+            "completionCriterion": "Completion would require a distinct unscored consequence for the con debate-wide route, and none remains after move-level review.",
+            "relatedMoveIds": [
+              "bonnell-preferences-not-moral-ontology",
+              "bonnell-public-resolution-difference",
+              "bonnell-without-oughts-label-problem"
+            ],
+            "distinctConsequence": "No separate con consequence exists beyond the specific strengths and gaps already captured in the judged moves.",
+            "alreadyCapturedBy": [
+              "bonnell-preferences-not-moral-ontology",
+              "bonnell-public-resolution-difference",
+              "bonnell-without-oughts-label-problem"
+            ],
+            "counterfactual": "Without duplicating those move-level judgments, the con burden-completion adjustment would remain unchanged at zero."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 41,
+    "disputesExtracted": 30,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/inventory/inventory.json",
+      "sha256": "5e418852326b6c54b88896a28d8e0c1e7603e43581442651804c39a70108fa2b"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/pass-a/output.json",
+      "sha256": "f3bb337e8183771f6ad21b046b10829b21e578d96a66ebcc6826ff0312709fec"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/pass-b/output.json",
+      "sha256": "034688d7b78b06471fa3aee8957f9ba531b589b98a3f158c58ae45e558e0eb02"
+    }
+  }
+}

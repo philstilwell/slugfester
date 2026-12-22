@@ -1,0 +1,908 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "330",
+  "debateId": "jump-bonnell-objective-morality-2019",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "events": {
+      "path": ".assessment-cache/captions/tQWF0ve3DKY/events.json",
+      "sha256": "eeaaf9fdfeaf427819465fd26a81b25c1497c933f461af0e0fa7e972d22d6eaf",
+      "bytes": 221477
+    },
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/tQWF0ve3DKY/captions.srv3.xml",
+      "sha256": "da24bb148d9062f3f85ed7d520e8e6e216f7642f4dabf4322d8cea8e3c3c4456",
+      "bytes": 431251
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/tQWF0ve3DKY/transcript.txt",
+      "sha256": "4bcd19be180c9ac6b846e3800d583e677821a3ba765a5339eff951709abf0979",
+      "bytes": 91107
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/tQWF0ve3DKY/manifest.json",
+      "sha256": "c2efc41dc79de1f325050e3c7efcf9f9a8dd2ae5a428e4d4ce3970fbd72a0fb2",
+      "bytes": 977
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/authorization.json",
+      "sha256": "bbfcbfca2211322e9b57a3986566d80f85eb2aa7f9bac46c813b537e18bc0728",
+      "bytes": 5417
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-tQWF0ve3DKY/full-indexed-transcript.txt",
+      "sha256": "ce18ccc8fd1c45f887ab65c63d14e0b33a27597e4c55d9e68458243e3c574ede",
+      "bytes": 119979
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/source-lock.json",
+      "sha256": "396ac0ffa44ed1dc73bede6309de9e1fb4e07926bb670a3e7a3fa796df3f6bb9",
+      "bytes": 29603
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/assessment-source-notes.md",
+      "sha256": "a2507d0dd0fa621ff4d2fe50e723e73e839e97a36c1e77414637eb87d6c7de6c",
+      "bytes": 8908
+    },
+    "editorScope": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/editor-scope.json",
+      "sha256": "aba3b3bca20955418ac634a542e63be824a0b936182f4518fa685219e783e1b8",
+      "bytes": 1460
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/reader-scope-disclosure.json",
+      "sha256": "6cc033d4123a3c91be815cb8b00439b1a41754c757cf7d8b3c96d972d4957ffe",
+      "bytes": 24574
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/caption-integrity-review.json",
+      "sha256": "17370b2faecb714a412413216dc42ab1be36f3499c9771fde035feb89e74a186",
+      "bytes": 2998
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/validation/reviewer-availability.json",
+      "sha256": "7ec1de63323738352a970b1564d7d708759f6f953caa1edf93c273c7cd846424",
+      "bytes": 205
+    },
+    "readiness": {
+      "path": ".assessment-cache/ready-3.json",
+      "sha256": "095c6dc3c134cbd1524ad0a3c3f06288b55729fe6b01c2dccdb21a1633678954",
+      "bytes": 1278
+    },
+    "baseline": {
+      "path": ".assessment-cache/baseline-28cd49a/run.json",
+      "sha256": "51e0f6c9158cd8ec2cb96b77ae33b0d3462d8a28fbc4f951e1bddad33446ae44",
+      "bytes": 3546
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-tQWF0ve3DKY/intake-current.json",
+      "sha256": "ab3da8b6563385b2232d4bcb77b6947b76c196444969d5c21f0c9186efd2056d",
+      "bytes": 205
+    },
+    "recording": {
+      "path": ".assessment-cache/intake-tQWF0ve3DKY/source.m4a",
+      "sha256": "cae25b4c9e8b882c0bfc66223abe58a415f22f12a143291262882eacceaaa880",
+      "bytes": 61386424
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/authorization.json",
+      "sha256": "bbfcbfca2211322e9b57a3986566d80f85eb2aa7f9bac46c813b537e18bc0728",
+      "bytes": 5417
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/manifest.json",
+      "sha256": "0504d9a84c8124d2bae01de207f2ec2109eeac3343acb7714bdc2176e905bbb7",
+      "bytes": 10699
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/source-lock.json",
+      "sha256": "396ac0ffa44ed1dc73bede6309de9e1fb4e07926bb670a3e7a3fa796df3f6bb9",
+      "bytes": 29603
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/inventory/inventory.json",
+      "sha256": "5e418852326b6c54b88896a28d8e0c1e7603e43581442651804c39a70108fa2b",
+      "bytes": 150540
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/judgment-packet.json",
+      "sha256": "a0704afaa26564a71fc74f9c79c49f71dfcd3e8dcdc2b919a17d4bb584bc4be1",
+      "bytes": 4944
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/execution.json",
+      "sha256": "5e826fc62fe6124cd85135a6ffd69ec285f02465594850937bce151b6bef7be1",
+      "bytes": 11172
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/pass-a/output.json",
+      "sha256": "f3bb337e8183771f6ad21b046b10829b21e578d96a66ebcc6826ff0312709fec",
+      "bytes": 53530
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/pass-b/output.json",
+      "sha256": "034688d7b78b06471fa3aee8957f9ba531b589b98a3f158c58ae45e558e0eb02",
+      "bytes": 51655
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/disagreements/disagreements.json",
+      "sha256": "194c9edc956a0f70ab77bb4e080d7b8c8fb45db53cda29054762afd00c66161e",
+      "bytes": 21833
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/audio/audio-verification.json",
+      "sha256": "8f4b6cc710d8cc00e1ce073fd4fe8ab1fe7c0a65a9f5e175bd3507e62cc3fdeb",
+      "bytes": 2419
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/adjudication/packet.json",
+      "sha256": "f58badc53527875b88dc32aa309b3b1cbc78e44e2cc3b79d062f5e5994b3f3df",
+      "bytes": 105731
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/adjudication/output.json",
+      "sha256": "7911f9b42862aa57a6e01e1a97409c3a79c31d03bbfe27431a95e3d2343cd9ff",
+      "bytes": 10603
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/final-ledger/final-ledger.json",
+      "sha256": "7c1403c82d8184c529793d023d58e24c75737e5579e3e08df626247a2d4055f6",
+      "bytes": 319850
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/score-pass/input.json",
+      "sha256": "6f30fde4e555145b62c99bb6ec9c348a4008c3e53f4d503be35de3e6c6bcefd7",
+      "bytes": 955
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/score-pass/output.json",
+      "sha256": "1c013271489db1d3374c0279f9f07c0ed9984421988160f8c098e38a1d9de65b",
+      "bytes": 21141
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/score-pass/attestation.json",
+      "sha256": "5585289d809b87585b95c6e996fae75d3cad9b2d059e14f1d7d3498a95cdf308",
+      "bytes": 823
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/output.json",
+      "sha256": "a3f0194d01a1ce62f6cc8b6f5532ae9cb31e13ed9ea45abb8ed08a7511b39e09",
+      "bytes": 75398
+    },
+    "events": {
+      "path": ".assessment-cache/captions/tQWF0ve3DKY/events.json",
+      "sha256": "eeaaf9fdfeaf427819465fd26a81b25c1497c933f461af0e0fa7e972d22d6eaf",
+      "bytes": 221477
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/tQWF0ve3DKY/transcript.txt",
+      "sha256": "4bcd19be180c9ac6b846e3800d583e677821a3ba765a5339eff951709abf0979",
+      "bytes": 91107
+    },
+    "publicationContentParityAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/content-parity-audit.json",
+      "sha256": "4636763eb90d3a817f6f456e9cd003a7a3580acff5d401846e5d19fef4d437f7",
+      "bytes": 6923
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "3d79c672aea4f0b55a22449aea8e62103a17e8f421f6dda7bfce32f11d78ebb9",
+      "bytes": 16219
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "4042c8aba04a18cde207c90ac06103ba1fffdd4d620013ed04baa1f39329061a",
+      "bytes": 5761
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "330",
+    "debateId": "jump-bonnell-objective-morality-2019",
+    "sections": [
+      {
+        "sectionId": "opening-objectivity-models",
+        "title": "Opening accounts of objectivity",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 74,
+            "moves": [
+              {
+                "moveId": "jump-defines-objective-abstract-properties",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 80,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 75
+                },
+                "score": 74
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "bonnell-measurability-objection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 88,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 87
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "choice-progress-and-practical-limits",
+        "title": "Choice, progress, and practical limits",
+        "weightPercent": 18,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "jump-initial-choice-comparison",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 74,
+                  "evidenceWarrant": 58,
+                  "responsiveness": 80,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 76
+                },
+                "score": 74
+              },
+              {
+                "moveId": "jump-ideal-voluntary-world",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 74,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 84,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 69
+                },
+                "score": 74
+              },
+              {
+                "moveId": "jump-pragmatic-restrictions-disappear-at-ideal",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 63,
+                  "responsiveness": 88,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 65
+                },
+                "score": 77
+              },
+              {
+                "moveId": "jump-choice-includes-voluntary-restriction",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 91,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 85
+                },
+                "score": 84
+              }
+            ]
+          },
+          "con": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "bonnell-progress-needs-a-destination",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 89,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 87
+                },
+                "score": 85
+              },
+              {
+                "moveId": "bonnell-real-restrictions-counterexamples",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 89,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 85
+                },
+                "score": 84
+              },
+              {
+                "moveId": "bonnell-happiness-under-restriction-test",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 89,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 86
+                },
+                "score": 84
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "preference-evidence-and-disagreement",
+        "title": "Preference, evidence, and disagreement",
+        "weightPercent": 16,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "jump-probabilistic-convergence-warrant",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 86,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 74,
+                  "calibrationCharity": 72
+                },
+                "score": 75
+              },
+              {
+                "moveId": "jump-scientific-fallibility-parity",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 82,
+                  "relevanceBurden": 75,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 79
+                },
+                "score": 76
+              },
+              {
+                "moveId": "jump-control-commonality-amid-disagreement",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 86,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 77
+                },
+                "score": 79
+              }
+            ]
+          },
+          "con": {
+            "score": 88,
+            "moves": [
+              {
+                "moveId": "bonnell-feeling-to-fact-gap",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 91,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 87
+                },
+                "score": 87
+              },
+              {
+                "moveId": "bonnell-preferences-not-moral-ontology",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 92,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 86
+                },
+                "score": 88
+              },
+              {
+                "moveId": "bonnell-public-resolution-difference",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 94,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 90
+                },
+                "score": 90
+              },
+              {
+                "moveId": "bonnell-separate-worlds-suggest-preferences",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 90,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 87
+                },
+                "score": 86
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "abstract-status-and-explanatory-force",
+        "title": "Abstract status and explanatory force",
+        "weightPercent": 16,
+        "sides": {
+          "pro": {
+            "score": 76,
+            "moves": [
+              {
+                "moveId": "jump-right-to-choose-is-standard",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 54,
+                  "responsiveness": 90,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 74
+                },
+                "score": 78
+              },
+              {
+                "moveId": "jump-intuition-as-access-not-fact",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 87,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 83
+                },
+                "score": 81
+              },
+              {
+                "moveId": "jump-model-neutral-on-ontology",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 83,
+                  "relevanceBurden": 77,
+                  "precisionClarity": 77,
+                  "calibrationCharity": 87
+                },
+                "score": 75
+              },
+              {
+                "moveId": "jump-commonality-across-moral-cases",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 71,
+                  "evidenceWarrant": 55,
+                  "responsiveness": 75,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 65
+                },
+                "score": 69
+              }
+            ]
+          },
+          "con": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "bonnell-error-theory-conditional-structure",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 91,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 88
+                },
+                "score": 88
+              },
+              {
+                "moveId": "bonnell-choice-may-be-prerequisite",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 91,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 88
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "agency-victims-and-intention",
+        "title": "Agency, victims, and intention",
+        "weightPercent": 16,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "jump-victim-restriction-not-rock-agency",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 77,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 86,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 75
+                },
+                "score": 76
+              },
+              {
+                "moveId": "jump-affected-person-basis",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 87,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 72
+                },
+                "score": 75
+              },
+              {
+                "moveId": "jump-immoral-intention-amoral-act",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 66,
+                  "responsiveness": 91,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 79
+                },
+                "score": 80
+              }
+            ]
+          },
+          "con": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "bonnell-agent-choice-and-responsibility",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 91,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 88
+                },
+                "score": 85
+              },
+              {
+                "moveId": "bonnell-empty-bed-intention-test",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 92,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 94,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 91
+                },
+                "score": 89
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "applied-consent-and-harm",
+        "title": "Applied consent, risk, and harm",
+        "weightPercent": 10,
+        "sides": {
+          "pro": {
+            "score": 75,
+            "moves": [
+              {
+                "moveId": "jump-comparative-systems-consistency",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 63,
+                  "evidenceWarrant": 47,
+                  "responsiveness": 72,
+                  "relevanceBurden": 69,
+                  "precisionClarity": 70,
+                  "calibrationCharity": 55
+                },
+                "score": 62
+              },
+              {
+                "moveId": "jump-consent-limits-political-choice",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 94,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 87
+                },
+                "score": 87
+              },
+              {
+                "moveId": "jump-degrees-and-harmful-coercion",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 70,
+                  "evidenceWarrant": 53,
+                  "responsiveness": 80,
+                  "relevanceBurden": 73,
+                  "precisionClarity": 71,
+                  "calibrationCharity": 77
+                },
+                "score": 70
+              },
+              {
+                "moveId": "jump-parent-choice-and-harm-distinction",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 58,
+                  "responsiveness": 85,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 75
+                },
+                "score": 74
+              }
+            ]
+          },
+          "con": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "bonnell-vacuity-political-systems",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 92,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 86
+                },
+                "score": 87
+              },
+              {
+                "moveId": "bonnell-unknown-fatal-door-test",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 92,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 89
+                },
+                "score": 86
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "measurement-determinism-and-naturalism",
+        "title": "Measurement, determinism, and naturalism",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "jump-morality-as-measurement",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 92,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 80
+                },
+                "score": 82
+              },
+              {
+                "moveId": "jump-determinism-with-compatibilist-range",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 85,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 71,
+                  "calibrationCharity": 75
+                },
+                "score": 74
+              },
+              {
+                "moveId": "jump-naturalistic-objectivity-without-god",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 68,
+                  "evidenceWarrant": 48,
+                  "responsiveness": 77,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 63
+                },
+                "score": 68
+              },
+              {
+                "moveId": "jump-demonstration-limit",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 90,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 93,
+                  "calibrationCharity": 96
+                },
+                "score": 88
+              }
+            ]
+          },
+          "con": {
+            "score": 88,
+            "moves": [
+              {
+                "moveId": "bonnell-is-ought-restatement",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 92,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 88
+                },
+                "score": 88
+              },
+              {
+                "moveId": "bonnell-without-oughts-label-problem",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 94,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 88
+                },
+                "score": 87
+              },
+              {
+                "moveId": "bonnell-descriptive-egoism-semantic-close",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 93,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 89
+                },
+                "score": 88
+              },
+              {
+                "moveId": "bonnell-evolutionary-success-not-moral-good",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 92,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 91
+                },
+                "score": 88
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 76.28,
+        "burdenCompletionAdjustment": 0,
+        "score": 76
+      },
+      "con": {
+        "weightedSectionMean": 86.5,
+        "burdenCompletionAdjustment": 0,
+        "score": 87
+      }
+    },
+    "winner": "con",
+    "winningMargin": 11,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0.5,
+      "maximumDistance": 1,
+      "maximumExcursion": 1,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 41,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

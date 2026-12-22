@@ -1,0 +1,31 @@
+{
+  "debateNumber": "331",
+  "debateId": "jump-bonnell-objective-morality-2019",
+  "videoId": "tQWF0ve3DKY",
+  "at": "2026-12-22T20:09:20.871Z",
+  "status": "verified-existing-adapter-after-log-collision",
+  "attempt": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-331/workflow/stages/build-adapter-attempt.json",
+    "sha256": "4eeab3668fae1022d625a6c55ffc299f663cc15088a7662b5a7bc42680806f24",
+    "bytes": 282
+  },
+  "logFromOriginalNumber": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-331/workflow/stages/build-adapter.txt",
+    "sha256": "d4b4bc156cecbd2bfa11ba351aeb88138f51781e43100b9cdafa403c66b48e52",
+    "bytes": 60
+  },
+  "originalLog": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-331/identity/original/workflow/stages/build-adapter.txt",
+    "sha256": "d4b4bc156cecbd2bfa11ba351aeb88138f51781e43100b9cdafa403c66b48e52",
+    "bytes": 60
+  },
+  "assessment": {
+    "path": "docs/assessment-ledgers/jump-bonnell-objective-morality-2019.json",
+    "sha256": "7e452aeb31bfeb4d0f8db9e4330a92039001efa815e2922f992ca656461b5eb6",
+    "bytes": 32133
+  },
+  "issue": "EEXIST while recording build-adapter.txt. The earlier log belongs to the original assessment. The new ledger had already been written. Its command exit status was not recorded. The interval remained open through independent verification. No stage repeated.",
+  "validation": "{\n  status: 'passed',\n  debateNumber: '331',\n  sections: 7,\n  moves: 41,\n  repositoryScoreReplayPassed: true\n}\n{\n  status: 'passed',\n  debateNumber: '331',\n  sections: 7,\n  moves: 41,\n  repositoryScoreReplayPassed: true\n}\n",
+  "control": "validateStandaloneSiteLedgerAdapter plus comparison of all evidence hashes, source locks, candidate and score record",
+  "retries": 0
+}

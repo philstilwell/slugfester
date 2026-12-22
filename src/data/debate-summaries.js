@@ -15883,5 +15883,58 @@ export const debateSummaries = [
         "title": "Competing interpretations and final inference"
       }
     ]
+  },
+  {
+    "id": "jump-bonnell-objective-morality-2019",
+    "number": "331",
+    "title": "Tom Jump vs Steven Bonnell (Destiny) — Can Morality Be Objective?",
+    "year": 2019,
+    "label": "Objective morality",
+    "date": "2026-12-22",
+    "duration": "47 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=tQWF0ve3DKY",
+    "motion": "Can morality be objective?",
+    "summary": "Jump proposes voluntary choice as an objective moral standard, while Bonnell's stronger challenges distinguish shared preferences from moral facts.",
+    "topicCategory": "moral-realism-objectivity",
+    "sides": {
+      "pro": {
+        "name": "The right to choose can be an objective moral standard",
+        "speaker": "Tom Jump",
+        "color": "teal"
+      },
+      "con": {
+        "name": "A preference for choice does not establish a moral fact",
+        "speaker": "Steven Bonnell",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 76,
+      "con": 87,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Opening accounts of objectivity"
+      },
+      {
+        "title": "Choice, progress, and practical limits"
+      },
+      {
+        "title": "Preference, evidence, and disagreement"
+      },
+      {
+        "title": "Abstract status and explanatory force"
+      },
+      {
+        "title": "Agency, victims, and intention"
+      },
+      {
+        "title": "Applied consent, risk, and harm"
+      },
+      {
+        "title": "Measurement, determinism, and naturalism"
+      }
+    ]
   }
 ];
