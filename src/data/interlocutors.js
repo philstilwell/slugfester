@@ -1075,8 +1075,7 @@ export const interlocutorAvatars = [
   },
   {
     name: "Jonathan Sheffield",
-    src: "/assets/debate-gloves.png",
-    placeholder: true,
+    src: `${avatarBasePath}/jonathan-sheffield.webp`,
     aliases: ["Jonathan Sheffield"]
   }
 ];
