@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "330",
+  "debateId": "dirckx-qureshi-hurst-evidence-afterlife-2023",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/inventory/inventory.json",
+      "sha256": "46a8825bb6ee3951a3412cc50af06008b88107d0f872fdb056b1e25fcb6d779d",
+      "bytes": 133451
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/score-pass/output.json",
+      "sha256": "46267b9d986d6827acdf1c22099845f177f946a4d5b504a2cdd41be589725077",
+      "bytes": 15992
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/skeleton.json",
+      "sha256": "24386cffd9bca5294b5fe660a4a3a804830539bec462c53a5c51ca3e0ff77a54",
+      "bytes": 12251
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
