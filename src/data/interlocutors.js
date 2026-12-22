@@ -1066,6 +1066,12 @@ export const interlocutorAvatars = [
     name: "Jack Shannon",
     src: `${avatarBasePath}/jack-shannon.webp`,
     aliases: ["Jack Shannon"]
+  },
+  {
+    name: "Steven Bonnell",
+    src: `${avatarBasePath}/steven-bonnell.webp`,
+    aliases: ["Steven Bonnell", "Destiny"],
+    wholeWords: true
   }
 ];
 
