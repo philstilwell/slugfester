@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "330",
+  "debateId": "dirckx-qureshi-hurst-evidence-afterlife-2023",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "dirckx-pain-experience-distinct:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "dirckx-pain-experience-distinct",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "First-person pain supplies concrete phenomenological support, yet no further warrant shows why one event cannot have both physical and experiential aspects."
+        },
+        "option-b": {
+          "value": 57,
+          "rationale": "The felt character of pain is relevant evidence of a perspective difference, yet no warrant is supplied from that difference to ontological distinctness."
+        }
+      }
+    },
+    {
+      "disputeId": "qureshi-auditory-dream-reconstruction:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "qureshi-auditory-dream-reconstruction",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "Her personal dream concretely demonstrates incorporation of sound, but transfer to traumatized patients and detailed medical reports remains speculative and untested here."
+        },
+        "option-b": {
+          "value": 63,
+          "rationale": "The personal radio dream supplies a vivid proof of possibility but no evidence that NDE witnesses heard enough to reconstruct specific medical details."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Dirckx's motion-level consciousness gap and near-death anomaly are assessed in the qualia, correlation, clinical-report, lucidity, and final-fit moves. Her remaining gap—compatibility of theism does not establish comparative support—is already scored there, so no separate pro completion adjustment is eligible.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-consciousness-gap",
+              "pro-correlation-limits",
+              "pro-nde-anomaly",
+              "pro-theistic-fit"
+            ],
+            "completionCriterion": "Complete the route from conscious or near-death phenomena to comparative evidential support for an afterlife.",
+            "relatedMoveIds": [
+              "dirckx-correlation-does-not-fix-relation",
+              "dirckx-clinical-reports-challenge-dependence",
+              "dirckx-lucidity-disproportion",
+              "dirckx-final-theistic-fit"
+            ],
+            "distinctConsequence": "The remaining framework-fit gap is the same consequence already reflected in the ratings of the linked moves.",
+            "alreadyCapturedBy": [
+              "dirckx-final-theistic-fit.relevanceBurden",
+              "dirckx-final-theistic-fit.evidenceWarrant",
+              "dirckx-lucidity-disproportion.relevanceBurden"
+            ],
+            "counterfactual": "If those linked move ratings did not capture the framework-fit gap, a separate pro completion consequence might remain."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate pro adjustment is warranted: the consciousness gap, correlation limits, NDE anomaly, and theistic fit are fully represented in the move ratings, so another change would duplicate those consequences.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-consciousness-gap",
+              "pro-correlation-limits",
+              "pro-nde-anomaly",
+              "pro-theistic-fit"
+            ],
+            "completionCriterion": "Whether the complete pro route supplies warranted support for afterlife belief beyond the strengths and gaps already rated move by move.",
+            "relatedMoveIds": [
+              "dirckx-qualia-resist-physical-description",
+              "dirckx-correlation-does-not-fix-relation",
+              "dirckx-conditional-evidential-weight",
+              "dirckx-final-theistic-fit"
+            ],
+            "distinctConsequence": "No distinct unscored debate-wide consequence remains after the relevant inferential bridges and replies were rated.",
+            "alreadyCapturedBy": [
+              "move-level logical coherence, evidence warrant, responsiveness, and relevance ratings"
+            ],
+            "counterfactual": "Absent the move-level capture, an adjustment could reflect route completion, but applying one here would count the same consequences twice."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Qureshi-Hurst's motion-level case for suspension is assessed through physical dependence, underdetermination, detection limits, reconstruction, cultural content, and her final suspension. The unresolved possibility of future evidence is part of that calibrated suspension, not a separate unscored completion consequence.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-suspend-inference",
+              "con-physical-dependence",
+              "con-underdetermination",
+              "con-nde-alternatives"
+            ],
+            "completionCriterion": "Show that present evidence underdetermines an afterlife inference and therefore warrants suspended judgment.",
+            "relatedMoveIds": [
+              "qureshi-epistemology-not-ontology",
+              "qureshi-detection-is-not-absence",
+              "qureshi-auditory-dream-reconstruction",
+              "qureshi-cultural-content-challenge",
+              "qureshi-final-suspension"
+            ],
+            "distinctConsequence": "Her calibrated openness to better evidence is already expressed and scored in the final suspension and alternative moves.",
+            "alreadyCapturedBy": [
+              "qureshi-final-suspension.calibrationCharity",
+              "qureshi-final-suspension.relevanceBurden",
+              "qureshi-detection-is-not-absence.relevanceBurden"
+            ],
+            "counterfactual": "If the linked ratings omitted the suspension rationale and its alternatives, a distinct con completion issue might remain."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate con adjustment is warranted: physical dependence, underdetermination, live NDE alternatives, and final suspension are already captured in the individual judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-suspend-inference",
+              "con-physical-dependence",
+              "con-underdetermination",
+              "con-nde-alternatives"
+            ],
+            "completionCriterion": "Whether the complete con route justifies suspending the afterlife inference beyond the strengths and limitations already rated in its moves.",
+            "relatedMoveIds": [
+              "qureshi-brain-changes-alter-person",
+              "qureshi-epistemology-not-ontology",
+              "qureshi-detection-is-not-absence",
+              "qureshi-final-suspension"
+            ],
+            "distinctConsequence": "No distinct unscored debate-wide consequence remains after the skeptical alternatives and suspension conclusion were rated.",
+            "alreadyCapturedBy": [
+              "move-level logical coherence, evidence warrant, responsiveness, and relevance ratings"
+            ],
+            "counterfactual": "Without those move-level ratings, route-wide completion might merit adjustment, but an additional value now would duplicate the same work."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 30,
+    "disputesExtracted": 4,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/inventory/inventory.json",
+      "sha256": "46a8825bb6ee3951a3412cc50af06008b88107d0f872fdb056b1e25fcb6d779d"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/pass-a/output.json",
+      "sha256": "1b6d13ada7c086a5c72a046c9b29a4163793475b17b9455d7d3a49e0e20c1f0e"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/judgments/pass-b/output.json",
+      "sha256": "07988123e172269e5ed7fc6c80d9658c1731be4265286f988b6d43cbcfa328fd"
+    }
+  }
+}

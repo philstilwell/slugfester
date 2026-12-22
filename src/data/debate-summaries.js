@@ -15833,5 +15833,55 @@ export const debateSummaries = [
         "title": "Foundationalism and religious belief"
       }
     ]
+  },
+  {
+    "id": "dirckx-qureshi-hurst-evidence-afterlife-2023",
+    "number": "330",
+    "title": "Sharon Dirckx vs Emily Qureshi-Hurst — Do Consciousness and Near-Death Experiences Support Belief in an Afterlife?",
+    "year": 2023,
+    "label": "Evidence for an afterlife",
+    "date": "2026-12-22",
+    "duration": "44 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=8ArBwnouHs8",
+    "motion": "Do consciousness and near-death experiences support belief in an afterlife?",
+    "summary": "Dirckx presented consciousness and crisis reports as evidence for survival, but Qureshi-Hurst won 85 to 77 by showing that unresolved physical and cultural explanations limit that support.",
+    "topicCategory": "mind-consciousness-free-will",
+    "sides": {
+      "pro": {
+        "name": "Conscious experience and near-death reports give us reason to believe in an afterlife",
+        "speaker": "Sharon Dirckx",
+        "color": "teal"
+      },
+      "con": {
+        "name": "These experiences leave us with too little reason to infer an afterlife",
+        "speaker": "Emily Qureshi-Hurst",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 77,
+      "con": 85,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Frameworks for scientific and theological inquiry"
+      },
+      {
+        "title": "Consciousness and physical dependence"
+      },
+      {
+        "title": "Epistemic limits and mind-brain identity"
+      },
+      {
+        "title": "Embodiment and the meaning of soul"
+      },
+      {
+        "title": "Near-death reports as evidence"
+      },
+      {
+        "title": "Competing interpretations and final inference"
+      }
+    ]
   }
 ];
