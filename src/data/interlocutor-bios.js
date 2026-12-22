@@ -2,6 +2,11 @@
 // Each entry has a public biographical source checked on the recorded review date.
 export const biographyReviewDate = "2026-09-05";
 const entries = [
+  ["Steven Bonnell", "Steven Bonnell, known online as Destiny, is a political commentator who livestreams on YouTube. His debates and interviews cover U.S. politics, free speech and the role of government.", [
+    { url: "https://lexfridman.com/destiny/", label: "Interview with Lex Fridman" },
+    { url: "https://commons.wikimedia.org/wiki/File:Steven_%22Destiny%22_Bonnell,_2022_(cropped).jpg", label: "Avatar adapted from a photo by Lex Fridman" },
+    { url: "https://creativecommons.org/licenses/by-sa/2.0/", label: "Avatar license (CC BY-SA 2.0)" }
+  ], "2026-12-22"],
   ["Apollo", "Apollo is a Muslim apologist who posts debates on YouTube under the handle @Apollo_tka. His discussions with Christians and atheists cover the Quran, the Trinity, and whether the fine-tuning of the universe points to a creator.", "https://www.youtube.com/@Apollo_tka", "2026-12-20"],
   ["Darth Arianus", "Darth Arianus takes part in online philosophy debates. In a recorded exchange with Apollo, Arianus discussed ethics and ontology, the branch of philosophy that asks what exists.", "https://www.youtube.com/watch?v=iBGEz3av4oA", "2026-12-20"],
   ["Ben Bayer", "Ben Bayer is a philosopher and senior fellow at the Ayn Rand Institute. His research has explored how people acquire knowledge and whether human choices are determined. He also writes for and edits New Ideal, the institute’s online journal.", "https://ari.aynrand.org/experts/ben-bayer/", "2026-12-20"],
