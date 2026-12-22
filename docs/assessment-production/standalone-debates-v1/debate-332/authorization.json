@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, local checks of the original audio and subscription reviews cost $0 extra. Estimate any new transcription before use. No paid calls or automatic retries planned."
+  },
+  "authorizedAt": "2026-12-22T20:28:17.886Z",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=s5L1sEqBS6w for assessment through verified publication and specified catalogue number 332 with 331 handled separately.",
+  "repositoryBaseline": {
+    "head": "b9d984aaea11e2d9f80e68f5c6432451938d6e4a",
+    "originMain": "b9d984aaea11e2d9f80e68f5c6432451938d6e4a",
+    "initialHead": "ef145577da7dd0eb4cd45cfb6f3651e6224c7da7",
+    "branch": "codex/debate-s5L1sEqBS6w",
+    "workingCopyRoot": "/Users/philstilwell/Library/Application Support/Slugfester/s5L1sEqBS6w",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Advanced this clean checkout to the publication of 331 before freezing inputs. All control hashes still match."
+  },
+  "identity": {
+    "debateNumber": "332",
+    "debateId": "sheffield-jump-resurrection-2020",
+    "videoId": "s5L1sEqBS6w",
+    "title": "Jonathan Sheffield vs Tom Jump — Did Jesus Rise from the Dead? (2020)",
+    "label": "Roman investigations and the resurrection",
+    "motion": "Did Jesus rise from the dead?",
+    "pro": {
+      "speaker": "Jonathan Sheffield",
+      "position": "The historical evidence supports the resurrection of Jesus"
+    },
+    "con": {
+      "speaker": "Tom Jump",
+      "position": "The evidence does not justify believing that Jesus rose from the dead"
+    },
+    "eventYear": 2020,
+    "yearBasis": "Modern-Day Debate published this live event on January 18, 2020. Its description dates the next debate on the same program to that day.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=s5L1sEqBS6w",
+    "sourceTitle": "Resurrection Debate | TJump Vs J-Sheffield",
+    "topicCategory": "scripture-jesus-resurrection",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "s5L1sEqBS6w",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "James (Modern-Day Debate host)",
+        "Online questioners"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 271639,
+        "endMs": 3785960,
+        "durationMs": 3514321
+      },
+      "requiredReaderDisclosure": "We score only Jonathan Sheffield and Tom Jump, including their replies to audience questions. The host and questioners provide context only. We checked the automatic captions against the recording and excluded announcements, phone alerts, asides and unclear wording. Neither speaker loses points for a reply he had no chance to give.",
+      "scopeInterpretation": "Sheffield argues that the Gospel accounts and the failure of Roman officials to refute them support the resurrection. Jump disputes whether the evidence warrants belief. He need not prove a particular alternative or rule out every miracle."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-332",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/sheffield-jump-resurrection-2020.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/sheffield-jump-resurrection-2020.js",
+    "src/data/interlocutor-bios.js",
+    "generated site output for this addition"
+  ]
+}

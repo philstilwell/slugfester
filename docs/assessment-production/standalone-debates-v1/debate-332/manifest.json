@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0-standalone-debate-manifest",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "inputs-frozen-before-judgment",
+  "modelSettings": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "scoringControls": {
+    "dimensionDisagreementThreshold": 8,
+    "moveScoreDisagreementThreshold": 4,
+    "burdenAdjustmentDisagreementThreshold": 2,
+    "oneScorePass": true,
+    "scoreProtocolId": "standalone-v1-single-deterministic-score-pass"
+  },
+  "inventoryControls": {
+    "schemaVersion": "1.2-standalone-score-blind-inventory",
+    "uniqueSemanticSectionIdsRequired": true,
+    "selectionBalanceAuditRequired": true,
+    "publicationCapacityAuditRequired": true,
+    "maximumSelectedMovesPerSidePerSection": 4,
+    "fourthRowPreauthorizationRequired": true,
+    "speakerAttributionReviewRequired": true,
+    "sourceExcerptTargetMaximumCharacters": 2200,
+    "longerCompleteArgumentRequiresRationale": true
+  },
+  "attemptLimits": {
+    "inventory": 1,
+    "primaryPerPass": 1,
+    "adjudication": 1,
+    "publication": 1,
+    "rhetoricalPerPass": 1,
+    "rhetoricalAdjudication": 1,
+    "automaticRetries": 0,
+    "publicationRepairWritableLeavesMaximum": 2,
+    "attemptsPerAuthorizedRepairShard": 1
+  },
+  "controlLocks": {
+    "productionWorkflow": {
+      "path": "docs/assessment-production-workflow.md",
+      "sha256": "4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5",
+      "bytes": 7006
+    },
+    "rubric": {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+      "bytes": 6634
+    },
+    "publicationReadiness": {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315",
+      "bytes": 2669
+    },
+    "scoringWorkflow": {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f",
+      "bytes": 8857
+    },
+    "scoreStabilityPolicy": {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666",
+      "bytes": 4896
+    },
+    "scoreCalculator": {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a",
+      "bytes": 49735
+    },
+    "scoreDimensions": {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d",
+      "bytes": 44028
+    },
+    "sourceRenderer": {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6",
+      "bytes": 13666
+    },
+    "standaloneProtocolLibrary": {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a",
+      "bytes": 49735
+    },
+    "standaloneProtocolAuditor": {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "sha256": "e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456",
+      "bytes": 87464
+    },
+    "contentParityAuditor": {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7",
+      "bytes": 13277
+    },
+    "rhetoricalTagAuditor": {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505",
+      "bytes": 16005
+    },
+    "productionValidator": {
+      "path": "scripts/validate-debates.mjs",
+      "sha256": "23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b",
+      "bytes": 91601
+    },
+    "packageScripts": {
+      "path": "package.json",
+      "sha256": "b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1",
+      "bytes": 65592
+    },
+    "activeScorePolicy": {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666",
+      "bytes": 4896
+    },
+    "activeScoreEvaluator": {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba",
+      "bytes": 1331
+    },
+    "activeScoreTest": {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1",
+      "bytes": 3037
+    },
+    "maintainedRunner": {
+      "path": "scripts/standalone-workflow.mjs",
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc",
+      "bytes": 5880
+    },
+    "maintainedRunnerLibrary": {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "sha256": "7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7",
+      "bytes": 20524
+    },
+    "memoryHandoff": {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f",
+      "bytes": 6020
+    },
+    "workerAuthenticator": {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e",
+      "bytes": 6247
+    },
+    "inventoryMechanics": {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70",
+      "bytes": 5778
+    },
+    "publicationChecker": {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "sha256": "eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec",
+      "bytes": 8369
+    },
+    "activeNormativeScorePolicy": {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2",
+      "bytes": 3702
+    },
+    "publicationPreparation": {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "sha256": "f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8",
+      "bytes": 6923
+    },
+    "editorScopeValidator": {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07",
+      "bytes": 8154
+    }
+  },
+  "debateNumber": "332",
+  "debateId": "sheffield-jump-resurrection-2020",
+  "videoId": "s5L1sEqBS6w",
+  "frozenAt": "2026-12-22T20:30:08.117Z",
+  "sourceLocks": {
+    "events": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/events.json",
+      "sha256": "1543291e73de01f068544b90e24462109b180ea8a1744e9405d3e998b05fce3b",
+      "bytes": 165687
+    },
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/captions.srv3.xml",
+      "sha256": "d4eb28549668686e8579b11d44659948159f29f55469000c1295e42cf3e9a12a",
+      "bytes": 414486
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/transcript.txt",
+      "sha256": "6a041d29eabda1fd0e0c5ec57cda8269efd0afcedc7e5d37730ce72992ba69b8",
+      "bytes": 69648
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/manifest.json",
+      "sha256": "f9ca361b8abe195fd794d8e43067250e60f3d95f8579e90533b6fbde8d839124",
+      "bytes": 973
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/full-indexed-transcript.txt",
+      "sha256": "2432577fd319e6817eeb3c588c469a16e78065187a856a748640841e0e0f4f66",
+      "bytes": 90638
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/authorization.json",
+      "sha256": "86b272c7b563580b9069b2af222d9679d3969da2a42bf12f213331ebaf9ee529",
+      "bytes": 5645
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/source-lock.json",
+      "sha256": "4718fa8a7e5587fb2306701bb8a056bdb655edd090bfbeda00207b57bb42d458",
+      "bytes": 25558
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/assessment-source-notes.md",
+      "sha256": "6029ded9c3a9ffc93f082718be785150fa500ab59fe222553896523508439a44",
+      "bytes": 10672
+    },
+    "editorScope": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/editor-scope.json",
+      "sha256": "f968f96a9ce493b1d37f075249dc4cb8d9d7317afced4923268b53ef685db286",
+      "bytes": 1437
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/reader-scope-disclosure.json",
+      "sha256": "729a86c3113dad655edca79a4b5945b18842a31e92ce01dbb0557f68ad0dfd5d",
+      "bytes": 10234
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/caption-integrity-review.json",
+      "sha256": "19ca1248551ca41c9aa9c08168356e35a02e1359bffc56469608853ade41b96d",
+      "bytes": 4057
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/validation/reviewer-availability.json",
+      "sha256": "f198d8afacedf5a9e151e5e676c4c0aabc47b8a5f37b3fd3c59980117e3a028d",
+      "bytes": 296
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/intake331.json",
+      "sha256": "d4769ac0b8577598feb9c8ef7ebce4914d7195ae6ecd6b32eef968274160a2d9",
+      "bytes": 205
+    },
+    "baseline": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/baseline331/run.json",
+      "sha256": "6a43470e166d90377666f10b991ab97607ec79b6bc7d93cea9e06aa9e28317a6",
+      "bytes": 3745
+    },
+    "readiness": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/ready-browser.json",
+      "sha256": "8fd07762ce0b47a8cc648e505f52dc35116823f8f326ddf0d3b3a1fbf32a18f0",
+      "bytes": 1304
+    },
+    "recording": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/source.m4a",
+      "sha256": "bcbc0d1ee18b09adbdbea37600592bcfb82144d8a4c6e9f1858ab3b49943441e",
+      "bytes": 62757374
+    }
+  }
+}
