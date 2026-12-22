@@ -2,6 +2,7 @@
 // Each entry has a public biographical source checked on the recorded review date.
 export const biographyReviewDate = "2026-09-05";
 const entries = [
+  ["Hugh Ross", "Hugh Ross is an astronomer who founded Reasons to Believe. He studied quasars and distant galaxies at the California Institute of Technology. In books such as The Creator and the Cosmos, he explores how astronomy relates to Christian faith.", "https://reasons.org/people/hugh-ross", "2026-12-22"],
   ["Jonathan Sheffield", "Jonathan Sheffield makes animated videos defending Christian claims about biblical history. His debates and videos explore who wrote the Gospels and how the text of the New Testament passed from one generation to the next.", "https://www.youtube.com/channel/UCqjsB-lvDBWXDB-DYVLt-Zg", "2026-12-22"],
   ["Steven Bonnell", "Steven Bonnell, known online as Destiny, is a political commentator who livestreams on YouTube. His debates and interviews cover U.S. politics, free speech and the role of government.", [
     { url: "https://lexfridman.com/destiny/", label: "Interview with Lex Fridman" },
