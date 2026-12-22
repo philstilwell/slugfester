@@ -1,0 +1,76 @@
+{
+  "debateNumber": "332",
+  "debateId": "sheffield-jump-resurrection-2020",
+  "videoId": "s5L1sEqBS6w",
+  "at": "2026-12-22T21:45:08.853Z",
+  "status": "reviewed-before-ledger",
+  "preview": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-332/validation/reader-preview/run.json",
+    "sha256": "296ee3c1589f96302019d7229c6c68491b732656787a8785e4533e685cf92677",
+    "bytes": 63086
+  },
+  "publication": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-332/publication/output.json",
+    "sha256": "f2a8f59606056b641c64fd02241ebf6f306e4e8c351d0f6c668ae95bb06fac1a",
+    "bytes": 71235
+  },
+  "capacity": {
+    "totals": {
+      "pro": 18,
+      "con": 17,
+      "absoluteDifference": 1
+    },
+    "sections": [
+      {
+        "sectionId": "evidential-standards",
+        "pro": 4,
+        "con": 4,
+        "absoluteDifference": 0
+      },
+      {
+        "sectionId": "roman-records-and-procedures",
+        "pro": 4,
+        "con": 2,
+        "absoluteDifference": 2
+      },
+      {
+        "sectionId": "institutional-interest-and-purpose",
+        "pro": 3,
+        "con": 4,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "tomb-and-checkable-details",
+        "pro": 4,
+        "con": 3,
+        "absoluteDifference": 1
+      },
+      {
+        "sectionId": "historical-inference-and-alternatives",
+        "pro": 3,
+        "con": 4,
+        "absoluteDifference": 1
+      }
+    ]
+  },
+  "standalone": {
+    "status": "passed",
+    "sections": 5,
+    "moves": 35
+  },
+  "ledgerDependentIssues": [
+    "- debates.331.sections.0.exchanges: must contain no more than 3 items",
+    "- debates.331.sections.0.exchanges: may use a fourth row only for locked one-sided overflow or balanced standalone locked-card overflow",
+    "- debates.331.sections.1.exchanges: must contain no more than 3 items",
+    "- debates.331.sections.1.exchanges.2.con: must be an object",
+    "- debates.331.sections.1.exchanges.3.con: must be an object",
+    "- debates.331.sections.2.exchanges: must contain no more than 3 items",
+    "- debates.331.sections.2.exchanges.3.pro: must be an object",
+    "- debates.331.sections.3.exchanges: must contain no more than 3 items",
+    "- debates.331.sections.3.exchanges.3.con: must be an object",
+    "- debates.331.sections.4.exchanges: must contain no more than 3 items",
+    "- debates.331.sections.4.exchanges.3.pro: must be an object",
+    "- debates.331.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "notes": "The four exchanges on evidence standards have distinct arguments on both sides. The remaining four sections each have four on one side. Missing counterparts reflect separate contributions about Roman records, motives, checkable details and alternative explanations. The pre-judgment plan documents each exception. All 35 arguments map once. The production rules will be validated with the ledger and registry present."
+}

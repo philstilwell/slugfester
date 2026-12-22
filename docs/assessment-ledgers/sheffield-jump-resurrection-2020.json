@@ -1,0 +1,796 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "332",
+  "debateId": "sheffield-jump-resurrection-2020",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "events": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/events.json",
+      "sha256": "1543291e73de01f068544b90e24462109b180ea8a1744e9405d3e998b05fce3b",
+      "bytes": 165687
+    },
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/captions.srv3.xml",
+      "sha256": "d4eb28549668686e8579b11d44659948159f29f55469000c1295e42cf3e9a12a",
+      "bytes": 414486
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/transcript.txt",
+      "sha256": "6a041d29eabda1fd0e0c5ec57cda8269efd0afcedc7e5d37730ce72992ba69b8",
+      "bytes": 69648
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/manifest.json",
+      "sha256": "f9ca361b8abe195fd794d8e43067250e60f3d95f8579e90533b6fbde8d839124",
+      "bytes": 973
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/full-indexed-transcript.txt",
+      "sha256": "2432577fd319e6817eeb3c588c469a16e78065187a856a748640841e0e0f4f66",
+      "bytes": 90638
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/authorization.json",
+      "sha256": "86b272c7b563580b9069b2af222d9679d3969da2a42bf12f213331ebaf9ee529",
+      "bytes": 5645
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/source-lock.json",
+      "sha256": "4718fa8a7e5587fb2306701bb8a056bdb655edd090bfbeda00207b57bb42d458",
+      "bytes": 25558
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/assessment-source-notes.md",
+      "sha256": "6029ded9c3a9ffc93f082718be785150fa500ab59fe222553896523508439a44",
+      "bytes": 10672
+    },
+    "editorScope": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/editor-scope.json",
+      "sha256": "f968f96a9ce493b1d37f075249dc4cb8d9d7317afced4923268b53ef685db286",
+      "bytes": 1437
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/reader-scope-disclosure.json",
+      "sha256": "729a86c3113dad655edca79a4b5945b18842a31e92ce01dbb0557f68ad0dfd5d",
+      "bytes": 10234
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/caption-integrity-review.json",
+      "sha256": "19ca1248551ca41c9aa9c08168356e35a02e1359bffc56469608853ade41b96d",
+      "bytes": 4057
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/validation/reviewer-availability.json",
+      "sha256": "f198d8afacedf5a9e151e5e676c4c0aabc47b8a5f37b3fd3c59980117e3a028d",
+      "bytes": 296
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/intake331.json",
+      "sha256": "d4769ac0b8577598feb9c8ef7ebce4914d7195ae6ecd6b32eef968274160a2d9",
+      "bytes": 205
+    },
+    "baseline": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/baseline331/run.json",
+      "sha256": "6a43470e166d90377666f10b991ab97607ec79b6bc7d93cea9e06aa9e28317a6",
+      "bytes": 3745
+    },
+    "readiness": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/ready-browser.json",
+      "sha256": "8fd07762ce0b47a8cc648e505f52dc35116823f8f326ddf0d3b3a1fbf32a18f0",
+      "bytes": 1304
+    },
+    "recording": {
+      "path": ".assessment-cache/intake-s5L1sEqBS6w/source.m4a",
+      "sha256": "bcbc0d1ee18b09adbdbea37600592bcfb82144d8a4c6e9f1858ab3b49943441e",
+      "bytes": 62757374
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/authorization.json",
+      "sha256": "86b272c7b563580b9069b2af222d9679d3969da2a42bf12f213331ebaf9ee529",
+      "bytes": 5645
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/manifest.json",
+      "sha256": "74cf572882c60adf26dba477a94edeb31bee0cc132e3f4f612567f283c934010",
+      "bytes": 10383
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/source/source-lock.json",
+      "sha256": "4718fa8a7e5587fb2306701bb8a056bdb655edd090bfbeda00207b57bb42d458",
+      "bytes": 25558
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/inventory/inventory.json",
+      "sha256": "7d915a16241e3ab89c405fd1965906cd749ea5ba789466316a6eb19ea0638bf6",
+      "bytes": 137432
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/judgments/judgment-packet.json",
+      "sha256": "0ddaf83ff5e4ebd9ae39d60531d83a5e4f6d4aedd8e06837f7ef1f9ceb25bd3a",
+      "bytes": 4965
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/judgments/execution.json",
+      "sha256": "aea98611dac9d5e3a8473d514025a6be93dcbb40b06b92d1071625e89700dab7",
+      "bytes": 11083
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/judgments/pass-a/output.json",
+      "sha256": "4050010b50e7b91dd94416ec9d85ee6711cc8631719349719337db5d3898a406",
+      "bytes": 39442
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/judgments/pass-b/output.json",
+      "sha256": "12eec0d56258f71628ea95306add49effbfb72211694bbd8faa70dacee3a597e",
+      "bytes": 59470
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/disagreements/disagreements.json",
+      "sha256": "2ec7fb229dca038687e5c2c43fb66965f8c41b5e906e782114c1a9caef7249b5",
+      "bytes": 22636
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/audio/audio-verification.json",
+      "sha256": "b5fa66f91d8f89f90eba77380d15f617ab7423764e7264a5edbd0645bad7adfd",
+      "bytes": 2289
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/adjudication/packet.json",
+      "sha256": "279592135592e2fe707f90cbd409f27b873f87ebc3abd341ddca85c357b0afad",
+      "bytes": 106445
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/adjudication/output.json",
+      "sha256": "e3c887ab4e6fc0a0ac58524ba9d6fac40743b40f5f652e7e91e6bb58e3481a95",
+      "bytes": 9637
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/final-ledger/final-ledger.json",
+      "sha256": "e12ff3dfe615e7c61f392672bc29f9387ccfc23d77b84d6f4e56b75a7699ce36",
+      "bytes": 277476
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/score-pass/input.json",
+      "sha256": "3581f46bc88f4ced1c810d2683cc0a589b5b800ba780f574e606bd914379a63c",
+      "bytes": 951
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/score-pass/output.json",
+      "sha256": "e8bb12b36cb4260a85dacd6ce9a95f80d3fa82bf0d643aa79d91fdbe57ae1ef1",
+      "bytes": 17825
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/score-pass/attestation.json",
+      "sha256": "ac23d0003fa32aa090d40cb7e038f985c45bc8858be332444539ba681a94e329",
+      "bytes": 819
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/publication/output.json",
+      "sha256": "f2a8f59606056b641c64fd02241ebf6f306e4e8c351d0f6c668ae95bb06fac1a",
+      "bytes": 71235
+    },
+    "events": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/events.json",
+      "sha256": "1543291e73de01f068544b90e24462109b180ea8a1744e9405d3e998b05fce3b",
+      "bytes": 165687
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/s5L1sEqBS6w/transcript.txt",
+      "sha256": "6a041d29eabda1fd0e0c5ec57cda8269efd0afcedc7e5d37730ce72992ba69b8",
+      "bytes": 69648
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/publication/correction-rhetorical-tags.json",
+      "sha256": "5b7d8af394119f026f88bcecf304acccce4e37342b7e27a95fe6bfa9050085a4",
+      "bytes": 7674
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "0773f8b52ea936829a7a5d1dde5dc48e7c072497833ed18425f129232474bead",
+      "bytes": 49252
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "e70bc2151585d8bbf90b33112240b9e8334b12a3b015e983b7fb56e81f7ca4fa",
+      "bytes": 5757
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "332",
+    "debateId": "sheffield-jump-resurrection-2020",
+    "sections": [
+      {
+        "sectionId": "evidential-standards",
+        "title": "Standards for warranted belief",
+        "weightPercent": 25,
+        "sides": {
+          "pro": {
+            "score": 68,
+            "moves": [
+              {
+                "moveId": "pro-falsifiable-historical-alternatives",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 67,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 78,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 62
+                },
+                "score": 70
+              },
+              {
+                "moveId": "pro-randi-reconstruction-standard",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 65,
+                  "evidenceWarrant": 54,
+                  "responsiveness": 82,
+                  "relevanceBurden": 73,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 57
+                },
+                "score": 67
+              },
+              {
+                "moveId": "pro-investigator-capacity-and-impartiality",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 58,
+                  "responsiveness": 78,
+                  "relevanceBurden": 72,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 63
+                },
+                "score": 70
+              },
+              {
+                "moveId": "pro-worldview-framing",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 60,
+                  "evidenceWarrant": 51,
+                  "responsiveness": 80,
+                  "relevanceBurden": 64,
+                  "precisionClarity": 73,
+                  "calibrationCharity": 53
+                },
+                "score": 63
+              }
+            ]
+          },
+          "con": {
+            "score": 82,
+            "moves": [
+              {
+                "moveId": "con-testimony-needs-empirical-basis",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 88,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 77
+                },
+                "score": 82
+              },
+              {
+                "moveId": "con-courts-and-testimony-limit",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 81,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 72
+                },
+                "score": 76
+              },
+              {
+                "moveId": "con-miracle-not-established-by-court",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 95,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 87
+                },
+                "score": 87
+              },
+              {
+                "moveId": "con-audience-empirical-category",
+                "importance": 1,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 91,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 85
+                },
+                "score": 83
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "roman-records-and-procedures",
+        "title": "Roman records and investigative procedures",
+        "weightPercent": 20,
+        "sides": {
+          "pro": {
+            "score": 73,
+            "moves": [
+              {
+                "moveId": "pro-roman-records-not-used",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 68,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 75,
+                  "relevanceBurden": 72,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 62
+                },
+                "score": 69
+              },
+              {
+                "moveId": "pro-roman-cult-investigation-analogy",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 67,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 79,
+                  "relevanceBurden": 71,
+                  "precisionClarity": 75,
+                  "calibrationCharity": 58
+                },
+                "score": 69
+              },
+              {
+                "moveId": "pro-forged-memorandum-implies-need",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 59,
+                  "responsiveness": 80,
+                  "relevanceBurden": 69,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 64
+                },
+                "score": 70
+              },
+              {
+                "moveId": "pro-audience-no-specific-tomb-inquiry-record",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 93,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 93
+                },
+                "score": 83
+              }
+            ]
+          },
+          "con": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "con-silence-is-not-corroboration",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 91,
+                  "relevanceBurden": 90,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 86
+                },
+                "score": 86
+              },
+              {
+                "moveId": "con-agrippa-satire-and-limited-inquiry",
+                "importance": 1,
+                "dimensions": {
+                  "logicalCoherence": 65,
+                  "evidenceWarrant": 43,
+                  "responsiveness": 71,
+                  "relevanceBurden": 65,
+                  "precisionClarity": 75,
+                  "calibrationCharity": 84
+                },
+                "score": 65
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "institutional-interest-and-purpose",
+        "title": "Official interest, motive, and response",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "pro-sustained-official-interest",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 76,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 87,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 68
+                },
+                "score": 75
+              },
+              {
+                "moveId": "pro-source-basis-challenge",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 92,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 87
+                },
+                "score": 87
+              },
+              {
+                "moveId": "pro-agrippa-no-counteraccount",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 67,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 81,
+                  "relevanceBurden": 71,
+                  "precisionClarity": 75,
+                  "calibrationCharity": 59
+                },
+                "score": 68
+              }
+            ]
+          },
+          "con": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "con-forgery-does-not-support-resurrection",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 66,
+                  "responsiveness": 86,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 75
+                },
+                "score": 78
+              },
+              {
+                "moveId": "con-political-inquiry-not-truth-seeking",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 59,
+                  "responsiveness": 88,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 67
+                },
+                "score": 76
+              },
+              {
+                "moveId": "con-general-power-motive",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 56,
+                  "responsiveness": 88,
+                  "relevanceBurden": 72,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 85
+                },
+                "score": 75
+              },
+              {
+                "moveId": "con-official-contact-common-to-religions",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 90,
+                  "relevanceBurden": 86,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 80
+                },
+                "score": 82
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "tomb-and-checkable-details",
+        "title": "Tomb and other checkable details",
+        "weightPercent": 20,
+        "sides": {
+          "pro": {
+            "score": 73,
+            "moves": [
+              {
+                "moveId": "pro-tomb-details-checkable",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 72,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 85,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 72
+                },
+                "score": 75
+              },
+              {
+                "moveId": "pro-specific-denials-would-undercut-account",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 86,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 77
+                },
+                "score": 79
+              },
+              {
+                "moveId": "pro-public-specificity-and-failed-refutation",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 87,
+                  "relevanceBurden": 77,
+                  "precisionClarity": 77,
+                  "calibrationCharity": 62
+                },
+                "score": 72
+              },
+              {
+                "moveId": "pro-local-witness-and-authorship-case",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 68,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 83,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 72,
+                  "calibrationCharity": 60
+                },
+                "score": 69
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "con-empty-tomb-does-not-test-resurrection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 92,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 81
+                },
+                "score": 85
+              },
+              {
+                "moveId": "con-hoofprints-and-repeatability",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 93,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 83
+                },
+                "score": 86
+              },
+              {
+                "moveId": "con-verifiable-details-dont-prove-cause",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 94,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 85
+                },
+                "score": 88
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "historical-inference-and-alternatives",
+        "title": "Historical inference and alternative explanations",
+        "weightPercent": 20,
+        "sides": {
+          "pro": {
+            "score": 68,
+            "moves": [
+              {
+                "moveId": "pro-gospel-convergence",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 66,
+                  "evidenceWarrant": 58,
+                  "responsiveness": 75,
+                  "relevanceBurden": 70,
+                  "precisionClarity": 70,
+                  "calibrationCharity": 55
+                },
+                "score": 66
+              },
+              {
+                "moveId": "pro-fake-should-yield-reconstruction",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 63,
+                  "evidenceWarrant": 49,
+                  "responsiveness": 77,
+                  "relevanceBurden": 58,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 59
+                },
+                "score": 64
+              },
+              {
+                "moveId": "pro-document-based-natural-reconstruction",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 90,
+                  "relevanceBurden": 71,
+                  "precisionClarity": 80,
+                  "calibrationCharity": 68
+                },
+                "score": 74
+              }
+            ]
+          },
+          "con": {
+            "score": 90,
+            "moves": [
+              {
+                "moveId": "con-magician-counterexample",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 73,
+                  "responsiveness": 93,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 88
+                },
+                "score": 86
+              },
+              {
+                "moveId": "con-failed-disproof-not-confirmation",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 93,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 96,
+                  "relevanceBurden": 96,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 89
+                },
+                "score": 91
+              },
+              {
+                "moveId": "con-salem-method-counterexample",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 92,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 94,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 87
+                },
+                "score": 89
+              },
+              {
+                "moveId": "con-conditional-roman-belief-still-insufficient",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 94,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 96,
+                  "relevanceBurden": 95,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 94
+                },
+                "score": 92
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 71.35,
+        "burdenCompletionAdjustment": 0,
+        "score": 71
+      },
+      "con": {
+        "weightedSectionMean": 83.6,
+        "burdenCompletionAdjustment": 0,
+        "score": 84
+      }
+    },
+    "winner": "con",
+    "winningMargin": 13,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0.25,
+      "maximumDistance": 1,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 5,
+    "moves": 35,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

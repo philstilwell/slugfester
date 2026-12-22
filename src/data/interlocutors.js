@@ -1072,6 +1072,12 @@ export const interlocutorAvatars = [
     src: `${avatarBasePath}/steven-bonnell.webp`,
     aliases: ["Steven Bonnell", "Destiny"],
     wholeWords: true
+  },
+  {
+    name: "Jonathan Sheffield",
+    src: "/assets/debate-gloves.png",
+    placeholder: true,
+    aliases: ["Jonathan Sheffield"]
   }
 ];
 

@@ -15936,5 +15936,52 @@ export const debateSummaries = [
         "title": "Measurement, determinism, and naturalism"
       }
     ]
+  },
+  {
+    "id": "sheffield-jump-resurrection-2020",
+    "number": "332",
+    "title": "Jonathan Sheffield vs Tom Jump — Did Jesus Rise from the Dead?",
+    "year": 2020,
+    "label": "Roman investigations and the resurrection",
+    "date": "2026-12-22",
+    "duration": "55 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=s5L1sEqBS6w",
+    "motion": "Did Jesus rise from the dead?",
+    "summary": "Sheffield argued that public historical evidence supports resurrection, while Jump separated checkable details from miraculous cause and won 84–71.",
+    "topicCategory": "scripture-jesus-resurrection",
+    "sides": {
+      "pro": {
+        "name": "The historical evidence supports the resurrection of Jesus",
+        "speaker": "Jonathan Sheffield",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The evidence does not justify believing that Jesus rose from the dead",
+        "speaker": "Tom Jump",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 71,
+      "con": 84,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Standards for warranted belief"
+      },
+      {
+        "title": "Roman records and investigative procedures"
+      },
+      {
+        "title": "Official interest, motive, and response"
+      },
+      {
+        "title": "Tomb and other checkable details"
+      },
+      {
+        "title": "Historical inference and alternative explanations"
+      }
+    ]
   }
 ];

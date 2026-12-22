@@ -1,0 +1,18 @@
+
+> slugfester@0.1.0 site:standalone:check
+> npx playwright test tests/site-quality/standalone-publication.spec.mjs tests/site-quality/standalone-team-publication.spec.mjs
+
+
+Running 2 tests using 2 workers
+
+(node:15241) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+(node:15240) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/2] tests/site-quality/standalone-publication.spec.mjs:7:1 › checks standalone publication before deployment, including static scope and every graph bucket
+[2/2] tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion
+  2 passed (34.2s)

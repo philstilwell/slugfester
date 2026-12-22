@@ -1,0 +1,596 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "332",
+  "debateId": "sheffield-jump-resurrection-2020",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "pro-roman-records-not-used:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-roman-records-not-used",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-falsifiable-historical-alternatives:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-falsifiable-historical-alternatives",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-roman-cult-investigation-analogy:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "pro-roman-cult-investigation-analogy",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "It develops the opening capacity premise and anticipates doubts about what Roman officials could investigate."
+        },
+        "option-b": {
+          "value": 79,
+          "rationale": "As an opening constructive, it directly supports Sheffield's claimed Roman investigative capacity with a reported procedure applied to Christians themselves."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-roman-cult-investigation-analogy:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-roman-cult-investigation-analogy",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-gospel-convergence:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-gospel-convergence",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "con-courts-and-testimony-limit:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "con-courts-and-testimony-limit",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "The conceptual-versus-empirical distinction is stated consistently, though the categories remain insufficiently defined."
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "The distinction between evidence of reported thought and evidence that an event occurred is understandable, though the broad conceptual-versus-empirical labels leave some ambiguity."
+        }
+      }
+    },
+    {
+      "disputeId": "con-courts-and-testimony-limit:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-courts-and-testimony-limit",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-tomb-details-checkable:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-tomb-details-checkable",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-forged-memorandum-implies-need:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-forged-memorandum-implies-need",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "con-forgery-does-not-support-resurrection:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "con-forgery-does-not-support-resurrection",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 57,
+          "rationale": "The routine political-discrediting explanation is plausible but asserted without case-specific support for these officials."
+        },
+        "option-b": {
+          "value": 66,
+          "rationale": "The general political-practice explanation is not case-specifically documented, but the core point needs only show that forgery has nonconfirmatory uses."
+        }
+      }
+    },
+    {
+      "disputeId": "con-forgery-does-not-support-resurrection:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-forgery-does-not-support-resurrection",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-sustained-official-interest:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-sustained-official-interest",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "con-political-inquiry-not-truth-seeking:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-political-inquiry-not-truth-seeking",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-agrippa-no-counteraccount:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-agrippa-no-counteraccount",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "con-agrippa-satire-and-limited-inquiry:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-agrippa-satire-and-limited-inquiry",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-randi-reconstruction-standard:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "pro-randi-reconstruction-standard",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 0,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "Randi supplies a concrete testing analogy, while the predicted publication and end of Christianity remain assumed."
+        },
+        "option-b": {
+          "value": 54,
+          "rationale": "The Randi analogy offers a testing ideal, yet no comparable controlled test or documented tomb investigation is shown for the ancient case."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-randi-reconstruction-standard:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-randi-reconstruction-standard",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-investigator-capacity-and-impartiality:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-investigator-capacity-and-impartiality",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-worldview-framing:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "pro-worldview-framing",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "It engages Jump's evidential rule but targets a stronger position than Jump actually adopted."
+        },
+        "option-b": {
+          "value": 80,
+          "rationale": "The move directly challenges what Sheffield takes to be the presupposition behind Jump's courtroom and evidential standard, although it overstates Jump's position as impossibility."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-public-specificity-and-failed-refutation:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-public-specificity-and-failed-refutation",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-document-based-natural-reconstruction:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-document-based-natural-reconstruction",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-local-witness-and-authorship-case:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-local-witness-and-authorship-case",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-audience-no-specific-tomb-inquiry-record:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "pro-audience-no-specific-tomb-inquiry-record",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 74,
+          "rationale": "Inferred access and analogous procedure can support possibility of inquiry, but not a completed tomb investigation."
+        },
+        "option-b": {
+          "value": 75,
+          "rationale": "The answer coherently distinguishes no surviving specific inquiry record from inferred access and analogous procedures; the substantive IF makes nonrelease a conditional question, not proof of record contents."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-audience-no-specific-tomb-inquiry-record:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "pro-audience-no-specific-tomb-inquiry-record",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 19,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 58,
+          "rationale": "The express absence of a specific record sharply limits Justin's reported expectation and the procedure analogies."
+        },
+        "option-b": {
+          "value": 77,
+          "rationale": "The explicit absence of a specific record is accurately acknowledged; Justin's reported belief and Pliny/Livy procedures provide indirect support for capacity, not direct evidence of a tomb inquiry."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-audience-no-specific-tomb-inquiry-record:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "pro-audience-no-specific-tomb-inquiry-record",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "The answer directly addresses the audience request and candidly supplies the central evidential limitation."
+        },
+        "option-b": {
+          "value": 93,
+          "rationale": "It directly answers the viewer's request and supplies the distant qualification necessary for evaluating every earlier Roman-inquiry claim."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-audience-no-specific-tomb-inquiry-record:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "pro-audience-no-specific-tomb-inquiry-record",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 84,
+          "rationale": "No record, assumed availability, Justin's belief, the conditional question, and analogous procedures are distinguishable."
+        },
+        "option-b": {
+          "value": 89,
+          "rationale": "Sheffield clearly states that no specific record survives, labels access an assumption, reports Justin's belief, and asks conditionally what nonrelease would mean."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-audience-no-specific-tomb-inquiry-record:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "pro-audience-no-specific-tomb-inquiry-record",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 88,
+          "rationale": "Sheffield's explicit concession is well calibrated, provided earlier claims of a thorough inquiry are correspondingly reduced."
+        },
+        "option-b": {
+          "value": 93,
+          "rationale": "The answer expressly identifies what is unknown and preserves the IF condition, substantially narrowing the earlier investigation claim rather than presenting silence as direct corroboration."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Sheffield's case-wide reliance on Roman nonrefutation is already assessed across the record-access, inquiry-capacity, public-detail, and final no-specific-record moves, so no separate adjustment is warranted.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Whether Sheffield completed the historical-case and Roman-failure routes despite lacking a specific empty-tomb inquiry record.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No additional pro consequence remains after the move judgments assess access, investigation, silence, and public details.",
+            "alreadyCapturedBy": [
+              "pro-roman-records-not-used",
+              "pro-roman-cult-investigation-analogy",
+              "pro-public-specificity-and-failed-refutation",
+              "pro-audience-no-specific-tomb-inquiry-record"
+            ],
+            "counterfactual": "Removing a separate global adjustment leaves the pro burden assessment unchanged because those consequences are already scored in the listed moves."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted. The stronger direct relevance of Pliny to Christian interrogation improves the capacity premise but does not establish an actual resurrection inquiry; that remaining gap and the absent-rebuttal inference are already reflected in the relevant move dimensions.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-central-roman-failure",
+              "pro-motion-historical-case"
+            ],
+            "completionCriterion": "Establish that a relevant inquiry actually occurred and show why the absence of a surviving rebuttal warrants resurrection rather than only nonrefutation.",
+            "relatedMoveIds": [
+              "pro-roman-records-not-used",
+              "pro-investigator-capacity-and-impartiality",
+              "pro-audience-no-specific-tomb-inquiry-record"
+            ],
+            "distinctConsequence": "The capacity evidence and remaining inquiry-and-result gaps affect completion across the affirmative route, but those consequences are already captured in the linked move ratings.",
+            "alreadyCapturedBy": [
+              "pro-roman-records-not-used",
+              "pro-investigator-capacity-and-impartiality",
+              "pro-public-specificity-and-failed-refutation",
+              "pro-audience-no-specific-tomb-inquiry-record"
+            ],
+            "counterfactual": "If an actual inquiry and a discriminating result had been established, the affirmative route would be more complete, but no unscored consequence remains."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Jump's case-wide distinction between unrefuted ordinary details and warranted resurrection belief is already assessed across his tomb, causal, failed-disproof, and method-limit replies, so no separate adjustment is warranted.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Whether Jump completed the insufficient-warrant and method-limits routes without having to prove a single natural alternative.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No additional con consequence remains after the move judgments assess ordinary alternatives, causal underdetermination, and failed refutation.",
+            "alreadyCapturedBy": [
+              "con-empty-tomb-does-not-test-resurrection",
+              "con-verifiable-details-dont-prove-cause",
+              "con-failed-disproof-not-confirmation",
+              "con-conditional-roman-belief-still-insufficient"
+            ],
+            "counterfactual": "Removing a separate global adjustment leaves the con burden assessment unchanged because those consequences are already scored in the listed moves."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate debate-wide adjustment is warranted. Jump's successful distinction between failed disproof and confirmation is fully represented in his move ratings, and adding credit here would count the same consequence twice.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-motion-insufficient-warrant",
+              "con-central-ordinary-alternatives",
+              "con-subsidiary-method-limits"
+            ],
+            "completionCriterion": "Show that the affirmative evidence fails to distinguish resurrection from ordinary or methodologically unavailable alternatives.",
+            "relatedMoveIds": [
+              "con-failed-disproof-not-confirmation",
+              "con-salem-method-counterexample",
+              "con-conditional-roman-belief-still-insufficient"
+            ],
+            "distinctConsequence": "The debate-wide insufficiency conclusion follows from the linked replies but is already captured by their dimension ratings.",
+            "alreadyCapturedBy": [
+              "con-failed-disproof-not-confirmation",
+              "con-salem-method-counterexample",
+              "con-conditional-roman-belief-still-insufficient"
+            ],
+            "counterfactual": "Absent those already-scored replies, the con route would be less complete, but their existing ratings leave no distinct adjustment to add."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 35,
+    "disputesExtracted": 29,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/inventory/inventory.json",
+      "sha256": "7d915a16241e3ab89c405fd1965906cd749ea5ba789466316a6eb19ea0638bf6"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/judgments/pass-a/output.json",
+      "sha256": "4050010b50e7b91dd94416ec9d85ee6711cc8631719349719337db5d3898a406"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/judgments/pass-b/output.json",
+      "sha256": "12eec0d56258f71628ea95306add49effbfb72211694bbd8faa70dacee3a597e"
+    }
+  }
+}

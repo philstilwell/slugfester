@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "332",
+  "debateId": "sheffield-jump-resurrection-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/inventory/inventory.json",
+      "sha256": "7d915a16241e3ab89c405fd1965906cd749ea5ba789466316a6eb19ea0638bf6",
+      "bytes": 137432
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/score-pass/output.json",
+      "sha256": "e8bb12b36cb4260a85dacd6ce9a95f80d3fa82bf0d643aa79d91fdbe57ae1ef1",
+      "bytes": 17825
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/publication/skeleton.json",
+      "sha256": "47aa8161d8d9303abf1936b2616aaa42612f57060557ef967a91ae11da23b61d",
+      "bytes": 13163
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-332/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
