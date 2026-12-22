@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "330",
+  "debateId": "jump-bonnell-objective-morality-2019",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/inventory/inventory.json",
+      "sha256": "5e418852326b6c54b88896a28d8e0c1e7603e43581442651804c39a70108fa2b",
+      "bytes": 150540
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/score-pass/output.json",
+      "sha256": "1c013271489db1d3374c0279f9f07c0ed9984421988160f8c098e38a1d9de65b",
+      "bytes": 21141
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/skeleton.json",
+      "sha256": "d95dceada66c50e450aed97f29912f6505a237fbfc294e326aa039bc710ed3fb",
+      "bytes": 15220
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

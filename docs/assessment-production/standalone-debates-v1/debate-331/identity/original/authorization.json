@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, local checks of the original audio and subscription reviews cost $0 extra. Estimate any new transcription before use. No paid calls or automatic retries planned."
+  },
+  "authorizedAt": "2026-12-22T18:40:30.084Z",
+  "userAuthorization": "Phil submitted https://www.youtube.com/watch?v=tQWF0ve3DKY under the standing project instruction for single YouTube links.",
+  "repositoryBaseline": {
+    "head": "28cd49aaaad91c74e402446f22aadf5a64bbeed4",
+    "originMain": "28cd49aaaad91c74e402446f22aadf5a64bbeed4",
+    "branch": "codex/debate-tQWF0ve3DKY",
+    "workingCopyRoot": "/private/tmp/slugfester-tQWF0ve3DKY.JUg8nWkn",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Isolated clone with only read-only links to historical tools and caches. Original checkout and other work left intact."
+  },
+  "identity": {
+    "debateNumber": "330",
+    "debateId": "jump-bonnell-objective-morality-2019",
+    "videoId": "tQWF0ve3DKY",
+    "title": "Tom Jump vs Steven Bonnell (Destiny) — Can Morality Be Objective? (2019)",
+    "label": "Objective morality",
+    "motion": "Can morality be objective?",
+    "pro": {
+      "speaker": "Tom Jump",
+      "position": "The right to choose can be an objective moral standard"
+    },
+    "con": {
+      "speaker": "Steven Bonnell",
+      "position": "A preference for choice does not establish a moral fact"
+    },
+    "eventYear": 2019,
+    "yearBasis": "Modern-Day Debate lists both the live release and upload on August 31, 2019.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=tQWF0ve3DKY",
+    "sourceTitle": "Destiny VS TJump || Can Morality Be Objective?",
+    "topicCategory": "moral-realism-objectivity",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "tQWF0ve3DKY",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "James (host)",
+        "Audience questioners"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 184000,
+        "endMs": 3629040,
+        "durationMs": 3445040
+      },
+      "requiredReaderDisclosure": "We score only Tom Jump and Steven Bonnell (Destiny), including their answers to audience questions. The host’s words and viewers’ questions provide context only. We exclude introductions, promotions, banter and unclear speech. Neither speaker gains or loses points for audio gaps or unequal chances to reply. We checked the automatic captions against the recording.",
+      "scopeInterpretation": "Jump offers choice as an objective standard even without settling what kind of thing morality is. Destiny questions whether a description of preferences establishes moral facts. Neither owes a proof of what every possible theory would entail."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-330",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/jump-bonnell-objective-morality-2019.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/jump-bonnell-objective-morality-2019.js",
+    "generated site output for this addition"
+  ]
+}

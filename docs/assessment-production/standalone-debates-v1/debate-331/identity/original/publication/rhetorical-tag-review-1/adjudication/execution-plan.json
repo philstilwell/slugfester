@@ -1,0 +1,399 @@
+{
+  "schemaVersion": "2.0-isolated-worker-execution-plan",
+  "status": "frozen-before-execution",
+  "phase": "rhetorical-adjudication",
+  "debateNumber": "330",
+  "debateId": "jump-bonnell-objective-morality-2019",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "allowedInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/workflow/rhetorical-adjudication/reader.txt",
+      "sha256": "7a6b9595653dacf30fabd524fc0693d8c89c67571aa542c8cfa9f00c63083d8b",
+      "bytes": 330383
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/contract.md",
+      "sha256": "4e9f39b0af330ce1d8065777eab8951ebb6686f44d797a549583a77a4d9249a5",
+      "bytes": 4951
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "d1f1025a26f648c0b97e9cf58f49b62cf0da2d96a648c87d014858f9de90137e",
+      "bytes": 6422
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "ab3eb9afcbb8651d848f073fed1f56d55dd2f49dde33c3bb852e28f1bf2fa3fe",
+      "bytes": 163691
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "a8185ca8a95c93f043c0bc0e30174d2fe792120d796464c123e240b40de8d82f",
+      "bytes": 4402
+    },
+    {
+      "path": ".assessment-cache/intake-tQWF0ve3DKY/full-indexed-transcript.txt",
+      "sha256": "ce18ccc8fd1c45f887ab65c63d14e0b33a27597e4c55d9e68458243e3c574ede",
+      "bytes": 119979
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/assessment-source-notes.md",
+      "sha256": "a2507d0dd0fa621ff4d2fe50e723e73e839e97a36c1e77414637eb87d6c7de6c",
+      "bytes": 8908
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/source/source-lock.json",
+      "sha256": "396ac0ffa44ed1dc73bede6309de9e1fb4e07926bb670a3e7a3fa796df3f6bb9",
+      "bytes": 29603
+    }
+  ],
+  "toolInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/check-review.mjs",
+      "sha256": "f11157345994b855c6e7b3e81c4743361b371e56f713b2688362114a62b42af9",
+      "bytes": 3437
+    },
+    {
+      "path": "scripts/standalone-workflow.mjs",
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc",
+      "bytes": 5880
+    },
+    {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "sha256": "7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7",
+      "bytes": 20524
+    },
+    {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f",
+      "bytes": 6020
+    },
+    {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e",
+      "bytes": 6247
+    },
+    {
+      "path": "docs/assessment-production-workflow.md",
+      "sha256": "4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5",
+      "bytes": 7006
+    },
+    {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+      "bytes": 6634
+    },
+    {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315",
+      "bytes": 2669
+    },
+    {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f",
+      "bytes": 8857
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666",
+      "bytes": 4896
+    },
+    {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a",
+      "bytes": 49735
+    },
+    {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d",
+      "bytes": 44028
+    },
+    {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6",
+      "bytes": 13666
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "sha256": "e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456",
+      "bytes": 87464
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7",
+      "bytes": 13277
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505",
+      "bytes": 16005
+    },
+    {
+      "path": "scripts/validate-debates.mjs",
+      "sha256": "23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b",
+      "bytes": 91601
+    },
+    {
+      "path": "package.json",
+      "sha256": "b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1",
+      "bytes": 65592
+    },
+    {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba",
+      "bytes": 1331
+    },
+    {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1",
+      "bytes": 3037
+    },
+    {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70",
+      "bytes": 5778
+    },
+    {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "sha256": "eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec",
+      "bytes": 8369
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2",
+      "bytes": 3702
+    },
+    {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "sha256": "f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8",
+      "bytes": 6923
+    },
+    {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07",
+      "bytes": 8154
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "d1f1025a26f648c0b97e9cf58f49b62cf0da2d96a648c87d014858f9de90137e",
+      "bytes": 6422
+    }
+  ],
+  "packet": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-330/workflow/rhetorical-adjudication/packet.json",
+    "sha256": "31b28945e254aca924a221cf9a8bba4a4978743b54ac40dfa3df336de8f8bf19",
+    "bytes": 351573
+  },
+  "fullReadRequiredForAllAllowedInputs": true,
+  "toolSourceReadRequired": false,
+  "validationParameters": {
+    "mode": "anonymous-adjudication",
+    "debateNumber": "330",
+    "debateId": "jump-bonnell-objective-morality-2019",
+    "sourcePacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "ab3eb9afcbb8651d848f073fed1f56d55dd2f49dde33c3bb852e28f1bf2fa3fe",
+      "bytes": 163691
+    },
+    "catalogSnapshot": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "a8185ca8a95c93f043c0bc0e30174d2fe792120d796464c123e240b40de8d82f",
+      "bytes": 4402
+    },
+    "candidates": [
+      {
+        "moveId": "bonnell-progress-needs-a-destination",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Jump supplies the progress premise, while Bonnell’s reviewed move challenges its missing destination and does not endorse the circular inference himself.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-ideal-voluntary-world",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The forcing-versus-choice intuition is offered as evidence for the proposed ideal; no premise already assumes the complete conclusion that universal voluntariness is objectively moral.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "The ideal depends on the initial intuition, but this reply openly supplies a destination rather than covertly presupposing its existence.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-probabilistic-convergence-warrant",
+        "type": "bias",
+        "label": "Subjective validation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The inference relies on similarities across several reports and is expressly probabilistic, not on personal resonance or confirmation of Jump’s private experience.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-probabilistic-convergence-warrant",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Jump gives positive, though weak, convergence evidence instead of claiming reality merely because subjectivity has not been proved.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "bonnell-preferences-not-moral-ontology",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Bonnell offers biological preference as a rival explanation and does not infer falsity solely from missing proof of realism.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-right-to-choose-is-standard",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Jump proposes the recurring permission to design as the standard, but the shared procedural feature does not itself contain the conclusion that it is objectively moral.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-commonality-across-moral-cases",
+        "type": "bias",
+        "label": "Confirmation bias",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Jump names favorable cases without showing their workings, but the record does not demonstrate that he sought or discounted contrary cases in the catalog’s required way.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-commonality-across-moral-cases",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The move offers choice as an inductive predictor and closes with a qualification; its premises do not directly assume objective morality.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-comparative-systems-consistency",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The comparison is asserted without worked examples, but the source does not establish that identical intuitions both constructed the choice model and judged its accuracy.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-morality-as-measurement",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Jump’s descriptive measurement account is revisionary, yet his relevant argument consistently denies prescriptive oughts rather than relying on an earlier contrary meaning of morality.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-naturalistic-objectivity-without-god",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Bonnell immediately mentions immaterial grounding as well as oughts, so Jump’s rejection of divine and supernatural grounding answers part of the live usage issue.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Bonnell had just mentioned immateriality in ordinary moral usage, so Jump’s naturalistic reply is partial but remains responsive to that issue.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "jump-demonstration-limit",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Jump explicitly calls the evidence limited and never says inability to disprove the proposal makes the proposal true.",
+            "context": null
+          }
+        ]
+      }
+    ],
+    "expectedCandidateCount": 12,
+    "outputSchemaBounds": {
+      "decisions": {
+        "minItems": 12,
+        "maxItems": 12
+      }
+    }
+  },
+  "outputPath": "/private/tmp/slugfester-tQWF0ve3DKY.JUg8nWkn/docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "portableOutputPath": "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "allowedOutputPaths": [
+    "/private/tmp/slugfester-tQWF0ve3DKY.JUg8nWkn/docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/adjudication/output.json"
+  ],
+  "checker": [
+    "/opt/homebrew/Cellar/node/25.9.0_3/bin/node",
+    "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/check-review.mjs",
+    "--debate",
+    "330",
+    "--packet",
+    "docs/assessment-production/standalone-debates-v1/debate-330/publication/rhetorical-tag-review-1/adjudication/packet.json"
+  ],
+  "attempts": 1,
+  "retries": 0,
+  "directIncrementalCostUsd": 0,
+  "instructions": "Read this plan and the entire reader.txt including shared blocks. Never open peer outputs. Run the pinned checker without rereading its implementation. Authenticate reading before authoring. Keep candidates in memory; handoff holds approved candidate bytes in memory until the controller supplies authenticated source/editorial release. Only that release writes the first submission. A saved failure consumes its attempt. No autonomous retry.",
+  "isolation": "Fresh fork-none subscription context; protocol isolation, not an operating-system sandbox.",
+  "packetMetrics": {
+    "originalBytes": 337956,
+    "readerBytes": 330383,
+    "sharedBlocks": 1,
+    "completeDocuments": 7,
+    "losslessRoundTrip": true
+  }
+}
