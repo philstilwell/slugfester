@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, local checks of the original audio and subscription reviews cost $0 extra. Estimate any new transcription before use. No paid calls or automatic retries planned."
+  },
+  "authorizedAt": "2026-12-23T00:06:20.686Z",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=hVCVt-dvVOc in the SLUGFESTER project for one assessment through verified publication under the standing two-principal instruction.",
+  "repositoryBaseline": {
+    "head": "baf76dc1ba74cb231bcb8173f9233f03ab42f52e",
+    "originMain": "baf76dc1ba74cb231bcb8173f9233f03ab42f52e",
+    "initialHead": "1e1651e309d1daad174fc71200890215f6ae1c46",
+    "branch": "codex/debate-hVCVt-dvVOc",
+    "workingCopyRoot": "/private/tmp/slugfester-hVCVt-dvVOc.OrVQYN65",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Isolated checkout advanced to the separate Ross profile update before assessment. Intake, local readiness, controls and baseline checked on that revision."
+  },
+  "identity": {
+    "debateNumber": "333",
+    "debateId": "ross-atkins-laws-of-nature-2018",
+    "videoId": "hVCVt-dvVOc",
+    "title": "Hugh Ross vs Peter Atkins — Does God Best Explain the Origin of the Laws of Nature? (2018)",
+    "label": "Origin of the laws of nature",
+    "motion": "Does God best explain the origin of the laws of nature?",
+    "pro": {
+      "speaker": "Hugh Ross",
+      "position": "A creator best explains the laws of nature and their fine tuning"
+    },
+    "con": {
+      "speaker": "Peter Atkins",
+      "position": "The laws of nature can be explained without invoking a creator"
+    },
+    "eventYear": 2018,
+    "yearBasis": "Premier Unbelievable? published this discussion of the two new book editions on August 10, 2018.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=hVCVt-dvVOc",
+    "sourceTitle": "Hugh Ross vs Peter Atkins • Debating the origins of the laws of nature",
+    "topicCategory": "cosmological-arguments",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "hVCVt-dvVOc",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Justin Brierley (host)"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 73290,
+        "endMs": 3713260,
+        "durationMs": 3639970
+      },
+      "requiredReaderDisclosure": "We score only Hugh Ross and Peter Atkins, including their answers to host Justin Brierley. His questions, examples and readings provide context only. We checked the automatic captions against the recording and excluded promotions, asides and unclear speech. Neither speaker gains or loses points for an interrupted answer or an unequal chance to reply.",
+      "scopeInterpretation": "Ross argues that a creator best accounts for the origin of the laws and their life-permitting values. Atkins disputes the need for that explanation and offers a partial alternative. Assess the claims he makes for it without demanding that he solve the origin of existence or disprove God."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-333",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/ross-atkins-laws-of-nature-2018.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/ross-atkins-laws-of-nature-2018.js",
+    "generated site output for this addition"
+  ]
+}

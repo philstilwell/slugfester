@@ -1,0 +1,543 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "333",
+  "debateId": "ross-atkins-laws-of-nature-2018",
+  "videoId": "hVCVt-dvVOc",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/manifest.json",
+      "sha256": "2632153ab807582769dad9a6940773d08daf84de3b0ed5c3db76627f780d0f59",
+      "bytes": 10407
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/authorization.json",
+      "sha256": "90956ecc2c57e3f25837a72d68bcc2f78ec21c2da2ab9ad11de72e7ef3c855a6",
+      "bytes": 5677
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/source-lock.json",
+      "sha256": "1c87403293df5208d857e0382aab1b6fe6189132c9ba4dcb8d53dbcf9bce65e4",
+      "bytes": 67964
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-hVCVt-dvVOc/full-indexed-transcript.txt",
+      "sha256": "6b4d450052fb1e6fdd68d7ae18d362ce96ba3e25b0a6916a3c77a0b71cfa8a52",
+      "bytes": 90459
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/assessment-source-notes.md",
+      "sha256": "456c337eae5b001b32be6e599dc9963247edf49caafb16ab34ec8b760c69095e",
+      "bytes": 1157
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/inventory/inventory.json",
+      "sha256": "edd5ea11f85b11795721f5046e482286c6ff47482df5be2e4922cea965c435fb",
+      "bytes": 75534
+    }
+  },
+  "review": {
+    "coverageAndGaps": "Read all 1,528 timed English cues including both introductions, the two breaks, crossed speech and the sign-off. The verified listening map covers all selected passages, prompts, quotations and reply targets. The uncovered time at the beginning and end and around station breaks contains no retained evidence. A missed early audio delivery was recovered using shorter windows. No missing-reply inference across those boundaries.",
+    "speakerAnchors": "Brierley welcomes the guests and invites Hugh first. Ross speaks in a lower North American voice about his biblical and astronomical background. Peter answers the named second introduction in a lighter English voice about chemistry, later referring to his own book. Direct address, returns to examples, and the host restoring the floor distinguish replies and cross-talk.",
+    "audioMethod": "Listened to the original English speech with absolute timestamps. Compared each candidate and every revision to audible exchanges, including handoffs, later qualifications and distant targets. Used targeted slower review of 58:42 to separate Ross addressing Peter from Atkins’s answer and Brierley’s next question. See listening-evidence.json and listening-coverage.json for the matched records.",
+    "issues": [
+      {
+        "location": "0–160 Brierley and both introductions",
+        "finding": "The introduction mangles names and book references. Autobiographies are separate answers.",
+        "basis": "Named invitations and extended answers identify voices. Do not infer a concession from the other guest’s silence.",
+        "action": "excluded",
+        "instruction": "Neither speaker gains or loses points for an interrupted answer or an unequal chance to reply.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "161–214 Atkins after Brierley",
+        "finding": "Prompt tails and broken words at 163 and 207. The electron pusher is reported speech and the caption at 192 mishears law.",
+        "basis": "Atkins distances himself from constant intervention. His own qualified proposal and will versus mechanism comparison survive without the unclear words.",
+        "action": "narrowed",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "atkins-simple-roots-with-complex-results",
+          "atkins-mechanism-not-divine-will",
+          "ross-comparative-model-evidence",
+          "ross-do-not-exclude-theism",
+          "atkins-uniformity-yields-conservation"
+        ]
+      },
+      {
+        "location": "215–285 Ross and Atkins",
+        "finding": "Elegance appears earlier than model comparison. Cross-talk at 227–235 and the truncated wife analogy risk importing premises.",
+        "basis": "Keep the complexity qualification from Atkins as context. Ross resumes his own probabilistic comparison clearly after 270. Both exact featured excerpts checked separately.",
+        "action": "narrowed",
+        "instruction": "The asterisk bars a caption from quotation.",
+        "affectedMoveIds": [
+          "atkins-simple-roots-with-complex-results",
+          "ross-comparative-model-evidence"
+        ]
+      },
+      {
+        "location": "286–368 Ross and Atkins",
+        "finding": "Lunar prediction, origin-of-life dates and reported ignorance could be misassigned. Brierley completes the divine intelligence question inside 360.",
+        "basis": "Remove crossed dates and conference dialogue. Ross’s clear answer asks to compare both hypotheses. Atkins rejects giving up.",
+        "action": "narrowed",
+        "instruction": "His questions, examples and readings provide context only.",
+        "affectedMoveIds": [
+          "atkins-mechanism-not-divine-will",
+          "ross-comparative-model-evidence",
+          "ross-do-not-exclude-theism"
+        ]
+      },
+      {
+        "location": "368–458 Brierley then Ross",
+        "finding": "Bacon and the extended book reading are Brierley’s. The last causal phrase has an unreliable tail.",
+        "basis": "Ross independently invokes theorem development, then infers an agent. Use only his continuous answer after the setup.",
+        "action": "narrowed",
+        "instruction": "His questions, examples and readings provide context only.",
+        "affectedMoveIds": [
+          "ross-spacetime-beginning-implies-beyond-time-cause",
+          "atkins-no-causation-without-time"
+        ]
+      },
+      {
+        "location": "459–509 Atkins and Ross",
+        "finding": "Crossed turn near 465 and missing denial around 505 could convert partial agreement into assent to a timeless cause.",
+        "basis": "Atkins audibly restricts agreement to the apparent beginning and later denies shared causation. Ross offers independent temporality. Exclude the crossover and host’s ignition analogy.",
+        "action": "corrected",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "ross-spacetime-beginning-implies-beyond-time-cause",
+          "atkins-no-causation-without-time",
+          "ross-independent-divine-temporality",
+          "atkins-science-can-approach-boundary-without-final-mechanism"
+        ]
+      },
+      {
+        "location": "510–633 Atkins, Ross and Brierley",
+        "finding": "The willingness question overlaps the answer. Speculation, the hypothetical twelve universes and invented Samson example risk being treated as fact.",
+        "basis": "Atkins affirms willingness and current ignorance. His book discussion comes later. The host ends the prediction discussion at a break, with no outstanding response charged.",
+        "action": "narrowed",
+        "instruction": "Assess the claims he makes for it without demanding that he solve the origin of existence or disprove God.",
+        "affectedMoveIds": [
+          "ross-do-not-exclude-theism",
+          "ross-independent-divine-temporality",
+          "atkins-science-can-approach-boundary-without-final-mechanism",
+          "atkins-uniformity-yields-conservation"
+        ]
+      },
+      {
+        "location": "634–718 Ross and Atkins",
+        "finding": "Discussion of Krauss and agreement on an earlier physical state could be confused with assent to a divine cause.",
+        "basis": "Atkins distinguishes absence from empty spacetime and explicitly limits his book’s subject to laws. Do not enlarge that burden.",
+        "action": "narrowed",
+        "instruction": "Assess the claims he makes for it without demanding that he solve the origin of existence or disprove God.",
+        "affectedMoveIds": [
+          "atkins-simple-roots-with-complex-results",
+          "atkins-science-can-approach-boundary-without-final-mechanism",
+          "atkins-uniformity-yields-conservation",
+          "ross-nothing-account-is-speculative"
+        ]
+      },
+      {
+        "location": "719–769 Atkins and Brierley",
+        "finding": "The caption garbles Emmy Noether and the host supplies the first-law label and properties objection.",
+        "basis": "The clear time symmetry clause connects to energy conservation. Listen through the later admission of problems. Keep the starting assumption conditional.",
+        "action": "corrected",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "atkins-uniformity-yields-conservation",
+          "ross-nothing-account-is-speculative"
+        ]
+      },
+      {
+        "location": "770–813 Ross and Atkins",
+        "finding": "Two denials of causative power around 780–782 are obscured in the text. Brierley adds an intelligence paraphrase.",
+        "basis": "Atkins audibly objects. Ross advances his reading of the proposal and requests observation. Separate the challenge from the attributed premise.",
+        "action": "corrected",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "atkins-uniformity-yields-conservation",
+          "ross-nothing-account-is-speculative",
+          "atkins-zero-net-charge-separation"
+        ]
+      },
+      {
+        "location": "814–880 Atkins and Ross",
+        "finding": "Spatial analogy and table demonstration lead into charge. Recognition defects at 860 and 868 could suggest an observed mechanism.",
+        "basis": "Separate the host tapping the table. Atkins uses a net balance and proposes separation for future inquiry. Do not treat it as a finished origin process.",
+        "action": "narrowed",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "atkins-no-causation-without-time",
+          "ross-independent-divine-temporality",
+          "ross-nothing-account-is-speculative",
+          "atkins-zero-net-charge-separation",
+          "ross-zero-balance-is-not-absence"
+        ]
+      },
+      {
+        "location": "881–953 Ross and Atkins",
+        "finding": "The balance analogy precedes separate claims about asymmetry. The caption 237 confuses a statement about precision.",
+        "basis": "Ross says to thirty-seven places and questions finite precision. Restrict the selected response to debt and assets. The later field, charge and matter claims cannot substitute for each other.",
+        "action": "narrowed",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "atkins-zero-net-charge-separation",
+          "ross-zero-balance-is-not-absence"
+        ]
+      },
+      {
+        "location": "954–1064 Ross and Brierley",
+        "finding": "Damaged density figures and the distinct dime reading could be combined or attributed to Ross wholesale.",
+        "basis": "Ross claims a precision of one part in ten to the power 122 and invokes an engineering analogy. Treat the comparison as his own estimate. Brierley alone reads the dime example.",
+        "action": "corrected",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "ross-fine-tuning-design-inference",
+          "atkins-life-not-obviously-privileged",
+          "atkins-conditional-many-universes",
+          "ross-rock-required-and-multiverse-still-causal"
+        ]
+      },
+      {
+        "location": "1065–1139 Atkins and Brierley",
+        "finding": "Playful rock point, speculative chemistry, garbled numbers and lottery shorthand risk overstating the alternative.",
+        "basis": "Atkins calls the early points superficial. He supposes a large ensemble and questions tests. He neither proves infinity nor asserts a known substitute chemistry.",
+        "action": "narrowed",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "ross-fine-tuning-design-inference",
+          "atkins-life-not-obviously-privileged",
+          "atkins-conditional-many-universes",
+          "ross-rock-required-and-multiverse-still-causal"
+        ]
+      },
+      {
+        "location": "1140–1247 Ross and Atkins",
+        "finding": "Life is misheard as light, the Susskind attribution is damaged and the later birch sheet example is conditional.",
+        "basis": "Ross answers under the given laws and invokes theorems. Avoid the third-party attribution. His later infinity discussion is distinct from the premise Atkins offered.",
+        "action": "corrected",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "ross-fine-tuning-design-inference",
+          "atkins-life-not-obviously-privileged",
+          "atkins-conditional-many-universes",
+          "ross-rock-required-and-multiverse-still-causal"
+        ]
+      },
+      {
+        "location": "1248–1378 Ross, Atkins and host",
+        "finding": "The restart about scriptures, interrupted dates and host gloss could suggest blanket agreement on theology or heat death.",
+        "basis": "Ross accepts a local thermodynamic point. Atkins qualifies heat death. Exclude crossed restarts and dates and treat the discussion as context.",
+        "action": "excluded",
+        "instruction": "Neither speaker gains or loses points for an interrupted answer or an unequal chance to reply.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "1379–1414 Ross, Atkins and Brierley",
+        "finding": "The entropy example loses forgery. The star message is Brierley’s. Overlapping captions obscure the end of Ross’s challenge.",
+        "basis": "The slower check separates Ross addressing Peter, the qualified answer and the next voice. Keep the impression once without quoting the damaged ending.",
+        "action": "narrowed",
+        "instruction": "The asterisk bars a caption from quotation.",
+        "affectedMoveIds": [
+          "ross-presses-con-falsifiability",
+          "atkins-predicts-no-theistic-evidence",
+          "atkins-progressive-confirmation-not-unfalsifiability"
+        ]
+      },
+      {
+        "location": "1414–1445 Atkins and Brierley",
+        "finding": "A qualified probability could appear to become an absolute refusal under the host’s questioning.",
+        "basis": "Atkins distinguishes a forecast from prior commitment, compares explanations and declines impossibility at 1428. Exclude the death aside and joke.",
+        "action": "narrowed",
+        "instruction": "Read every restriction in source-lock.json alongside the unmodified words. Use only clear clauses.",
+        "affectedMoveIds": [
+          "ross-presses-con-falsifiability",
+          "atkins-predicts-no-theistic-evidence",
+          "atkins-progressive-confirmation-not-unfalsifiability"
+        ]
+      },
+      {
+        "location": "1446–1527 Ross and Atkins",
+        "finding": "Interruptions and a garbled disagreement at 1472 could change which test is accepted. The final resurrection example is cut off.",
+        "basis": "Hear successive confirmation and Atkins’s dissent. Ross names an eternal past as a possible disconfirmation. Exclude the incomplete example and closing banter without penalty.",
+        "action": "narrowed",
+        "instruction": "Neither speaker gains or loses points for an interrupted answer or an unequal chance to reply.",
+        "affectedMoveIds": [
+          "ross-presses-con-falsifiability",
+          "atkins-predicts-no-theistic-evidence",
+          "atkins-progressive-confirmation-not-unfalsifiability",
+          "ross-worldview-is-falsifiable"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "atkins-simple-roots-with-complex-results",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 161,
+        "endEvent": 201,
+        "startMs": 375150,
+        "endMs": 505349,
+        "respondsToIds": [],
+        "audioAndContext": "Brierley finishes the book question in 161. Atkins starts with assent and describes reducing complex results to simple roots. His first-person claim about simple seeds is intact. He rejects the electron pusher example and qualifies how many laws follow.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "atkins-mechanism-not-divine-will",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 206,
+        "endEvent": 213,
+        "startMs": 512250,
+        "endMs": 540480,
+        "respondsToIds": [],
+        "audioAndContext": "After Brierley completes his question about a bad explanation in 206, Atkins himself contrasts divine will with the search for a mechanism. The last words spill into the next prompt. The contrast is audible by 213.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-comparative-model-evidence",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 262,
+        "endEvent": 285,
+        "startMs": 656790,
+        "endMs": 715810,
+        "respondsToIds": [
+          "atkins-simple-roots-with-complex-results"
+        ],
+        "audioAndContext": "Ross picks up the necessity theme from Atkins after Brierley’s challenge. Beyond the interrupted wife illustration, Ross compares how rival models fare as observations accumulate. His short statement about incompleteness is audible intact. Elegance belongs to his earlier response.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-do-not-exclude-theism",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 360,
+        "endEvent": 367,
+        "startMs": 885770,
+        "endMs": 905360,
+        "respondsToIds": [
+          "atkins-mechanism-not-divine-will"
+        ],
+        "audioAndContext": "The divine intelligence question finishes in 360. Ross answers by reversing the accusation of intellectual laziness and requiring comparison of both alternatives. Ignore the handoff at 368 and the host’s historical example.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-spacetime-beginning-implies-beyond-time-cause",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 450,
+        "endEvent": 458,
+        "startMs": 1108680,
+        "endMs": 1128510,
+        "respondsToIds": [],
+        "audioAndContext": "Ross resumes after the host’s extended setup. In his own voice he cites stronger theorems, a beginning and then a cause outside spacetime. No evidence is imported from Brierley’s reading or the garbled tail.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "atkins-no-causation-without-time",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 459,
+        "endEvent": 464,
+        "startMs": 1126860,
+        "endMs": 1147680,
+        "respondsToIds": [
+          "ross-spacetime-beginning-implies-beyond-time-cause"
+        ],
+        "audioAndContext": "Atkins takes up only the beginning half of Ross’s claim. Before the interruption he denies causation and requires time. His later rejection of their alleged common ground confirms the direction of the reply.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-independent-divine-temporality",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 471,
+        "endEvent": 477,
+        "startMs": 1160820,
+        "endMs": 1183500,
+        "respondsToIds": [
+          "atkins-no-causation-without-time"
+        ],
+        "audioAndContext": "After the crossed handoff Ross names Peter and questions the restriction to one dimension. The key clause is the Christian proposal of temporal capability independent of cosmic time. Atkins next asks what establishes it.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "atkins-science-can-approach-boundary-without-final-mechanism",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 512,
+        "endEvent": 517,
+        "startMs": 1269060,
+        "endMs": 1285740,
+        "respondsToIds": [
+          "ross-independent-divine-temporality"
+        ],
+        "audioAndContext": "The question about willingness finishes in 512. Atkins affirms willingness, says scientists do not yet know how and points to progress toward the boundary. This continues his resistance to Ross’s inference. His separate previous exploration remains expressly speculative.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "atkins-uniformity-yields-conservation",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 719,
+        "endEvent": 742,
+        "startMs": 1774889,
+        "endMs": 1860060,
+        "respondsToIds": [],
+        "audioAndContext": "After distinguishing laws from the transition, Atkins qualifies how little occurs and proposes inherited uniformity. The name is Emmy Noether. The time symmetry conclusion is energy conservation. Brierley provides the first-law gloss.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "ross-nothing-account-is-speculative",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 783,
+        "endEvent": 795,
+        "startMs": 1950510,
+        "endMs": 1979040,
+        "respondsToIds": [
+          "atkins-uniformity-yields-conservation"
+        ],
+        "audioAndContext": "Ross addresses Peter and asks what observation shows production from nothing. Atkins twice denies assigning causal power immediately before the selected words. Only Ross’s challenge to the observational basis of the proposed symmetry is his to defend.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "atkins-zero-net-charge-separation",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 844,
+        "endEvent": 880,
+        "startMs": 2103240,
+        "endMs": 2213120,
+        "respondsToIds": [
+          "ross-nothing-account-is-speculative"
+        ],
+        "audioAndContext": "Following the table prompt Atkins introduces electric charge, compares forces and treats the net balance as evidence for separation. He offers a simpler problem for future inquiry in response to the empirical objection. The mechanism remains open.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-zero-balance-is-not-absence",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 883,
+        "endEvent": 893,
+        "startMs": 2215910,
+        "endMs": 2241880,
+        "respondsToIds": [
+          "atkins-zero-net-charge-separation"
+        ],
+        "audioAndContext": "Ross follows Atkins’s evidence claim with the equal debt and assets example. Their sum vanishes while each component remains. The resumed discussion of asymmetries and measurement is separate from this reply.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-fine-tuning-design-inference",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 998,
+        "endEvent": 1030,
+        "startMs": 2481439,
+        "endMs": 2563040,
+        "respondsToIds": [],
+        "audioAndContext": "After the host asks for an example, Ross gives his density precision and engineering comparison, calls it an analogy, distinguishes humans from bacteria and asserts a trend. Brierley reads the dime illustration later.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "atkins-life-not-obviously-privileged",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 1080,
+        "endEvent": 1091,
+        "startMs": 2677670,
+        "endMs": 2715740,
+        "respondsToIds": [
+          "ross-fine-tuning-design-inference"
+        ],
+        "audioAndContext": "Atkins resumes the rock quip after the host and contrasts familiar carbon chemistry with a possible alternative under different constants. He disclaims knowledge and calls the opening objections superficial. The challenge addresses what Ross infers from tuning.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "atkins-conditional-many-universes",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 1099,
+        "endEvent": 1107,
+        "startMs": 2733710,
+        "endMs": 2762480,
+        "respondsToIds": [
+          "ross-fine-tuning-design-inference"
+        ],
+        "audioAndContext": "Brierley supplies terminology. Atkins proceeds conditionally with a very large ensemble and the possible occurrence of the observed conditions. His ensuing testing doubts qualify this reply to Ross. The host gives the lottery gloss.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-rock-required-and-multiverse-still-causal",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 1140,
+        "endEvent": 1157,
+        "startMs": 2859210,
+        "endMs": 2901630,
+        "respondsToIds": [
+          "atkins-life-not-obviously-privileged",
+          "atkins-conditional-many-universes"
+        ],
+        "audioAndContext": "After Brierley recaps the objections, Ross requires rock for life under these laws and applies beginning theorems to an ensemble. The rock response does not dispose of the separate chemistry suggestion. Omit the Susskind attribution.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "ross-presses-con-falsifiability",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 1412,
+        "endEvent": 1413,
+        "startMs": 3521740,
+        "endMs": 3527740,
+        "respondsToIds": [],
+        "audioAndContext": "Ross’s North American voice addresses Peter over a host restart after Atkins considers personal error. He questions apparent resistance to evidence once in this passage. Atkins begins his qualified answer as Ross finishes. The later evidence-based challenge belongs to Brierley.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "atkins-predicts-no-theistic-evidence",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 1418,
+        "endEvent": 1421,
+        "startMs": 3533890,
+        "endMs": 3550120,
+        "respondsToIds": [],
+        "audioAndContext": "The host ends his prior commitment question in 1418. Atkins presents a prediction and immediately distinguishes it from a prior commitment. He later declines to say persuasion is impossible. No independent scientific proof is supplied in those words.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+        "speaker": "Peter Atkins",
+        "side": "con",
+        "startEvent": 1462,
+        "endEvent": 1465,
+        "startMs": 3649359,
+        "endMs": 3664150,
+        "respondsToIds": [
+          "ross-presses-con-falsifiability"
+        ],
+        "audioAndContext": "After Ross’s earlier challenge and Brierley’s direct reformulation, Atkins qualifies it and distinguishes confirmation from unfalsifiability in his own first-person answer. The host’s formulation is context only.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ross-worldview-is-falsifiable",
+        "speaker": "Hugh Ross",
+        "side": "pro",
+        "startEvent": 1473,
+        "endEvent": 1476,
+        "startMs": 3678279,
+        "endMs": 3689500,
+        "respondsToIds": [],
+        "audioAndContext": "Ross resumes after Atkins disagrees with the proposed test. He volunteers evidence against a beginning as a hypothetical threat to his faith. The separate human example and incomplete resurrection comment are outside this span.",
+        "disposition": "narrowed"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}

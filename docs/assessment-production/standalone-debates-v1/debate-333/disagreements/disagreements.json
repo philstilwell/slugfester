@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "333",
+  "debateId": "ross-atkins-laws-of-nature-2018",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "atkins-simple-roots-with-complex-results:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "atkins-simple-roots-with-complex-results",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "atkins-mechanism-not-divine-will:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "atkins-mechanism-not-divine-will",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 11,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 55,
+          "rationale": "No concrete defect in a particular theistic mechanism is evidenced here; the support is principally a methodological assertion about science."
+        },
+        "option-b": {
+          "value": 66,
+          "rationale": "The criticism is conceptually supported but gives no specific case showing that every divine explanation lacks mechanism."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-mechanism-not-divine-will:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "atkins-mechanism-not-divine-will",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 60,
+          "rationale": "Calling the alternative intellectually lazy overstates what the short argument establishes and substitutes motive-laden description for comparison."
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "Calling the alternative intellectually lazy overstates what follows from the limited methodological criticism."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-life-not-obviously-privileged:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "atkins-life-not-obviously-privileged",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "Atkins appropriately says maybe, yet the earlier rock framing risks caricaturing design by ignoring instrumental matter until Ross’s reply."
+        },
+        "option-b": {
+          "value": 81,
+          "rationale": "Atkins marks the chemistry proposal as a possibility and does not present it as an established alternative."
+        }
+      }
+    },
+    {
+      "disputeId": "ross-presses-con-falsifiability:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "ross-presses-con-falsifiability",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 11,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 61,
+          "rationale": "The challenge is grounded in Atkins’s preceding willingness to diagnose striking contrary experience as a problem with himself, though it develops no fuller test criterion."
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "The challenge is warranted by Atkins saying he would probably diagnose apparent contrary evidence as a problem with himself."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-progressive-confirmation-not-unfalsifiability:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 68,
+          "rationale": "Progressive confirmation is conceptually distinct from unfalsifiability, but it does not answer what conceivable observation would count against the view."
+        },
+        "option-b": {
+          "value": 74,
+          "rationale": "Progressive confirmation is not logically identical to unfalsifiability, and difficulty naming convincing evidence does not entail that contrary evidence is inconceivable."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-progressive-confirmation-not-unfalsifiability:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 2,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 43,
+          "rationale": "No instances of progressive confirmation or falsifying conditions are offered, so the defense is asserted rather than demonstrated."
+        },
+        "option-b": {
+          "value": 45,
+          "rationale": "The claimed progressive proof is asserted without examples or a test that could discriminate the outlook."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-progressive-confirmation-not-unfalsifiability:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "The reply directly rejects the host’s unfalsifiability formulation but leaves Ross’s underlying demand for possible contrary evidence unanswered."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "Atkins directly rejects the unfalsifiability formulation and preserves the possibility of persuasion, though he still gives no concrete falsifier."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-progressive-confirmation-not-unfalsifiability:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "The methodological distinction is relevant, though it only weakly supports the motion-level no-creator burden without a test condition."
+        },
+        "option-b": {
+          "value": 65,
+          "rationale": "The reply is relevant to evidence sensitivity but contributes little to the motion-level explanatory burden."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-progressive-confirmation-not-unfalsifiability:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "The intended distinction between accumulating confirmation and immunity from contrary evidence is understandable, though its evidential rule remains underspecified."
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "The distinction between claimed confirmation and formal unfalsifiability is recoverable, although the basis of progressive proof remains undefined."
+        }
+      }
+    },
+    {
+      "disputeId": "atkins-progressive-confirmation-not-unfalsifiability:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 8,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "Atkins qualifies the equation with unfalsifiability, yet continues to claim progressive proof without stating limits or contrary cases."
+        },
+        "option-b": {
+          "value": 74,
+          "rationale": "Atkins explicitly refuses the stronger claim that persuasion is impossible, but his asserted progressive confirmation remains unsupported here."
+        }
+      }
+    },
+    {
+      "disputeId": "ross-worldview-is-falsifiable:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "ross-worldview-is-falsifiable",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 87,
+          "rationale": "An eternal universe is clearly inconsistent with Ross’s beginning-dependent model, so it functions coherently as a genuine counterfactual falsifier."
+        },
+        "option-b": {
+          "value": 90,
+          "rationale": "An eternal universe is plainly inconsistent with Ross's beginning-dependent model, making it a coherent falsifier."
+        }
+      }
+    },
+    {
+      "disputeId": "ross-worldview-is-falsifiable:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "ross-worldview-is-falsifiable",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 14,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 68,
+          "rationale": "The move specifies the kind of evidence that would count against the view, though it does not show how such evidence would be established."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "Ross names a concrete and relevant observation that would count strongly against his Christian account."
+        }
+      }
+    },
+    {
+      "disputeId": "ross-worldview-is-falsifiable:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "ross-worldview-is-falsifiable",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 91,
+          "rationale": "Ross directly answers the closing request for possible disconfirmation with a concrete case rather than evading into general confidence."
+        },
+        "option-b": {
+          "value": 92,
+          "rationale": "The answer directly meets the request for possible disconfirmation rather than shifting to reasons for belief."
+        }
+      }
+    },
+    {
+      "disputeId": "ross-worldview-is-falsifiable:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "ross-worldview-is-falsifiable",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 88,
+          "rationale": "A risky beginning claim materially supports the testable-worldview burden and distinguishes the model from total evidential insulation."
+        },
+        "option-b": {
+          "value": 87,
+          "rationale": "It strongly advances the testable-worldview burden, although it does not independently prove the creator explanation."
+        }
+      }
+    },
+    {
+      "disputeId": "ross-worldview-is-falsifiable:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "ross-worldview-is-falsifiable",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 90,
+          "rationale": "The hypothetical condition of an eternal universe and its catastrophic consequence for Ross’s model are concise, stable, and clear."
+        },
+        "option-b": {
+          "value": 91,
+          "rationale": "The hypothetical, required evidential strength, and claimed consequence are explicit and easy to audit."
+        }
+      }
+    },
+    {
+      "disputeId": "ross-worldview-is-falsifiable:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "ross-worldview-is-falsifiable",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 84,
+          "rationale": "Ross requires incontrovertible evidence, a demanding threshold, but openly concedes catastrophic revision rather than insulating the belief entirely."
+        },
+        "option-b": {
+          "value": 91,
+          "rationale": "Ross uses the demanding qualifier “incontrovertible” but still identifies genuine counterevidence and its serious consequence."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate pro debate-wide adjustment is warranted because completion strengths and gaps are already represented in the individual move judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No additional completion criterion remains outside the scored move-level consequences.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct unscored debate-wide consequence was identified for this side.",
+            "alreadyCapturedBy": [
+              "individual move judgments"
+            ],
+            "counterfactual": "Removing the already scored move-level effects would not reveal a separate adjustment-worthy consequence."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate pro debate-wide adjustment is warranted because completion strengths and gaps are already captured in the individual move judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Whether the side completed its motion-level explanatory route beyond the assessed moves.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No uncaptured debate-wide consequence was identified beyond the move-level ratings.",
+            "alreadyCapturedBy": [
+              "individual move judgments"
+            ],
+            "counterfactual": "Changing the move-level performance would change completion, but no separate residual effect remains."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No separate con debate-wide adjustment is warranted because completion strengths and gaps are already represented in the individual move judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No additional completion criterion remains outside the scored move-level consequences.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No distinct unscored debate-wide consequence was identified for this side.",
+            "alreadyCapturedBy": [
+              "individual move judgments"
+            ],
+            "counterfactual": "Removing the already scored move-level effects would not reveal a separate adjustment-worthy consequence."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate con debate-wide adjustment is warranted because completion strengths and gaps are already captured in the individual move judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Whether the side completed its motion-level explanatory route beyond the assessed moves.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "No uncaptured debate-wide consequence was identified beyond the move-level ratings.",
+            "alreadyCapturedBy": [
+              "individual move judgments"
+            ],
+            "counterfactual": "Changing the move-level performance would change completion, but no separate residual effect remains."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 20,
+    "disputesExtracted": 19,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/inventory/inventory.json",
+      "sha256": "edd5ea11f85b11795721f5046e482286c6ff47482df5be2e4922cea965c435fb"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-a/output.json",
+      "sha256": "244d8bbd4fd6f134a1cdf90133756a7c8fef4d78c9fd3030813de99ae9816dc2"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-b/output.json",
+      "sha256": "53c8b6f3bfacec0512479bdfc2ffe37c921bd7f7ca0cd219e51e624f6884e815"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "333",
+  "debateId": "ross-atkins-laws-of-nature-2018",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/inventory/inventory.json",
+      "sha256": "edd5ea11f85b11795721f5046e482286c6ff47482df5be2e4922cea965c435fb",
+      "bytes": 75534
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/score-pass/output.json",
+      "sha256": "71e6a1f0c4f3d2b072e19dcf60e7bd88dddb6d0ab1a83c04121d43b05ce9a375",
+      "bytes": 11351
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/publication/skeleton.json",
+      "sha256": "490a830365373e07a2050aa032f06b3f9bb6ee4a06fb63127474f29332a6fa05",
+      "bytes": 9116
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0-standalone-judgment-execution",
+  "status": "complete-and-schema-valid",
+  "debateNumber": 333,
+  "debateId": "ross-atkins-laws-of-nature-2018",
+  "execution": {
+    "model": "gpt-5.6-sol",
+    "displayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "freshContextPerPass": true,
+    "forkTurns": "none",
+    "inventorySha256": "edd5ea11f85b11795721f5046e482286c6ff47482df5be2e4922cea965c435fb",
+    "sharedReader": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/workflow/primary/reader.txt",
+      "sha256": "43702e8b3014c8cc1a718c8608dec607567fd85a6cb1c09c3370de134f2e70e8",
+      "bytes": 254718
+    },
+    "sourceInputs": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/contract.md",
+        "sha256": "91a60acbd220844da70586328246f46f38ae8a03b8b5aaf3d0ea4d8cf1796b2b",
+        "bytes": 8036
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/judgment-packet.json",
+        "sha256": "fae5aeb4c771fa63e91fbe2cb2b12aaef5987ca35568c931cc067cff1bdc9d3f",
+        "bytes": 4983
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/inventory/inventory.json",
+        "sha256": "edd5ea11f85b11795721f5046e482286c6ff47482df5be2e4922cea965c435fb",
+        "bytes": 75534
+      },
+      {
+        "path": "docs/reassessment-rubric-v2.1.md",
+        "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+        "bytes": 6634
+      },
+      {
+        "path": ".assessment-cache/intake-hVCVt-dvVOc/full-indexed-transcript.txt",
+        "sha256": "6b4d450052fb1e6fdd68d7ae18d362ce96ba3e25b0a6916a3c77a0b71cfa8a52",
+        "bytes": 90459
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/assessment-source-notes.md",
+        "sha256": "456c337eae5b001b32be6e599dc9963247edf49caafb16ab34ec8b760c69095e",
+        "bytes": 1157
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/source-lock.json",
+        "sha256": "1c87403293df5208d857e0382aab1b6fe6189132c9ba4dcb8d53dbcf9bce65e4",
+        "bytes": 67964
+      }
+    ],
+    "packet": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/workflow/primary/packet.json",
+      "sha256": "404c3b450a2d025777d0a2c8f731506f04bd4db40fba4413f1f1cc9f7dc7eec2",
+      "bytes": 278503
+    },
+    "protocolIsolation": "Mutually blind review in two fresh independent sessions. Each confirmed the complete identical packet before independent authoring. No API inference or access to peer reviews."
+  },
+  "passes": [
+    {
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-a/output.json",
+      "outputSha256": "244d8bbd4fd6f134a1cdf90133756a7c8fef4d78c9fd3030813de99ae9816dc2",
+      "judgmentCount": 20,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-a/execution-plan.json",
+        "sha256": "557544325ebc1537279a49d8b62f11c8aa04a17cbd576460a21dea56586ed984",
+        "bytes": 8451
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-333/workflow/primary/reader.txt",
+          "sha256": "43702e8b3014c8cc1a718c8608dec607567fd85a6cb1c09c3370de134f2e70e8",
+          "bytes": 254718
+        }
+      ],
+      "writablePath": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-a/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-a/execution.json",
+        "sha256": "d57499a58352145241c31139fb672e53260a102153f7e9eb8b3ed9dbbdf5a0a6",
+        "bytes": 11493
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-a/execution-isolation-review.json",
+        "sha256": "28df1ac4598c9e35d904945e7554d6b7eea257fd9a40adcc09359b2dfaa3ba8c",
+        "bytes": 1817
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-a/source-eligibility-review.json",
+        "sha256": "51a97c0f56fc2b87926d420e29714250f3af8bbdc905adc60753f47cdbbf370e",
+        "bytes": 2590
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0,
+      "pass": "pass-a"
+    },
+    {
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-b/output.json",
+      "outputSha256": "53c8b6f3bfacec0512479bdfc2ffe37c921bd7f7ca0cd219e51e624f6884e815",
+      "judgmentCount": 20,
+      "validationStatus": "passed",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-b/execution-plan.json",
+        "sha256": "6830878afb5f70190c050afd93a3f98c906c3bef88f0be2f8cdd47cee1129a4c",
+        "bytes": 8451
+      },
+      "allowedInputs": [
+        {
+          "path": "docs/assessment-production/standalone-debates-v1/debate-333/workflow/primary/reader.txt",
+          "sha256": "43702e8b3014c8cc1a718c8608dec607567fd85a6cb1c09c3370de134f2e70e8",
+          "bytes": 254718
+        }
+      ],
+      "writablePath": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-b/output.json",
+      "executionEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-b/execution.json",
+        "sha256": "c6ced745b59ee36c1ba96dbb430d42506a80f3172554b6434c32c7c64d7d1631",
+        "bytes": 12045
+      },
+      "isolationEvidence": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-b/execution-isolation-review.json",
+        "sha256": "5c4188ce41a4cccbad09acc1b7b128b5e1a79f936e8be3d633a5b4b4c9a08af2",
+        "bytes": 1814
+      },
+      "sourceEligibility": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/judgments/pass-b/source-eligibility-review.json",
+        "sha256": "e45da5220e7459feeda4008179ebaab74fda763a381b1383356b8eeb7f5feffd",
+        "bytes": 2621
+      },
+      "attemptCount": 1,
+      "retryCount": 0,
+      "directIncrementalCostUsd": 0,
+      "pass": "pass-b"
+    }
+  ],
+  "directIncrementalCostUsd": 0
+}

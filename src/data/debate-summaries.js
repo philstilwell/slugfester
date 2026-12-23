@@ -15983,5 +15983,52 @@ export const debateSummaries = [
         "title": "Historical inference and alternative explanations"
       }
     ]
+  },
+  {
+    "id": "ross-atkins-laws-of-nature-2018",
+    "number": "333",
+    "title": "Hugh Ross vs Peter Atkins — Does God Best Explain the Origin of the Laws of Nature?",
+    "year": 2018,
+    "label": "Origin of the laws of nature",
+    "date": "2026-12-22",
+    "duration": "44 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=hVCVt-dvVOc",
+    "motion": "Does God best explain the origin of the laws of nature?",
+    "summary": "Does a creator better explain nature's laws? Ross edged Atkins by exposing weaknesses in zero-balance reasoning and naming clearer evidence that could change his view.",
+    "topicCategory": "cosmological-arguments",
+    "sides": {
+      "pro": {
+        "name": "A creator best explains the laws of nature and their fine tuning",
+        "speaker": "Hugh Ross",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The laws of nature can be explained without invoking a creator",
+        "speaker": "Peter Atkins",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 78,
+      "con": 77,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "What counts as an explanation?"
+      },
+      {
+        "title": "A beginning, time, and causation"
+      },
+      {
+        "title": "Nothing, symmetry, and conservation laws"
+      },
+      {
+        "title": "Fine-tuning, life, and alternative universes"
+      },
+      {
+        "title": "Testability and closing standards"
+      }
+    ]
   }
 ];
