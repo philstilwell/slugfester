@@ -273,7 +273,7 @@ function main() {
   return finish(folder,record);
 }
 
-if (process.argv[1] && pathToFileURL(realpathSync(process.argv[1])).href===import.meta.url) {
+if (process.argv[1] && existsSync(process.argv[1]) && pathToFileURL(realpathSync(process.argv[1])).href===import.meta.url) {
   try {console.log(JSON.stringify(main()));}
   catch(e) {console.error('Timing only. '+e.message.slice(0,420));process.exitCode=1;}
 }

@@ -2,7 +2,7 @@
 // No write, approval, submission, restart or assessment operation.
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {lstatSync, readFileSync, realpathSync} from 'node:fs';
+import {existsSync, lstatSync, readFileSync, realpathSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {isDeepStrictEqual, parseArgs} from 'node:util';
@@ -243,5 +243,5 @@ async function main() {
   console.log('End of page. '+end+' of '+rows.length+' rows. '+v.sha256);
 }
 
-if (process.argv[1] && pathToFileURL(realpathSync(process.argv[1])).href===import.meta.url)
+if (process.argv[1] && existsSync(process.argv[1]) && pathToFileURL(realpathSync(process.argv[1])).href===import.meta.url)
   main().catch(e=>{console.error((e.message||String(e)).slice(0,450));process.exitCode=1;});
