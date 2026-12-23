@@ -16030,5 +16030,58 @@ export const debateSummaries = [
         "title": "Testability and closing standards"
       }
     ]
+  },
+  {
+    "id": "ward-oconnor-morality-religion-2020",
+    "number": "334",
+    "title": "Keith Ward vs Alex O'Connor — Is Morality Without Religion Bankrupt?",
+    "year": 2020,
+    "label": "Morality without religion",
+    "date": "2026-12-22",
+    "duration": "58 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=9zUA3zQfZ_o",
+    "motion": "Is morality without religion bankrupt?",
+    "summary": "Alex O’Connor wins because the motion’s broad reading of “bankrupt” fits his challenge better than Keith Ward’s narrower resource reading, and the final value-to-obligation gap remains open.",
+    "topicCategory": "morality-ethics",
+    "sides": {
+      "pro": {
+        "name": "Theism gives morality intellectual and motivational resources that secular accounts lack",
+        "speaker": "Keith Ward",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Morality can stand without religion even if religion has advantages",
+        "speaker": "Alex O'Connor",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 87,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Meaning of bankruptcy and burden of proof"
+      },
+      {
+        "title": "Objective value, truth-makers and normativity"
+      },
+      {
+        "title": "Divine goodness, description and normative force"
+      },
+      {
+        "title": "Motivation, personal authority and ultimate success"
+      },
+      {
+        "title": "Religion, secularity and moral progress"
+      },
+      {
+        "title": "Secular alternatives and practical coherence"
+      },
+      {
+        "title": "Command, evaluative truth and practical inference"
+      }
+    ]
   }
 ];

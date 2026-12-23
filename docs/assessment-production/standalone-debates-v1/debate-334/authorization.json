@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, local checks of the original audio and subscription reviews cost $0 extra. Estimate any new transcription before use. No paid calls or automatic retries planned."
+  },
+  "authorizedAt": "2026-12-23T00:05:01.624Z",
+  "userAuthorization": "Phil submitted https://www.youtube.com/watch?v=9zUA3zQfZ_o for assessment through verified publication. #333 has been claimed by another process. Make this #334.",
+  "repositoryBaseline": {
+    "head": "baf76dc1ba74cb231bcb8173f9233f03ab42f52e",
+    "originMain": "baf76dc1ba74cb231bcb8173f9233f03ab42f52e",
+    "initialHead": "baf76dc1ba74cb231bcb8173f9233f03ab42f52e",
+    "branch": "codex/debate-9zUA3zQfZ_o",
+    "workingCopyRoot": "/Users/philstilwell/Library/Application Support/Slugfester/9zUA3zQfZ_o",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean checkout of verified main through 332. Respect the separate reservation for 333 before publication."
+  },
+  "identity": {
+    "debateNumber": "334",
+    "debateId": "ward-oconnor-morality-religion-2020",
+    "videoId": "9zUA3zQfZ_o",
+    "title": "Keith Ward vs Alex O'Connor — Is Morality Without Religion Bankrupt? (2020)",
+    "label": "Morality without religion",
+    "motion": "Is morality without religion bankrupt?",
+    "pro": {
+      "speaker": "Keith Ward",
+      "position": "Theism gives morality intellectual and motivational resources that secular accounts lack"
+    },
+    "con": {
+      "speaker": "Alex O'Connor",
+      "position": "Morality can stand without religion even if religion has advantages"
+    },
+    "eventYear": 2020,
+    "yearBasis": "O'Connor dates the Oxford Forum debate at Trinity College, Oxford to February 6, 2020 in the video description. He uploaded the recording on November 6, 2020.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=9zUA3zQfZ_o",
+    "sourceTitle": "Christian Professor vs Atheist Student DEBATE",
+    "topicCategory": "morality-ethics",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "9zUA3zQfZ_o",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Oxford Forum chair",
+        "Audience questioners"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 45800,
+        "endMs": 4036079,
+        "durationMs": 3990279
+      },
+      "requiredReaderDisclosure": "We score only Keith Ward and Alex O'Connor, including their replies to audience questions. The chair and questioners provide context only. We checked the automatic captions against the recording and excluded unclear wording. Neither speaker loses points for a reply he had no chance to give.",
+      "scopeInterpretation": "Ward defends theism as a resource for understanding why compassion binds and why doing good matters. He does not deny the possibility of morality without belief in God. O'Connor disputes the necessity of religion, distinguishing indispensability from comparative advantage. He need not defend every form of secular ethics."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-334",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/ward-oconnor-morality-religion-2020.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/ward-oconnor-morality-religion-2020.js",
+    "src/data/interlocutor-bios.js",
+    "generated site output for this addition"
+  ]
+}
