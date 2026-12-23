@@ -156241,6 +156241,551 @@ export const debates = [
         ]
       }
     }
+  },
+  {
+    "number": "336",
+    "id": "collins-halper-science-faith-truth-2024",
+    "date": "2026-12-22",
+    "title": "Francis Collins vs Phil Halper — Science, Faith and the Search for Truth (2024)",
+    "label": "Science, faith and the search for truth",
+    "topicCategory": "science-design",
+    "youtubeUrl": "https://www.youtube.com/watch?v=uzna0mwwenk",
+    "duration": "1 hr 1 min",
+    "motion": "Can Christian faith and science work together in the search for truth?",
+    "assessmentModel": "5.6 Sol",
+    "assessmentRubric": "Slugfester Reassessment Rubric v2",
+    "sourceNote": "We score only Francis Collins and Phil Halper, including their replies to host Ruth Jackson. Her questions and quotations provide context only. We exclude the opening preview, trailers and closing credits. We checked the automatic captions against the publisher’s podcast and left out unclear wording. Neither speaker loses points for a reply he had no opportunity to give. We reviewed the YouTube captions from 3:15 to 1:15:24, including both closing answers. The short discussion of assisted dying fell outside the central question and carries no points. The two featured quotations preserve the speakers’ words. The argument summaries condense their reasoning. Two AI reviewers assessed the arguments independently. A third resolved disagreements before software calculated the totals. All three used the same model and may share biases.",
+    "scoringNote": "Scores are AI-generated estimates of argumentative performance, rather than judgments about worldview truth; the separate AI Contribution does not affect these scores.",
+    "sides": {
+      "pro": {
+        "name": "Christian faith and science can enrich each other",
+        "speaker": "Francis Collins",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Religious commitments can undermine trust in evidence",
+        "speaker": "Phil Halper",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 82,
+      "con": 85,
+      "winner": "con"
+    },
+    "summary": "Collins shows important paths to cooperation, but Halper wins narrowly by testing religious explanations and preserving evidence-based limits.",
+    "quotes": {
+      "pro": {
+        "text": "the thermometer is not a political instrument",
+        "context": "Collins uses the line to distinguish measured empirical reality from political preference within his broader account of levels of truth."
+      },
+      "con": {
+        "text": "nature doesn't care about your politics",
+        "context": "Halper uses the line to conclude his Challenger analogy and stress that ignoring relevant empirical warnings has physical consequences."
+      }
+    },
+    "sections": [
+      {
+        "sectionId": "compatibility-or-conflict",
+        "title": "Compatibility or conflict",
+        "timebox": "5:33–11:39",
+        "score": {
+          "pro": 86,
+          "con": 88
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "collins-evolutionary-harmony",
+              "time": "5:33",
+              "score": 86,
+              "role": "Argument for this side",
+              "words": "Collins argues that Genesis taught original readers who God is and why creation matters, while evolution can describe the divine means by which life developed.",
+              "critique": "Main strength: Collins reconciles evolution with Christian belief by reading Genesis as a theological account for its original audience and evolution as a divine means of creation, preserving evolutionary evidence while giving Genesis theological purpose. Main limitation: his account establishes compatibility, but it does not independently establish the proposed purpose for the original audience or the claim that evolution is divinely directed. What remains to be shown: Collins's compatibility case would be stronger with historical evidence that Genesis addressed theological purpose for its original readers and a clearer reason for identifying evolution as divine action. Why this score: The interpretation reconciles evolution with Christian belief, and its limitation is evidential rather than logical because the claims about the original audience and divine action receive insufficient support for more than 86/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-probabilistic-conflict",
+              "time": "9:42",
+              "score": 88,
+              "role": "Reply",
+              "words": "Halper argues that religion raises the probability of rejecting science, citing survey tendencies while acknowledging Collins as an important exception rather than claiming universal conflict.",
+              "critique": "Main strength: Halper states a probabilistic conflict rather than a universal contradiction, treats Collins as a genuine exception, and combines survey tendencies with a proposed mechanism in which scriptural authority can encourage rejection of scientific conclusions across several populations. Main limitation: the recalled percentages lack source details, controls, and enough information to separate religious influence from political or social causes. What remains to be shown: Halper needs survey sources and comparisons controlling for education, region, and political identity before the reported tendency can support religion as an independent influence. Why this score: Halper states a narrow probabilistic claim, treats Collins as a genuine exception, and proposes a causal mechanism, but absent sourcing and controls for the survey evidence cap this strong move at 88/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "miracles-and-natural-order",
+        "title": "Miracles and natural order",
+        "timebox": "12:27–20:36",
+        "score": {
+          "pro": 77,
+          "con": 86
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "collins-laws-and-miracles",
+              "time": "12:27",
+              "score": 74,
+              "role": "Argument for this side",
+              "words": "Collins distinguishes a creator's ability to suspend natural laws from the historical question of whether the resurrection occurred, appealing to the importance of Jesus's message.",
+              "critique": "Main strength: Collins distinguishes the general possibility of miracles under a lawgiving creator from the historical claim that resurrection occurred, and his appeal to Tom Wright at least identifies the kind of historical case on which the occurrence claim depends. Main limitation: authorship of laws establishes possible suspension, while agreement about Jesus and crucifixion doesn't establish resurrection and the historical case is delegated to Tom Wright. What remains to be shown: Collins must present the historical evidence for resurrection and compare it with ordinary explanations, because a creator's ability to perform miracles does not establish this occurrence. Why this score: Collins clearly establishes that miracles are conceptually possible within his view, but he does not present the historical comparison needed to establish resurrection, leaving the decisive occurrence claim with 74/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-possible-supernatural-evidence",
+              "time": "15:39",
+              "score": 88,
+              "role": "Argument for this side",
+              "words": "Halper does not rule out supernatural evidence and imagines every Catholic prayer answered while no other religion's prayer is answered, though he grants serious control difficulties and weaker access to ancient events.",
+              "critique": "Main strength: Halper does not exclude supernatural action and proposes an evidential pattern in which every Catholic prayer is answered and no prayer from another religion is answered, while acknowledging the difficulty of adequate controls. Main limitation: the hypothetical shows what discrimination might resemble, but selective reporting and uneven observation could create a pattern, and evidence for an event two thousand years ago is harder to check. What remains to be shown: A persuasive test would require complete records across religious groups, consistent definitions of an answered prayer, and controls that reveal whether selective reporting or missing outcomes produced the difference. Why this score: His test is well-defined and concedes control difficulties, but support for his view that existing evidence is poor remains limited, so those points warrant 88/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-human-responsibility",
+              "time": "17:33",
+              "score": 82,
+              "role": "Reply",
+              "words": "Collins says climate change and resulting extinctions arise from human choices, so responsible people should repair the damage rather than expect God to remove their responsibility.",
+              "critique": "Main strength: Collins directly assigns responsibility for human-caused climate damage and extinction to the people producing it, making repair rather than miraculous rescue the practical consequence of his account of human agency, including responsibility for extinctions already underway. Main limitation: human responsibility explains who should repair the damage, but it does not answer why animals undergo extinction from choices they did not make. What remains to be shown: Collins's answer depends on showing how human responsibility addresses the vulnerability of species that face climate-driven extinction despite having no responsibility for the choices causing it. Why this score: Collins gives a concrete account of human responsibility and repair, but it only partly answers the immediate challenge about extinction suffered by nonresponsible animals, making 82/100 the fitting assessment.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-selective-intervention-objection",
+              "time": "16:29",
+              "score": 84,
+              "role": "Reply",
+              "words": "Halper compares the reported intervention against Legion with divine silence during climate harm and extinction, questioning why a benevolent power would intervene so selectively.",
+              "critique": "Main strength: Halper grants divine power for the argument and contrasts the reported intervention against Legion with absent intervention during climate damage and species extinction, creating a focused challenge about the scale and selectivity of divine aid. Main limitation: the comparison assumes a ranking of divine priorities and considers a narrow set of possible reasons why intervention might be selective. What remains to be shown: Halper must explain why the intervention against Legion creates a reasonable expectation of comparable aid during climate damage and extinction despite differences between the cases. Why this score: Halper's comparison sharply pressures Collins's account of selective intervention and stays qualified, but its assumed ordering of divine priorities and differences between the ancient deliverance and contemporary environmental harm leave enough uncertainty for 84/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-stable-order",
+              "time": "19:43",
+              "score": 75,
+              "role": "Reply",
+              "words": "Collins argues that reliable natural laws make an orderly world possible and uses the dinosaur-killing asteroid to caution against confident claims about better alternative histories.",
+              "critique": "Main strength: Collins gives a reason for miracles to be rare by stressing the value of stable natural law and ignorance about long-range evolutionary consequences, because regularity explains why constant interventions would undermine the intelligibility on which both science and action rely. Main limitation: the asteroid example is speculative, and a warning against frequent law suspension does not answer Halper's proposal for a noncoercive dietary command. What remains to be shown: Collins needs to connect the asteroid caution to the narrower possibility of a beneficial command, which would preserve orderly natural laws rather than rewrite evolutionary history. Why this score: Stable natural order gives Collins a principled reason against frequent miracles, but the asteroid speculation does not answer a command that changes no physical law, so the response earns 75/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-animal-harm-reply",
+              "time": "18:38",
+              "score": 87,
+              "role": "Reply",
+              "words": "Halper replies that animals suffer from human habitat destruction despite lacking moral responsibility, and suggests that a divine dietary command might reduce that suffering without suspending nature.",
+              "critique": "Main strength: Halper separates animals harmed by habitat loss from the humans responsible for it and proposes a dietary command that could reduce suffering without suspending natural laws or removing anyone's freedom to disobey, thereby addressing habitat-driven extinction risks among morally blameless nonhuman populations. Main limitation: the scale and effectiveness of that guidance are asserted, and the argument doesn't examine reasons a deity might permit ecological loss. What remains to be shown: Halper should explain how a dietary command could reduce habitat loss and animal suffering while leaving human choice intact, using the mechanism he actually proposes. Why this score: By separating animal victims from responsible humans, Halper exposes a gap in the free-will reply and offers a lawful alternative, but uncertainty about its effect keeps the response at 87/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "cosmological-explanations",
+        "title": "Cosmological explanations",
+        "timebox": "21:04–37:10",
+        "score": {
+          "pro": 74,
+          "con": 86
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "collins-cosmological-beginning",
+              "time": "21:04",
+              "score": 76,
+              "role": "Argument for this side",
+              "words": "Collins reasons that an apparent cosmic beginning requires a cause beyond an endless regress and says this supports only a limited deistic creator, not specifically Christianity.",
+              "critique": "Main strength: Collins presents a conditional route from an apparent cosmic beginning to a cause that terminates an infinite regress, and limits the conclusion to deism because the regress argument, if successful, would not establish resurrection, scripture, or doctrine. Main limitation: the argument doesn't establish that the universe began in the required sense or that an uncaused terminus must be a personal creator. What remains to be shown: Collins must support a cosmic beginning in the required sense and explain why terminating regress favors an intentional deistic cause over an impersonal explanatory stopping point. Why this score: The regress argument is transparent and commendably stops at deism, yet its two indispensable steps—a beginning and a personal terminus—remain insufficiently and independently supported, making 76/100 proportionate to what was actually established.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-beginning-and-causality",
+              "time": "25:23",
+              "score": 89,
+              "role": "Reply",
+              "words": "Halper questions whether the Big Bang began time and reconstructs a timeless-cause defense, then compares it with speculative models in which the universe also lacks a temporal beginning.",
+              "critique": "Main strength: Halper questions the opening premise by asking whether the Big Bang began time and by comparing a reconstructed timeless-God defense with timeless universe models, while his reconstruction makes the causal issue explicit instead of merely naming speculative cosmologies as comparatively unexplained alternatives. Main limitation: the named models are acknowledged as speculative, and their availability does not show that any one accurately describes reality. What remains to be shown: Halper should show how the timeless-universe possibilities answer the causal reconstruction he develops, while keeping clear that their speculative availability does not establish their truth. Why this score: Halper examines the beginning and causal steps, qualifies his speculative alternatives, and never pretends to prove another cosmology, making this an unusually effective rebuttal at 89/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-fine-tuning-and-simplicity",
+              "time": "21:35",
+              "score": 76,
+              "role": "Argument for this side",
+              "words": "Collins treats mathematical order and life-permitting constants as more simply explained by a purposeful creator than by chance, while limiting the proposed conclusion to deism.",
+              "critique": "Main strength: Collins proposes one purposeful creator as a unified explanation across two otherwise separate features of nature, mathematical intelligibility and life-permitting constants, while carefully limiting the simplicity argument's conclusion to deism rather than Christianity. Main limitation: he asserts the improbability of life-permitting constants and the simplicity of a creator without supplying a common measure for either judgment. What remains to be shown: Collins needs a stated measure of simplicity and a reason life-permitting constants are more expected under purposeful creation than under chance or unexplained necessity. Why this score: Collins offers an intelligible cumulative pointer and controls its theological scope, but his narrow comparison and unsupported judgments about likelihood and simplicity substantially constrain its warrant to 76/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-fine-tuning-alternatives",
+              "time": "27:42",
+              "score": 88,
+              "role": "Reply",
+              "words": "Halper lists possible alternatives to design, including brute fact and cosmological selection, where stars can generate black holes that enable cosmic reproduction while also making life possible.",
+              "critique": "Main strength: Halper widens the comparison beyond God and multiverse by identifying no-fine-tuning, brute-fact, and cosmological-selection accounts without claiming that any is established, and his direction of explanation links cosmic reproduction to black holes while stars connect that process with life's possibility. Main limitation: each alternative is presented briefly, and the cosmological-selection mechanism remains speculative despite the stated links among stars, black holes, and life. What remains to be shown: Halper needs to show how selection through universes that generate more black holes could favor the observed constants, rather than merely describing the pathway from stars to black holes. Why this score: Halper broadens the inquiry by identifying several qualified alternatives, yet their technical basis and connection to the observed constants remain compressed, leaving this excellent comparison at 88/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-simplicity-rejoinder",
+              "time": "30:21",
+              "score": 68,
+              "role": "Reply",
+              "words": "Collins admits unfamiliarity with cosmological selection, asks how its mechanism connects with life, and returns to his judgment that a single intelligent creator is simpler.",
+              "critique": "Main strength: Collins admits that he does not know the cosmological-selection proposal, asks how its mechanism connects with life, and returns to his comparative judgment that one intelligent creator is simpler while keeping his unfamiliarity and evidential uncertainty explicit. Main limitation: his question treats life as the selection target even though Halper identified black-hole reproduction, with stars providing the link to life. What remains to be shown: Collins's question would become a fuller reply by addressing black-hole reproduction as the proposed selection mechanism before returning to the comparative simplicity of a creator. Why this score: Collins deserves credit for candor and for requesting a mechanism, but his question initially treats life as the target rather than black-hole reproduction and therefore only partly engages Halper's proposal, producing 68/100.",
+              "tags": [
+                {
+                  "type": "bias",
+                  "label": "Ambiguity effect",
+                  "url": "https://cogbias.site/biases/ambiguity-effect/",
+                  "context": "After admitting unfamiliarity, Collins renews his preference for the creator as more straightforward while saying the cosmological model’s weirdness troubles him."
+                },
+                {
+                  "type": "fallacy",
+                  "label": "Red herring",
+                  "url": "https://logfall.com/fallacies/red-herring/",
+                  "context": "The reply shifts from black-hole reproduction, the proposed selection mechanism, to whether life itself makes a universe selected."
+                }
+              ]
+            },
+            "con": {
+              "ledgerMoveId": "halper-speculation-comparison",
+              "time": "36:53",
+              "score": 81,
+              "role": "Reply",
+              "words": "Halper argues that a universe-producing immaterial mind is itself highly speculative, so Collins should compare its unexplained features with the speculative costs of natural cosmologies.",
+              "critique": "Main strength: Halper insists that speculative costs be applied to cosmological selection and a creator proposal rather than screening the naturalistic option, and this comparison exposes that a supernatural mind also carries unexplained commitments about agency, timelessness, and creation from nothing. Main limitation: his description of an immaterial mind creating from nothing is his compressed formulation, and he gives no measure of the competing speculative costs. What remains to be shown: Halper needs shared criteria for comparing the unexplained features of an immaterial creating mind with those of speculative natural models, rather than treating unfamiliarity as decisive. Why this score: Halper correctly demands equal scrutiny for speculative proposals and answers Collins's objection directly, but he supplies no common measure of speculative cost or simplicity, which limits the move to 81/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "moral-grounding",
+        "title": "Moral grounding",
+        "timebox": "31:40–42:34",
+        "score": {
+          "pro": 76,
+          "con": 81
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "collins-moral-law-pointer",
+              "time": "31:40",
+              "score": 74,
+              "role": "Argument for this side",
+              "words": "Collins points to persistent moral categories and costly rescue of unrelated strangers, arguing that kin selection does not fully explain why people feel obligated toward outsiders.",
+              "critique": "Main strength: Collins distinguishes shared moral categories from changing assignments and presses a challenge about costly altruism toward unrelated outsiders, and the unrelated beneficiary matters because the rescuer accepts severe personal cost without the familiar evolutionary benefit to kin. Main limitation: his treatment of evolutionary explanation is narrow, and neither persistent categories nor unusual sacrifice supplies a developed bridge to a divine moral source. What remains to be shown: Collins must connect the felt obligation to rescue unrelated strangers with divine moral authority, since difficulty for kin selection alone does not complete that inference. Why this score: Collins identifies persistent moral categories and poses a serious question about outsider altruism, but the inference from difficulty for one natural account to a divine source remains too incomplete for more than 74/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-biblical-moral-objection",
+              "time": "37:08",
+              "score": 83,
+              "role": "Reply",
+              "words": "Halper cites biblical commands and punishments he considers morally troubling, using contemporary moral judgment against divine-command claims while admitting uncertainty about morality's ultimate origin.",
+              "critique": "Main strength: Halper turns the moral intuition required by Collins's argument against biblical violence and admits uncertainty about morality's ultimate source, and that admission keeps his criticism separate from any claim that he can fully explain morality. Main limitation: the examples receive insufficient interpretive context, so the conclusion that the biblical God is morally disqualified does not engage interpretations or counterarguments. What remains to be shown: Halper should defend his moral objection to punishing animals for human wrongdoing in the flood against the strongest alternative interpretation of that passage, including collective punishment and morally innocent animals. Why this score: Halper's moral challenge is concrete and he does not pretend to know where morality comes from, but the biblical examples receive too little interpretive context to sustain more than 83/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-moral-categories-reply",
+              "time": "40:47",
+              "score": 80,
+              "role": "Reply",
+              "words": "Collins reads Eden as disobedience rather than opposition to moral knowledge, then uses slavery and self-justifying excuses to distinguish changing applications from persistent moral categories.",
+              "critique": "Main strength: Collins directly answers Halper's Eden reading as disobedience and coherently distinguishes persistent moral categories from historically changing assignments, because the distinction lets him acknowledge historical change without conceding that every underlying moral category was newly invented. Main limitation: slavery and excuse-making illustrate regression and recognized standards, but they do not yet show how stable categories can be identified independently of changing historical assignments. What remains to be shown: Collins needs to show how the examples of slavery and self-excusing behavior support stable moral categories while allowing genuine historical learning about whom those categories include. Why this score: Collins successfully answers the Eden objection and clarifies how applications can change while categories persist, and because slavery and excuses only illustrate rather than demonstrate that distinction, the reply earns 80/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-evolved-empathy",
+              "time": "38:42",
+              "score": 81,
+              "role": "Reply",
+              "words": "Halper proposes that empathy varies like other evolved traits, allowing a generally adaptive capacity to produce both unusually self-sacrificing people and individuals with severe deficits.",
+              "critique": "Main strength: Halper proposes that variation around an evolved capacity for empathy could produce both exceptional self-sacrifice and severe deficits, giving Collins's outsider-rescue example a biologically intelligible mechanism rather than leaving the unusual sacrifice unexplained. Main limitation: the mechanism is offered tentatively, and the exchange supplies no direct evidence that empathy variation produces the particular extreme cases under discussion. What remains to be shown: Evidence linking inherited empathy variation to exceptional sacrifice and severe deficits would test whether his general mechanism reaches the extreme cases invoked. Why this score: Variation around an evolved capacity plausibly explains extremes of empathy, which answers Collins's example, but the absence of evidence connecting that mechanism to the extremes fixes the result at 81/100.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "halper-moral-learning-and-genesis",
+              "time": "39:24",
+              "score": 78,
+              "role": "Argument for this side",
+              "words": "Halper compares moral development with learning the rules of a game across generations, then leaves open his separate challenge about whether Eden portrays resistance to moral knowledge.",
+              "critique": "Main strength: Halper uses learning the rules of a game to explain how moral judgments can develop through cumulative intergenerational learning rather than instantaneous discovery, then separately presents Eden as an unresolved textual challenge about resistance to moral knowledge. Main limitation: the game analogy suggests a mechanism of moral improvement, while his Eden interpretation remains open to Collins's alternative reading of the story as disobedience. What remains to be shown: Halper needs to explain how accumulated learning in his game analogy identifies improvement rather than mere change, while treating his Eden reading as a separate textual challenge. Why this score: Halper offers two relevant lines and invites a clear reply, but social learning does not yet distinguish improvement from change and the Genesis reading remains compressed, yielding 78/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "truth-and-trust",
+        "title": "Truth and trust",
+        "timebox": "42:52–58:15",
+        "score": {
+          "pro": 90,
+          "con": 87
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "collins-levels-of-truth",
+              "time": "42:52",
+              "score": 89,
+              "role": "Argument for this side",
+              "words": "Collins separates necessary truths, established but revisable findings, uncertain questions, and preferences, using the thermometer to show that measured reality does not become political opinion.",
+              "critique": "Main strength: Collins provides a useful hierarchy separating mathematical necessity, established but revisable empirical facts, open uncertainty, and personal preference, and the thermometer gives the framework practical force by showing that political preference cannot alter a measured physical result. Main limitation: the categories are illustrated rather than fully defended, and difficult boundary cases could blur his clean presentation without further decision rules. What remains to be shown: Collins should explain how borderline claims move among his levels, using the thermometer example to preserve the difference between measured evidence, uncertainty, and preference. Why this score: Collins's hierarchy is clear, concrete, scientifically humble, and highly useful for shared inquiry, with only secondary questions about how contested cases cross those boundaries keeping it at 89/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-plural-routes-and-action",
+              "time": "49:39",
+              "score": 84,
+              "role": "Reply",
+              "words": "Halper accepts several routes to truth and uses the Challenger disaster to argue that decisions with physical consequences must respect the most relevant technical evidence.",
+              "critique": "Main strength: Halper rejects science as the only route to truth and uses the Challenger analogy to show why relevant empirical warnings constrain practical action, because the experts' warning about cold temperatures was relevant to the shuttle's physical vulnerability regardless of the institutional pressures surrounding launch. Main limitation: the analogy supports heeding expertise, but his political and mortality claims are compressed and not demonstrated within the exchange. What remains to be shown: Halper must show what evidence would justify extending the experts' warning about cold temperatures from the Challenger failure to the present political and mortality consequences he mentions. Why this score: The Challenger example powerfully shows why decisions must respect relevant expertise, and Halper permits other routes to truth, but unsupported political applications nevertheless hold the move to 84/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-trust-criteria",
+              "time": "52:25",
+              "score": 90,
+              "role": "Argument for this side",
+              "words": "Collins proposes competence, integrity, and humility as reasons for trusting a source, warning that shared political allegiance is not evidence that somebody deserves trust.",
+              "critique": "Main strength: Collins offers integrity, competence, and humility as usable standards for trust while insightfully treating shared political allegiance as a warning rather than evidence, and the three criteria are independently informative because truthfulness, subject knowledge, and acknowledged uncertainty can come apart. Main limitation: he does not test how the standards should be balanced when honest experts disagree or when institutions display mixed records. What remains to be shown: Collins should apply competence, integrity, and humility to a concrete conflict between trustworthy sources, explaining which consideration breaks a tie and why. Why this score: Collins supplies unusually usable, worldview-neutral trust criteria and treats political agreement as a warning sign, with unresolved conflicts among those criteria the only notable reason to stop at 90/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-objective-truth-and-mistrust",
+              "time": "56:28",
+              "score": 89,
+              "role": "Reply",
+              "words": "Halper agrees objective facts exist but stresses limited access to them, making the practical dispute about which people and institutions deserve trust when sources conflict.",
+              "critique": "Main strength: Halper carefully separates objective truth from access to it, agrees with Collins's source criteria, and reframes denial as misplaced trust in competing sources, because agreement on reality does not automatically settle which witness has competence, integrity, or access to the decisive evidence. Main limitation: the distinction does not by itself tell a listener how to choose between institutions that each appear informed and sincere. What remains to be shown: Halper needs to apply competence, integrity, and humility to two conflicting institutions and explain which observable difference should change a listener's trust. Why this score: Halper clearly preserves objective truth while focusing disagreement on institutional trust, but the practical method for selecting among conflicting sources remains less developed than his distinction, resulting in 89/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "religion-and-social-repair",
+        "title": "Religion and social repair",
+        "timebox": "58:13–1:02:32",
+        "score": {
+          "pro": 84,
+          "con": 84
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "collins-interpretive-resources",
+              "time": "59:26",
+              "score": 87,
+              "role": "Reply",
+              "words": "Collins cites Walton and Augustine to show that Christianity contains longstanding resources for reading Genesis theologically rather than treating it as a modern scientific account.",
+              "critique": "Main strength: Collins concedes Christian mistrust and offers specific longstanding resources for reading Genesis contextually without abandoning either scripture or established evolution, and the named historical interpreters demonstrate that nonliteral engagement with Genesis is not merely a modern retreat from science. Main limitation: naming Augustine, Walton, and BioLogos shows availability but doesn't present their arguments or evidence that communities will adopt them successfully. What remains to be shown: Collins should explain how Walton's and Augustine's approaches constrain interpretation in practice, showing why these resources support compatibility rather than merely permitting flexible readings. Why this score: Collins directly answers the proposed mechanism with resources for internal correction and shows welcome candor, while unclear limits on reinterpretation and uptake keep the response at 87/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-qualified-religious-risk",
+              "time": "58:13",
+              "score": 84,
+              "role": "Argument for this side",
+              "words": "Halper conditionally argues that some evangelical teaching may train believers to privilege scripture over specialist evidence, making religion one possible cause of wider mistrust.",
+              "critique": "Main strength: Halper precisely limits his claim to some evangelical teaching and treats religion as one contributor among political ideology, individualism, and other causes, because limiting the claim to one teaching pattern and one possible causal pathway avoids treating religious identity as sufficient. Main limitation: the examples make the mechanism plausible, but the move doesn't establish that contested scriptural teaching causes wider rejection of unrelated expert findings. What remains to be shown: Halper must compare otherwise similar believers exposed to different teachings and show that scriptural priority predicts later distrust beyond political ideology and individualism. Why this score: Halper's conditional wording and focus on a specific teaching make the proposed mistrust pathway credible enough to matter, but without evidence that distrust transfers beyond the original dispute, it receives 84/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-beatitudes-self-critique",
+              "time": "1:01:21",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Collins invokes meekness and peacemaking in the Beatitudes to criticize the visible conduct of some Christians, distinguishing Christian teaching from every public example of Christianity.",
+              "critique": "Main strength: Collins uses the Beatitudes as a Christian standard for judging partisan conduct and narrows his criticism to some visible Christians, and self-criticism applies a standard from within the tradition rather than blaming outsiders. Main limitation: the textual standard is clear, but he offers little evidence that invoking it will change conduct or that believers are especially placed to heal division. What remains to be shown: Collins should show how meekness and peacemaking function as standards for evaluating the visible Christians he criticizes, without treating the criticism itself as evidence of reform. Why this score: Collins turns the Beatitudes into a precise standard for internal criticism without denying Christian wrongdoing, though the move offers little evidence that the visible Christians he criticizes will follow that standard, leaving 81/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-christian-peacemaking",
+              "time": "1:02:04",
+              "score": 83,
+              "role": "Argument for this side",
+              "words": "Collins argues conditionally that Christians who love enemies and neighbors while removing partisan interference could contribute to healing, without claiming that such healing has already occurred.",
+              "critique": "Main strength: Collins makes the benefit conditional on recovering neighbor-love and enemy-love while removing partisan capture, rather than treating Christian identity as automatically healing, because enemy-love and neighbor-love identify a concrete religious motivation that could counter the polarizing effect of partisan allegiance. Main limitation: the commands provide a moral ideal but no evidence that recentering them will reduce polarization or improve collective truth tracking. What remains to be shown: Collins's conditional proposal works through enemy-love reducing hostility and neighbor-love sustaining concern across party lines, but he still needs evidence that believers follow that mechanism. Why this score: Enemy-love and neighbor-love supply a recognizably Christian mechanism for reducing polarization, and the claim remains appropriately conditional, but the lack of evidence that this mechanism works in practice limits the case to 83/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "ethics-technology-and-dialogue",
+        "title": "Ethics, technology, and dialogue",
+        "timebox": "1:03:08–1:15:23",
+        "score": {
+          "pro": 85,
+          "con": 84
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "collins-anticipatory-bioethics",
+              "time": "1:05:37",
+              "score": 83,
+              "role": "Argument for this side",
+              "words": "Collins recalls early ethical planning that helped protect people against genetic discrimination in employment and health coverage, attributes shared bioethical principles to Judeo-Christian tradition, and separately questions heritable embryo editing on safety and human-identity grounds.",
+              "critique": "Main strength: Collins gives a concrete example of early ethical planning protecting people from employment and health coverage discrimination, separately distinguishes embryo-editing safety from inherited human identity, and attributes common bioethical principles to Judeo-Christian tradition. Main limitation: his claim that shared principles arise from Judeo-Christian tradition is asserted, and Psalm 139 doesn't by itself resolve which heritable changes are permissible. What remains to be shown: Collins needs a clear threshold for heritable embryo editing that separates unacceptable safety risks from changes he believes would improperly alter human identity. Why this score: Collins gives a relevant example of anticipatory bioethics and identifies foreseeable technology risks, but policy thresholds and the distinct contribution of religion remain underdeveloped, yielding 83/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-ai-uncertainty",
+              "time": "1:03:08",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Halper found that an artificial-intelligence system supplied useful results alongside a fabricated reference, then cites failed projections of rapid aviation and superconductivity progress as warnings against confident forecasts while leaving future benefits open.",
+              "critique": "Main strength: Halper grounds his caution in a firsthand case where artificial intelligence produced useful material alongside a fabricated reference, then compares that uncertainty with other people's failed projections of rapid progress in aviation and superconductivity. Main limitation: those technologies differ substantially from artificial intelligence, so their forecasting failures justify humility but do not establish either a slowdown or any future trajectory. What remains to be shown: Halper would need shared features across the technologies that explain why confident extrapolation is unreliable, while leaving open the benefits and developments he explicitly says he cannot predict. Why this score: The fabricated reference gives his warning force, and projections in aviation and superconductivity justify forecasting humility without predicting a plateau, although their limited similarity to artificial intelligence keeps the move at 81/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "collins-listening-method",
+              "time": "1:12:21",
+              "score": 88,
+              "role": "Argument for this side",
+              "words": "Collins proposes accurate restatement and questions about personal experience, connecting this listening method with regional failures in public-health communication and trust.",
+              "critique": "Main strength: Collins proposes a restatement test, asks about experience behind disagreement, and candidly applies the lesson to shortcomings in public-health communication, and accurate restatement creates a check on understanding before disagreement, while questions about experience reveal why mistrust developed. Main limitation: successful listening can improve understanding without determining which factual claim is correct or ensuring that better policy follows. What remains to be shown: Collins needs to show how accurate restatement and questions about experience would have changed the regional public-health communication failures he identifies, beyond improving conversational tone. Why this score: Collins models a concrete and humble listening practice that can improve cooperation, but listening alone cannot settle conflicting factual claims or select policy, making 88/100 appropriate.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "halper-suffering-as-axiom",
+              "time": "1:08:09",
+              "score": 82,
+              "role": "Argument for this side",
+              "words": "Halper treats reduction of suffering as an unproved moral starting point, illustrating its use through same-sex marriage and dietary choices rather than claiming axioms always receive proof.",
+              "critique": "Main strength: Halper treats suffering's badness as an axiom and shows how a secular framework can derive judgments without claiming to prove its starting point, because same-sex marriage and dietary harm show how one starting value can guide judgments across different personal and social questions. Main limitation: the applications require further principles about rights, tradeoffs, comparable interests, and whose suffering counts, none of which follows from minimization alone. What remains to be shown: Halper should explain how reducing suffering guides the marriage and diet examples when harms compete, while acknowledging that an axiom can orient judgment without proving every application. Why this score: Treating suffering as an axiom gives Halper a basis for the marriage and diet judgments, but unresolved conflicts among harms show why that starting point receives 82/100.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "halper-listening-plus-evidence",
+              "time": "1:13:57",
+              "score": 89,
+              "role": "Reply",
+              "words": "Halper concludes that listening improves understanding but cannot alone answer urgent crises, where evidence and concrete action remain necessary despite continuing disagreement.",
+              "critique": "Main strength: Halper grants that listening humanizes an interlocutor and builds social bridges, then adds that crises require evidence-guided action, because he preserves the value of understanding an opponent while refusing to let conversation replace evidence during urgent decisions. Main limitation: the named crises establish stakes, but the exchange does not show how listening would shape the use of evidence during the specific crises he names. What remains to be shown: Halper should illustrate how listening plus evidence would guide action during climate change or antibiotic resistance, showing how understanding an opponent changes evidence-based collective action without requiring prior agreement. Why this score: Halper answers the question about listening across disagreement by preserving its human value and adding that crises require evidence, a concise synthesis that supports 89/100.",
+              "tags": []
+            }
+          }
+        ]
+      }
+    ],
+    "overall": {
+      "pro": {
+        "score": 82,
+        "strengths": [
+          "Collins accepts evolution as established and cites longstanding nonliteral readings of Genesis, showing that Christian belief need not require rejection of evolutionary science.",
+          "His hierarchy of truth levels and his integrity, competence, and humility tests provide unusually clear common standards for inquiry across worldview differences.",
+          "He models constructive engagement through explicit concessions, careful limits, a practical listening test, and candid recognition of failures within Christian and public-health communities."
+        ],
+        "blunders": [
+          {
+            "text": "His cosmological-selection reply asks how life is selected even though Halper's stated mechanism selects black-hole reproduction, leaving the actual proposal insufficiently answered.",
+            "links": []
+          },
+          {
+            "text": "His miracle and moral-source arguments establish conceptual possibilities or pointers more clearly than they provide direct historical and comparative evidence for their conclusions.",
+            "links": []
+          }
+        ]
+      },
+      "con": {
+        "score": 85,
+        "strengths": [
+          "Halper consistently qualifies his case as probabilistic, accepts Collins as a real exception, and avoids claiming that science is the only route to truth.",
+          "His cosmology replies broaden the alternatives, question whether the universe began in the required sense, and apply equal scrutiny to natural and religious proposals.",
+          "He repeatedly grants common ground before narrowing disagreements, especially on objective truth, listening, possible supernatural evidence, and religion as only one cause of mistrust."
+        ],
+        "blunders": [
+          {
+            "text": "Several empirical claims rely on recalled surveys, historical examples, or causal estimates without enough source detail to test their size, independence, or competing explanations.",
+            "links": []
+          },
+          {
+            "text": "His suffering axiom gives a clear secular starting point, but it leaves difficult choices unresolved when reducing one harm increases another.",
+            "links": []
+          }
+        ]
+      }
+    },
+    "logicalExtension": {
+      "pro": {
+        "finalArgument": {
+          "thesis": "Christian faith and science can cooperate when religious interpretation accepts established evidence, states its ethical concerns plainly, and remains open to correction.",
+          "premises": [
+            "Scientific conclusions should retain authority within their tested domain, including when they conflict with literal readings inherited by a religious community.",
+            "Christian scripture can be read for theological purpose through historically available contextual methods rather than treated as a modern scientific report.",
+            "Religious explanations become more credible when they are compared with alternatives, answer contrary evidence, and identify what could lead believers to revise them.",
+            "Faith communities can contribute by defending human worth, encouraging responsibility, criticizing their own failures, and supporting dialogue without claiming control over empirical questions.",
+            "Institutions make cooperation credible when they reward integrity, expertise, humility, transparent correction, and protection for people affected by scientific power."
+          ],
+          "conclusion": "Under these conditions, Christianity becomes a disciplined partner in seeking truth rather than an authority that competes with or overrides established scientific evidence."
+        },
+        "newArguments": [
+          {
+            "title": "Shared correction rules",
+            "text": "A durable partnership needs shared correction rules. Scientific institutions should state uncertainties, likely social effects, and ethical limits. Churches should identify findings that would require reinterpretation. Both should explain who may challenge a claim, what evidence matters, and how acknowledged mistakes will be repaired. These rules would turn Collins's personal standards of integrity and humility into visible practices. Cooperation becomes credible when each community makes correction possible while keeping scientific, historical, and ethical questions distinct."
+          },
+          {
+            "title": "Moral attention as contribution",
+            "text": "Faith need not own a unique ethical principle to contribute. A religious community may keep attention on neglected people, future generations, or aspects of dignity that technical measures overlook. If its practices consistently bring affected people into scientific planning, decisions may improve even when secular ethicists share the same values. That benefit should be judged through outcomes, protection for dissent, and comparison with nonreligious institutions, not assumed from religious identity."
+          }
+        ]
+      },
+      "con": {
+        "finalArgument": {
+          "thesis": "Religious commitments create a measurable risk when sacred authority weakens correction, even though many believers successfully integrate faith, evidence, and moral responsibility.",
+          "premises": [
+            "A probabilistic conflict claim is compatible with prominent Christian scientists and should be tested across comparable religious, political, and social groups.",
+            "Supernatural and cosmological claims remain possible in principle, but their confidence should track discriminating evidence rather than exemption from ordinary comparison.",
+            "When scriptural claims oppose specialist consensus, believers may learn to distrust expertise beyond the original dispute, creating a transferable pattern of source selection.",
+            "Secular routes through science, philosophy, mathematics, introspection, and cultural learning can guide inquiry without claiming that any single method answers every question.",
+            "Listening can reduce hostility and improve understanding, but collective action must still depend on evidence, accountable expertise, and revisable public reasons."
+          ],
+          "conclusion": "The proper conclusion is a qualified warning that some forms of religious authority increase evidential risk, not a claim that faith and science are always incompatible."
+        },
+        "newArguments": [
+          {
+            "title": "Transfer of mistrust test",
+            "text": "Halper's concern becomes testable if distrust carries across subjects. Researchers could compare whether rejecting specialist evidence in one scriptural dispute predicts rejection in unrelated fields after accounting for education and political identity. A transfer would support his proposed mechanism. No transfer would weaken it. This observation separates training to privilege sacred authority from the possibility that religion merely accompanies an existing political commitment."
+          },
+          {
+            "title": "Speed and cost of correction",
+            "text": "Every community can reach false conclusions, so error alone does not identify a religious hazard. A sharper comparison asks how quickly institutions disclose mistakes, protect internal dissent, revise teaching, and repair harm after contrary evidence appears. Sacred authority becomes a distinct liability only when it repeatedly delays those steps. This measure also leaves room for Collins's examples of internal criticism by asking whether interpretive resources produce correction when authority, identity, and evidence collide."
+          }
+        ]
+      }
+    }
   }
 ];
 

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "336",
+  "debateId": "collins-halper-science-faith-truth-2024",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/inventory/inventory.json",
+      "sha256": "c58ea6ca1fc02b085d6cd205164ba05c57bdb0888b5ba0490690afe5b5da429e",
+      "bytes": 179638
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/score-pass/output.json",
+      "sha256": "295ff29e2e0e2d4bf840cd8970aba6de4ccc7d93393abb1c9086f5c76cc982bc",
+      "bytes": 16875
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/publication/skeleton.json",
+      "sha256": "72462184b990fcfff2af0756932244b041e6cea18eecb74389ce5fedb0df2fd9",
+      "bytes": 12733
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

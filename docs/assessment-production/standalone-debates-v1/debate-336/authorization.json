@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public YouTube captions, original programme speech from Premier and subscription reviewers. No charge. Estimate transcription before any paid work. No paid retries."
+  },
+  "authorizedAt": "2026-12-23T02:47:59.732Z",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=uzna0mwwenk for verified publication and specified “This will be debate #336.”",
+  "repositoryBaseline": {
+    "head": "fba8bcb3c12ab796684ae113b82e19ea5e1f334e",
+    "originMain": "fba8bcb3c12ab796684ae113b82e19ea5e1f334e",
+    "initialHead": "fba8bcb3c12ab796684ae113b82e19ea5e1f334e",
+    "branch": "codex/debate-uzna0mwwenk",
+    "workingCopyRoot": "/Users/philstilwell/Library/Application Support/Slugfester/uzna0mwwenk",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Independent clean checkout of verified origin/main through 334. Await the intervening entry before publication."
+  },
+  "identity": {
+    "debateNumber": "336",
+    "debateId": "collins-halper-science-faith-truth-2024",
+    "videoId": "uzna0mwwenk",
+    "title": "Francis Collins vs Phil Halper — Science, Faith and the Search for Truth (2024)",
+    "label": "Science, faith and the search for truth",
+    "motion": "Can Christian faith and science work together in the search for truth?",
+    "pro": {
+      "speaker": "Francis Collins",
+      "position": "Christian faith and science can enrich each other"
+    },
+    "con": {
+      "speaker": "Phil Halper",
+      "position": "Religious commitments can undermine trust in evidence"
+    },
+    "eventYear": 2024,
+    "yearBasis": "Premier Unbelievable? published this episode on December 27, 2024. Its episode page embeds the supplied video. The speakers discuss the recent US election and the approaching Christmas holiday.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=uzna0mwwenk",
+    "sourceTitle": "Evolution debate",
+    "topicCategory": "science-design",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "uzna0mwwenk",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Ruth Jackson",
+        "Voices in programme trailers"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 195519,
+        "endMs": 4523920,
+        "durationMs": 4328401
+      },
+      "requiredReaderDisclosure": "We score only Francis Collins and Phil Halper, including their replies to host Ruth Jackson. Her questions and quotations provide context only. We exclude the opening preview, trailers and closing credits. We checked the automatic captions against the publisher’s podcast and left out unclear wording. Neither speaker loses points for a reply he had no opportunity to give.",
+      "scopeInterpretation": "Collins defends a constructive relationship between Christian belief and scientific inquiry. Halper questions religious explanations and argues that certain forms of belief make rejection of evidence more likely. He allows exceptions, accepts several routes to knowledge and need not prove logical incompatibility."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-336",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/collins-halper-science-faith-truth-2024.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/collins-halper-science-faith-truth-2024.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}

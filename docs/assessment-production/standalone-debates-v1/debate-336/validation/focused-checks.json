@@ -1,0 +1,196 @@
+{
+  "debateNumber": "336",
+  "at": "2026-12-23T03:56:04.457Z",
+  "entries": [
+    {
+      "name": "apply",
+      "command": "node \"$W\" mechanical --step tags --debate 336",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:21.638120+00:00",
+      "finishedAt": "2026-12-23T03:54:22.054328+00:00",
+      "elapsedSeconds": 0.416,
+      "exitCode": 0,
+      "log": "apply.log",
+      "sha256": "aeb07253c7b2428edd52b32a05bac6f983fddc613fab41583e6bbc0237a330eb",
+      "group": "labels"
+    },
+    {
+      "name": "confirm",
+      "command": "node \"$W\" mechanical --step tags --debate 336 --check-only",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:22.054651+00:00",
+      "finishedAt": "2026-12-23T03:54:22.472281+00:00",
+      "elapsedSeconds": 0.418,
+      "exitCode": 0,
+      "log": "confirm.log",
+      "sha256": "66ab4e6edd7cc8068dcbfdf8ba83cd49c6b63be284b257a1b198710f17da0320",
+      "group": "labels"
+    },
+    {
+      "name": "measure",
+      "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs --debate 336 --candidate \"$D/publication/output.json\" --print > \"$I/parity.json\"",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:22.472543+00:00",
+      "finishedAt": "2026-12-23T03:54:22.659411+00:00",
+      "elapsedSeconds": 0.187,
+      "exitCode": 0,
+      "log": "measure.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "group": "labels"
+    },
+    {
+      "name": "parity",
+      "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs --debate 336 --candidate \"$D/publication/output.json\"",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:29.121555+00:00",
+      "finishedAt": "2026-12-23T03:54:29.311624+00:00",
+      "elapsedSeconds": 0.19,
+      "exitCode": 0,
+      "log": "parity.log",
+      "sha256": "52109ee3618f6498e013c51d3b6f97c5f6e597150a8c6d46a8548fd848145471",
+      "group": "integrate"
+    },
+    {
+      "name": "upstream",
+      "command": "git fetch origin main --quiet && node \"$K/scripts/check-upstream.mjs\" --debate 336",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:29.312024+00:00",
+      "finishedAt": "2026-12-23T03:54:29.710351+00:00",
+      "elapsedSeconds": 0.398,
+      "exitCode": 0,
+      "log": "upstream.log",
+      "sha256": "328268d55e0591490894ef98acf7462eef41fc6810493beef6adbe15ce3dbd82",
+      "group": "integrate"
+    },
+    {
+      "name": "integrate",
+      "command": "node \"$W\" mechanical --step integrate --debate 336",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:29.710612+00:00",
+      "finishedAt": "2026-12-23T03:54:30.174096+00:00",
+      "elapsedSeconds": 0.464,
+      "exitCode": 0,
+      "log": "integrate.log",
+      "sha256": "58b39a5bf14d5d007d15e92fbc62ec43f68503e24fb3120c9346a0b8ed5dff42",
+      "group": "integrate"
+    },
+    {
+      "name": "check",
+      "command": "node \"$W\" mechanical --step integrate --debate 336 --check-only",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:30.174432+00:00",
+      "finishedAt": "2026-12-23T03:54:30.435655+00:00",
+      "elapsedSeconds": 0.261,
+      "exitCode": 0,
+      "log": "check.log",
+      "sha256": "26f774ec11b6542c87f543b60b2662ae03e0dbd9f16d02ee12b9e2ca8d483f57",
+      "group": "integrate"
+    },
+    {
+      "name": "validate",
+      "command": "node scripts/validate-debates.mjs",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:33.180324+00:00",
+      "finishedAt": "2026-12-23T03:54:35.467504+00:00",
+      "elapsedSeconds": 2.287,
+      "exitCode": 1,
+      "log": "validate.log",
+      "sha256": "7ab8906f0b847d917e372b2e13105acdb20d6f6186310d681cede55262a82c10",
+      "group": "preview"
+    },
+    {
+      "name": "build",
+      "command": "node \"$W\" stage --stage build-adapter --debate 336",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:51.037192+00:00",
+      "finishedAt": "2026-12-23T03:54:51.284102+00:00",
+      "elapsedSeconds": 0.247,
+      "exitCode": 0,
+      "log": "build.log",
+      "sha256": "f92d6211a6215db925a9f3d81134f8e32b624651ef8381cc358c12599d3cc9db",
+      "group": "adapter"
+    },
+    {
+      "name": "generate",
+      "command": "npm run seo",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:56.954514+00:00",
+      "finishedAt": "2026-12-23T03:54:58.628444+00:00",
+      "elapsedSeconds": 1.674,
+      "exitCode": 0,
+      "log": "generate.log",
+      "sha256": "2ca2ec543167fad11ef62dd7125fc5d9e90d411de0f461d460c2237a0fb3ee94",
+      "group": "web"
+    },
+    {
+      "name": "debates",
+      "command": "node scripts/validate-debates.mjs",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:54:58.629020+00:00",
+      "finishedAt": "2026-12-23T03:55:00.122227+00:00",
+      "elapsedSeconds": 1.493,
+      "exitCode": 0,
+      "log": "debates.log",
+      "sha256": "d7101cad0105af487652ec48f65cb2db39ce71068840a9648799ed74f8352512",
+      "group": "web"
+    },
+    {
+      "name": "corpus",
+      "command": "node scripts/validate-corpus-transcripts.mjs",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:55:00.122665+00:00",
+      "finishedAt": "2026-12-23T03:55:00.295655+00:00",
+      "elapsedSeconds": 0.173,
+      "exitCode": 0,
+      "log": "corpus.log",
+      "sha256": "53c4c6960382550b04cb21df179185001250d1b400a1d5e394fc03c08bd85000",
+      "group": "web"
+    },
+    {
+      "name": "check",
+      "command": "node scripts/generate-seo-pages.mjs --check",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:55:00.295939+00:00",
+      "finishedAt": "2026-12-23T03:55:01.722203+00:00",
+      "elapsedSeconds": 1.426,
+      "exitCode": 0,
+      "log": "check.log",
+      "sha256": "898020ae15f9768d23bae33cce752612e160756735bf83edecd7cafc41618dcd",
+      "group": "web"
+    },
+    {
+      "name": "graph",
+      "command": "node \"$W\" graph --debate 336 > \"$I/graph.json\"",
+      "revision": "bc65323213d3a5a0047803301f8523c526381360",
+      "startedAt": "2026-12-23T03:55:01.722537+00:00",
+      "finishedAt": "2026-12-23T03:55:01.895911+00:00",
+      "elapsedSeconds": 0.173,
+      "exitCode": 0,
+      "log": "graph.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "group": "web"
+    }
+  ],
+  "hosting": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/build-cloudflare-pages.test.mjs"
+      ],
+      "status": "passed",
+      "elapsedSeconds": 0.178,
+      "sha256": "01d29996d8cc674472990f3cfd112fc6c39447766f8f5f77ef2c50102c103e17"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-cloudflare-pages.mjs"
+      ],
+      "status": "passed",
+      "elapsedSeconds": 0.87,
+      "sha256": "9b5ec60f81c00aa436df80f52fbddbb749700575133e91e9f253fc7898d88e1e"
+    }
+  ],
+  "notes": "Private logs retained by digest. Before the production ledger existed the general validator expected a ledger and required two speakers per row. Exactly four one-sided rows accounted for the four missing cells. The standalone validator verified all seven sections and 32 moves. The complete production validator then passed with no change in the reader text or row structure."
+}

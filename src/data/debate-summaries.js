@@ -16130,5 +16130,58 @@ export const debateSummaries = [
         "title": "Reasons, deliberation, and closings"
       }
     ]
+  },
+  {
+    "id": "collins-halper-science-faith-truth-2024",
+    "number": "336",
+    "title": "Francis Collins vs Phil Halper — Science, Faith and the Search for Truth",
+    "year": 2024,
+    "label": "Science, faith and the search for truth",
+    "date": "2026-12-22",
+    "duration": "1 hr 1 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=uzna0mwwenk",
+    "motion": "Can Christian faith and science work together in the search for truth?",
+    "summary": "Collins shows important paths to cooperation, but Halper wins narrowly by testing religious explanations and preserving evidence-based limits.",
+    "topicCategory": "science-design",
+    "sides": {
+      "pro": {
+        "name": "Christian faith and science can enrich each other",
+        "speaker": "Francis Collins",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Religious commitments can undermine trust in evidence",
+        "speaker": "Phil Halper",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 82,
+      "con": 85,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Compatibility or conflict"
+      },
+      {
+        "title": "Miracles and natural order"
+      },
+      {
+        "title": "Cosmological explanations"
+      },
+      {
+        "title": "Moral grounding"
+      },
+      {
+        "title": "Truth and trust"
+      },
+      {
+        "title": "Religion and social repair"
+      },
+      {
+        "title": "Ethics, technology, and dialogue"
+      }
+    ]
   }
 ];

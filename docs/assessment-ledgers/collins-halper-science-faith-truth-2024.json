@@ -1,0 +1,826 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "336",
+  "debateId": "collins-halper-science-faith-truth-2024",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "events": {
+      "path": ".assessment-cache/captions/uzna0mwwenk/events.json",
+      "sha256": "fbb0a32c7ab841618dafc06ae3de0032b9161e39ac839f8cf3deba2c4b6d93ae",
+      "bytes": 211229
+    },
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/uzna0mwwenk/captions.srv3.xml",
+      "sha256": "58a4b873668aeed66b2a8307f5ac55935de19fea5855d3939f1975f5a140897a",
+      "bytes": 515205
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/uzna0mwwenk/transcript.txt",
+      "sha256": "866ebb125b7e0adfd7effd520a7dfa6c47311bed367a02005c6284ae23032c9c",
+      "bytes": 89583
+    },
+    "captionManifest": {
+      "path": ".assessment-cache/captions/uzna0mwwenk/manifest.json",
+      "sha256": "b530c6ef2c3bbe2d1fe27d95d4c8adae0c88063dc5b47477814d885032dbe75b",
+      "bytes": 951
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/full-indexed-transcript.txt",
+      "sha256": "dff6738f4fd3b8d886735d0f803118655396888c406445aaab05d6693db236e9",
+      "bytes": 98233
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/authorization.json",
+      "sha256": "20d741851fb9028ba150e0bd9d8c9482bf0f6e847b5919481da7c7beb6d2bafe",
+      "bytes": 5759
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/source-lock.json",
+      "sha256": "dbba943208a2bc35eca9f60360437b7ba3aa81b0a777425878b8b9801243302a",
+      "bytes": 21513
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/assessment-source-notes.md",
+      "sha256": "1905e4e4ffa5de4d74343a943c36378e9ca644b37b391fc2f7bde4c3594caa99",
+      "bytes": 12364
+    },
+    "editorScope": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/editor-scope.json",
+      "sha256": "85c763f11be9782f3f0a627b73bcb76f6e9fba898e653fb779f062d9d7280119",
+      "bytes": 1546
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/reader-scope-disclosure.json",
+      "sha256": "5745efe90610c7c5b3c4da0459e74ab6221b464ac7998184117affb2c7cff1d3",
+      "bytes": 12612
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/caption-integrity-review.json",
+      "sha256": "e7df9f4580652eede5a7a9e9f52149e889f17b2103a2eee04422057ee3f110f7",
+      "bytes": 3782
+    },
+    "reviewerProbe": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/validation/reviewer-availability.json",
+      "sha256": "2438884d2c257df79b91104c8a7403d7624b333b73a5c8595d24b738cfed59db",
+      "bytes": 175
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/intake.log",
+      "sha256": "bb2bf208dee05e7fc385206e817728e133648317b32daaa60ad5ad6e2e5aec45",
+      "bytes": 205
+    },
+    "baseline": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/baseline/run.json",
+      "sha256": "6d0d82602670a4949a51ae29a4988f119dad19e834831e91aff49cef970fc45a",
+      "bytes": 3731
+    },
+    "readiness": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/ready-2.json",
+      "sha256": "267493a729f558e71f674b14b0e8e6ddf1aacc7425fe26d16f7d5da1450e7b30",
+      "bytes": 1304
+    },
+    "recording": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/publisher-speech.mp3",
+      "sha256": "4f3d520cfd621b2dc610d55109cb108134eefeda76746b3c509862f4c6da2100",
+      "bytes": 107054831
+    },
+    "recordingProvenance": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/publisher.json",
+      "sha256": "368ff818af8e56433dc085fc22864c2300e006ead1bbb86526effa9111a28f1f",
+      "bytes": 1210
+    },
+    "continuity": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/continuity.json",
+      "sha256": "d4a63b4b5160fef27c5e3dde99f4b968d63bd6c92db89d75f2111aed0537fd73",
+      "bytes": 1031
+    },
+    "listeningEvidence": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/listening-evidence.json",
+      "sha256": "1204ad0eaae3da04077c0f755ea4de9c8d6ce1b0ee0d9c78a4e0035760c19459",
+      "bytes": 20087
+    },
+    "speech1436": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/edge-1436.mp3",
+      "sha256": "a164d7f861e32d2e9dede14e5ec6c466fe724cc44e7b9cd7cae50c9a1aa00f5a",
+      "bytes": 672000
+    },
+    "speech2848": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/edge-2848.mp3",
+      "sha256": "5565f1ca625d3ebe632fd252ab301444de6e4fe3d569846a0151c2b7846090b1",
+      "bytes": 984000
+    },
+    "speech4401": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/edge-4401.mp3",
+      "sha256": "a65471cf0100611301a5d373cff0a37c898df76a45f4f73092f0be96b6419393",
+      "bytes": 336000
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/authorization.json",
+      "sha256": "20d741851fb9028ba150e0bd9d8c9482bf0f6e847b5919481da7c7beb6d2bafe",
+      "bytes": 5759
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/manifest.json",
+      "sha256": "d810baa197d7d050708b4b35573f87234864ce59d9427c829f142b0bb0b7cdf4",
+      "bytes": 11648
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/source-lock.json",
+      "sha256": "dbba943208a2bc35eca9f60360437b7ba3aa81b0a777425878b8b9801243302a",
+      "bytes": 21513
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/inventory/inventory.json",
+      "sha256": "c58ea6ca1fc02b085d6cd205164ba05c57bdb0888b5ba0490690afe5b5da429e",
+      "bytes": 179638
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/judgments/judgment-packet.json",
+      "sha256": "76830fc3a53234d150419673ccacf5c26e74967cd99ab1b971284368be91bfb4",
+      "bytes": 4988
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/judgments/execution.json",
+      "sha256": "b4aebe02f2b0b9a58e7792009e884871b29b2763a9ab416ffeacb2961204cd18",
+      "bytes": 6525
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/judgments/pass-a/output.json",
+      "sha256": "def09e4200a2091c1bd5d0bf1880da69d17f265fb96c3aa01a2562efc9b7e69a",
+      "bytes": 39632
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/judgments/pass-b/output.json",
+      "sha256": "9d1b0608761f2f9c6b8949f0195bdfbfca29d2873113fedb555d5fdd68c98d16",
+      "bytes": 34425
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/disagreements/disagreements.json",
+      "sha256": "83c8e1c85dcee7a083acd306dbe8202516751d8d917591592b20df69cb575adb",
+      "bytes": 12098
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/audio/audio-verification.json",
+      "sha256": "1ea88a07e168fc00ddbfe328d5191ebaa4578b6a9e585f2a8635fdc416723384",
+      "bytes": 2318
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/adjudication/packet.json",
+      "sha256": "2f8981f5a351ed443604f17d27601c130eca2529c3543ec5f712fe1ffddc2115",
+      "bytes": 44622
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/adjudication/output.json",
+      "sha256": "56a37fc9b6d939ed01e34a0f9378430c8c5dd61aea3b51efc15e8b795a6f2d7c",
+      "bytes": 3421
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/final-ledger/final-ledger.json",
+      "sha256": "804cd4dbc50d19382bc81d1b5d1d0ec6cf4f926d3fb897ff43ae3d1a8a8496a4",
+      "bytes": 284727
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/score-pass/input.json",
+      "sha256": "50f0a13832f5b98b959338945e1e9d048f70e9448a05775e4e5f91d453d76d51",
+      "bytes": 958
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/score-pass/output.json",
+      "sha256": "295ff29e2e0e2d4bf840cd8970aba6de4ccc7d93393abb1c9086f5c76cc982bc",
+      "bytes": 16875
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/score-pass/attestation.json",
+      "sha256": "13ffb2fdcb65edd843c021d32a09bfaae04115cc32ab817898b78faa5438a9fa",
+      "bytes": 826
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/publication/output.json",
+      "sha256": "1b043548c3b2761d8de361b27fc6b25494f5cc821260aad9bb03c02e45874b0f",
+      "bytes": 62138
+    },
+    "events": {
+      "path": ".assessment-cache/captions/uzna0mwwenk/events.json",
+      "sha256": "fbb0a32c7ab841618dafc06ae3de0032b9161e39ac839f8cf3deba2c4b6d93ae",
+      "bytes": 211229
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/uzna0mwwenk/transcript.txt",
+      "sha256": "866ebb125b7e0adfd7effd520a7dfa6c47311bed367a02005c6284ae23032c9c",
+      "bytes": 89583
+    },
+    "publicationContentParityAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/publication/content-parity-audit.json",
+      "sha256": "78bc2e488fdde55226150c2566a47490d53585bed5888a462de217620f06a8e8",
+      "bytes": 6150
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/publication/correction-rhetorical-tags.json",
+      "sha256": "027031f5c4a6a78c8865dfd072eb263e8f4d06466b4c6cb0b2bdc2faea920a5a",
+      "bytes": 2726
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "7446512eb76e99d60a1a77bcdee2f20b9cd88c027ec9ac0372fc2f99b65b5fff",
+      "bytes": 23647
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "471bc1a2d007ed751c6f9a6e2a1ff826d80adfb1fdd9353fc3fb3dd3ed88288b",
+      "bytes": 5767
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "336",
+    "debateId": "collins-halper-science-faith-truth-2024",
+    "sections": [
+      {
+        "sectionId": "compatibility-or-conflict",
+        "title": "Compatibility or conflict",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "collins-evolutionary-harmony",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 88,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 86
+                },
+                "score": 86
+              }
+            ]
+          },
+          "con": {
+            "score": 88,
+            "moves": [
+              {
+                "moveId": "halper-probabilistic-conflict",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 92,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 92
+                },
+                "score": 88
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "miracles-and-natural-order",
+        "title": "Miracles and natural order",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 77,
+            "moves": [
+              {
+                "moveId": "collins-laws-and-miracles",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 82,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 73
+                },
+                "score": 74
+              },
+              {
+                "moveId": "collins-human-responsibility",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 83,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 82
+                },
+                "score": 82
+              },
+              {
+                "moveId": "collins-stable-order",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 66,
+                  "responsiveness": 72,
+                  "relevanceBurden": 77,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 77
+                },
+                "score": 75
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "halper-possible-supernatural-evidence",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 87,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 95
+                },
+                "score": 88
+              },
+              {
+                "moveId": "halper-selective-intervention-objection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 91,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 83
+                },
+                "score": 84
+              },
+              {
+                "moveId": "halper-animal-harm-reply",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 94,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 86
+                },
+                "score": 87
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "cosmological-explanations",
+        "title": "Cosmological explanations",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 74,
+            "moves": [
+              {
+                "moveId": "collins-cosmological-beginning",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 59,
+                  "responsiveness": 84,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 79
+                },
+                "score": 76
+              },
+              {
+                "moveId": "collins-fine-tuning-and-simplicity",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 75,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 85,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 73
+                },
+                "score": 76
+              },
+              {
+                "moveId": "collins-simplicity-rejoinder",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 66,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 68,
+                  "relevanceBurden": 70,
+                  "precisionClarity": 76,
+                  "calibrationCharity": 79
+                },
+                "score": 68
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "halper-beginning-and-causality",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 83,
+                  "responsiveness": 94,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 92
+                },
+                "score": 89
+              },
+              {
+                "moveId": "halper-fine-tuning-alternatives",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 92,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 91
+                },
+                "score": 88
+              },
+              {
+                "moveId": "halper-speculation-comparison",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 86,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 84
+                },
+                "score": 81
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "moral-grounding",
+        "title": "Moral grounding",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 76,
+            "moves": [
+              {
+                "moveId": "collins-moral-law-pointer",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 70,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 84,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 73
+                },
+                "score": 74
+              },
+              {
+                "moveId": "collins-moral-categories-reply",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 87,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 81
+                },
+                "score": 80
+              }
+            ]
+          },
+          "con": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "halper-biblical-moral-objection",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 89,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 87
+                },
+                "score": 83
+              },
+              {
+                "moveId": "halper-evolved-empathy",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 91,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 87
+                },
+                "score": 81
+              },
+              {
+                "moveId": "halper-moral-learning-and-genesis",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 84,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 81
+                },
+                "score": 78
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "truth-and-trust",
+        "title": "Truth and trust",
+        "weightPercent": 18,
+        "sides": {
+          "pro": {
+            "score": 90,
+            "moves": [
+              {
+                "moveId": "collins-levels-of-truth",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 84,
+                  "responsiveness": 91,
+                  "relevanceBurden": 93,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 87
+                },
+                "score": 89
+              },
+              {
+                "moveId": "collins-trust-criteria",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 82,
+                  "responsiveness": 91,
+                  "relevanceBurden": 94,
+                  "precisionClarity": 92,
+                  "calibrationCharity": 90
+                },
+                "score": 90
+              }
+            ]
+          },
+          "con": {
+            "score": 87,
+            "moves": [
+              {
+                "moveId": "halper-plural-routes-and-action",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 87,
+                  "relevanceBurden": 89,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 80
+                },
+                "score": 84
+              },
+              {
+                "moveId": "halper-objective-truth-and-mistrust",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 94,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 91
+                },
+                "score": 89
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "religion-and-social-repair",
+        "title": "Religion and social repair",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "collins-interpretive-resources",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 93,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 90
+                },
+                "score": 87
+              },
+              {
+                "moveId": "collins-beatitudes-self-critique",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 83,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 88
+                },
+                "score": 81
+              },
+              {
+                "moveId": "collins-christian-peacemaking",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 85,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 91
+                },
+                "score": 83
+              }
+            ]
+          },
+          "con": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "halper-qualified-religious-risk",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 87,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 92
+                },
+                "score": 84
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "ethics-technology-and-dialogue",
+        "title": "Ethics, technology, and dialogue",
+        "weightPercent": 15,
+        "sides": {
+          "pro": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "collins-anticipatory-bioethics",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 88,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 81
+                },
+                "score": 83
+              },
+              {
+                "moveId": "collins-listening-method",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 91,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 91,
+                  "calibrationCharity": 94
+                },
+                "score": 88
+              }
+            ]
+          },
+          "con": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "halper-ai-uncertainty",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 83,
+                  "relevanceBurden": 77,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 92
+                },
+                "score": 81
+              },
+              {
+                "moveId": "halper-suffering-as-axiom",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 84,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 91
+                },
+                "score": 82
+              },
+              {
+                "moveId": "halper-listening-plus-evidence",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 93,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 94
+                },
+                "score": 89
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 82.19,
+        "burdenCompletionAdjustment": 0,
+        "score": 82
+      },
+      "con": {
+        "weightedSectionMean": 85.34,
+        "burdenCompletionAdjustment": 0,
+        "score": 85
+      }
+    },
+    "winner": "con",
+    "winningMargin": 3,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0,
+      "maximumDistance": 0,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 32,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

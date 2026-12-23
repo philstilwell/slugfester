@@ -1,0 +1,57 @@
+[
+  {
+    "name": "generate",
+    "command": "npm run seo",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:56.954514+00:00",
+    "finishedAt": "2026-12-23T03:54:58.628444+00:00",
+    "elapsedSeconds": 1.674,
+    "exitCode": 0,
+    "log": "generate.log",
+    "sha256": "2ca2ec543167fad11ef62dd7125fc5d9e90d411de0f461d460c2237a0fb3ee94"
+  },
+  {
+    "name": "debates",
+    "command": "node scripts/validate-debates.mjs",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:58.629020+00:00",
+    "finishedAt": "2026-12-23T03:55:00.122227+00:00",
+    "elapsedSeconds": 1.493,
+    "exitCode": 0,
+    "log": "debates.log",
+    "sha256": "d7101cad0105af487652ec48f65cb2db39ce71068840a9648799ed74f8352512"
+  },
+  {
+    "name": "corpus",
+    "command": "node scripts/validate-corpus-transcripts.mjs",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:55:00.122665+00:00",
+    "finishedAt": "2026-12-23T03:55:00.295655+00:00",
+    "elapsedSeconds": 0.173,
+    "exitCode": 0,
+    "log": "corpus.log",
+    "sha256": "53c4c6960382550b04cb21df179185001250d1b400a1d5e394fc03c08bd85000"
+  },
+  {
+    "name": "check",
+    "command": "node scripts/generate-seo-pages.mjs --check",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:55:00.295939+00:00",
+    "finishedAt": "2026-12-23T03:55:01.722203+00:00",
+    "elapsedSeconds": 1.426,
+    "exitCode": 0,
+    "log": "check.log",
+    "sha256": "898020ae15f9768d23bae33cce752612e160756735bf83edecd7cafc41618dcd"
+  },
+  {
+    "name": "graph",
+    "command": "node \"$W\" graph --debate 336 > \"$I/graph.json\"",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:55:01.722537+00:00",
+    "finishedAt": "2026-12-23T03:55:01.895911+00:00",
+    "elapsedSeconds": 0.173,
+    "exitCode": 0,
+    "log": "graph.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "name": "full",
+    "command": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --debate 336",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:56:07.583714+00:00",
+    "finishedAt": "2026-12-23T03:56:07.830196+00:00",
+    "elapsedSeconds": 0.246,
+    "exitCode": 0,
+    "log": "full.log",
+    "sha256": "8716e4f42f28906254dae1d3ebf5d42619f2033431fee851058c8d4f046768b2"
+  },
+  {
+    "name": "repository",
+    "command": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only --debate 336",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:56:07.830564+00:00",
+    "finishedAt": "2026-12-23T03:56:08.000773+00:00",
+    "elapsedSeconds": 0.17,
+    "exitCode": 0,
+    "log": "repository.log",
+    "sha256": "f0b4c9b8857d3d6c8371eea6d7dde7aac1813babd0bc176f475463312cc2f946"
+  },
+  {
+    "name": "scope",
+    "command": "npm run assessment:standalone:primary-speaker-scope:check",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:56:08.001083+00:00",
+    "finishedAt": "2026-12-23T03:56:08.178864+00:00",
+    "elapsedSeconds": 0.178,
+    "exitCode": 0,
+    "log": "scope.log",
+    "sha256": "affd2a372f50925752cde6b620a33d34efdb1edc72a589ea01cc0d0a8dbc4ff7"
+  }
+]
