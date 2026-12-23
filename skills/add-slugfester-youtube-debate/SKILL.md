@@ -18,6 +18,8 @@ Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, 
 3. Follow [efficient execution](references/efficient-execution.md): establish local prerequisites and baseline compatibility before paid work or frozen worker plans. Record the selected workflow and existing approvals once. The local readiness check does not prove model availability; honor any user-specified model condition separately.
 4. Read current production workflow, rubric, publication contract, score policy, schemas, relevant validators, package commands, registry, and newest accepted standalone record. Freeze exact model, effort, source/control hashes, allowed outputs, cost estimate, and attempt limits before assessment.
 
+For a new eligible two-person assessment or a matching resume, check the [one-run timing comparison](references/timing-comparison.md) at intake. If armed, preserve the original request time and track the video through verified publication. Finish the comparison and report every phase before closing the run. Keep timing private and outside reviewer packets.
+
 ## Phase routing
 
 | Phase | Read and do |
