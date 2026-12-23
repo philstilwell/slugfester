@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "pid": 2959,
+  "startedAt": "2026-12-23T00:59:54.700Z",
+  "inputs": {
+    "head": "ea04091be9eaa8882fdf14295429676321b8843e",
+    "trackedDiffSha256": "1013562251d4195f7fbb7e738c99740c30997a66f4619dde7a92e542cc7a7ad2",
+    "untracked": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/validation/pages-combined/run.json",
+        "sha256": "641976b45617a93f11a43ba66b73198ce245411ed7f52d7d02f8671a8fddbd81"
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/validation/seo-combined/run.json",
+        "sha256": "960bcb40caff05ed86d0c4cd8678ba821369f5bcc45b47513fd1278d7c90f236"
+      }
+    ]
+  },
+  "concurrency": 2,
+  "results": [
+    {
+      "command": [
+        "npm",
+        "run",
+        "check"
+      ],
+      "startedAt": "2026-12-23T00:59:54.700Z",
+      "finishedAt": "2026-12-23T01:00:50.784Z",
+      "elapsedSeconds": 56.083,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-hVCVt-dvVOc.OrVQYN65/docs/assessment-production/standalone-debates-v1/debate-333/validation/verification-combined/01.log",
+        "bytes": 93427,
+        "sha256": "e147f4dbe11588c39ddca09119723d07d6dd5a8a09c91dbeb4af3634baa62f0a"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "site:preflight"
+      ],
+      "startedAt": "2026-12-23T00:59:54.701Z",
+      "finishedAt": "2026-12-23T01:00:45.047Z",
+      "elapsedSeconds": 50.345,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-hVCVt-dvVOc.OrVQYN65/docs/assessment-production/standalone-debates-v1/debate-333/validation/verification-combined/02.log",
+        "bytes": 4999,
+        "sha256": "690ec17ccb911e1601837f22921a6a1b72266517417070ba4fad933b5258cbaa"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-23T01:00:50.784Z",
+  "elapsedSeconds": 56.084,
+  "commandsSkipped": 0
+}

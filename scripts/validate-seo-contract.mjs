@@ -20,6 +20,12 @@ assert(home.includes(`<meta name="msvalidate.01" content="${verification.bingSit
 const homeSchema = JSON.parse(home.match(/id="seo-structured-data">([\s\S]*?)<\/script>/)[1]);
 const website = homeSchema.find((item) => item["@type"] === "WebSite");
 assert.equal(website.name, "Slugfester");
+const landing = homeSchema.find((item) => item["@type"] === "CollectionPage");
+assert.match(landing.name, /debates about God/i);
+assert.match(landing.description, /conceptions of God/i);
+assert.equal(website.description, landing.description);
+assert.equal(landing.about.name, "Conceptions of God");
+assert(website.about.some((topic) => topic.name === landing.about.name));
 assert(website.alternateName.includes("slugfester.com"), "Give search engines the domain as a fallback site name");
 assert.equal(website.url, "https://slugfester.com/");
 assert(home.includes('<h1>Slugfester</h1>'), "The homepage must identify the brand before JavaScript runs");

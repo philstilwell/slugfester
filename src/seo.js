@@ -1,5 +1,5 @@
-import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=ccf171844969f805";
-import { topicCategoryDefinitions } from "./data/topics.js?v=ccf171844969f805";
+import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=97063245eedbc4a6";
+import { topicCategoryDefinitions } from "./data/topics.js?v=97063245eedbc4a6";
 
 export const SITE_URL = "https://slugfester.com";
 export const SITE_NAME = "Slugfester";
@@ -9,8 +9,10 @@ export const SITE_THEME_COLOR = "#13201f";
 export const SITE_UPDATED_DATE = "2026-08-30";
 export const SITE_TIME_ZONE_OFFSET = "-04:00";
 export const SITE_UPDATED_DATETIME = `${SITE_UPDATED_DATE}T12:00:00${SITE_TIME_ZONE_OFFSET}`;
-export const DEFAULT_TITLE = "Slugfester | AI Debate Analysis & Argument Scorecards";
+export const DEFAULT_TITLE = "Debates About God | AI-Assisted Analysis by Slugfester";
 export const DEFAULT_DESCRIPTION =
+  "Slugfester analyzes debates about different conceptions of God. Compare claims and rebuttals side by side, with AI-generated scores and timestamped sources.";
+const SITE_DESCRIPTION =
   "Slugfester analyzes public debates with AI-assisted argument scorecards. Explore evidence, rebuttals, speaker rankings and links to the original sources.";
 export const DEFAULT_IMAGE = "/assets/social-card.png";
 export const DEFAULT_IMAGE_ALT =
@@ -386,7 +388,7 @@ export function organizationJsonLd() {
   };
 }
 
-export function websiteJsonLd(topics = []) {
+export function websiteJsonLd(topics = [], description = SITE_DESCRIPTION) {
   const topicNames = uniqueNames(topics);
   const jsonLd = {
     "@context": "https://schema.org",
@@ -395,7 +397,7 @@ export function websiteJsonLd(topics = []) {
     name: SITE_NAME,
     alternateName: ["Slugfester debate scorecards", "slugfester.com"],
     url: absoluteUrl("/"),
-    description: DEFAULT_DESCRIPTION,
+    description,
     inLanguage: SITE_LANGUAGE,
     publisher: organizationIdentityJsonLd(),
     potentialAction: {
@@ -452,12 +454,13 @@ export function landingSeo(debates = []) {
     })),
     jsonLd: [
       organizationJsonLd(),
-      websiteJsonLd(topics),
+      websiteJsonLd(["Conceptions of God", ...topics], DEFAULT_DESCRIPTION),
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "@id": absoluteUrl("/#webpage"),
-        name: "Slugfester: AI debate analysis and argument scorecards",
+        name: DEFAULT_TITLE,
+        about: { "@type": "Thing", name: "Conceptions of God" },
         description: DEFAULT_DESCRIPTION,
         url: absoluteUrl("/"),
         inLanguage: SITE_LANGUAGE,
