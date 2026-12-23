@@ -1,9 +1,11 @@
 // Inline this pure function in a new phase checker before its hash is frozen.
 // Return review prompts only. Never rewrite text or infer an assessment.
-export function draftReviewHints(phase, candidate, {inventory, lock, events} = {}) {
+export function draftReviewHints(phase, candidate, {inventory, lock, events, disputes} = {}) {
   const hints = [];
   const rows = phase === 'primary' ? candidate.judgments :
-    phase === 'adjudication' ? candidate.resolutions : candidate.moves;
+    phase === 'adjudication' ? candidate.resolutions :
+    phase === 'rhetorical' ? candidate.candidateReviews :
+    phase === 'rhetorical-adjudication' ? candidate.decisions : candidate.moves;
   const byId = new Map(inventory?.moves.map(m => [m.moveId,m]));
   const prompts = new Map(inventory?.moderatorContextAudit?.moves.map(m => [m.moveId,m.moderatorPrompt]));
   const add = (field, why, indices, source = rows) => {
@@ -35,6 +37,63 @@ export function draftReviewHints(phase, candidate, {inventory, lock, events} = {
       }
     }
     add(field, 'Repeated explanation. Check whether the evidence is specific to each argument.', [...affected]);
+  }
+  // Search by actual source order, even in a reordered publication packet.
+  if (inventory && phase!=='inventory') {
+    const terms = text => new Set(words(text ?? '').filter(w=>w.length>=5)
+      .map(w=>w.replace(/(?<!s)s$/u,'')));
+    const timeline = [];
+    const order = [...byId.values()].filter(m=>Number.isInteger(m.sourceSpan?.startEvent))
+      .sort((a,b)=>a.sourceSpan.startEvent-b.sourceSpan.startEvent);
+    const firstUse = new Map(), local = new Map();
+    for (const m of order) {
+      const basis = [m.claim,m.inference,m.warrant].join(' ');
+      const anchors = terms(basis);
+      local.set(m.moveId,terms([m.sourceSpan.excerpt,basis,prompts.get(m.moveId)?.summary,m.speaker].join(' ')));
+      for (const w of terms(m.sourceSpan.excerpt))
+        if (!firstUse.has(w)) firstUse.set(w,anchors.has(w)?m:null);
+    }
+    function checkTime(moveId, field, text) {
+      const m = byId.get(moveId);
+      if (!text || !Number.isInteger(m?.sourceSpan?.endEvent)) return;
+      const linked = [moveId,...(m.respondsToIds ?? [])];
+      const later = new Map();
+      const reply = /\b(?:later|subsequent|anticipat\w*|unanswered|not yet|fails? to (?:answer|engage|address)|ignores?|never (?:addresses|answers)|does not (?:answer|address|engage|reply))\b/iu.test(text);
+      const opening = field==='responsiveness' && !m.respondsToIds?.length &&
+        /\b(?:objection|rebuttal|challenge|counterexample|criticism)\b/iu.test(text);
+      if (!reply && !opening && field!=='words') return;
+      for (const w of terms(text)) {
+        const next = firstUse.get(w);
+        if (!next || next.sourceSpan.startEvent<=m.sourceSpan.endEvent || next.speaker===m.speaker ||
+            linked.some(id=>local.get(id)?.has(w))) continue;
+        if (!later.has(next)) later.set(next,[]);
+        later.get(next).push(w);
+      }
+      for (const [next,clues] of later) {
+        if (clues.length<2 && !(reply && next.respondsToIds?.includes(moveId))) later.delete(next);
+      }
+      if (opening && reply && !later.size) {
+        const next = order.find(n=>n.sourceSpan.startEvent>m.sourceSpan.endEvent && n.respondsToIds?.includes(moveId));
+        if (next) later.set(next,[]);
+      }
+      for (const [next,clues] of later)
+        timeline.push({moveId,field,ends:m.sourceSpan.endEvent,compareWith:next.moveId,
+          starts:next.sourceSpan.startEvent,terms:clues});
+    }
+    if (phase==='primary') for (const m of rows) {
+      for (const [k,d] of Object.entries(m.dimensions)) checkTime(m.moveId,k,d.rationale);
+    } else if (phase==='publication') for (const m of rows) {
+      checkTime(m.moveId,'words',m.words);
+      checkTime(m.moveId,'critique',m.critique);
+    } else if (phase==='adjudication') {
+      const ids = new Map((disputes ?? []).map(x=>[x.disputeId,x.moveId]));
+      for (const d of rows) checkTime(ids.get(d.disputeId),d.disputeId,d.rationale);
+    } else {
+      for (const d of [...(candidate.moveReviews??[]),...rows])
+        checkTime(d.moveId,d.label??'moveReview',d.rationale);
+    }
+    if (timeline.length) hints.push({field:'chronology',
+      why:'Check later replies or terms against actual speaking order and opportunity to answer. A later clarification may be legitimate.',timeline});
   }
   if (phase === 'inventory') {
     // These are navigation aids. A lead never identifies every clause in a caption.
@@ -95,12 +154,47 @@ export function draftReviewHints(phase, candidate, {inventory, lock, events} = {
     add('attributionRationale', 'Check quoted wording against the speaker’s actual words.',
       matches(row => row.claim && (row.attributionRationale.includes('“' + row.claim + '”') ||
                                     row.attributionRationale.includes('"' + row.claim + '"'))));
+    const overlaps = [], fragments = [], echoes = [], bounds = [];
+    for (const [i,m] of rows.entries()) {
+      const span = m.sourceSpan ?? m;
+      if (m.speaker && Number.isInteger(span.startEvent)) {
+        for (const prior of rows.slice(0,i)) {
+          const p = prior.sourceSpan ?? prior;
+          const a=Math.max(span.startEvent,p.startEvent), b=Math.min(span.endEvent,p.endEvent);
+          if (a<=b) overlaps.push({moveId:m.moveId,other:prior.moveId,events:[a,b],sameSpeaker:m.speaker===prior.speaker});
+        }
+      }
+      const range = /\b(?:selected )?(?:events?|captions?)\s+(\d+)\s*(?:[–—-]|to|through)\s*(\d+)/giu;
+      for (const hit of (m.sourceSpanSelectionRationale??'').matchAll(range)) {
+        const a=Number(hit[1]), b=Number(hit[2]);
+        if ((a!==span.startEvent || b!==span.endEvent) && a<=span.endEvent && b>=span.startEvent)
+          bounds.push({moveId:m.moveId,selected:[span.startEvent,span.endEvent],mentioned:[a,b]});
+      }
+      // Find mechanical pastes, including a sliced claim embedded inside punctuation.
+      const claim = words(m.claim??'');
+      const fields = {voice:m.attributionRationale,span:m.sourceSpanSelectionRationale,
+        ownership:ownership.get(m.moveId),importance:m.importanceRationale,bridge:m.burdenContact?.rationale};
+      const copied = [];
+      for (const [k,v] of Object.entries(fields)) {
+        if (!v) continue;
+        if (claim.length>=8 && (' '+words(v).join(' ')+' ').includes(' '+claim.slice(0,8).join(' ')+' ')) copied.push(k);
+        if (/\b(?:the|a|an|to|and|but|that|because|which|with|from|of|if|or|his|her|their|into|as|about|by|for|does|not|would|could|should|must|when|whether)[\s'’”".,;:–—-]*$/iu.test(v))
+          fragments.push({moveId:m.moveId,field:k,tail:v.trim().slice(-55)});
+      }
+      if (copied.length) echoes.push({moveId:m.moveId,fields:copied});
+    }
+    if (bounds.length) hints.push({field:'rangeReference',why:'Check the stated bounds after a span edit. References to a specific subpassage may be deliberate.',bounds});
+    if (overlaps.length) hints.push({field:'overlap',why:'Check duplicated evidence, split speakers and independent contributions. Keep genuine distinctions.',overlaps});
+    if (fragments.length) hints.push({field:'cutoff',why:'Check incomplete explanations after a boundary edit.',fragments});
+    if (echoes.length) hints.push({field:'claimReuse',why:'Claim wording reused as a reason. Verify the actual voice cue, endpoint or distinct contribution.',echoes});
+    add('quoteReference','Verify whether the reason describes a quotation that was removed.',
+      matches(m=>m.quoteEligibleExactSpans?.length===0 && /\b(?:chosen|selected|eligible|featured|retained|exact) quot(?:e|ation)\b/iu.test([m.attributionRationale,m.sourceSpanSelectionRationale,ownership.get(m.moveId)].join(' '))));
   } else if (phase === 'primary' || phase === 'adjudication') {
     // Restrict the search to reasons, never the transcript or the other pass.
     const risks = [];
     const reason = (id,field,value) => {
       if (typeof value !== 'string') return;
-      const source = value.match(/\b(?:brevity|time (?:limit|constraint)s?|brief (?:answer|reply|response)|short (?:answer|reply|response)|cut (?:off|short)|(?:no|little) (?:opportunity|time) to (?:reply|respond)|(?:unclear|missing|garbled|uncertain|corrected) (?:words?|audio|names?|summary|phrasing|language|wording)|garbled|captions?|transcripts?|transcription|restarts?|(?:phone |device )?(?:alerts?|chatter)|cross[- ]?talk|inaudible|excluded|excluding|mapped out|speaker (?:mapping|assignment))\b/iu);
+      const source = value.match(/\b(?:overlap(?:ping)?|talk(?:ing|ed) over|interrupt(?:ed|ions?)|(?:host|moderator|audience)(?:[’']s)? (?:insult|tone|civility)|brevity|time (?:limit|constraint)s?|brief (?:answer|reply|response)|short (?:answer|reply|response)|cut (?:off|short)|(?:no|little) (?:opportunity|time) to (?:reply|respond)|(?:unclear|missing|garbled|uncertain|corrected) (?:words?|audio|names?|summary|phrasing|language|wording)|garbled|captions?|transcripts?|transcription|restarts?|(?:phone |device )?(?:alerts?|chatter)|cross[- ]?talk|inaudible|excluded|excluding|mapped out|speaker (?:mapping|assignment))\b/iu);
       if (source) risks.push({id,field,match:source[0]});
     };
     if (phase==='primary') {
@@ -187,8 +281,92 @@ export function draftReviewHints(phase, candidate, {inventory, lock, events} = {
       matches(row => [row.words, row.critique].some(t => /\b([a-z]+)\s+\1\b/iu.test(t))));
     add('words or critique', 'Check punctuation, articles and possible instructions left in the prose.',
       matches(row => [row.words,row.critique].some(t=>/;|\ba [aeio][a-z]{3,}\b|\b(?:rewrite|rephrase|insert here|replace this|edit this)\b/iu.test(t))));
+    if (inventory) {
+      // Only explicit attributions of concrete examples in a summary.
+      const unlocated=[];
+      for (const row of rows) {
+        const m=byId.get(row.moveId);
+        const basis=[m.sourceSpan.excerpt,m.claim,m.warrant,m.inference,prompts.get(m.moveId)?.summary].join(' ').toLowerCase();
+        for (const match of row.words.matchAll(/\b(?:compar(?:es?|ing|ed)\b[^.!?;]{1,85}?\b(?:with|to)|liken(?:s|ing|ed)?\b[^.!?;]{1,85}?\bto|gives? the example of|cites? the case of|uses? the example of)\s+([^,.!?;]{4,100})/giu)) {
+          const phrase=match[1].split(/\s+(?:and|while|as|because|but|to|for|when|that|which)\s+/iu)[0];
+          const terms=words(phrase).filter(w=>w.length>=5 && !/^(?:those|these|their|other|about|between)$/u.test(w));
+          if (terms.filter(w=>!basis.includes(w.slice(0,5))).length>=2)
+            unlocated.push({moveId:m.moveId,phrase});
+        }
+      }
+      if (unlocated.length) hints.push({field:'comparison',why:'Locate this illustration in the actual exchange. Check whether it was offered as a hypothetical.',unlocated});
+    }
+    // Look for shared descriptions even between just two adjacent cards.
+    const prefixes = new Map();
+    for (const [i,row] of rows.entries()) {
+      const w = words(row.words);
+      if (w.length<8) continue;
+      const key = w.slice(0,8).join(' ');
+      if (!prefixes.has(key)) prefixes.set(key,[]);
+      prefixes.get(key).push(i);
+    }
+    add('sharedDescription','Two descriptions start alike. Check each speaker’s own reason and inference.',
+      [...prefixes.values()].filter(group=>group.length>1).flat().sort((a,b)=>a-b));
+    const bySpeaker = new Map();
+    for (const [i,row] of rows.entries()) {
+      const name = byId.get(row.moveId)?.speaker;
+      if (!name) continue;
+      if (!bySpeaker.has(name)) bySpeaker.set(name,[[],[]]);
+      const text = row.words+' '+row.critique;
+      for (const [n,rx] of [/\b(?:he|his|him|himself)\b/iu,/\b(?:she|her|hers|herself)\b/iu].entries())
+        if (rx.test(text)) bySpeaker.get(name)[n].push(i);
+    }
+    for (const [speaker,[a,b]] of bySpeaker) if (a.length && b.length) {
+      add('pronouns','Check the referents on '+speaker+'’s cards against the source, including quoted people. No gender is inferred.',
+        a.length===b.length ? [...new Set([...a,...b])] : a.length<b.length?a:b);
+    }
+    add('test','Check for a second demand grafted onto the first. Keep independent tests only when the argument requires them.',
+      matches(m=>/\b(?:must|should|needs? to|would need|has to)\b.+\band (?:he|she|they|[\p{Lu}][\p{L}’'-]*) (?:must|should|needs? to|would need|has to)\b/iu.test(
+        m.critique.split('What remains to be shown:')[1]?.split('Why this score:')[0]??'')));
+    add('scoreExplanation','Check that the score explanation identifies the decisive evidence and limitation, beyond general praise.',
+      matches(m=>/\b(?:after (?:careful|full|thorough) (?:assessment|review|consideration)|(?:thoroughly|fully|well) (?:deserved|earned)|well-deserved|(?:strong|excellent|solid|good|careful|clear|impressive) (?:move|argument|opening|reply|response|performance))\b/iu.test(
+        m.critique.split('Why this score:')[1]??'')));
+    add('editorial','Check internal event numbers, editing directions and non-heading punctuation in reader text.',
+      matches(m=>/(?:\b(?:events?|at)\s+\d+\s*[–-]\s*\d+\b|\b(?:he|she) actually (?:names|proposes)|\b(?:without (?:inventing|importing|relying on the later)|preserving (?:his|her|their) (?:conditional )?wording)\b|[;:] )/iu.test(
+        (m.words+' '+m.critique).replace(/(?:Main strength|Main limitation|What remains to be shown|Why this score):/gu,''))));
+  } else if (phase==='rhetorical' || phase==='rhetorical-adjudication') {
+    // Only revisit labels the reviewer already proposed. The frozen catalogue governs.
+    if (phase==='rhetorical' && candidate.moveReviews?.length) {
+      const explanations=candidate.moveReviews;
+      const seen=new Map();
+      for (const [i,m] of explanations.entries()) {
+        const phrase=words(m.rationale).slice(-9);
+        if (phrase.length<9) continue;
+        const key=phrase.join(' ');
+        if (!seen.has(key)) seen.set(key,[]);
+        seen.get(key).push(i);
+      }
+      add('moveReviews','Check the actual inference on each move, including no-tag decisions.',
+        [...seen.values()].filter(group=>group.length>=3).flat(),explanations);
+    }
+    const tests = new Map([
+      ['Appeal to authority','What work does status do beyond reporting an expert’s evidence, view or counterexample?'],
+      ['Special pleading','Where are comparable cases held to different standards without a relevant reason?'],
+      ['Begging the question','Which premise already assumes the conclusion, even if another premise is missing?'],
+      ['Argument from ignorance','What conclusion is drawn from lack of proof, and would evidence be expected?'],
+      ['Red herring','What substitutes for the contested point and diverts the argument?'],
+      ['Ambiguity effect','Is the choice driven by uncertainty itself? Compare how the alternatives are treated.'],
+      ['Subjective validation','How does personal significance become a reason to accept the claim?']
+    ]);
+    const accepted = rows.filter(r=>r.decision==='accepted');
+    const groups = new Map();
+    for (const d of accepted) {
+      if (!groups.has(d.moveId)) groups.set(d.moveId,[]);
+      groups.get(d.moveId).push([d.type,d.label]);
+    }
+    for (const [label,why] of tests) {
+      const moveIds = accepted.filter(d=>d.label===label).map(d=>d.moveId);
+      if (moveIds.length) hints.push({field:'definition',label,why,moveIds});
+    }
+    for (const [moveId,labels] of groups) if (labels.length>1)
+      hints.push({field:'multipleLabels',moveId,labels,why:'Locate the distinct inference or evidence satisfying each definition.'});
   } else {
-    throw new Error('Expected inventory, primary, adjudication or publication.');
+    throw new Error('Unknown review phase.');
   }
   return hints;
 }
