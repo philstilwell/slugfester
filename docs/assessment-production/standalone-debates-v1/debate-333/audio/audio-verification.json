@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0-standalone-audio-verification",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete",
+  "debateNumber": "333",
+  "debateId": "ross-atkins-laws-of-nature-2018",
+  "inventory": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-333/inventory/inventory.json",
+    "sha256": "edd5ea11f85b11795721f5046e482286c6ff47482df5be2e4922cea965c435fb",
+    "bytes": 75534
+  },
+  "triggeredMoveIds": [
+    "ross-presses-con-falsifiability"
+  ],
+  "checks": [
+    {
+      "moveId": "ross-presses-con-falsifiability",
+      "clip": "check-1",
+      "speaker": "Hugh Ross",
+      "attributionConfirmed": true,
+      "status": "verified",
+      "finding": "58:36.3–58:52.7. Atkins says personal madness over the host. Brierley starts a question with a repeated is. Ross’s clearly distinct North American voice enters at about 58:42 addressing Peter. He says it sounds as though no evidence could persuade Peter away from atheism. The final word is atheism, audible under the start of Atkins’s well, to be honest near 58:46. The 1414 caption me is unreliable. Atkins finishes probably the case. Brierley alone follows with the evidence-based view question. Retain the Ross challenge as a single impression. No exact quotation or inference of an unconditional admission.",
+      "qualification": "A direct impression addressed to Peter. The overlapping final word is unsuitable for an exact quotation. Retain Atkins’s hedged answer, prediction and subsequent refusal to endorse impossibility. The next challenge is from the host.",
+      "localReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-333/audio/check-1-result.json",
+        "sha256": "d47b058bddc6b09cd06cf702927a455f71bc0466702eb578f305a026054432df",
+        "bytes": 1465
+      }
+    }
+  ],
+  "sourceVerification": {
+    "method": "Verified source speech against the entire selection, then reconciled the single below-high trigger with the dedicated slower recording check and local transcription of the exchange. The controller preserved the clip and used the confirmed hearing, without replay or external transcription.",
+    "source": {
+      "path": ".assessment-cache/intake-hVCVt-dvVOc/speech-only.m4a",
+      "sha256": "403b13f67f2625858b5de40245ba5539541b49045f29d6086f2978bf0662da0f",
+      "bytes": 59622627
+    },
+    "integrityReview": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/caption-integrity-review.json",
+      "sha256": "38a0cf23709cc21c3b13b680381ebe75d50446517446a1a8524c430fd4911cf5",
+      "bytes": 16916
+    },
+    "moveReview": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/inventory-source-review.json",
+      "sha256": "b421d2eec1ac4b5b9261e0030116b190d26684450c9dae10fb076ea3973285dd",
+      "bytes": 28917
+    },
+    "coverage": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/listening-coverage.json",
+      "sha256": "b8d5419c53e129be4194ba4b114861b1dcf1048c928fe75cf755cb63e133d642",
+      "bytes": 13814
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-333/source/source-lock.json",
+      "sha256": "1c87403293df5208d857e0382aab1b6fe6189132c9ba4dcb8d53dbcf9bce65e4",
+      "bytes": 67964
+    }
+  },
+  "cost": {
+    "currency": "USD",
+    "directCostUsd": 0,
+    "knownSuccessfulCallCostUsd": 0,
+    "maximumPossibleTotalCostUsd": 0,
+    "paidAttempts": 0,
+    "paidRetries": 0
+  },
+  "audit": {
+    "requiredAttributionChecks": 1,
+    "completedAttributionChecks": 1,
+    "unresolvedAttributionChecks": 0,
+    "belowHighAttributionMoveIds": [
+      "ross-presses-con-falsifiability"
+    ],
+    "canonicalCaptionsUnchanged": true
+  }
+}

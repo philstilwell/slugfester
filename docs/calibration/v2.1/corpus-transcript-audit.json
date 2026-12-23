@@ -2,10 +2,10 @@
   "schemaVersion": "1.0",
   "workflowVersion": "Slugfester Reassessment Workflow v2.1",
   "auditAsOf": "2026-12-22",
-  "corpusDebates": 332,
-  "locallySavedTranscripts": 332,
+  "corpusDebates": 333,
+  "locallySavedTranscripts": 333,
   "unavailableTranscripts": 0,
-  "acquisitionRate": 1,
+  "acquisitionRate": 1.0,
   "storagePolicy": "Full transcripts and timestamped events remain in ignored local cache. This committed audit retains paths, metadata, and hashes but no full transcript text.",
   "paidFallbackPolicy": "If public captions are absent or materially inadequate, estimate paid transcription cost and obtain approval before invoking an API.",
   "entries": [
@@ -7432,6 +7432,29 @@
       "audioSourceUrl": null,
       "model": null,
       "scope": "We score only Jonathan Sheffield and Tom Jump, including their replies to audience questions. The host and questioners provide context only. We checked the automatic captions against the recording and excluded announcements, phone alerts, asides and unclear wording. Neither speaker loses points for a reply he had no chance to give."
+    },
+    {
+      "videoId": "hVCVt-dvVOc",
+      "track": {
+        "languageCode": "en",
+        "name": "English (auto-generated)",
+        "kind": "asr",
+        "isTranslatable": true
+      },
+      "extractionMethod": "YouTube public Innertube Android player captions; srv3 XML normalized locally",
+      "wordCount": 12056,
+      "eventCount": 1528,
+      "retrievedAt": "2026-12-22T23:45:51.882Z",
+      "transcriptSha256": "0484a3e02193aa92ceec68bf916afd2d8f84b3aebcc2e0779f61724ffad96623",
+      "normalizedEventsSha256": "01d90f24905b0da2e4f45aa22c40fce08f4648d8be2b40cfb2216a073886c66c",
+      "debateNumber": "333",
+      "debateId": "ross-atkins-laws-of-nature-2018",
+      "status": "available",
+      "transcriptStorage": ".assessment-cache/captions/hVCVt-dvVOc/transcript.txt",
+      "eventsStorage": ".assessment-cache/captions/hVCVt-dvVOc/events.json",
+      "audioSourceUrl": null,
+      "model": null,
+      "scope": "We score only Hugh Ross and Peter Atkins, including their answers to host Justin Brierley. His questions, examples and readings provide context only. We checked the automatic captions against the recording and excluded promotions, asides and unclear speech. Neither speaker gains or loses points for an interrupted answer or an unequal chance to reply."
     }
   ]
 }

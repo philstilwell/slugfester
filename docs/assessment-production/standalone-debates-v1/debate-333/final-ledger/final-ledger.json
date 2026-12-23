@@ -1,0 +1,2794 @@
+{
+  "schemaVersion": "1.0-standalone-resolved-final-ledger",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "fully-resolved-and-frozen-before-scoring",
+  "debateNumber": "333",
+  "debateId": "ross-atkins-laws-of-nature-2018",
+  "model": "5.6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "sourceManifest": "docs/assessment-production/standalone-debates-v1/debate-333/source/source-lock.json",
+  "evidenceLocks": {
+    "inventory": {
+      "sha256": "edd5ea11f85b11795721f5046e482286c6ff47482df5be2e4922cea965c435fb"
+    },
+    "passA": {
+      "sha256": "244d8bbd4fd6f134a1cdf90133756a7c8fef4d78c9fd3030813de99ae9816dc2"
+    },
+    "passB": {
+      "sha256": "53c8b6f3bfacec0512479bdfc2ffe37c921bd7f7ca0cd219e51e624f6884e815"
+    },
+    "disagreements": {
+      "sha256": "9ac29841dfbfc3f33c60400a33671e7e06070f596921b63fd17759bcca986517"
+    },
+    "adjudication": {
+      "sha256": "dcc60a2634dc1a689ad96d152861d33507cca2ae81c89119684a5e925bd90032"
+    },
+    "audio": {
+      "sha256": "7f9287b9300c362395fb82a96777da3566af463acaf0b2c0a577a627ecbf3e62"
+    }
+  },
+  "routes": [
+    {
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "bridges": [
+        {
+          "bridgeId": "pro-best-explanation",
+          "tier": "motion",
+          "description": "Show that a creator explains the origin and character of nature's laws better than non-theistic alternatives by connecting observed lawlike order to an independently motivated causal agent."
+        },
+        {
+          "bridgeId": "pro-causal-origin",
+          "tier": "central",
+          "description": "Establish that a beginning of spacetime calls for causal capability beyond cosmic time, with observable support from cosmological evidence rather than mere possibility."
+        },
+        {
+          "bridgeId": "pro-life-permitting-design",
+          "tier": "central",
+          "description": "Show that measured life-permitting values and their evidential trend are more expected under purposive design than under rival accounts."
+        },
+        {
+          "bridgeId": "pro-testable-worldview",
+          "tier": "subsidiary",
+          "description": "Give discriminating observations that could raise, lower, or falsify the theistic model instead of insulating it from evidence."
+        }
+      ]
+    },
+    {
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "bridges": [
+        {
+          "bridgeId": "con-no-needed-creator",
+          "tier": "motion",
+          "description": "Show that the laws can receive a simpler scientific account without adding a divine agent, while limiting the claim to the partial mechanism actually offered."
+        },
+        {
+          "bridgeId": "con-symmetry-conservation",
+          "tier": "central",
+          "description": "Connect preserved uniformity and symmetry to conservation laws through Noether's theorem and identify what empirical consequences would support that route."
+        },
+        {
+          "bridgeId": "con-timeless-causation-objection",
+          "tier": "central",
+          "description": "Show why ordinary temporal causation cannot simply be extended to the beginning of time, thereby blocking the proposed inference to a prior cause."
+        },
+        {
+          "bridgeId": "con-alternative-fine-tuning",
+          "tier": "subsidiary",
+          "description": "Offer non-design possibilities for life-permitting constants and state their uncertainties and potential evidential tests."
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "explanatory-method",
+      "title": "What counts as an explanation?",
+      "weightPercent": 15,
+      "rationale": "The debate first establishes whether simplicity, elegance, mechanism, and comparative evidence are appropriate standards for choosing between theistic and non-theistic accounts."
+    },
+    {
+      "sectionId": "spacetime-and-causation",
+      "title": "A beginning, time, and causation",
+      "weightPercent": 25,
+      "rationale": "Whether a beginning of spacetime supports a cause beyond it is a direct central route to the motion and receives sustained replies from both speakers."
+    },
+    {
+      "sectionId": "nothing-symmetry-and-laws",
+      "title": "Nothing, symmetry, and conservation laws",
+      "weightPercent": 25,
+      "rationale": "Atkins's principal constructive alternative derives conservation from preserved uniformity, while Ross challenges its evidential and conceptual basis."
+    },
+    {
+      "sectionId": "fine-tuning-and-alternatives",
+      "title": "Fine-tuning, life, and alternative universes",
+      "weightPercent": 25,
+      "rationale": "The life-permitting values are Ross's principal design evidence and Atkins supplies several distinct naturalistic alternatives and qualifications."
+    },
+    {
+      "sectionId": "testability-and-closing-standards",
+      "title": "Testability and closing standards",
+      "weightPercent": 10,
+      "rationale": "The closing exchange asks what evidence could change either worldview and therefore bears on whether their explanations are genuinely evidence-sensitive."
+    }
+  ],
+  "moves": [
+    {
+      "moveId": "atkins-simple-roots-with-complex-results",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "explanatory-method",
+      "moveKind": "constructive",
+      "claim": "Science seeks simple underlying seeds even when their consequences are extraordinarily complex.",
+      "warrant": "Atkins distinguishes simplicity at the root from simplicity in the resulting world and introduces indolence, anarchy, and ignorance as candidate generative principles.",
+      "inference": "A creator need not be added if simple non-guided principles can account for the laws.",
+      "sourceSpanSelectionRationale": "This is Atkins's complete opening construction of the three-principle account, ending before the host changes to God's explanatory status.",
+      "quoteEligibleExactSpans": [
+        "we scientists believe that it all Springs from simple seeds"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "The host hands the book's thesis to Atkins at event 161; Atkins sustains the first-person explanation through event 201.",
+      "audioVerificationReason": "No later audio check is required because the retained interval is continuously assigned to Atkins, while starred damaged clauses are not quoted.",
+      "importance": 3,
+      "importanceRationale": "This states the con side's main proposed route for explaining laws without guidance.",
+      "burdenContact": {
+        "bridgeId": "con-no-needed-creator",
+        "tier": "motion",
+        "rationale": "It directly proposes a non-guided explanatory basis for the laws."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 161,
+        "endEvent": 201,
+        "startMs": 375150,
+        "endMs": 505349,
+        "excerpt": "came from nothing well yeah I think there in the principal idea is that we scientists are humans of simplicity from complexity that we see this glorious world around us with you know the whole panoply of of fantastic things that we're surrounded by and they the wonder of but we scientists believe that it all Springs from simple seeds and what we try to do is to hack away at nature looking for those simple seeds and I once went to a lecture by a philosopher who said and I won't name him and who said that in his view the simplest explanation of the origin of the laws of nature was that God pushed every electron in the right direction all the time now this seemed to me to be a bit profligate in when it comes down to explanations so I set about wondering if there was a simpler explanation of the laws of nature laws like the conservation of energy that the amount of energy in the universe remains constant at certain value things like that and I identified three principles one is indolence hmm that you don't need to do anything at all the second is anarchy that you let anything go and hope to find a lure emerging emerging and the third is ignorance you don't know something but let's see what the consequences of ignorance are and what I do in this book is to show that these three principles of indolence anarchy and ignorance account for well let me claim all the laws of nature and so if you haven't got anything going on that is guided you don't need a guide"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-simple-roots-with-complex-results",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 76,
+              "rationale": "The distinction between simple roots and complex consequences is coherent, but naming three principles does not yet show how each generates the laws claimed."
+            },
+            "evidenceWarrant": {
+              "value": 58,
+              "rationale": "The move offers a program and one rejected electron-pushing example, but no worked derivation or comparative evidence for all laws appears in this span."
+            },
+            "responsiveness": {
+              "value": 80,
+              "rationale": "As an opening constructive it directly addresses the motion by proposing a non-guided route, though it need not answer a prior objection."
+            },
+            "relevanceBurden": {
+              "value": 78,
+              "rationale": "A naturalistic generative program materially advances the no-needed-creator burden, but the bridge from principles to the laws remains incomplete."
+            },
+            "precisionClarity": {
+              "value": 77,
+              "rationale": "The simple-root distinction and the three labels are understandable, though indolence, anarchy, and ignorance remain only briefly defined."
+            },
+            "calibrationCharity": {
+              "value": 66,
+              "rationale": "The qualified phrase “let me claim” softens the sweeping conclusion, yet claiming all laws outruns the support actually supplied here."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-simple-roots-with-complex-results",
+          "assessmentConfidence": "medium",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 76,
+              "rationale": "The simple-seed proposal is intelligible, but the three labels do not yet show how all laws follow."
+            },
+            "evidenceWarrant": {
+              "value": 62,
+              "rationale": "Atkins offers illustrative principles rather than a demonstrated derivation, so the warrant remains largely promissory."
+            },
+            "responsiveness": {
+              "value": 82,
+              "rationale": "As an opening constructive, it directly addresses whether unguided simplicity could explain natural laws."
+            },
+            "relevanceBurden": {
+              "value": 80,
+              "rationale": "The proposal directly advances the no-needed-creator burden, though it does not complete the mechanism."
+            },
+            "precisionClarity": {
+              "value": 78,
+              "rationale": "The contrast between simple roots and complex results is clear, while the three principles remain loosely defined."
+            },
+            "calibrationCharity": {
+              "value": 72,
+              "rationale": "His qualified “let me claim” tempers certainty, but claiming all laws substantially outruns the support presented."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 76,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 60,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 81,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 78,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 69,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-mechanism-not-divine-will",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "explanatory-method",
+      "moveKind": "constructive",
+      "claim": "Invoking divine will is unnecessary and evades the mechanistic answer science seeks.",
+      "warrant": "Atkins contrasts saying that God wills an event with identifying the mechanism by which it happens.",
+      "inference": "A divine label does not improve the explanation of the laws unless it supplies explanatory mechanism.",
+      "sourceSpanSelectionRationale": "This compact answer is the complete response to the host's question about why God is a bad explanation.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The host asks Atkins directly and the retained answer is entirely his voice.",
+      "audioVerificationReason": "The retained answer is clear Atkins speech; the starred interruption at event 207 supplies no evidence.",
+      "importance": 2,
+      "importanceRationale": "It states a recurring objection to the explanatory value of theism.",
+      "burdenContact": {
+        "bridgeId": "con-no-needed-creator",
+        "tier": "motion",
+        "rationale": "It argues that the divine hypothesis adds no needed mechanism."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 206,
+        "endEvent": 213,
+        "startMs": 512250,
+        "endMs": 540480,
+        "excerpt": "bad explanation well it's unnecessary unless it's a totally intellectually lazy explanation I mean it anyone who says that it's this happens because God wills it or God caused it and so on is actually evading the real answer the the real answer lies in a mechanism which only science can"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-mechanism-not-divine-will",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 78,
+              "rationale": "The contrast between a label and a mechanism is intelligible, but it assumes without argument that only mechanistic explanation can be genuine."
+            },
+            "evidenceWarrant": {
+              "value": 55,
+              "rationale": "No concrete defect in a particular theistic mechanism is evidenced here; the support is principally a methodological assertion about science."
+            },
+            "responsiveness": {
+              "value": 82,
+              "rationale": "The answer directly explains why Atkins finds divine will explanatorily inadequate, squarely meeting the host’s question and the live issue."
+            },
+            "relevanceBurden": {
+              "value": 76,
+              "rationale": "Requiring explanatory mechanism bears directly on whether adding a creator improves the account, while not itself supplying the rival mechanism."
+            },
+            "precisionClarity": {
+              "value": 82,
+              "rationale": "The contrast between divine willing and an explanatory mechanism is stated directly, with the scientific demand easy to reconstruct."
+            },
+            "calibrationCharity": {
+              "value": 60,
+              "rationale": "Calling the alternative intellectually lazy overstates what the short argument establishes and substitutes motive-laden description for comparison."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-mechanism-not-divine-will",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 79,
+              "rationale": "The distinction between naming divine will and supplying a mechanism is coherent, though it assumes mechanism is the decisive explanatory standard."
+            },
+            "evidenceWarrant": {
+              "value": 66,
+              "rationale": "The criticism is conceptually supported but gives no specific case showing that every divine explanation lacks mechanism."
+            },
+            "responsiveness": {
+              "value": 84,
+              "rationale": "It directly answers why Atkins regards God as a poor explanation and identifies the missing explanatory work."
+            },
+            "relevanceBurden": {
+              "value": 82,
+              "rationale": "The move materially supports the no-needed-creator route by challenging the added hypothesis's explanatory value."
+            },
+            "precisionClarity": {
+              "value": 84,
+              "rationale": "The mechanism-versus-label distinction is concise and readily recoverable from Atkins's answer."
+            },
+            "calibrationCharity": {
+              "value": 70,
+              "rationale": "Calling the alternative intellectually lazy overstates what follows from the limited methodological criticism."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 66,
+          "rationale": "The criticism is conceptually supported but gives no specific case showing that every divine explanation lacks mechanism.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Atkins supplies a coherent conceptual contrast between divine willing and a mechanism, but he gives no particular case establishing that every divine explanation lacks mechanism."
+        },
+        "responsiveness": {
+          "value": 83,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 83,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 60,
+          "rationale": "Calling the alternative intellectually lazy overstates what the short argument establishes and substitutes motive-laden description for comparison.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Calling the alternative intellectually lazy attributes an avoidable fault and overstates what the brief methodological contrast between a label and a mechanism establishes."
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-comparative-model-evidence",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "explanatory-method",
+      "moveKind": "reply",
+      "claim": "Competing explanations should be compared by their accumulating scientific support rather than dismissing one merely as unnecessary.",
+      "warrant": "Ross says science cannot prove models absolutely but can raise their probabilities as research continues.",
+      "inference": "Theism should be compared with the non-theistic model by their evidential trajectories.",
+      "sourceSpanSelectionRationale": "The span begins with Ross's direct answer to the host and includes his full comparative-model standard after the interrupted wife analogy; it does not claim that his earlier elegance discussion occurs here.",
+      "quoteEligibleExactSpans": [
+        "no model is ever complete"
+      ],
+      "attributionConfidence": "high",
+      "attributionRationale": "The host explicitly turns to Ross, and Ross's first-person methodological answer continues throughout the retained interval.",
+      "audioVerificationReason": "The source restriction identifies the interruption but confirms Ross's comparative-model passage; the exact candidate uses only a clear unstarred Ross clause.",
+      "importance": 3,
+      "importanceRationale": "This supplies the pro side's general evidential standard used throughout the debate.",
+      "burdenContact": {
+        "bridgeId": "pro-best-explanation",
+        "tier": "motion",
+        "rationale": "It defines how the competing explanations are to be judged."
+      },
+      "respondsToIds": [
+        "atkins-simple-roots-with-complex-results"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "atkins-simple-roots-with-complex-results",
+          "description": "Ross answers Atkins's case for dispensing with a guide by requiring the guided and unguided models to be compared through continuing evidential support rather than excluded by necessity alone."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 262,
+        "endEvent": 285,
+        "startMs": 656790,
+        "endMs": 715810,
+        "excerpt": "lazy well then what I see in your book is this idea God is not necessary but I could use that to discount everything for example I could say my wife of 40 years doesn't necessarily exist I can come up with a scenario no but no that's not so notice no let me finish here let's see let's say the end of that year yes yeah mainly that the way we need to proceed in science as we look at competing models and say okay which of these different models is gaining more support as we continue to do scientific research not whether or not we can find some way of discounting something because mean we can't prove anything absolutely in science what science does is show higher and higher probabilities for a particular model but no model is ever complete and so that's I think the way we need to proceed you've got a non-theistic model you got a theistic model as we continue to learn about nature which one is gaining the"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-comparative-model-evidence",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 84,
+              "rationale": "Comparing rival models by their changing evidential support is a sound methodological answer, with probabilities and incompleteness consistently integrated."
+            },
+            "evidenceWarrant": {
+              "value": 72,
+              "rationale": "Ross states a defensible scientific standard but supplies no model-specific evidence within this move to show which trajectory is stronger."
+            },
+            "responsiveness": {
+              "value": 83,
+              "rationale": "He directly resists dismissing theism as unnecessary by proposing comparative testing, though he does not yet answer Atkins’s simple-root mechanism."
+            },
+            "relevanceBurden": {
+              "value": 87,
+              "rationale": "The comparative standard is central to the best-explanation burden and appropriately avoids claiming absolute proof from science."
+            },
+            "precisionClarity": {
+              "value": 85,
+              "rationale": "The probability and incomplete-model qualifications make the comparative standard clear and keep absolute proof distinct from evidential support."
+            },
+            "calibrationCharity": {
+              "value": 82,
+              "rationale": "Ross fairly keeps both models in consideration and explicitly limits science to probabilities, avoiding claims of absolute proof or complete models."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-comparative-model-evidence",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 84,
+              "rationale": "Comparing rival models by their evidential trajectories is coherent and avoids treating mere possibility as refutation."
+            },
+            "evidenceWarrant": {
+              "value": 75,
+              "rationale": "Ross supplies a defensible scientific standard, though he does not provide the comparative evidence inside this move."
+            },
+            "responsiveness": {
+              "value": 86,
+              "rationale": "He directly counters dismissal based only on necessity by proposing an evidence-based comparison of both models."
+            },
+            "relevanceBurden": {
+              "value": 88,
+              "rationale": "The standard bears directly on the motion's best-explanation burden and frames how either account could prevail."
+            },
+            "precisionClarity": {
+              "value": 86,
+              "rationale": "The distinction between proof and rising probability is clear, stable, and appropriately scoped."
+            },
+            "calibrationCharity": {
+              "value": 82,
+              "rationale": "Ross acknowledges incomplete models and probabilistic support, making the methodological claim well calibrated."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 84,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 74,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 85,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 88,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 82,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-do-not-exclude-theism",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "explanatory-method",
+      "moveKind": "reply",
+      "claim": "Excluding divine agency in advance is as intellectually unhelpful as stopping scientific inquiry.",
+      "warrant": "Ross says both the God and no-God alternatives should be retained and tested against the direction of the evidence.",
+      "inference": "A fair explanatory comparison must keep the theistic model in contention.",
+      "sourceSpanSelectionRationale": "This is Ross's complete answer to the host's challenge about when creative intelligence may be inferred.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The host explicitly asks Ross at 356–359, and Ross answers continuously in the selected interval.",
+      "audioVerificationReason": "The selected words belong to Ross; the star marks caption overlap but the source restriction confirms the ownership of his answer.",
+      "importance": 2,
+      "importanceRationale": "It directly counters the claim that theism is an inquiry-stopping explanation.",
+      "burdenContact": {
+        "bridgeId": "pro-best-explanation",
+        "tier": "motion",
+        "rationale": "It defends the legitimacy of comparing the creator hypothesis."
+      },
+      "respondsToIds": [
+        "atkins-mechanism-not-divine-will"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "atkins-mechanism-not-divine-will",
+          "description": "Ross answers the charge of intellectual laziness by arguing that refusing to examine one alternative is itself methodologically lazy."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 360,
+        "endEvent": 367,
+        "startMs": 885770,
+        "endMs": 905360,
+        "excerpt": "divine intelligence in your view yeah I mean just a discount god I think is being scientifically lazy you need to look at both alternatives there's God behind it or you know God not behind it to just simply forget about one it I think it's intellectually lazy let's look at both and see which way the I"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-do-not-exclude-theism",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 79,
+              "rationale": "Keeping both alternatives open follows coherently from comparative inquiry, but openness alone does not establish equal initial plausibility."
+            },
+            "evidenceWarrant": {
+              "value": 59,
+              "rationale": "The move offers no discriminating observation for retaining theism; its support is a norm against excluding an option in advance."
+            },
+            "responsiveness": {
+              "value": 84,
+              "rationale": "It directly answers the charge that divine explanation stops inquiry by urging examination of both alternatives rather than abandonment."
+            },
+            "relevanceBurden": {
+              "value": 81,
+              "rationale": "The reply protects the legitimacy of the pro route, but it does not positively show that a creator is the better explanation."
+            },
+            "precisionClarity": {
+              "value": 83,
+              "rationale": "The two alternatives and the proposal to examine which receives stronger evidential support are plainly and consistently stated."
+            },
+            "calibrationCharity": {
+              "value": 65,
+              "rationale": "Labeling exclusion of God scientifically and intellectually lazy mirrors Atkins’s rhetoric and overstates what nonconsideration would prove."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-do-not-exclude-theism",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 78,
+              "rationale": "Keeping both alternatives open is coherent, but openness alone does not establish that theism is evidentially competitive."
+            },
+            "evidenceWarrant": {
+              "value": 62,
+              "rationale": "The move asserts fair comparison without offering evidence here that the creator model earns inclusion beyond possibility."
+            },
+            "responsiveness": {
+              "value": 86,
+              "rationale": "It directly answers the charge that invoking God halts inquiry by urging examination of both alternatives."
+            },
+            "relevanceBurden": {
+              "value": 82,
+              "rationale": "It protects the pro best-explanation route from prior exclusion, while not itself showing that route is superior."
+            },
+            "precisionClarity": {
+              "value": 82,
+              "rationale": "The two-alternative comparison is plainly stated, though “scientifically lazy” is more rhetorical than analytic."
+            },
+            "calibrationCharity": {
+              "value": 68,
+              "rationale": "Ross fairly requests comparison but mirrors Atkins's motive-laden laziness language and slightly overstates the methodological fault."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 61,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 85,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 82,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 83,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 67,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-spacetime-beginning-implies-beyond-time-cause",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "spacetime-and-causation",
+      "moveKind": "constructive",
+      "claim": "Strengthening spacetime theorems support a real beginning of space and time and therefore a causal agent beyond them.",
+      "warrant": "Ross cites a family of spacetime theorems that he says have become progressively more compelling over decades.",
+      "inference": "The cosmic beginning is evidence for causation with capability outside cosmic spacetime.",
+      "sourceSpanSelectionRationale": "The interval contains the complete theorem-to-cause inference and stops at Atkins's reply.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Ross begins after the host's long setup and maintains the theorem argument through event 458.",
+      "audioVerificationReason": "The source restriction confirms that the theorem-to-cause inference is Ross's own and excludes the damaged final words.",
+      "importance": 3,
+      "importanceRationale": "This is the pro side's central causal argument from cosmology.",
+      "burdenContact": {
+        "bridgeId": "pro-causal-origin",
+        "tier": "central",
+        "rationale": "It directly connects cosmological evidence to a cause beyond spacetime."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 450,
+        "endEvent": 458,
+        "startMs": 1108680,
+        "endMs": 1128510,
+        "excerpt": "well like the you know the space-time theorems there's now 30 different space-time theorems and what I notice over the past 40 years those theorems have become progressively more compelling that there really is a beginning of space and time and therefore a causal agent beyond space and time that raised everything I"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-spacetime-beginning-implies-beyond-time-cause",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 67,
+              "rationale": "The inference from a beginning of spacetime to a causal agent beyond it is intelligible but leaves the decisive timeless-causation bridge undefended."
+            },
+            "evidenceWarrant": {
+              "value": 66,
+              "rationale": "Ross cites a growing family of spacetime theorems and their trend, yet gives no theorem details or independent support for the agent inference."
+            },
+            "responsiveness": {
+              "value": 82,
+              "rationale": "As a constructive it directly addresses the causal-origin route and anticipates the central issue later challenged by Atkins."
+            },
+            "relevanceBurden": {
+              "value": 86,
+              "rationale": "A real spacetime beginning materially advances the pro causal burden, but beginning alone does not complete the agent conclusion."
+            },
+            "precisionClarity": {
+              "value": 78,
+              "rationale": "The empirical premise and conclusion are easy to reconstruct, though “causal agent” compresses several modal and personal steps."
+            },
+            "calibrationCharity": {
+              "value": 63,
+              "rationale": "The claimed strengthening is framed as Ross’s observation, but “therefore” assigns more certainty to agency than the stated evidence warrants."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-spacetime-beginning-implies-beyond-time-cause",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 68,
+              "rationale": "A beginning can motivate a causal question, but the move leaves the bridge from temporal beginning to a causal agent beyond time undefended."
+            },
+            "evidenceWarrant": {
+              "value": 72,
+              "rationale": "Ross cites a growing family of spacetime theorems, yet supplies little detail connecting their conclusions to agency."
+            },
+            "responsiveness": {
+              "value": 80,
+              "rationale": "The constructive directly addresses cosmic origin and anticipates the central causal issue in the motion."
+            },
+            "relevanceBurden": {
+              "value": 87,
+              "rationale": "This is central to the pro causal-origin burden, although the agent inference remains materially incomplete."
+            },
+            "precisionClarity": {
+              "value": 81,
+              "rationale": "The theorem-to-beginning-to-agent sequence is clear, with the nature of “beyond” left underspecified."
+            },
+            "calibrationCharity": {
+              "value": 65,
+              "rationale": "The confident agent conclusion exceeds what his stated beginning evidence alone establishes and gives alternatives little treatment."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 68,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 69,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 81,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 87,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 80,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 64,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-no-causation-without-time",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "spacetime-and-causation",
+      "moveKind": "reply",
+      "claim": "An apparent beginning of time does not imply it was caused, because causal ordering presupposes time.",
+      "warrant": "Atkins accepts the apparent beginning but argues that an event cannot precede another when temporal order does not yet exist.",
+      "inference": "Ordinary cause-and-effect cannot be extrapolated to the boundary where time begins.",
+      "sourceSpanSelectionRationale": "This includes Atkins's explicit agreement with an apparent beginning and his clear denial of causation without time, stopping before the crossed exchange at 465–471.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Atkins explicitly takes the floor by agreeing with only the first half of Ross's sentence and then states his own objection.",
+      "audioVerificationReason": "The source lock confirms Atkins's partial agreement and denial; no exact quotation is proposed from the mixed tail.",
+      "importance": 3,
+      "importanceRationale": "This is the con side's central reply to the cosmological causal inference.",
+      "burdenContact": {
+        "bridgeId": "con-timeless-causation-objection",
+        "tier": "central",
+        "rationale": "It states the temporal-order objection in its strongest form."
+      },
+      "respondsToIds": [
+        "ross-spacetime-beginning-implies-beyond-time-cause"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "ross-spacetime-beginning-implies-beyond-time-cause",
+          "description": "Atkins accepts the beginning premise while denying that causation can operate without prior temporal ordering."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 459,
+        "endEvent": 464,
+        "startMs": 1126860,
+        "endMs": 1147680,
+        "excerpt": "believe with the first half of that sentence I I agree that it looks as though there was a beginning of time which was but I don't believe that it was caused because you can't have a causal event unless you actually already"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-no-causation-without-time",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 83,
+              "rationale": "The temporal-order objection is internally coherent and targets the hidden premise that ordinary causation can apply where cosmic time is absent."
+            },
+            "evidenceWarrant": {
+              "value": 68,
+              "rationale": "Its warrant is a conceptual dependence of event ordering on time rather than empirical documentation, and that dependence is asserted more than defended."
+            },
+            "responsiveness": {
+              "value": 91,
+              "rationale": "Atkins grants the apparent beginning and attacks precisely Ross’s inference to a prior cause, engaging the strongest live step rather than denying the premise."
+            },
+            "relevanceBurden": {
+              "value": 89,
+              "rationale": "Blocking extrapolation of ordinary causation directly advances the con timeless-causation burden without requiring a full origin theory."
+            },
+            "precisionClarity": {
+              "value": 86,
+              "rationale": "The partial agreement and limited denial are sharply distinguishable, with stable scope focused on causation at time’s boundary."
+            },
+            "calibrationCharity": {
+              "value": 87,
+              "rationale": "The concession to an apparent beginning and restricted objection are proportionate; he does not claim to have explained the transition itself."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-no-causation-without-time",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 82,
+              "rationale": "The temporal-order objection is logically focused: ordinary preceding-event causation cannot simply operate before time."
+            },
+            "evidenceWarrant": {
+              "value": 69,
+              "rationale": "Atkins grounds the objection in the concept of causal ordering, though he does not establish that every possible causation must be temporal."
+            },
+            "responsiveness": {
+              "value": 91,
+              "rationale": "He accepts Ross's apparent-beginning premise and directly attacks the decisive inference from beginning to cause."
+            },
+            "relevanceBurden": {
+              "value": 90,
+              "rationale": "The reply squarely advances the timeless-causation objection and blocks Ross's stated route unless answered."
+            },
+            "precisionClarity": {
+              "value": 87,
+              "rationale": "The partial agreement and precise point of disagreement are clearly separated and easy to audit."
+            },
+            "calibrationCharity": {
+              "value": 84,
+              "rationale": "Atkins limits agreement to an apparent beginning and targets ordinary causation without claiming to disprove every divine model."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 83,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 69,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 91,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 90,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 87,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-independent-divine-temporality",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "spacetime-and-causation",
+      "moveKind": "reply",
+      "claim": "Cosmic time need not exhaust every possible kind of temporality; divine temporal capability could be independent of it.",
+      "warrant": "Ross says Atkins assumes time has one irreversible dimension and contrasts that assumption with a Christian account of God acting independently of cosmic time.",
+      "inference": "The absence of cosmic time does not by itself rule out causal agency.",
+      "sourceSpanSelectionRationale": "This is Ross's bounded response following the crossed handoff and ends before Atkins challenges the evidential basis.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The source restriction assigns this proposal to Ross after excluding the preceding overlap.",
+      "audioVerificationReason": "The source lock assigns the independent-temporality proposal to Ross; the starred tail supplies no evidence.",
+      "importance": 3,
+      "importanceRationale": "It directly answers the central objection that causation requires cosmic time.",
+      "burdenContact": {
+        "bridgeId": "pro-causal-origin",
+        "tier": "central",
+        "rationale": "It supplies the pro side's proposed way for a cause to transcend cosmic time."
+      },
+      "respondsToIds": [
+        "atkins-no-causation-without-time"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "atkins-no-causation-without-time",
+          "description": "Ross contests Atkins's assumption that all temporality is confined to the universe's one cosmic time dimension."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 471,
+        "endEvent": 477,
+        "startMs": 1160820,
+        "endMs": 1183500,
+        "excerpt": "before that was time you thought that in your book that Peter that you presumed that time and temporality constrained to one dimension that can't be stopped or reverse but the Christian perspective on this is that God has temporal capability independent of cosmic time and therefore"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-independent-divine-temporality",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 70,
+              "rationale": "A temporality independent of cosmic time can answer logical incompatibility, but its mere possibility does not establish that such divine capacity exists."
+            },
+            "evidenceWarrant": {
+              "value": 48,
+              "rationale": "The Christian perspective is asserted without observable support in this move, so the crucial independent-temporality premise remains speculative."
+            },
+            "responsiveness": {
+              "value": 82,
+              "rationale": "Ross directly contests Atkins’s assumption that all temporal ordering is cosmic, answering the live objection at its central premise."
+            },
+            "relevanceBurden": {
+              "value": 76,
+              "rationale": "The possibility keeps the causal-origin route open, but compatibility alone falls short of showing the creator explanation is best."
+            },
+            "precisionClarity": {
+              "value": 74,
+              "rationale": "The distinction between cosmic time and independent temporal capability is recoverable, though the nature of the latter is left undefined."
+            },
+            "calibrationCharity": {
+              "value": 63,
+              "rationale": "Ross accurately identifies an assumption to dispute, yet presents his worldview’s capacity as an answer without calibrating its evidential deficit."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-independent-divine-temporality",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 67,
+              "rationale": "Independent divine temporality makes agency compatible with no cosmic time, but compatibility does not establish probability or actuality."
+            },
+            "evidenceWarrant": {
+              "value": 48,
+              "rationale": "No evidence is offered for the proposed divine temporal capability, so the central rescuing premise remains speculative."
+            },
+            "responsiveness": {
+              "value": 84,
+              "rationale": "Ross directly answers Atkins by denying that cosmic time exhausts every possible temporal framework."
+            },
+            "relevanceBurden": {
+              "value": 78,
+              "rationale": "The possibility preserves the pro causal route from contradiction, but does not complete the required evidential bridge."
+            },
+            "precisionClarity": {
+              "value": 72,
+              "rationale": "The distinction between cosmic and divine time is understandable, though its structure and constraints are not developed."
+            },
+            "calibrationCharity": {
+              "value": 58,
+              "rationale": "Ross presents a specifically Christian capacity as an answer without acknowledging how conjectural it is in this exchange."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 69,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 48,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 83,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 77,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 73,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 61,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-science-can-approach-boundary-without-final-mechanism",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "spacetime-and-causation",
+      "moveKind": "reply",
+      "claim": "Science does not yet know the transition mechanism, but that ignorance does not put the boundary outside scientific thought.",
+      "warrant": "Atkins says scientists do not know the answer at present but are edging toward the beginning rather than abandoning inquiry.",
+      "inference": "Current ignorance does not license replacing continued scientific inquiry with a divine cause.",
+      "sourceSpanSelectionRationale": "This short interval gives Atkins's direct admission of present ignorance and his stated reason for continued inquiry without damaged later interruptions.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The host asks how the transition occurred, and Atkins answers about present scientific inquiry before the host's metaphysical-boundary follow-up.",
+      "audioVerificationReason": "The source restriction confirms Atkins's affirmation of continued inquiry here; no claim about his earlier book is assigned to this span.",
+      "importance": 2,
+      "importanceRationale": "It fairly limits the con claim and resists an argument from present ignorance.",
+      "burdenContact": {
+        "bridgeId": "con-timeless-causation-objection",
+        "tier": "central",
+        "rationale": "It explains why the lack of a present mechanism does not concede timeless causation."
+      },
+      "respondsToIds": [
+        "ross-independent-divine-temporality"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "ross-independent-divine-temporality",
+          "description": "Atkins does not accept the proposed divine temporal capacity and instead defends continued scientific approach to the boundary."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 512,
+        "endEvent": 517,
+        "startMs": 1269060,
+        "endMs": 1285740,
+        "excerpt": "explanation yes I am how how that occurred scientists don't know the right moment but scientists are edging back to the beginning of time and they're not going to give up now shrug their shoulders and say oh so isn't easy go-to"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-science-can-approach-boundary-without-final-mechanism",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 79,
+              "rationale": "Present ignorance is compatible with continued inquiry, and the conclusion properly resists treating lack of a mechanism as proof of divine causation."
+            },
+            "evidenceWarrant": {
+              "value": 58,
+              "rationale": "The only support offered is that scientists are edging backward toward the beginning; no concrete result or transition mechanism is supplied."
+            },
+            "responsiveness": {
+              "value": 83,
+              "rationale": "The answer directly rejects the suggestion that inability to explain the transition amounts to giving up, while not pretending to solve it."
+            },
+            "relevanceBurden": {
+              "value": 74,
+              "rationale": "It protects the con critical route from an ignorance inference, though it only modestly advances a positive account of the laws."
+            },
+            "precisionClarity": {
+              "value": 80,
+              "rationale": "The admission of current ignorance and commitment to inquiry are clear, with no confusion between present and eventual explanation."
+            },
+            "calibrationCharity": {
+              "value": 88,
+              "rationale": "Atkins explicitly says scientists do not know at present, a well-calibrated limitation that avoids claiming a completed naturalistic mechanism."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-science-can-approach-boundary-without-final-mechanism",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 80,
+              "rationale": "Present ignorance is consistently distinguished from the claim that scientific inquiry cannot approach the boundary."
+            },
+            "evidenceWarrant": {
+              "value": 66,
+              "rationale": "The warrant is the continuing direction of inquiry rather than a supplied transition mechanism, so support is limited but apt."
+            },
+            "responsiveness": {
+              "value": 86,
+              "rationale": "Atkins directly resists replacing an unknown mechanism with Ross's proposed divine temporal explanation."
+            },
+            "relevanceBurden": {
+              "value": 78,
+              "rationale": "The move supports the critical burden by withholding concession, though it does not itself explain the laws' origin."
+            },
+            "precisionClarity": {
+              "value": 84,
+              "rationale": "The admission of present ignorance and continued research are expressed with clear scope and modality."
+            },
+            "calibrationCharity": {
+              "value": 92,
+              "rationale": "Atkins explicitly concedes that scientists do not currently know, avoiding a false claim of completed explanation."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 80,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 62,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 85,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 76,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 82,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 90,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-uniformity-yields-conservation",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "nothing-symmetry-and-laws",
+      "moveKind": "constructive",
+      "claim": "If the uniformity of absolute nothing is preserved as spacetime emerges, Noether's theorem connects temporal symmetry to conservation of energy.",
+      "warrant": "Atkins describes an indolent transition preserving uniformity, then invokes Emmy Noether's link between symmetry and an unchanging conserved property.",
+      "inference": "A foundational law can arise from preserved symmetry without guided intervention.",
+      "sourceSpanSelectionRationale": "This is the complete core of Atkins's symmetry argument through his statement that uniform time yields conservation of energy, stopping before the first-law label begins at event 743.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Atkins resumes his own three-principle account after the host's setup and carries the Noether reasoning through the full interval.",
+      "audioVerificationReason": "The source restriction confirms Emmy Noether and separates Atkins's symmetry reasoning from the subsequent first-law label.",
+      "importance": 3,
+      "importanceRationale": "This is the con side's most developed positive account of the origin of a law.",
+      "burdenContact": {
+        "bridgeId": "con-symmetry-conservation",
+        "tier": "central",
+        "rationale": "It explicitly links a proposed primordial symmetry to a conservation law."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 719,
+        "endEvent": 742,
+        "startMs": 1774889,
+        "endMs": 1860060,
+        "excerpt": "much happens means that when absolutely nothing rolled over into being something the properties of absolutely nothing were preserved okay okay so that is the indolence part of okay now there are very clever mathematical theorems due to the mathematician Emmy Noether who shows that whenever you have a symmetry in this case the ument uniformity of absolutely nothing mmm then you have what's called a conservation law that is a statement that a particular property is unchanging and unchanging for all time so my view is that when absolutely nothing rolled over into being something we can talk about that more in the moment it preserved the uniformity of of absolutely nothing and so when we've actually got space-time space-time this is before the Big Bang inherits the uniformity of absolutely nothing okay now if you have uniform time then according to this theorem by any nota you have the conservation of energy so"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-uniformity-yields-conservation",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 73,
+              "rationale": "The Noether symmetry-to-conservation step is intelligible, but the prior transition from absolute nothing to preserved uniformity is assumed rather than derived."
+            },
+            "evidenceWarrant": {
+              "value": 62,
+              "rationale": "A named mathematical theorem supports the symmetry consequence, while the crucial claim that nothing has preservable uniformity lacks independent evidence."
+            },
+            "responsiveness": {
+              "value": 86,
+              "rationale": "This positive mechanism directly addresses the demand for an unguided origin of a law and supplies more than a merely critical response."
+            },
+            "relevanceBurden": {
+              "value": 88,
+              "rationale": "Connecting a proposed primordial symmetry to conservation strongly advances the central con burden, though it does not establish the transition premise."
+            },
+            "precisionClarity": {
+              "value": 76,
+              "rationale": "The role of temporal uniformity and conservation is fairly clear, but the proposed transition from nothing to inherited properties remains conceptually obscure."
+            },
+            "calibrationCharity": {
+              "value": 63,
+              "rationale": "Atkins labels this as his view, yet speaks too confidently of inherited uniformity despite later acknowledging substantial conceptual problems."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-uniformity-yields-conservation",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 74,
+              "rationale": "The Noether connection is intelligible, but the move assumes without derivation that absolute nothing has uniformity that spacetime inherits."
+            },
+            "evidenceWarrant": {
+              "value": 67,
+              "rationale": "Noether's theorem supplies a real warrant within the account, while the preservation premise remains speculative and unsupported."
+            },
+            "responsiveness": {
+              "value": 82,
+              "rationale": "As a constructive, it directly supplies the mechanism-like route Atkins promised for a foundational law."
+            },
+            "relevanceBurden": {
+              "value": 88,
+              "rationale": "The move centrally advances symmetry-conservation, though it does not yet establish the transition from nothing."
+            },
+            "precisionClarity": {
+              "value": 80,
+              "rationale": "Atkins clearly identifies preserved uniformity, Noether's theorem, and conservation, while the proposed transition itself remains conceptually underspecified."
+            },
+            "calibrationCharity": {
+              "value": 64,
+              "rationale": "Atkins presents this as his view, but the confidence placed in preservation exceeds his acknowledged unresolved problems."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 74,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 65,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 84,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 88,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 78,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 64,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-nothing-account-is-speculative",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "nothing-symmetry-and-laws",
+      "moveKind": "reply",
+      "claim": "Ross interprets Atkins as assigning productive properties to nothing or to laws and objects that no observation shows nothing producing something.",
+      "warrant": "Ross explicitly frames the causation attribution as his reading of Atkins, then asks for observational or experimental grounding instead of speculation.",
+      "inference": "On Ross's interpretation, the symmetry account has not yet earned preference over the creator explanation.",
+      "sourceSpanSelectionRationale": "The span starts after Atkins's audible denials around 780–782 and retains Ross's own interpretation and evidential objection through observation and experiment.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Ross owns this explicitly interpretive objection in the retained R interval; Atkins's audible denials immediately before it are excluded from the selected boundary.",
+      "audioVerificationReason": "The source lock requires treating causation-to-nothing only as Ross's interpretation, which the claim and warrant now state explicitly.",
+      "importance": 3,
+      "importanceRationale": "This is the principal pro reply to the con side's positive origin account.",
+      "burdenContact": {
+        "bridgeId": "pro-best-explanation",
+        "tier": "motion",
+        "rationale": "It challenges whether the rival account has empirical support sufficient to be the better explanation."
+      },
+      "respondsToIds": [
+        "atkins-uniformity-yields-conservation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "atkins-uniformity-yields-conservation",
+          "description": "Ross argues that the proposed preservation of properties from nothing remains speculation rather than observed production."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 783,
+        "endEvent": 795,
+        "startMs": 1950510,
+        "endMs": 1979040,
+        "excerpt": "you're attributing rather than tripping causality to a creator you're saying that the laws have this property or nothing has this property and I say where do we have evidence that nothing produces something I mean it's speculation and you admit that your book that it is all speculation and I'm saying well really the way we got to go with our philosophical worldviews is base it on what we can actually learn through observations and experiments and so I"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-nothing-account-is-speculative",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 76,
+              "rationale": "Demanding observation before preferring a speculative production account is coherent, although Ross’s interpretation that nothing causes something is disputed by Atkins."
+            },
+            "evidenceWarrant": {
+              "value": 70,
+              "rationale": "The evidential challenge is apt because the preservation premise lacks observation, but Ross provides no positive creator evidence in this particular reply."
+            },
+            "responsiveness": {
+              "value": 85,
+              "rationale": "Ross directly challenges the weakest empirical bridge in Atkins’s symmetry account, while explicitly presenting the causation attribution as his interpretation."
+            },
+            "relevanceBurden": {
+              "value": 84,
+              "rationale": "Exposing speculation in the main rival materially supports comparative assessment, but defeating that bridge would not by itself establish a creator."
+            },
+            "precisionClarity": {
+              "value": 79,
+              "rationale": "The distinction between speculation and observational grounding is clear, though “nothing produces something” compresses Atkins’s more qualified proposal."
+            },
+            "calibrationCharity": {
+              "value": 72,
+              "rationale": "Ross acknowledges that he too has speculations, which improves calibration, but his causal reconstruction risks weakening Atkins’s stated preservation view."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-nothing-account-is-speculative",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 78,
+              "rationale": "Ross coherently distinguishes an asserted productive property of nothing from an empirically established explanation."
+            },
+            "evidenceWarrant": {
+              "value": 74,
+              "rationale": "He appropriately asks for observation or experiment, although his framing remains his interpretation after Atkins's denials."
+            },
+            "responsiveness": {
+              "value": 88,
+              "rationale": "The reply attacks the central unsupported preservation premise rather than a peripheral detail of Atkins's account."
+            },
+            "relevanceBurden": {
+              "value": 87,
+              "rationale": "It materially challenges whether the rival can satisfy the best-explanation burden on the evidence presented."
+            },
+            "precisionClarity": {
+              "value": 83,
+              "rationale": "Ross marks the attribution as his reading and states the evidential objection clearly enough to audit."
+            },
+            "calibrationCharity": {
+              "value": 75,
+              "rationale": "He acknowledges having speculations too, but still risks weakening Atkins's position by describing it as productive causation."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 77,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 72,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 87,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 81,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 74,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-zero-net-charge-separation",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "nothing-symmetry-and-laws",
+      "moveKind": "reply",
+      "claim": "The universe's zero net electric charge suggests that creation involved separation into opposite charges rather than creation of charge from scratch.",
+      "warrant": "Atkins notes positive and negative charges, argues their total must be extremely balanced, and treats their opposition as a preserved zero.",
+      "inference": "Apparent something can retain a nothing-like total through separation into opposites, offering a simpler target for future science.",
+      "sourceSpanSelectionRationale": "The full interval is required to preserve the empirical net-charge premise, the separation proposal, and Atkins's explicit limitation that it is a future scientific explanation rather than a completed mechanism.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "After a brief host prompt, Atkins introduces electric charge as his own example and sustains it to the future-science conclusion.",
+      "audioVerificationReason": "The source restriction confirms the zero-NET-charge argument and identifies garbled wording that is not used.",
+      "importance": 3,
+      "importanceRationale": "It gives the con theory a concrete observational illustration.",
+      "burdenContact": {
+        "bridgeId": "con-symmetry-conservation",
+        "tier": "central",
+        "rationale": "It supplies an observable zero-balance example of preserved symmetry."
+      },
+      "respondsToIds": [
+        "ross-nothing-account-is-speculative"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "ross-nothing-account-is-speculative",
+          "description": "Atkins answers the demand for observation with net-charge balance as empirical evidence relevant to his preservation proposal."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 844,
+        "endEvent": 880,
+        "startMs": 2103240,
+        "endMs": 2213120,
+        "excerpt": "an example a simple example electric charge yes there are positive charges yes there are negative charges presumably when there was absolutely nothing there was no charge so what we've got to do is to account for how electric charge was created in because we know of a observationally that there are positive and negative charges but what we also know observationally from astrophysics is that the net charge the total charge of the universe is zero we if there was an imbalance of positive and negative charges so strong as the electromagnetic force that it would blast the universe apart before gravity had a dime to her to to keep it all together so we knew also that not only as their positive charge and negative charge we know that there is exactly the same amount of positive charge and as there is of negative charge so what happened at the creation was not the creation of charge but the separation of no charge into is not positive or negative yeah so I think I think that the more you look at the properties of the universe you find that there is the opposite yes so that what when absolutely nothing rolled over into apparently being something what it really did was to roll over ring being nothing into its two opposites now I think that that is a much simpler thing for science in the future to explain than saying this was created and that was created"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-zero-net-charge-separation",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 77,
+              "rationale": "A zero net total can coherently illustrate separation into opposites, but it does not by itself entail that charge originated through that process."
+            },
+            "evidenceWarrant": {
+              "value": 73,
+              "rationale": "The observed balance and force comparison provide a concrete empirical foothold, while exact balance and the creation narrative remain under-supported claims."
+            },
+            "responsiveness": {
+              "value": 88,
+              "rationale": "Atkins directly answers Ross’s request for observation with a relevant charge example and labels the remaining work as future scientific explanation."
+            },
+            "relevanceBurden": {
+              "value": 84,
+              "rationale": "The example materially supports preserved zero-balance, though it illustrates one property rather than completing the origin of laws generally."
+            },
+            "precisionClarity": {
+              "value": 78,
+              "rationale": "Positive, negative, and net charge are distinguished well; the shift from balance to absolute nothing remains conceptually compressed."
+            },
+            "calibrationCharity": {
+              "value": 80,
+              "rationale": "The future-science limitation is appropriately cautious, and the proposal is presented as simpler to explain rather than as a finished mechanism."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-zero-net-charge-separation",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 72,
+              "rationale": "A zero total can motivate separation into opposites, but numerical balance alone does not entail that separation was the origin process."
+            },
+            "evidenceWarrant": {
+              "value": 79,
+              "rationale": "Atkins supplies a concrete observational premise about net charge and connects it to a testable physical constraint."
+            },
+            "responsiveness": {
+              "value": 90,
+              "rationale": "The example directly answers Ross's demand for observational contact rather than merely repeating the abstract proposal."
+            },
+            "relevanceBurden": {
+              "value": 85,
+              "rationale": "It materially advances the symmetry route as an illustration, while remaining short of a completed origin mechanism."
+            },
+            "precisionClarity": {
+              "value": 82,
+              "rationale": "The difference between net zero and positive and negative components is clearly developed despite speculative transition language."
+            },
+            "calibrationCharity": {
+              "value": 78,
+              "rationale": "Atkins expressly calls this a simpler target for future science, appropriately limiting it rather than claiming completion."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 75,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 76,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 89,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 85,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 80,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-zero-balance-is-not-absence",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "nothing-symmetry-and-laws",
+      "moveKind": "reply",
+      "claim": "Opposite quantities summing to zero do not amount to absolute nothing.",
+      "warrant": "Ross compares equal assets and debts, which cancel numerically but remain real.",
+      "inference": "A balanced total cannot by itself explain the ontological origin of the real components.",
+      "sourceSpanSelectionRationale": "This retained Ross interval contains the complete assets-and-debts distinction and stops before Atkins and the host intervene.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Ross responds immediately to Atkins's experimental-evidence claim and continues after a brief interruption; the retained interval identifies his voice.",
+      "audioVerificationReason": "The source restriction confirms the assets-and-debt distinction; no later asymmetry example is assigned to this interval.",
+      "importance": 3,
+      "importanceRationale": "It attacks the central inference from numerical zero to absolute absence.",
+      "burdenContact": {
+        "bridgeId": "pro-best-explanation",
+        "tier": "motion",
+        "rationale": "It argues that the naturalistic illustration does not explain the existence of its components."
+      },
+      "respondsToIds": [
+        "atkins-zero-net-charge-separation"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "atkins-zero-net-charge-separation",
+          "description": "Ross distinguishes a zero numerical balance from nonexistence by arguing that the offsetting assets and debts remain real."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 883,
+        "endEvent": 893,
+        "startMs": 2215910,
+        "endMs": 2241880,
+        "excerpt": "if you've got ante nothing and you know ante particles and particles yeah and they almost balance one another out and it's just like having a bank account I gotta have ten dollars of debt and ten dollars of assets they cancel it to nothing but guess what that's not nothing the debt is real the assets are real and we talk about everything being completely balanced I don't think so I"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-zero-balance-is-not-absence",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 90,
+              "rationale": "The assets-and-debts analogy validly distinguishes a zero sum from absence of the offsetting components, directly exposing the equivocation at issue."
+            },
+            "evidenceWarrant": {
+              "value": 78,
+              "rationale": "The everyday analogy is sufficient for the logical distinction, though it does not independently explain where physical charges originate."
+            },
+            "responsiveness": {
+              "value": 94,
+              "rationale": "Ross addresses the precise inference from net zero to nothing rather than disputing the observational balance itself."
+            },
+            "relevanceBurden": {
+              "value": 87,
+              "rationale": "Defeating the zero-total-to-absence step significantly limits Atkins’s illustration, while leaving the broader symmetry account still open."
+            },
+            "precisionClarity": {
+              "value": 92,
+              "rationale": "The numerical cancellation and ontological existence distinction is concise, stable, and unusually easy to audit."
+            },
+            "calibrationCharity": {
+              "value": 86,
+              "rationale": "Ross confines the point to the inadequacy of calling balanced real items nothing and does not overclaim that the analogy establishes design."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-zero-balance-is-not-absence",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 92,
+              "rationale": "The assets-and-debts analogy validly shows that quantities cancelling numerically need not be nonexistent."
+            },
+            "evidenceWarrant": {
+              "value": 78,
+              "rationale": "The familiar example strongly warrants the conceptual distinction, though it does not refute every separation mechanism."
+            },
+            "responsiveness": {
+              "value": 94,
+              "rationale": "Ross directly targets Atkins's inference from zero net charge toward a nothing-like original condition."
+            },
+            "relevanceBurden": {
+              "value": 89,
+              "rationale": "The distinction decisively limits what the zero-balance example can establish about ontological origin."
+            },
+            "precisionClarity": {
+              "value": 91,
+              "rationale": "The analogy sharply distinguishes a zero numerical balance from the continued reality of both offsetting components."
+            },
+            "calibrationCharity": {
+              "value": 86,
+              "rationale": "Ross targets what a zero net total can establish about absence while later leaving open whether increasingly precise measurement could reveal imbalance."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 91,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 78,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 94,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 88,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 92,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-fine-tuning-design-inference",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "fine-tuning-and-alternatives",
+      "moveKind": "constructive",
+      "claim": "The extreme and strengthening fine-tuning of cosmic conditions for technologically capable life points to a designer with capacities beyond human engineering.",
+      "warrant": "Ross claims measured density parameters require precision around one part in ten to the 122nd power and compares that with human fine-tuned design, adding that requirements grow for complex observers.",
+      "inference": "Life-permitting values are more plausibly the product of purposive intelligence than unguided selection.",
+      "sourceSpanSelectionRationale": "The interval preserves Ross's numerical claim, explicit analogy argument, distinction between bacteria and humans, and evidential-trend conclusion as one complete design inference.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The host requests Ross's example, and Ross supplies the entire fine-tuning case in his own voice.",
+      "audioVerificationReason": "The source restriction corrects the exponent and confirms these are Ross's claims; damaged numerical caption wording is not used.",
+      "importance": 3,
+      "importanceRationale": "This is the pro side's principal empirical design argument.",
+      "burdenContact": {
+        "bridgeId": "pro-life-permitting-design",
+        "tier": "central",
+        "rationale": "It directly uses life-permitting values to infer superior intelligent design."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 998,
+        "endEvent": 1030,
+        "startMs": 2481439,
+        "endMs": 2563040,
+        "excerpt": "straight example to have life possible in the universe a universe has to have a certain cosmic mass density a TAS have a certain space energy density and we can measure how fine-tuned it must be in order for there be any possibility of life anywhere in the universe and it's at a level of one part in 10 to the 120 second power and that far exceeds the best example of human engineering fine-tune design by about a factor of 10 to the 97 times which means the one that was responsible for that fine-tuning design must be more intelligent more knowledgeable more creative and powerful than we human beings I mean fine tunings basic the analogy argument you know we compare our capability for fine-tuned design what we see in the universe to make our existence possible the other point we make is it looks like the fine-tuning evidence is much more persuasive if you want humans comparative you want a bacterium hmm and particularly if you want a lot of humans on a planet with the technology where they can discover the great philosophical truths that lie behind the universe that's where we see the greatest exponentiation of the fine-tuning evidence and the fact that every month the fine-tuning evidence gets stronger than it was the month"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-fine-tuning-design-inference",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 72,
+              "rationale": "The analogy from human tuning to cosmic design is intelligible, but the probability comparison and inference to a personal designer contain major unstated bridges."
+            },
+            "evidenceWarrant": {
+              "value": 69,
+              "rationale": "Ross supplies highly specific claimed precision and an evidential trend, yet does not document the measures or compare selection and necessity alternatives here."
+            },
+            "responsiveness": {
+              "value": 86,
+              "rationale": "As the central pro constructive it squarely addresses whether life-permitting values favor purposive explanation under the motion."
+            },
+            "relevanceBurden": {
+              "value": 90,
+              "rationale": "The move directly advances the life-permitting-design burden with a claimed discriminating observation, though it does not complete comparative likelihoods."
+            },
+            "precisionClarity": {
+              "value": 79,
+              "rationale": "The numerical claims, target of technologically capable life, and analogy are clear, despite compressed transitions from precision to agency."
+            },
+            "calibrationCharity": {
+              "value": 61,
+              "rationale": "The move treats strengthening fine-tuning as strongly design-indicative and infers superior capacities with greater confidence than its analogy alone supports."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-fine-tuning-design-inference",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 72,
+              "rationale": "The analogy from human tuning to cosmic design is intelligible, but the probabilistic bridge and rival expectations remain implicit."
+            },
+            "evidenceWarrant": {
+              "value": 70,
+              "rationale": "Ross gives specific numerical claims and an evidential trend, yet neither is documented or comparatively defended in the exchange."
+            },
+            "responsiveness": {
+              "value": 83,
+              "rationale": "As a constructive, it directly presents the pro side's principal evidence for purposive design."
+            },
+            "relevanceBurden": {
+              "value": 91,
+              "rationale": "The move squarely advances the life-permitting-design burden and connects it to a capable designer."
+            },
+            "precisionClarity": {
+              "value": 79,
+              "rationale": "The quantities, comparison, and life target are understandable, though the relevant probability space is unspecified."
+            },
+            "calibrationCharity": {
+              "value": 60,
+              "rationale": "The confident designer conclusion and monthly-strengthening claim exceed the comparative support actually developed here."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 72,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 70,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 85,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 91,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 61,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-life-not-obviously-privileged",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "fine-tuning-and-alternatives",
+      "moveKind": "reply",
+      "claim": "Atkins briefly repeats that the universe contains more rock than life, then suggests that different constants might support unfamiliar chemistry.",
+      "warrant": "He says other constants alter elemental properties and speculates that aluminium or silicon might play carbon's role.",
+      "inference": "This raises the possibility that current carbon chemistry is not the only life-supporting arrangement.",
+      "sourceSpanSelectionRationale": "This retained Atkins interval includes the brief rock continuation and his speculative alternative-chemistry example, ending before the mixed transition in which he changes to further objections.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "The host turns the fine-tuning challenge to Atkins, who explicitly says he will unpick it and develops these objections.",
+      "audioVerificationReason": "The source restriction identifies the rock remark as partly playful and the alternative chemistry as hypothetical; the move makes no stronger claim.",
+      "importance": 2,
+      "importanceRationale": "It questions the design argument's assumption that life is the target needing explanation.",
+      "burdenContact": {
+        "bridgeId": "con-alternative-fine-tuning",
+        "tier": "subsidiary",
+        "rationale": "It offers alternative interpretations of life-permitting values."
+      },
+      "respondsToIds": [
+        "ross-fine-tuning-design-inference"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "ross-fine-tuning-design-inference",
+          "description": "Atkins challenges the inference from precise values to a life-directed purpose by questioning both chemistry assumptions and life's privileged status."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 1080,
+        "endEvent": 1091,
+        "startMs": 2677670,
+        "endMs": 2715740,
+        "excerpt": "yes Aryan so God favors rock again than life yes secondly we're basing our views on the the kind of chemistry that we're familiar with and different fundamental constants also lead to different properties of the elements so maybe a slightly different choice of fundamental constants would mean that say aluminium or silicon it would play the role of of carbon much more satisfactorily than carbon current currently does with no"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-life-not-obviously-privileged",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 70,
+              "rationale": "Alternative chemistry is logically possible and abundant rock questions target selection, but neither point establishes that other constants support life."
+            },
+            "evidenceWarrant": {
+              "value": 47,
+              "rationale": "No evidence is given that aluminium or silicon could replace carbon, and the rock remark supplies weak support against a universe where matter enables life."
+            },
+            "responsiveness": {
+              "value": 75,
+              "rationale": "The move engages life-directed fine tuning, though the speculative chemistry does more work than the partly playful rock continuation."
+            },
+            "relevanceBurden": {
+              "value": 70,
+              "rationale": "It raises a relevant rival possibility but only modestly advances the alternative-fine-tuning burden without likelihoods or tests."
+            },
+            "precisionClarity": {
+              "value": 71,
+              "rationale": "The hypothetical modality is visible, but “different constants” and “life” are not specified enough to evaluate the proposed chemistry."
+            },
+            "calibrationCharity": {
+              "value": 72,
+              "rationale": "Atkins appropriately says maybe, yet the earlier rock framing risks caricaturing design by ignoring instrumental matter until Ross’s reply."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-life-not-obviously-privileged",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 68,
+              "rationale": "Alternative chemistry is logically possible, but mere possibility does little to reduce the force of the observed fine-tuning claim."
+            },
+            "evidenceWarrant": {
+              "value": 55,
+              "rationale": "The aluminium-or-silicon suggestion is openly speculative and lacks evidence that such chemistry supports life."
+            },
+            "responsiveness": {
+              "value": 78,
+              "rationale": "It engages Ross's assumption about familiar life, though the brief rock remark only partly answers his design inference."
+            },
+            "relevanceBurden": {
+              "value": 70,
+              "rationale": "The move raises a relevant alternative but remains subsidiary and does not discharge the con's main explanatory burden."
+            },
+            "precisionClarity": {
+              "value": 76,
+              "rationale": "The hypothetical scope is reasonably clear, even though the rock and chemistry points are compressed together."
+            },
+            "calibrationCharity": {
+              "value": 81,
+              "rationale": "Atkins marks the chemistry proposal as a possibility and does not present it as an established alternative."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 69,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 51,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 77,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 70,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 74,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 72,
+          "rationale": "Atkins appropriately says maybe, yet the earlier rock framing risks caricaturing design by ignoring instrumental matter until Ross’s reply.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "The alternative-chemistry claim is explicitly only a possibility, but the playful rock framing weakens charity by initially overlooking matter's possible instrumental role for life."
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-conditional-many-universes",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "fine-tuning-and-alternatives",
+      "moveKind": "reply",
+      "claim": "If there are enormously many universes with varied conditions, it is unsurprising that at least one is life-permitting.",
+      "warrant": "Atkins conditionally supposes a vast ensemble and notes that at least one member would then have the observed constants.",
+      "inference": "Selection among many universes is a possible non-design explanation of apparent fine-tuning, not a demonstrated one.",
+      "sourceSpanSelectionRationale": "This single retained Atkins interval contains the conditional ensemble setup and selection consequence, ending before the host's lottery shorthand.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Atkins explicitly introduces the possibility and maintains conditional language throughout.",
+      "audioVerificationReason": "The source lock warns not to treat this possibility as proof or actual infinity; the claim preserves those limits.",
+      "importance": 3,
+      "importanceRationale": "This is the main con alternative to a design inference from fine-tuning.",
+      "burdenContact": {
+        "bridgeId": "con-alternative-fine-tuning",
+        "tier": "subsidiary",
+        "rationale": "It offers a selection effect as a rival explanation while exposing its testability problem."
+      },
+      "respondsToIds": [
+        "ross-fine-tuning-design-inference"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "ross-fine-tuning-design-inference",
+          "description": "Atkins proposes that a sufficiently large ensemble could make a life-permitting member unsurprising without purposive selection."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 1099,
+        "endEvent": 1107,
+        "startMs": 2733710,
+        "endMs": 2762480,
+        "excerpt": "hypothesis yeah you have to be careful with that term but let's call it multi because there are quantum mechanical illusions there as well which I don't want to go into but suppose there are trillions and trillions in fact ten to the thousand rays the forty trillion and universes then it's not surprising that at least one of them has got this"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-conditional-many-universes",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 82,
+              "rationale": "Conditional on sufficiently varied universes, observing at least one life-permitting member is coherent, but the needed distribution is not supplied."
+            },
+            "evidenceWarrant": {
+              "value": 51,
+              "rationale": "The ensemble is explicitly supposed rather than evidenced, and no variation measure or empirical test is offered inside this selected move."
+            },
+            "responsiveness": {
+              "value": 85,
+              "rationale": "It directly presents a non-design alternative to Ross’s fine-tuning inference at the relevant probabilistic point."
+            },
+            "relevanceBurden": {
+              "value": 80,
+              "rationale": "The selection effect materially advances the subsidiary alternative burden, while its hypothetical status prevents completion of the route."
+            },
+            "precisionClarity": {
+              "value": 84,
+              "rationale": "The conditional structure and limited conclusion are clear, with no claim of proof, actual infinity, or a specific multiverse mechanism."
+            },
+            "calibrationCharity": {
+              "value": 91,
+              "rationale": "Atkins carefully marks the proposal as a supposition and avoids claiming demonstration, making confidence appropriately proportional to the evidence."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-conditional-many-universes",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 80,
+              "rationale": "Given a sufficiently varied ensemble, selection makes a life-permitting member unsurprising; the conditional inference is coherent."
+            },
+            "evidenceWarrant": {
+              "value": 58,
+              "rationale": "The ensemble is supposed rather than evidenced here, so the proposal's empirical warrant remains weak."
+            },
+            "responsiveness": {
+              "value": 86,
+              "rationale": "It directly supplies a rival explanation to Ross's inference from fine-tuning to purposive selection."
+            },
+            "relevanceBurden": {
+              "value": 82,
+              "rationale": "The possibility materially contests design but cannot complete the alternative-fine-tuning burden without ensemble support."
+            },
+            "precisionClarity": {
+              "value": 87,
+              "rationale": "Atkins consistently uses conditional language and avoids claiming proof or actual infinity in the selected span."
+            },
+            "calibrationCharity": {
+              "value": 90,
+              "rationale": "The uncertainty and conditional status are explicit, making the proposal notably well calibrated despite weak evidence."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 81,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 55,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 81,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 91,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-rock-required-and-multiverse-still-causal",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "fine-tuning-and-alternatives",
+      "moveKind": "reply",
+      "claim": "Much nonliving matter is required for life under these laws, and multiverse models do not remove the causal-origin question.",
+      "warrant": "Ross says the universe's size and matter content must be tuned for life and asserts that multiverse models remain subject to spacetime theorems.",
+      "inference": "Neither abundant rock nor an ensemble dissolves the design and causal burdens.",
+      "sourceSpanSelectionRationale": "This is Ross's complete paired response to Atkins's rock and multiverse points, ending before Atkins's God comparison.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Ross takes the floor after the host groups Atkins's objections and directly addresses both in sequence.",
+      "audioVerificationReason": "The source restriction confirms that 'light' means life and warns against the later Susskind attribution, which is not used as warrant here.",
+      "importance": 3,
+      "importanceRationale": "It directly replies to both major con alternatives in the section.",
+      "burdenContact": {
+        "bridgeId": "pro-life-permitting-design",
+        "tier": "central",
+        "rationale": "It defends interpreting the whole material setting as part of life-permitting fine-tuning."
+      },
+      "respondsToIds": [
+        "atkins-life-not-obviously-privileged",
+        "atkins-conditional-many-universes"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "atkins-life-not-obviously-privileged",
+          "description": "Ross answers Atkins's brief rock continuation by arguing that abundant matter is required for life under the given laws, while his response to speculative chemistry is limited to those given laws."
+        },
+        {
+          "targetMoveId": "atkins-conditional-many-universes",
+          "description": "Ross argues that a multiverse remains within the reach of beginning theorems and therefore does not evade causal explanation."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 1140,
+        "endEvent": 1157,
+        "startMs": 2859210,
+        "endMs": 2901630,
+        "excerpt": "don't have a lot of rocks you're not going to get humans I mean maybe the total size of the universe must be extraordinarily fine-tuned to get life anywhere in the universe so it must have a lot of rocks in order for a light to be possible given the laws of physics and you're meant to mention the multiverse all multiverse models are subject to the space-time theorems so you don't avoid the causality issue and I notice you quote Leonard Susskind I mean he's an atheist like yourself but he wrote a paper basically saying we have to avoid as a theist some multiverse hypothesis the reason why it explains everything and a model explains everything"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-rock-required-and-multiverse-still-causal",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 76,
+              "rationale": "The reply coherently says matter may be instrumental and an ensemble may retain a causal origin, but it does not answer alternative chemistry or selection."
+            },
+            "evidenceWarrant": {
+              "value": 61,
+              "rationale": "The given-laws claim and appeal to spacetime theorems offer relevant support, though neither is developed enough to cover every multiverse model."
+            },
+            "responsiveness": {
+              "value": 87,
+              "rationale": "Ross directly answers the rock and multiverse points, but his rock response is limited to existing laws and leaves Atkins’s different-chemistry possibility open."
+            },
+            "relevanceBurden": {
+              "value": 84,
+              "rationale": "The reply defends both design context and causal origin, materially serving the pro burden without eliminating the ensemble alternative."
+            },
+            "precisionClarity": {
+              "value": 77,
+              "rationale": "The two replies are distinguishable, though “all multiverse models” is broad and the precise reach of the theorems is not explained."
+            },
+            "calibrationCharity": {
+              "value": 69,
+              "rationale": "Ross treats abundant matter as necessary under given laws but overgeneralizes theorem coverage and does not acknowledge the conditional scope of Atkins’s proposal."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-rock-required-and-multiverse-still-causal",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 79,
+              "rationale": "Ross coherently notes that required supporting matter can answer the rock objection and that an ensemble may leave origin unanswered."
+            },
+            "evidenceWarrant": {
+              "value": 65,
+              "rationale": "The rock response is asserted under the given laws, while the theorem claim about all multiverses receives no detail here."
+            },
+            "responsiveness": {
+              "value": 84,
+              "rationale": "He addresses both live objections, though he does not answer Atkins's different-chemistry possibility."
+            },
+            "relevanceBurden": {
+              "value": 84,
+              "rationale": "The reply materially defends fine-tuning and preserves a causal question, without establishing design over every ensemble."
+            },
+            "precisionClarity": {
+              "value": 79,
+              "rationale": "The paired responses are understandable, but combining two issues compresses their separate evidential requirements."
+            },
+            "calibrationCharity": {
+              "value": 70,
+              "rationale": "Ross appropriately limits the rock answer to given laws, yet states the multiverse theorem coverage too categorically."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 78,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 63,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 84,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 78,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 70,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-presses-con-falsifiability",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "testability-and-closing-standards",
+      "moveKind": "constructive",
+      "claim": "Atkins has not identified an intelligible observation that would move him away from atheism, so Ross questions whether Atkins's position is falsifiable.",
+      "warrant": "Ross challenges Atkins once after Atkins says he would probably diagnose contrary evidence as a problem with himself.",
+      "inference": "The con account risks being less evidence-sensitive than its criticism of theism suggests.",
+      "sourceSpanSelectionRationale": "This compact Ross intervention contains his single direct challenge before Atkins's qualified reply and the host's further questioning.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "medium",
+      "attributionRationale": "The mixed starred captions contain Ross directly addressing Peter, but overlapping turns make a verbatim quotation unsuitable.",
+      "audioVerificationReason": "Later verification should confirm the precise boundary of Ross's brief challenge; the source lock nevertheless assigns the challenge to him.",
+      "importance": 2,
+      "importanceRationale": "It raises a symmetry problem for the demand that worldviews be testable.",
+      "burdenContact": {
+        "bridgeId": "pro-testable-worldview",
+        "tier": "subsidiary",
+        "rationale": "It compares the con position against the same falsifiability standard Ross accepts."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 1412,
+        "endEvent": 1413,
+        "startMs": 3521740,
+        "endMs": 3527740,
+        "excerpt": "it sounds like Peter that there is no evidence sort of persuade you away from"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-presses-con-falsifiability",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 80,
+              "rationale": "The challenge follows reasonably from Atkins’s readiness to diagnose contrary experience as personal error, though it is a question rather than a full argument."
+            },
+            "evidenceWarrant": {
+              "value": 61,
+              "rationale": "The challenge is grounded in Atkins’s preceding willingness to diagnose striking contrary experience as a problem with himself, though it develops no fuller test criterion."
+            },
+            "responsiveness": {
+              "value": 89,
+              "rationale": "Ross directly identifies the evidential-sensitivity problem raised by Atkins’s answer, engaging the closing methodological issue."
+            },
+            "relevanceBurden": {
+              "value": 77,
+              "rationale": "Testing whether the con outlook can change is relevant to comparative explanation, but the challenge alone does not settle the motion."
+            },
+            "precisionClarity": {
+              "value": 79,
+              "rationale": "Ross’s point is clear: Atkins appears unable to identify evidence that could persuade him away from atheism, though the challenge is compact."
+            },
+            "calibrationCharity": {
+              "value": 76,
+              "rationale": "Ross says it “sounds like” no evidence could persuade Atkins, a suitably tentative characterization rather than a universal accusation."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-presses-con-falsifiability",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 78,
+              "rationale": "The challenge coherently tests whether Atkins's confidence is evidence-responsive, without itself asserting a contrary theory."
+            },
+            "evidenceWarrant": {
+              "value": 72,
+              "rationale": "The challenge is warranted by Atkins saying he would probably diagnose apparent contrary evidence as a problem with himself."
+            },
+            "responsiveness": {
+              "value": 88,
+              "rationale": "Ross directly addresses the live closing issue of what could move Atkins away from atheism."
+            },
+            "relevanceBurden": {
+              "value": 78,
+              "rationale": "The challenge advances testability concerns but is subsidiary to explaining the laws' origin."
+            },
+            "precisionClarity": {
+              "value": 83,
+              "rationale": "The challenge clearly identifies whether any evidence could alter Atkins's conclusion, while presenting the concern as an inference."
+            },
+            "calibrationCharity": {
+              "value": 82,
+              "rationale": "Ross frames the concern as how Atkins's answer sounds and asks for reconsideration rather than declaring persuasion impossible."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 61,
+          "rationale": "The challenge is grounded in Atkins’s preceding willingness to diagnose striking contrary experience as a problem with himself, though it develops no fuller test criterion.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Ross's challenge is grounded in Atkins's hedged expectation that striking contrary experience would indicate personal error, but it supplies no developed criterion for testing the whole outlook."
+        },
+        "responsiveness": {
+          "value": 89,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 78,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 81,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 79,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-predicts-no-theistic-evidence",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "testability-and-closing-standards",
+      "moveKind": "constructive",
+      "claim": "Atkins predicts that no evidence for a divine mind will emerge, while distinguishing that prediction from an a priori commitment.",
+      "warrant": "Atkins describes the absence of future theistic evidence as his prediction and distinguishes that prediction from prior commitment.",
+      "inference": "He presents a forecast rather than explicitly claiming that contrary evidence is logically impossible.",
+      "sourceSpanSelectionRationale": "This retained Atkins interval contains his prediction and immediate distinction from prior commitment, stopping before the host resumes.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Atkins responds to the host's evidence question and continues through the host's repeated challenge, with the source lock confirming his qualifications.",
+      "audioVerificationReason": "The source lock confirms Atkins's prediction/prior-commitment distinction in this boundary; no unspoken scientific-trajectory reason is inferred.",
+      "importance": 3,
+      "importanceRationale": "It exposes the con side's evidential posture in the debate's closing methodological exchange.",
+      "burdenContact": {
+        "bridgeId": "con-no-needed-creator",
+        "tier": "motion",
+        "rationale": "It states Atkins's forecast that no evidence requiring a creator will appear, without supplying a reason inside this selected span."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 1418,
+        "endEvent": 1421,
+        "startMs": 3533890,
+        "endMs": 3550120,
+        "excerpt": "priori well I'm predicting that there will be no such evidence that's not quite the same thing as being committed to it a prior where I I I come but you"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-predicts-no-theistic-evidence",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 77,
+              "rationale": "A prediction can differ logically from prior commitment, but the move gives no inferential basis for forecasting that no such evidence will emerge."
+            },
+            "evidenceWarrant": {
+              "value": 39,
+              "rationale": "The forecast is unsupported within the selected span; no scientific trend or discriminating observation is connected to it here."
+            },
+            "responsiveness": {
+              "value": 83,
+              "rationale": "Atkins directly answers the a-priori challenge by clarifying the status of his stance, although he does not identify possible disconfirmation."
+            },
+            "relevanceBurden": {
+              "value": 72,
+              "rationale": "The clarification bears on the no-needed-creator posture, but an unexplained forecast contributes little to the substantive motion burden."
+            },
+            "precisionClarity": {
+              "value": 86,
+              "rationale": "The distinction between predicting an absence of evidence and holding atheism as a prior commitment is explicit and stable."
+            },
+            "calibrationCharity": {
+              "value": 78,
+              "rationale": "Atkins properly resists the stronger a-priori label, yet a categorical-looking forecast without reasons remains weakly calibrated."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-predicts-no-theistic-evidence",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 75,
+              "rationale": "A forecast can differ from an a priori commitment, but the move gives no reason for the forecast itself."
+            },
+            "evidenceWarrant": {
+              "value": 42,
+              "rationale": "No supporting evidence or scientific trajectory is supplied within this selected span for predicting no divine evidence."
+            },
+            "responsiveness": {
+              "value": 82,
+              "rationale": "It directly answers whether his atheism is prior commitment by distinguishing commitment from prediction."
+            },
+            "relevanceBurden": {
+              "value": 70,
+              "rationale": "The posture bears on the no-needed-creator burden but adds little substantive explanation of natural laws."
+            },
+            "precisionClarity": {
+              "value": 86,
+              "rationale": "The prediction-versus-commitment distinction is concise and clear despite the unfinished tail."
+            },
+            "calibrationCharity": {
+              "value": 78,
+              "rationale": "Atkins correctly limits the statement to a prediction, though its confidence remains unsupported in this move."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 76,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "evidenceWarrant": {
+          "value": 41,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "responsiveness": {
+          "value": 83,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "relevanceBurden": {
+          "value": 71,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "precisionClarity": {
+          "value": 86,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        },
+        "calibrationCharity": {
+          "value": 78,
+          "rationale": "Rounded mean of the two isolated judgments; no field-level adjudication threshold was triggered.",
+          "resolution": "rounded-mean"
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+      "side": "con",
+      "speaker": "Peter Atkins",
+      "sectionId": "testability-and-closing-standards",
+      "moveKind": "reply",
+      "claim": "Atkins characterizes his position as progressively confirmed rather than unfalsifiable.",
+      "warrant": "He distinguishes accumulating confirmation of a positive scientific outlook from a claim that no evidence could ever count against it.",
+      "inference": "Strong confidence in naturalistic explanation need not be identical to immunity from evidence.",
+      "sourceSpanSelectionRationale": "This is Atkins's complete late qualification in response to the host's unfalsifiability formulation.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "Atkins explicitly answers the host's charge and uses first-person framing for his positive view.",
+      "audioVerificationReason": "The source restriction confirms that this qualification belongs to Atkins in the retained interval.",
+      "importance": 2,
+      "importanceRationale": "It is the con side's final defense of its evidence sensitivity.",
+      "burdenContact": {
+        "bridgeId": "con-no-needed-creator",
+        "tier": "motion",
+        "rationale": "It defends the methodological status of the naturalistic conclusion."
+      },
+      "respondsToIds": [
+        "ross-presses-con-falsifiability"
+      ],
+      "responseComponents": [
+        {
+          "targetMoveId": "ross-presses-con-falsifiability",
+          "description": "Atkins rejects equating his high confidence and claimed scientific confirmation with formal unfalsifiability."
+        }
+      ],
+      "sourceSpan": {
+        "startEvent": 1462,
+        "endEvent": 1465,
+        "startMs": 3649359,
+        "endMs": 3664150,
+        "excerpt": "quite I think I take a positive view the progressive proof of being right it's not quite the same as as being unfalsifiable and falsifiable"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 68,
+              "rationale": "Progressive confirmation is conceptually distinct from unfalsifiability, but it does not answer what conceivable observation would count against the view."
+            },
+            "evidenceWarrant": {
+              "value": 43,
+              "rationale": "No instances of progressive confirmation or falsifying conditions are offered, so the defense is asserted rather than demonstrated."
+            },
+            "responsiveness": {
+              "value": 77,
+              "rationale": "The reply directly rejects the host’s unfalsifiability formulation but leaves Ross’s underlying demand for possible contrary evidence unanswered."
+            },
+            "relevanceBurden": {
+              "value": 66,
+              "rationale": "The methodological distinction is relevant, though it only weakly supports the motion-level no-creator burden without a test condition."
+            },
+            "precisionClarity": {
+              "value": 72,
+              "rationale": "The intended distinction between accumulating confirmation and immunity from contrary evidence is understandable, though its evidential rule remains underspecified."
+            },
+            "calibrationCharity": {
+              "value": 66,
+              "rationale": "Atkins qualifies the equation with unfalsifiability, yet continues to claim progressive proof without stating limits or contrary cases."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "atkins-progressive-confirmation-not-unfalsifiability",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 74,
+              "rationale": "Progressive confirmation is not logically identical to unfalsifiability, and difficulty naming convincing evidence does not entail that contrary evidence is inconceivable."
+            },
+            "evidenceWarrant": {
+              "value": 45,
+              "rationale": "The claimed progressive proof is asserted without examples or a test that could discriminate the outlook."
+            },
+            "responsiveness": {
+              "value": 86,
+              "rationale": "Atkins directly rejects the unfalsifiability formulation and preserves the possibility of persuasion, though he still gives no concrete falsifier."
+            },
+            "relevanceBurden": {
+              "value": 65,
+              "rationale": "The reply is relevant to evidence sensitivity but contributes little to the motion-level explanatory burden."
+            },
+            "precisionClarity": {
+              "value": 78,
+              "rationale": "The distinction between claimed confirmation and formal unfalsifiability is recoverable, although the basis of progressive proof remains undefined."
+            },
+            "calibrationCharity": {
+              "value": 74,
+              "rationale": "Atkins explicitly refuses the stronger claim that persuasion is impossible, but his asserted progressive confirmation remains unsupported here."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 74,
+          "rationale": "Progressive confirmation is not logically identical to unfalsifiability, and difficulty naming convincing evidence does not entail that contrary evidence is inconceivable.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Accumulating confirmation is logically distinct from formal unfalsifiability, and Atkins's difficulty conceiving persuasive evidence does not itself make contrary evidence logically impossible."
+        },
+        "evidenceWarrant": {
+          "value": 45,
+          "rationale": "The claimed progressive proof is asserted without examples or a test that could discriminate the outlook.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "The reply asserts progressive confirmation without providing an example, evidential trajectory, or discriminating test, leaving its positive evidential basis largely unsupported."
+        },
+        "responsiveness": {
+          "value": 86,
+          "rationale": "Atkins directly rejects the unfalsifiability formulation and preserves the possibility of persuasion, though he still gives no concrete falsifier.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Atkins directly rejects the host's equation of confidence with unfalsifiability and preserves possible persuasion, although he still offers no concrete falsifying condition."
+        },
+        "relevanceBurden": {
+          "value": 65,
+          "rationale": "The reply is relevant to evidence sensitivity but contributes little to the motion-level explanatory burden.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "The distinction bears on whether his outlook is evidence-sensitive, but without a test or confirming instance it contributes little to the motion-level explanatory burden."
+        },
+        "precisionClarity": {
+          "value": 78,
+          "rationale": "The distinction between claimed confirmation and formal unfalsifiability is recoverable, although the basis of progressive proof remains undefined.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "The contrast between progressive confirmation and strict unfalsifiability is recoverable and intelligible, while the content and standard of the claimed progressive proof remain undefined."
+        },
+        "calibrationCharity": {
+          "value": 74,
+          "rationale": "Atkins explicitly refuses the stronger claim that persuasion is impossible, but his asserted progressive confirmation remains unsupported here.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Atkins expressly declines the stronger claim that persuasion is impossible, a material qualification, while his positive claim of progressive confirmation remains unsupported in this exchange."
+        }
+      },
+      "assessmentConfidence": "high"
+    },
+    {
+      "moveId": "ross-worldview-is-falsifiable",
+      "side": "pro",
+      "speaker": "Hugh Ross",
+      "sectionId": "testability-and-closing-standards",
+      "moveKind": "constructive",
+      "claim": "An eternal universe would seriously undermine Ross's Christian model.",
+      "warrant": "Ross explicitly names incontrovertible evidence that the universe had no beginning as catastrophic counterevidence.",
+      "inference": "His theistic account makes at least one risky claim rather than being wholly insulated from evidence.",
+      "sourceSpanSelectionRationale": "This retained Ross interval contains his complete first hypothetical falsifier and stops before the crossed exchange about human beginnings.",
+      "quoteEligibleExactSpans": [],
+      "attributionConfidence": "high",
+      "attributionRationale": "After the host asks Ross what could change his view, Ross answers in first person and gives explicit examples.",
+      "audioVerificationReason": "The source restriction confirms the two completed counterexamples and directs exclusion of the later interrupted resurrection example.",
+      "importance": 3,
+      "importanceRationale": "It addresses whether the pro explanation is genuinely testable.",
+      "burdenContact": {
+        "bridgeId": "pro-testable-worldview",
+        "tier": "subsidiary",
+        "rationale": "It states concrete observations Ross says would falsify core claims."
+      },
+      "respondsToIds": [],
+      "responseComponents": [],
+      "sourceSpan": {
+        "startEvent": 1473,
+        "endEvent": 1476,
+        "startMs": 3678279,
+        "endMs": 3689500,
+        "excerpt": "okay well if you were to show me incontrovertible evidence that the universe had no beginning that would be catastrophic to my Christian faith if"
+      },
+      "judgments": {
+        "passA": {
+          "moveId": "ross-worldview-is-falsifiable",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 87,
+              "rationale": "An eternal universe is clearly inconsistent with Ross’s beginning-dependent model, so it functions coherently as a genuine counterfactual falsifier."
+            },
+            "evidenceWarrant": {
+              "value": 68,
+              "rationale": "The move specifies the kind of evidence that would count against the view, though it does not show how such evidence would be established."
+            },
+            "responsiveness": {
+              "value": 91,
+              "rationale": "Ross directly answers the closing request for possible disconfirmation with a concrete case rather than evading into general confidence."
+            },
+            "relevanceBurden": {
+              "value": 88,
+              "rationale": "A risky beginning claim materially supports the testable-worldview burden and distinguishes the model from total evidential insulation."
+            },
+            "precisionClarity": {
+              "value": 90,
+              "rationale": "The hypothetical condition of an eternal universe and its catastrophic consequence for Ross’s model are concise, stable, and clear."
+            },
+            "calibrationCharity": {
+              "value": 84,
+              "rationale": "Ross requires incontrovertible evidence, a demanding threshold, but openly concedes catastrophic revision rather than insulating the belief entirely."
+            }
+          }
+        },
+        "passB": {
+          "moveId": "ross-worldview-is-falsifiable",
+          "assessmentConfidence": "high",
+          "dimensions": {
+            "logicalCoherence": {
+              "value": 90,
+              "rationale": "An eternal universe is plainly inconsistent with Ross's beginning-dependent model, making it a coherent falsifier."
+            },
+            "evidenceWarrant": {
+              "value": 82,
+              "rationale": "Ross names a concrete and relevant observation that would count strongly against his Christian account."
+            },
+            "responsiveness": {
+              "value": 92,
+              "rationale": "The answer directly meets the request for possible disconfirmation rather than shifting to reasons for belief."
+            },
+            "relevanceBurden": {
+              "value": 87,
+              "rationale": "It strongly advances the testable-worldview burden, although it does not independently prove the creator explanation."
+            },
+            "precisionClarity": {
+              "value": 91,
+              "rationale": "The hypothetical, required evidential strength, and claimed consequence are explicit and easy to audit."
+            },
+            "calibrationCharity": {
+              "value": 91,
+              "rationale": "Ross uses the demanding qualifier “incontrovertible” but still identifies genuine counterevidence and its serious consequence."
+            }
+          }
+        }
+      },
+      "finalDimensions": {
+        "logicalCoherence": {
+          "value": 90,
+          "rationale": "An eternal universe is plainly inconsistent with Ross's beginning-dependent model, making it a coherent falsifier.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "An eternal universe directly contradicts Ross's beginning-dependent account, so it functions coherently as a counterfactual falsifier of that stated model."
+        },
+        "evidenceWarrant": {
+          "value": 82,
+          "rationale": "Ross names a concrete and relevant observation that would count strongly against his Christian account.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Ross identifies a concrete, relevant state of affairs that would count strongly against his account; the move's burden is to specify counterevidence, not establish it presently."
+        },
+        "responsiveness": {
+          "value": 92,
+          "rationale": "The answer directly meets the request for possible disconfirmation rather than shifting to reasons for belief.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "The answer squarely meets the request for possible disconfirmation by naming a specific contrary condition and its consequence instead of merely restating confidence."
+        },
+        "relevanceBurden": {
+          "value": 87,
+          "rationale": "It strongly advances the testable-worldview burden, although it does not independently prove the creator explanation.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "A risky beginning claim strongly advances the subsidiary testability burden, while it does not by itself demonstrate that a creator best explains the laws."
+        },
+        "precisionClarity": {
+          "value": 91,
+          "rationale": "The hypothetical, required evidential strength, and claimed consequence are explicit and easy to audit.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "The proposed condition, the demanding evidential threshold, and the claimed catastrophic consequence are all explicit, stable, and readily auditable."
+        },
+        "calibrationCharity": {
+          "value": 84,
+          "rationale": "Ross requires incontrovertible evidence, a demanding threshold, but openly concedes catastrophic revision rather than insulating the belief entirely.",
+          "resolution": "adjudicated-existing-option",
+          "adjudicationRationale": "Ross openly accepts catastrophic revision if the countercondition is established, but requiring incontrovertible evidence is a notably demanding threshold that limits calibration."
+        }
+      },
+      "assessmentConfidence": "high"
+    }
+  ],
+  "burdenCompletionAdjustment": {
+    "pro": {
+      "value": 0,
+      "rationale": "No separate pro debate-wide adjustment is warranted because completion strengths and gaps are already represented in the individual move judgments.",
+      "eligibility": {
+        "distinctDebateWideConsequence": false,
+        "affectsBurdenCompletion": false,
+        "notAlreadyScored": false,
+        "affectedBurdenIds": [],
+        "completionCriterion": "No additional completion criterion remains outside the scored move-level consequences.",
+        "relatedMoveIds": [],
+        "distinctConsequence": "No distinct unscored debate-wide consequence was identified for this side.",
+        "alreadyCapturedBy": [
+          "individual move judgments"
+        ],
+        "counterfactual": "Removing the already scored move-level effects would not reveal a separate adjustment-worthy consequence."
+      }
+    },
+    "con": {
+      "value": 0,
+      "rationale": "No separate con debate-wide adjustment is warranted because completion strengths and gaps are already represented in the individual move judgments.",
+      "eligibility": {
+        "distinctDebateWideConsequence": false,
+        "affectsBurdenCompletion": false,
+        "notAlreadyScored": false,
+        "affectedBurdenIds": [],
+        "completionCriterion": "No additional completion criterion remains outside the scored move-level consequences.",
+        "relatedMoveIds": [],
+        "distinctConsequence": "No distinct unscored debate-wide consequence was identified for this side.",
+        "alreadyCapturedBy": [
+          "individual move judgments"
+        ],
+        "counterfactual": "Removing the already scored move-level effects would not reveal a separate adjustment-worthy consequence."
+      }
+    }
+  },
+  "audit": {
+    "inventoryStructureUnchanged": true,
+    "acceptedJudgmentsPreserved": true,
+    "disputesResolved": 19,
+    "unresolvedDisputes": 0,
+    "requiredAudioChecksComplete": true,
+    "calculatedMoveScoresAbsent": true,
+    "calculatedSectionScoresAbsent": true,
+    "calculatedOverallScoresAbsent": true,
+    "readyForSingleScorePass": true
+  }
+}
