@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "334",
+  "debateId": "ward-oconnor-morality-religion-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/inventory/inventory.json",
+      "sha256": "8dfbb46f10448e47c0fca8d23efebb8b309193e75c65f9c146af9062e8326bd0",
+      "bytes": 151353
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/score-pass/output.json",
+      "sha256": "deb77fab438ef4fbfa42a10491949b44f994323efb08c1e74d491268c2baf225",
+      "bytes": 18886
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/skeleton.json",
+      "sha256": "7790cbaff42d9e9614f27539d8ccef6b3b3621d18e3a1c4fa943e3c2dc081dc8",
+      "bytes": 14121
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

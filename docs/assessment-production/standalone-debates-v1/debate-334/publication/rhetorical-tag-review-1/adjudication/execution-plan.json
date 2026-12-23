@@ -1,0 +1,679 @@
+{
+  "schemaVersion": "2.0-isolated-worker-execution-plan",
+  "status": "frozen-before-execution",
+  "phase": "rhetorical-adjudication",
+  "debateNumber": "334",
+  "debateId": "ward-oconnor-morality-religion-2020",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "allowedInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/workflow/rhetorical-adjudication/reader.txt",
+      "sha256": "f91e34ed6aff392f0574267fdbeb3c6eaed97f59427169b0788ee1a5000a6343",
+      "bytes": 314846
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/contract.md",
+      "sha256": "af2ea929d39b2c2a20a6595e332ce50f930fea79e26965d3e3f4d7e99ee016c0",
+      "bytes": 4864
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "b153b168a131ba0bb56349e4f37013ce21ebf4e1977b2bf39b88c2ac7de50e15",
+      "bytes": 20563
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "ee9df3137bc09bbefbcd0b547468e3339f6a3eeef96c9a1216a4315e25e8e9d0",
+      "bytes": 171092
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "a8185ca8a95c93f043c0bc0e30174d2fe792120d796464c123e240b40de8d82f",
+      "bytes": 4402
+    },
+    {
+      "path": ".assessment-cache/intake-9zUA3zQfZ_o/full-indexed-transcript.txt",
+      "sha256": "7a9ee64efe3eec5e6fe2566841609bed8a3e8d31207fe0c5f4a6d61e51c24232",
+      "bytes": 88543
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/source/assessment-source-notes.md",
+      "sha256": "76c6978d240a54fd0db2a564e3b091a695c487bbea779d4de3b5914689919ef6",
+      "bytes": 15747
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/source/source-lock.json",
+      "sha256": "a1cd09fa0e9efd7b3e8b787b03606f56a43f6ef43131a31bf98e3bd82f4f1826",
+      "bytes": 24142
+    }
+  ],
+  "toolInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/check-review.mjs",
+      "sha256": "f11157345994b855c6e7b3e81c4743361b371e56f713b2688362114a62b42af9",
+      "bytes": 3437
+    },
+    {
+      "path": "scripts/standalone-workflow.mjs",
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc",
+      "bytes": 5880
+    },
+    {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "sha256": "7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7",
+      "bytes": 20524
+    },
+    {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f",
+      "bytes": 6020
+    },
+    {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e",
+      "bytes": 6247
+    },
+    {
+      "path": "docs/assessment-production-workflow.md",
+      "sha256": "4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5",
+      "bytes": 7006
+    },
+    {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+      "bytes": 6634
+    },
+    {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315",
+      "bytes": 2669
+    },
+    {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f",
+      "bytes": 8857
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666",
+      "bytes": 4896
+    },
+    {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a",
+      "bytes": 49735
+    },
+    {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d",
+      "bytes": 44028
+    },
+    {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6",
+      "bytes": 13666
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "sha256": "e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456",
+      "bytes": 87464
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7",
+      "bytes": 13277
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505",
+      "bytes": 16005
+    },
+    {
+      "path": "scripts/validate-debates.mjs",
+      "sha256": "23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b",
+      "bytes": 91601
+    },
+    {
+      "path": "package.json",
+      "sha256": "b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1",
+      "bytes": 65592
+    },
+    {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba",
+      "bytes": 1331
+    },
+    {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1",
+      "bytes": 3037
+    },
+    {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70",
+      "bytes": 5778
+    },
+    {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "sha256": "eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec",
+      "bytes": 8369
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2",
+      "bytes": 3702
+    },
+    {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "sha256": "f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8",
+      "bytes": 6923
+    },
+    {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07",
+      "bytes": 8154
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "b153b168a131ba0bb56349e4f37013ce21ebf4e1977b2bf39b88c2ac7de50e15",
+      "bytes": 20563
+    }
+  ],
+  "packet": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-334/workflow/rhetorical-adjudication/packet.json",
+    "sha256": "55415c8582372e56b8c019bbe11ebffcb6e7cd1c9540e9bad06289673ea5439c",
+    "bytes": 334031
+  },
+  "fullReadRequiredForAllAllowedInputs": true,
+  "toolSourceReadRequired": false,
+  "validationParameters": {
+    "mode": "anonymous-adjudication",
+    "debateNumber": "334",
+    "debateId": "ward-oconnor-morality-religion-2020",
+    "sourcePacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "ee9df3137bc09bbefbcd0b547468e3339f6a3eeef96c9a1216a4315e25e8e9d0",
+      "bytes": 171092
+    },
+    "catalogSnapshot": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "a8185ca8a95c93f043c0bc0e30174d2fe792120d796464c123e240b40de8d82f",
+      "bytes": 4402
+    },
+    "candidates": [
+      {
+        "moveId": "ward-defines-resource-case",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward defines bankruptcy once at the outset and keeps that resource-based meaning; the dispute with ordinary usage is not an internal meaning shift.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-indispensability-burden",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "O’Connor consistently uses his own universal interpretation of bankruptcy; differing from Ward’s interpretation does not show O’Connor shifting meanings within an argument.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-plausibility-suffices",
+        "type": "bias",
+        "label": "Confirmation bias",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "His historical comparison emphasizes religious obstruction and secular innovation while the critique notes selective history and insufficient attention to contrary cases.",
+            "context": "O’Connor selects religious failures and secular advances to support a sweeping historical comparison."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "O’Connor’s historical support highlights religious failures and secular innovation, but the move’s independent logical plausibility argument remains valid and should not be conflated with that selective evidence.",
+            "context": "The supporting history favors religious failures and secular successes while discounting contrary cases, even though the separate logical claim about one plausible secular system remains intact."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-objective-worth",
+        "type": "fallacy",
+        "label": "Appeal to authority",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward mentions that many philosophers accept enriched naturalism, but he explicitly marks objectivity as his assumed premise rather than treating their status as decisive proof.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-objective-worth",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward acknowledges moral realism and truth-makers as assumptions, leaving them undefended, but he does not use his precise resulting conclusion as a premise.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-natural-facts-can-prescribe",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Calling motivation and prescription the essence of morality assumes those conceded functions are sufficient, which is exactly what Ward’s overlapping qualification denies.",
+            "context": "O’Connor assumes motivating and prescribing exhaust morality after Ward grants only those limited functions."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-personal-divine-ground",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward fails to establish that the proposed divine being exists, but he does not infer God exists merely because alternatives are unproved or absent.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-personal-divine-ground",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "The analogy assumes an infinitely desirable person gives every agent binding reasons, thereby placing the disputed authority inside the premise rather than explaining it.",
+            "context": "Ward assumes infinite divine desirability itself supplies the binding authority his analogy is meant to explain."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Ward assumes infinite desirability itself gives every agent a reason to obey, although that universal normative authority is the very connection his divine-grounding argument needs to establish.",
+            "context": "The divine-grounding analogy assumes that an infinitely desirable being thereby has authority over every agent, embedding the disputed normative connection in its premise."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-values-ontology-and-worldly-success",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Ward moves between natural meaning scientifically established, natural meaning spatiotemporal, and supernatural meaning non-spatiotemporal, making secular value realism sound theistic by verbal relabeling.",
+            "context": "Ward shifts the meaning of natural and supernatural so non-spatiotemporal values appear suspiciously like God."
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Ward defines “supernatural” consistently as value beyond scientific establishment and only then claims such alternatives resemble God. The comparison is underargued, but no meaning-shift in the same term is established.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-necessary-good-internal-to-god",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Defining necessary goodness as internal to God assumes the crucial divine goodness and authority instead of independently explaining why that nature binds agents.",
+            "context": "Ward places necessary goodness inside God’s definition without independently explaining its authority over agents."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-fire-description-has-force",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The fire example omits an evaluative premise about avoiding harm, but a missing normative bridge is not necessarily circular reasoning.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-divine-goodness-lacks-normative-force",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The red-table analogy is weaker than the goodness case, but it directly probes whether possessing a property creates reasons for obedience and does not divert the exchange.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-norm-built-into-description",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Building the norm into the description of God makes the account conceptually consistent only by assuming the objective authority that the account was asked to explain.",
+            "context": "Ward defines objective normative authority into God while using that description to explain the same authority."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-success-sustains-motivation",
+        "type": "bias",
+        "label": "Subjective validation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward makes an unsupported general psychological claim here, but this move does not rely on private resonance to validate that claim.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Ward asserts a broad link between expected failure and lost motivation without adequate evidence, but this move does not present private resonance as the test of that claim’s accuracy.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-divine-demand-motivates",
+        "type": "bias",
+        "label": "Subjective validation",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Ward’s own counterfactual about caring for disliked people is meaningful autobiography, but it is used to support a wider deficiency in atheistic motivation without evidence.",
+            "context": "Ward uses his personal expectation about caring for disliked people as support for a broader motivational claim."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Ward’s personal belief that he probably would not care for disliked people without God is used to support a wider claim about resources atheists lack.",
+            "context": "Ward’s private expectation that he would not care for disliked people without divine command is given broader evidential weight about what motivational resources atheists lack."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-loving-agent-and-good",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The analogy presupposes a good reliable parent and leaves practical authority underexplained, but it does not simply assume its exact conclusion.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-intelligibility-and-success",
+        "type": "bias",
+        "label": "Subjective validation",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Ward’s age-based experience that moral efforts usually fail and people turn toward power supplies personal resonance, but not comparative evidence for a general theistic advantage.",
+            "context": "Ward’s experience of repeated failure is treated as evidence that theistic hope generally preserves moral effort."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Ward’s experience that attempts to do good usually fail and lead toward power is treated as evidence for a wider motivational pattern without representative support.",
+            "context": "Ward’s personally resonant experience of repeated moral failure is generalized into a tendency to abandon goodness for power without evidence that agents broadly respond that way."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-rejects-history-cherry-picking",
+        "type": "bias",
+        "label": "Confirmation bias",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Ward exposes selective history but then foregrounds communist atrocities and Poland without examining causal mechanisms or representative contrary evidence under the same standard.",
+            "context": "Ward counters selected religious failures with selected atheist regimes and Poland without a consistent causal comparison."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Ward answers selective anti-religious history with selected communist harms and a favorable papal example, emphasizing evidence that protects his view without a consistent causal comparison.",
+            "context": "Ward counters selective history with favorable religious and unfavorable atheist examples, interpreting a mixed record in ways that protect his existing comparative position."
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-religious-track-record",
+        "type": "bias",
+        "label": "Confirmation bias",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "The “almost invariably” claim foregrounds religious opposition and secular reform while discounting mixed religious participation and failing to separate institutions, scripture, and theism.",
+            "context": "O’Connor selects religious obstruction and secular reform while discounting the historically mixed record."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "O’Connor selects religious resistance and secular reform while discounting counterexamples and moving among religion, scripture, institutions, and theism, favoring evidence aligned with his conclusion.",
+            "context": "O’Connor emphasizes religious resistance and secular reform while discounting contrary cases, using a selected historical record to support his prior judgment about religion."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-truth-discovery-and-alternatives",
+        "type": "bias",
+        "label": "Confirmation bias",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward makes an unsupported broad claim about philosophers reducing morality to preference, but he also acknowledges atheist realists and alternative routes, so systematic discounting of contrary evidence is not established.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-moral-discovery-without-god",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "O’Connor holds a moral principle fixed to explain discovery of means; that leaves its justification missing without circularly assuming means-discovery.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-first-person-evolutionary-concern",
+        "type": "bias",
+        "label": "Subjective validation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The concern comes from Ward’s experience, but he expressly presents it autobiographically and denies that every atheist shares it, avoiding a simple private-feeling validation.",
+            "context": null
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Ward explicitly limits the concern by saying not all atheists share it, yet still uses his personally compelling former reaction to support a general difficulty for atheists in grounding morality.",
+            "context": "Ward’s autobiographical loss of confidence under naturalism, despite an explicit limit, is used as evidence that atheists generally struggle to secure morality’s intelligibility."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-first-person-evolutionary-concern",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward omits the bridge from evolved causation to rational defeat, but omission of that premise is distinct from assuming the conclusion.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-necessity-and-mill-system-challenge",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "The imagined regress through hell, heaven, harmony, and pleasure addresses answers attributed to other interlocutors and distracts from Ward’s actual objective-grounding and worldly-success argument.",
+            "context": "O’Connor’s heaven-and-hell regress targets others’ reward views rather than Ward’s actual grounding and success case."
+          }
+        ]
+      },
+      {
+        "moveId": "ward-atheists-can-have-morality",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The religious-hangover claim is unsupported, but Ward does not conclude it is true merely because a secular origin or justification has not been proved.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-singer-impartial-extrapolation",
+        "type": "fallacy",
+        "label": "Appeal to authority",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "O’Connor names Singer but reconstructs the inference from each person’s good to impartial concern; the weakness is compressed justification, not reliance on Singer’s status.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-singer-impartial-extrapolation",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "O’Connor compresses Singer’s justification for impartiality, but an underexplained step does not show that the conclusion itself appears among the premises.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-singer-reasons-challenge",
+        "type": "bias",
+        "label": "Confirmation bias",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward reports an earlier conversation; O’Connor’s later reconstruction supplies no evidence Ward previously encountered and discounted that particular impartial rationale.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ward-singer-reasons-challenge",
+        "type": "fallacy",
+        "label": "Appeal to authority",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Ward’s private conversation supplies incomplete access to Singer’s view and may support a mischaracterization, but Ward is not relying on Singer’s authority or status as decisive proof.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-nonreligious-coherence-answer",
+        "type": "bias",
+        "label": "Belief bias",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "The privacy rule is judged superior largely because its conclusion seems morally acceptable, rather than because O’Connor compares whether that conclusion follows from better-supported premises.",
+            "context": "O’Connor treats the privacy conclusion’s moral appeal as evidence that its underlying reasoning is superior."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "O’Connor treats a rival corpus as suspect because its conclusion appears abominable and calls his privacy rule superior, leaning on conclusion acceptability instead of fully testing the inference.",
+            "context": "The rival corpus is judged largely by its abominable conclusion, allowing the conclusion’s apparent unbelievability to substitute for a full comparison of premises and inference."
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-commands-not-truth-apt",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "O’Connor expressly describes a command component and acknowledges alternative accounts of ought, so he does not covertly shift the term’s meaning.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "oconnor-good-does-not-yield-ought",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "O’Connor says the bridge remains unshown, not that no bridge exists because it has not been proved; he properly leaves possible answers open.",
+            "context": null
+          }
+        ]
+      }
+    ],
+    "expectedCandidateCount": 32,
+    "outputSchemaBounds": {
+      "decisions": {
+        "minItems": 32,
+        "maxItems": 32
+      }
+    }
+  },
+  "outputPath": "/Users/philstilwell/Library/Application Support/Slugfester/9zUA3zQfZ_o/docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "portableOutputPath": "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "allowedOutputPaths": [
+    "/Users/philstilwell/Library/Application Support/Slugfester/9zUA3zQfZ_o/docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/adjudication/output.json"
+  ],
+  "checker": [
+    "/opt/homebrew/Cellar/node/25.9.0_3/bin/node",
+    "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/check-review.mjs",
+    "--debate",
+    "334",
+    "--packet",
+    "docs/assessment-production/standalone-debates-v1/debate-334/publication/rhetorical-tag-review-1/adjudication/packet.json"
+  ],
+  "attempts": 1,
+  "retries": 0,
+  "directIncrementalCostUsd": 0,
+  "instructions": "Read this plan and the entire reader.txt including shared blocks. Never open peer outputs. Run the pinned checker without rereading its implementation. Authenticate reading before authoring. Keep candidates in memory; handoff holds approved candidate bytes in memory until the controller supplies authenticated source/editorial release. Only that release writes the first submission. A saved failure consumes its attempt. No autonomous retry.",
+  "isolation": "Fresh fork-none subscription context; protocol isolation, not an operating-system sandbox.",
+  "packetMetrics": {
+    "originalBytes": 329353,
+    "readerBytes": 314846,
+    "sharedBlocks": 3,
+    "completeDocuments": 7,
+    "losslessRoundTrip": true
+  }
+}
