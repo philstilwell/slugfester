@@ -1,0 +1,753 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "336",
+  "debateId": "collins-halper-science-faith-truth-2024",
+  "videoId": "uzna0mwwenk",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/manifest.json",
+      "sha256": "d810baa197d7d050708b4b35573f87234864ce59d9427c829f142b0bb0b7cdf4",
+      "bytes": 11648
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/authorization.json",
+      "sha256": "20d741851fb9028ba150e0bd9d8c9482bf0f6e847b5919481da7c7beb6d2bafe",
+      "bytes": 5759
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/source-lock.json",
+      "sha256": "dbba943208a2bc35eca9f60360437b7ba3aa81b0a777425878b8b9801243302a",
+      "bytes": 21513
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-uzna0mwwenk/full-indexed-transcript.txt",
+      "sha256": "dff6738f4fd3b8d886735d0f803118655396888c406445aaab05d6693db236e9",
+      "bytes": 98233
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/source/assessment-source-notes.md",
+      "sha256": "1905e4e4ffa5de4d74343a943c36378e9ca644b37b391fc2f7bde4c3594caa99",
+      "bytes": 12364
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/inventory/inventory.json",
+      "sha256": "c58ea6ca1fc02b085d6cd205164ba05c57bdb0888b5ba0490690afe5b5da429e",
+      "bytes": 179638
+    }
+  },
+  "review": {
+    "coverageAndGaps": "Checked all 1,952 video events against the full timed track, the episode identity and the speech record. The two interruptions separate complete prompts or deferred answers. The gap around 626 falls in the break. Preview, biographies, trailers, titles and credits supply no evidence. The separate end-of-life exchange adds no selected reason. Shared endpoints are read clause by clause, with incomplete tails excluded as premises.",
+    "speakerAnchors": "Jackson names Francis and Phil before their first answers. The American male voice gives the medical history, the British male voice the family and Passover recollection. The British female voice directs successive questions and supplies the Atkins quotation. Confirmed these anchors throughout against each voice's return after breaks, direct names and first-person continuations. Only Collins and Halper own arguments.",
+    "audioMethod": "Reviewed Premier’s matching spoken episode against the English video captions. Reconciled the two edits using repeated handoffs and phrase anchors in each segment. Video times govern spans. Listening evidence and its coverage record identify the retained speech and edge allowances. Checked all prompts, both sides of each reply, late qualifications, both selected quotation candidates and all handoffs. Repaired words are ineligible for quotation.",
+    "issues": [
+      {
+        "location": "Video events 0–84, Opening and third-party material",
+        "finding": "The preview splices claims from later answers. The host's name and guest details have recognition errors.",
+        "basis": "Named introductions, the full replies and the handoffs establish roles. No independent argument belongs to the preview or biography.",
+        "action": "excluded",
+        "instruction": "The edited preview repeats later exchanges.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "Video events 85–253, Collins and Jackson",
+        "finding": "Personal history, previous beliefs, pressure from friends, faulty rendering of BioLogos and the Atkins quotation could be assigned to the wrong person.",
+        "basis": "The American speaker distances himself from the earlier position. Jackson reports the insult. The background and broken words add no premise.",
+        "action": "narrowed",
+        "instruction": "Neither guest owns that insult.",
+        "affectedMoveIds": [
+          "collins-evolutionary-harmony",
+          "halper-probabilistic-conflict"
+        ]
+      },
+      {
+        "location": "Video events 254–324, Halper",
+        "finding": "His survey figures are approximate, and the transcript misrecognizes Francis. His explicit rejection of the insult matters.",
+        "basis": "In his answer to the named prompt Halper explains why the exceptions do not defeat his qualified hypothesis. He does not deny individual compatibility.",
+        "action": "narrowed",
+        "instruction": "His conflict is probabilistic, with acknowledged exceptions.",
+        "affectedMoveIds": [
+          "collins-evolutionary-harmony",
+          "halper-probabilistic-conflict",
+          "halper-qualified-religious-risk"
+        ]
+      },
+      {
+        "location": "Video events 325–400, Collins and Jackson",
+        "finding": "Host assent and uncertain words near the historical reference could convert a disputed miracle into alleged consensus.",
+        "basis": "The invitation changes to miracles, and Collins separates a historical appeal to Wright from what he says historians generally accept. Only he introduces resurrection.",
+        "action": "narrowed",
+        "instruction": "The agreement attributed to historians concerns existence and crucifixion.",
+        "affectedMoveIds": [
+          "collins-laws-and-miracles",
+          "halper-possible-supernatural-evidence",
+          "halper-selective-intervention-objection"
+        ]
+      },
+      {
+        "location": "Video events 401–447, Halper",
+        "finding": "The hypothetical prayer example and recognition error at 445 could obscure his conditional grant and explanatory objection.",
+        "basis": "His explicit rejection of an a priori prohibition and the contrast with contemporary harms establish its limited meaning.",
+        "action": "corrected",
+        "instruction": "The damaged “Adventures” at 445 refers to interventions.",
+        "affectedMoveIds": [
+          "collins-laws-and-miracles",
+          "halper-possible-supernatural-evidence",
+          "halper-selective-intervention-objection",
+          "collins-human-responsibility",
+          "collins-stable-order"
+        ]
+      },
+      {
+        "location": "Video events 448–533, Both guests",
+        "finding": "No and the words at the ends of captions 448, 471 and 498 cross turns. Asteroid timing and the animal joke are immaterial to selection.",
+        "basis": "The voices change after the free-will response, then again after the challenge about other species. The command proposal belongs to Halper alone.",
+        "action": "narrowed",
+        "instruction": "Distinguish a command from a suspension of laws.",
+        "affectedMoveIds": [
+          "halper-selective-intervention-objection",
+          "collins-human-responsibility",
+          "halper-animal-harm-reply",
+          "collins-stable-order"
+        ]
+      },
+      {
+        "location": "Video events 534–591, Collins",
+        "finding": "Damaged references to Rees and the simplicity principle, and a possible overreading of the conclusion.",
+        "basis": "The audible qualification and surrounding argument make the limited inference clear independently of names.",
+        "action": "narrowed",
+        "instruction": "He explicitly limits this stage to deism at 587–589.",
+        "affectedMoveIds": [
+          "collins-cosmological-beginning",
+          "collins-fine-tuning-and-simplicity",
+          "halper-beginning-and-causality",
+          "halper-fine-tuning-alternatives"
+        ]
+      },
+      {
+        "location": "Video events 592–639, Jackson and trailer speakers",
+        "finding": "The free-will statement in the break is an unrelated trailer, and a caption gap precedes the returning host.",
+        "basis": "The host defers Halper's turn. Both portions of his subsequent answer follow her reintroduction. There is no skipped rebuttal.",
+        "action": "excluded",
+        "instruction": "The artificial intelligence trailer, including claims about free will and consciousness, and the gap at 626 have no role.",
+        "affectedMoveIds": [
+          "halper-beginning-and-causality",
+          "halper-fine-tuning-alternatives"
+        ]
+      },
+      {
+        "location": "Video events 640–786, Halper",
+        "finding": "Interjection about links, damaged physics names, brute facts, and the conditional account of a timeless creator could distort his alternatives.",
+        "basis": "The British voice resumes after Jackson. His labels, speculative qualifiers, black-hole mechanism and distinction between selection and chance are audible. No extra theory supplied.",
+        "action": "narrowed",
+        "instruction": "Timelessness followed by entry into time is his reconstruction, not a separate assertion by Collins.",
+        "affectedMoveIds": [
+          "collins-cosmological-beginning",
+          "collins-fine-tuning-and-simplicity",
+          "halper-beginning-and-causality",
+          "halper-fine-tuning-alternatives",
+          "collins-simplicity-rejoinder",
+          "halper-speculation-comparison"
+        ]
+      },
+      {
+        "location": "Video events 787–824, Both guests and host",
+        "finding": "The name Francis closes the invitation while 802–804 mix the two guests' voices.",
+        "basis": "Collins asks about life and simplicity. Halper's speculative qualifier and later comparative answer are independently established without the overlap.",
+        "action": "narrowed",
+        "instruction": "No concession from the overlap.",
+        "affectedMoveIds": [
+          "halper-fine-tuning-alternatives",
+          "collins-simplicity-rejoinder",
+          "collins-moral-law-pointer",
+          "halper-speculation-comparison"
+        ]
+      },
+      {
+        "location": "Video events 824–942, Collins",
+        "finding": "A strict atheist is introduced as an example. The report and abrupt first-person question around 904 could be read as Halper speaking.",
+        "basis": "The same voice expressly sets Phil aside, concedes limited evolutionary benefits and puts a question to an imagined position. Beauty remains personal.",
+        "action": "narrowed",
+        "instruction": "He explicitly exempts Phil from his imagined strict atheist at 885–886.",
+        "affectedMoveIds": [
+          "collins-moral-law-pointer",
+          "halper-biblical-moral-objection",
+          "halper-evolved-empathy",
+          "halper-moral-learning-and-genesis",
+          "collins-moral-categories-reply"
+        ]
+      },
+      {
+        "location": "Video events 943–1055, Halper",
+        "finding": "The delayed reply, personal name at 984, wife and morality restarts, historical contrast and request for an Eden interpretation need separate treatment.",
+        "basis": "His comparison of speculation precedes the moral argument. The repeated words establish the intended referents. No proper name is required for the objection.",
+        "action": "narrowed",
+        "instruction": "Do not score a corrupted personal name in the stoning example, “women” before he corrects it to wife, or “reality” before morality.",
+        "affectedMoveIds": [
+          "collins-simplicity-rejoinder",
+          "collins-moral-law-pointer",
+          "halper-speculation-comparison",
+          "halper-biblical-moral-objection",
+          "halper-evolved-empathy",
+          "halper-moral-learning-and-genesis",
+          "collins-moral-categories-reply"
+        ]
+      },
+      {
+        "location": "Video events 1056–1104, Collins and Jackson",
+        "finding": "The change of question at the end of the reply could suggest a freely missed opportunity.",
+        "basis": "Jackson asks for a response and immediately moves to truth once he has explained Eden, variation and excuses. No assumption about additional opportunities.",
+        "action": "narrowed",
+        "instruction": "Do not assume extra time to address every example.",
+        "affectedMoveIds": [
+          "halper-moral-learning-and-genesis",
+          "collins-moral-categories-reply",
+          "collins-levels-of-truth"
+        ]
+      },
+      {
+        "location": "Video events 1105–1224, Collins",
+        "finding": "Examples of denying reality and words damaged in asides can invert his stance.",
+        "basis": "His definition of truth, measurement example, qualifications about revision and explicit rejection clarify whose claims these are.",
+        "action": "narrowed",
+        "instruction": "Rejected post-truth slogans are illustrations, not his own commitments.",
+        "affectedMoveIds": [
+          "collins-levels-of-truth",
+          "halper-plural-routes-and-action"
+        ]
+      },
+      {
+        "location": "Video events 1225–1264, Host and trailer speakers",
+        "finding": "The second intermission includes first-person religious talk and jokes about conversion.",
+        "basis": "The deferred invitation and the resumption of the question anchor the actual exchange on truth. No intervening change of belief is attributable.",
+        "action": "excluded",
+        "instruction": "Exclude the trailer at 1235–1260 including the jokes about atheism.",
+        "affectedMoveIds": [
+          "collins-levels-of-truth",
+          "halper-plural-routes-and-action"
+        ]
+      },
+      {
+        "location": "Video events 1265–1340, Halper",
+        "finding": "SCI obscures the noun, the name Feynman is damaged and book reports could transfer his public-health conclusions to Collins.",
+        "basis": "His emphatic denial follows a direct question and is repeated in the later answer. The analogy is his own. Do not treat political reports as independent evidence.",
+        "action": "corrected",
+        "instruction": "After Jackson says “Phil”, Halper explicitly denies that science is the only route to truth.",
+        "affectedMoveIds": [
+          "collins-levels-of-truth",
+          "halper-plural-routes-and-action",
+          "halper-objective-truth-and-mistrust"
+        ]
+      },
+      {
+        "location": "Video events 1341–1436, Collins",
+        "finding": "The enumeration might make shared political allegiance appear to be a fourth recommendation.",
+        "basis": "He expressly describes that way of assigning trust as a warning sign and explains both errors.",
+        "action": "narrowed",
+        "instruction": "He proposes integrity, competence and humility, but warns against accepting sources on shared allegiance.",
+        "affectedMoveIds": [
+          "collins-trust-criteria",
+          "halper-objective-truth-and-mistrust"
+        ]
+      },
+      {
+        "location": "Video events 1437–1507, Halper",
+        "finding": "The captions lose the subject between the and is all true at 1482–1483.",
+        "basis": "Audio supplies Bible in the conditional. He recognizes several distinct causes including secular ones and affirms access to objective facts.",
+        "action": "corrected",
+        "instruction": "At 1482–1483 the missing noun is Bible, inside a conditional about what believers are taught.",
+        "affectedMoveIds": [
+          "collins-trust-criteria",
+          "halper-objective-truth-and-mistrust",
+          "halper-qualified-religious-risk",
+          "collins-interpretive-resources"
+        ]
+      },
+      {
+        "location": "Video events 1508–1583, Collins and Jackson",
+        "finding": "The immediately retracted quantifier most and a mixed host interjection could change the scope of the criticism and conditional remedy.",
+        "basis": "The voice retracts the earlier wording and continues with love of enemies after the host's aside.",
+        "action": "corrected",
+        "instruction": "At 1569–1571 he retracts “most” and substitutes “some visible Christians”.",
+        "affectedMoveIds": [
+          "halper-qualified-religious-risk",
+          "collins-interpretive-resources",
+          "collins-beatitudes-self-critique",
+          "collins-christian-peacemaking"
+        ]
+      },
+      {
+        "location": "Video events 1584–1669, Jackson and Halper",
+        "finding": "The host reports a reference example before Halper reports his own. The identity behind a quip remains doubtful and technology labels are rough.",
+        "basis": "Phil separately describes checking an invented reference and the uncertainty of future progress. Neither the quip's author nor the host's example is needed.",
+        "action": "narrowed",
+        "instruction": "Do not fix the quip to an author he cannot recall.",
+        "affectedMoveIds": [
+          "halper-ai-uncertainty"
+        ]
+      },
+      {
+        "location": "Video events 1670–1736, Collins and Jackson",
+        "finding": "Recognition affects the ethics acronym and Psalm reference. The treatment distinction comes from the next voice.",
+        "basis": "The American voice describes early planning, shared ethical principles, religious origins and unease about inheritance. Jackson adds a distinction.",
+        "action": "narrowed",
+        "instruction": "Jackson, after “think about that” at 1727, introduces the treatment versus enhancement distinction and asks Phil for his ethical starting point.",
+        "affectedMoveIds": [
+          "collins-anticipatory-bioethics",
+          "halper-suffering-as-axiom"
+        ]
+      },
+      {
+        "location": "Video events 1737–1787, Halper",
+        "finding": "AXS and restarts obscure the comparison to mathematics.",
+        "basis": "Repeated use of axioms and the explicit limit to proof settle the reading. His application is to marriage and diet.",
+        "action": "corrected",
+        "instruction": "Halper begins on “yeah”, uses axioms (1744–1747), appeals to introspection about suffering, applies it to marriage and diet and qualifies proof.",
+        "affectedMoveIds": [
+          "halper-suffering-as-axiom"
+        ]
+      },
+      {
+        "location": "Video events 1788–1846, Both guests",
+        "finding": "At 1809 the first word indicates irreversibility, then the speaker reverses it. A caption also damages the name for the practice in the response.",
+        "basis": "The audio confirms the immediate correction, limited compassionate case and caution in the reply. These side examples supply no blanket position.",
+        "action": "excluded",
+        "instruction": "Keep the corrected concern only.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "Video events 1847–1951, Both guests and Jackson",
+        "finding": "There are shared captions at the final invitations, a joke and a self-correction. The last speaker gives a qualification without further debate.",
+        "basis": "Collins proposes testing a restatement. Halper agrees and adds that listening cannot suffice. No amusement or absent last answer counts.",
+        "action": "narrowed",
+        "instruction": "The interjection about important things at 1910–1911 is Jackson's.",
+        "affectedMoveIds": [
+          "collins-listening-method",
+          "halper-listening-plus-evidence"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "collins-evolutionary-harmony",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 147,
+        "endEvent": 208,
+        "startMs": 333600,
+        "endMs": 488039,
+        "respondsToIds": [],
+        "audioAndContext": "Jackson asks about reconciliation. Collins answers with his former objection, then distinguishes his current reading of Genesis, accepting evolution and describing worship through science. Excluded his friends' view, BioLogos details and Jackson's later quotation.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-probabilistic-conflict",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 254,
+        "endEvent": 305,
+        "startMs": 582920,
+        "endMs": 699880,
+        "respondsToIds": [
+          "collins-evolutionary-harmony"
+        ],
+        "audioAndContext": "Jackson quotes Atkins, then Halper immediately rejects the insult. His answer grants exceptions including Collins and compares acceptance rates as recollections. This challenges prevalence without denying individual compatibility.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-laws-and-miracles",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 330,
+        "endEvent": 394,
+        "startMs": 747240,
+        "endMs": 929199,
+        "respondsToIds": [],
+        "audioAndContext": "Collins adds resurrection before Jackson assents briefly. His resumed voice distinguishes the lawgiver's power, the message and Wright's historical case. The general agreement he invokes covers existence and crucifixion alone.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-possible-supernatural-evidence",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 401,
+        "endEvent": 421,
+        "startMs": 939759,
+        "endMs": 992079,
+        "respondsToIds": [],
+        "audioAndContext": "After Jackson finishes with perspective, Halper proposes a hypothetical observation, mentions controls and asks for strong evidence. He sets an evidential threshold and leaves the possibility open.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-selective-intervention-objection",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 422,
+        "endEvent": 447,
+        "startMs": 989440,
+        "endMs": 1056200,
+        "respondsToIds": [
+          "collins-laws-and-miracles"
+        ],
+        "audioAndContext": "Halper continues by explicitly granting conditional power. The Legion and current harms comparison fixes the garbled noun at 445. It challenges Collins's reason for intervening without assuming a categorical denial of miracles.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "collins-human-responsibility",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 448,
+        "endEvent": 471,
+        "startMs": 1053480,
+        "endMs": 1121760,
+        "respondsToIds": [
+          "halper-selective-intervention-objection"
+        ],
+        "audioAndContext": "The closing me belongs to Halper. Collins takes over to answer the climate example, arguing that humans should engineer a solution. The immediate no at 471 starts Halper's turn.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-animal-harm-reply",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 472,
+        "endEvent": 498,
+        "startMs": 1118320,
+        "endMs": 1186559,
+        "respondsToIds": [
+          "collins-human-responsibility"
+        ],
+        "audioAndContext": "Halper requests a reply, isolates harms to animals under the free-will defense and proposes instructions about diet. There ends his objection at 498. Collins has yet to reply.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-stable-order",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 499,
+        "endEvent": 517,
+        "startMs": 1183679,
+        "endMs": 1236320,
+        "respondsToIds": [
+          "halper-selective-intervention-objection",
+          "halper-animal-harm-reply"
+        ],
+        "audioAndContext": "I guess marks Collins's return across 498–499. The order argument and the asteroid counterfactual address intervention and extinction. Only Halper suggested dietary instruction. The damaged joke and incidental date supply no reason.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-cosmological-beginning",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 534,
+        "endEvent": 546,
+        "startMs": 1264760,
+        "endMs": 1297440,
+        "respondsToIds": [],
+        "audioAndContext": "After Jackson finishes asking for his opinion, Collins signals Phil's expertise and begins with the apparent origin of the universe. His causal regress terminates at a deistic proposal before the transition to equations.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "collins-fine-tuning-and-simplicity",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 547,
+        "endEvent": 591,
+        "startMs": 1295400,
+        "endMs": 1400640,
+        "respondsToIds": [],
+        "audioAndContext": "Collins moves to equations and constants, compares a creator with a multiverse and audibly limits the result to deism. The damaged names and a stronger claim of exhaustive alternatives are unnecessary.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-beginning-and-causality",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 646,
+        "endEvent": 711,
+        "startMs": 1523000,
+        "endMs": 1664320,
+        "respondsToIds": [
+          "collins-cosmological-beginning"
+        ],
+        "audioAndContext": "The resumed invitation and host's link aside precede Halper's challenge to the beginning premise. He qualifies alternative models and tentatively associates timelessness with Francis at 687–688, then develops the reconstruction himself. Collins's actual uncaused-cause argument is the target.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-fine-tuning-alternatives",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 712,
+        "endEvent": 786,
+        "startMs": 1662440,
+        "endMs": 1824120,
+        "respondsToIds": [
+          "collins-fine-tuning-and-simplicity"
+        ],
+        "audioAndContext": "Halper names the new subject explicitly. His surveys and account of black-hole reproduction broaden Collins's comparison. Stars link to life indirectly. He does not claim established natural selection of life-bearing universes.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-simplicity-rejoinder",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 787,
+        "endEvent": 810,
+        "startMs": 1821720,
+        "endMs": 1877760,
+        "respondsToIds": [
+          "halper-fine-tuning-alternatives"
+        ],
+        "audioAndContext": "Francis is the last word of Halper's invitation. Collins declares unfamiliarity, questions the selection link and returns to simplicity. Neither contested voice at 802–804 supplies a concession or an answer to the earlier origin argument.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-moral-law-pointer",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 824,
+        "endEvent": 914,
+        "startMs": 1900039,
+        "endMs": 2135200,
+        "respondsToIds": [],
+        "audioAndContext": "Collins answers the prompt beyond deism. He grants narrower evolutionary benefits, then raises outsider rescue and obligation. His imagined atheist is expressly distinguished from Phil. His personal beauty example is separate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-speculation-comparison",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 950,
+        "endEvent": 957,
+        "startMs": 2213240,
+        "endMs": 2230800,
+        "respondsToIds": [
+          "collins-simplicity-rejoinder"
+        ],
+        "audioAndContext": "Following Jackson's meaning question Halper praises the book, then returns explicitly to speculation before discussing morality. He compares explanatory alternatives in answer to Collins's concern. No reliance on the earlier overlap.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-biblical-moral-objection",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 958,
+        "endEvent": 997,
+        "startMs": 2228319,
+        "endMs": 2325160,
+        "respondsToIds": [
+          "collins-moral-law-pointer"
+        ],
+        "audioAndContext": "Halper pivots from cosmology to moral philosophy. He challenges the proposed moral source by applying intuition to biblical cases and admits uncertainty. The damaged identity and false starts supply no argument.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-evolved-empathy",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 998,
+        "endEvent": 1016,
+        "startMs": 2322560,
+        "endMs": 2366920,
+        "respondsToIds": [
+          "collins-moral-law-pointer"
+        ],
+        "audioAndContext": "Halper asks whether evolution could explain morality and answers with variation in empathy. His extremes address the outsider sacrifice example, distinct from the following game analogy.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "halper-moral-learning-and-genesis",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1017,
+        "endEvent": 1046,
+        "startMs": 2364200,
+        "endMs": 2432400,
+        "respondsToIds": [],
+        "audioAndContext": "Still speaking, Halper moves from chess to historical change, differentiates his own view from past judgments and invites a different reading of Eden. The challenge about moral knowledge is already clear before Jackson intervenes.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-moral-categories-reply",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1056,
+        "endEvent": 1095,
+        "startMs": 2447960,
+        "endMs": 2554599,
+        "respondsToIds": [
+          "halper-moral-learning-and-genesis"
+        ],
+        "audioAndContext": "Jackson names Francis. Collins answers Eden with disobedience and distinguishes changes in judgment from the recognition of wrongdoing. Jackson moves on to truth, so no missing response is inferred about other biblical examples.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-levels-of-truth",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1105,
+        "endEvent": 1224,
+        "startMs": 2572040,
+        "endMs": 2873520,
+        "respondsToIds": [],
+        "audioAndContext": "Collins answers yes to Jackson, uses a thermometer to illustrate correspondence and distinguishes different levels of certainty. His quotation about measurement is intact. He rejects the post-truth slogans he illustrates.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-plural-routes-and-action",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1270,
+        "endEvent": 1333,
+        "startMs": 2979520,
+        "endMs": 3131839,
+        "respondsToIds": [
+          "collins-levels-of-truth"
+        ],
+        "audioAndContext": "Jackson names Phil after the break. His emphatic denial of science as the sole route is repeated in his later answer. His Challenger analogy and observation about politics belong to him. Neither the trailer nor praise of Collins's book is evidence.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "collins-trust-criteria",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1341,
+        "endEvent": 1428,
+        "startMs": 3145000,
+        "endMs": 3374160,
+        "respondsToIds": [],
+        "audioAndContext": "Jackson addresses Francis after the dangers example. He enumerates integrity, competence and humility. His change in tone and explicit description of the fourth criterion's dangers mark shared allegiance as a warning.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-objective-truth-and-mistrust",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1437,
+        "endEvent": 1477,
+        "startMs": 3388680,
+        "endMs": 3495119,
+        "respondsToIds": [
+          "collins-trust-criteria"
+        ],
+        "audioAndContext": "Jackson asks Phil about grounding. He distinguishes access from grounding, explicitly agrees with Francis about trust and contrasts denial of truth with choosing unreliable sources.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "halper-qualified-religious-risk",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1478,
+        "endEvent": 1500,
+        "startMs": 3493720,
+        "endMs": 3554920,
+        "respondsToIds": [],
+        "audioAndContext": "Halper shifts with however to evangelical teaching. Bible is audible inside the conditional at 1482–83. He expressly recognizes multiple causes and confines his charge to a type of religion.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "collins-interpretive-resources",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1508,
+        "endEvent": 1553,
+        "startMs": 3566880,
+        "endMs": 3685039,
+        "respondsToIds": [
+          "halper-qualified-religious-risk"
+        ],
+        "audioAndContext": "Jackson asks Francis to pick up Phil's challenge. Collins acknowledges tensions and describes perceived humiliation. His interpretive examples offer a way to read Genesis without rejecting expertise.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-beatitudes-self-critique",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1554,
+        "endEvent": 1571,
+        "startMs": 3681760,
+        "endMs": 3724480,
+        "respondsToIds": [],
+        "audioAndContext": "Collins switches to people of faith and contrasts the Beatitudes with conduct. He immediately retracts most and limits the reference to some visible Christians before Jackson begins her aside. The correction carries no weight.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "collins-christian-peacemaking",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1573,
+        "endEvent": 1582,
+        "startMs": 3724480,
+        "endMs": 3752559,
+        "respondsToIds": [],
+        "audioAndContext": "Jackson finishes her brief reassurance on fine. Collins resumes with commands to love neighbor and enemy. The proposed healing depends on changing practices and removing political interference.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-ai-uncertainty",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1602,
+        "endEvent": 1658,
+        "startMs": 3788160,
+        "endMs": 3917039,
+        "respondsToIds": [],
+        "audioAndContext": "Jackson first reports the book example. Halper then describes a fabricated reference he found himself. His aviation and superconductivity comparisons concern uncertain progress. No claim depends on the attribution of the quip.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "collins-anticipatory-bioethics",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1670,
+        "endEvent": 1724,
+        "startMs": 3937119,
+        "endMs": 4067559,
+        "respondsToIds": [],
+        "audioAndContext": "After the host turns to Francis, Collins describes early safeguards, shared principles including benevolence, his source claim and an objection to heritable redesign beyond safety. The subsequent treatment distinction is Jackson's.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-suffering-as-axiom",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1737,
+        "endEvent": 1770,
+        "startMs": 4089119,
+        "endMs": 4163080,
+        "respondsToIds": [],
+        "audioAndContext": "Jackson turns to Phil for his starting point. He compares suffering with axioms and applies the idea to marriage and diet. Repeated mathematical language resolves the recognition error. This is no direct reply on editing.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "collins-listening-method",
+        "speaker": "Francis Collins",
+        "side": "pro",
+        "startEvent": 1853,
+        "endEvent": 1891,
+        "startMs": 4341520,
+        "endMs": 4432000,
+        "respondsToIds": [],
+        "audioAndContext": "After the separate end-of-life exchange Jackson asks Francis how to listen. He offers a restatement test, a question about experience and a first-person account of public health communication.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "halper-listening-plus-evidence",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1896,
+        "endEvent": 1931,
+        "startMs": 4437120,
+        "endMs": 4523920,
+        "respondsToIds": [
+          "collins-listening-method"
+        ],
+        "audioAndContext": "Jackson asks for Phil's final thoughts and briefly interrupts at 1910–11. Halper agrees that practice helps, then adds that listening cannot suffice for practical dangers. Collins receives no further response opportunity.",
+        "disposition": "narrowed"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}

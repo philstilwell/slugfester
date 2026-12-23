@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "336",
+  "debateId": "collins-halper-science-faith-truth-2024",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "collins-cosmological-beginning:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "collins-cosmological-beginning",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "collins-simplicity-rejoinder:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "collins-simplicity-rejoinder",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 76,
+          "rationale": "Questioning the life-selection link is coherent, but it appears to conflate selection for black holes with direct selection for life."
+        },
+        "option-b": {
+          "value": 66,
+          "rationale": "Questioning selection for life misses that black-hole reproduction, not life, is the proposed selection target."
+        }
+      }
+    },
+    {
+      "disputeId": "collins-simplicity-rejoinder:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "collins-simplicity-rejoinder",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 63,
+          "rationale": "Collins candidly lacks familiarity and offers no developed comparison showing that a creator is actually simpler than the alternatives."
+        },
+        "option-b": {
+          "value": 57,
+          "rationale": "He admits unfamiliarity and supplies no comparative complexity measure beyond renewed intuition."
+        }
+      }
+    },
+    {
+      "disputeId": "collins-simplicity-rejoinder:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "collins-simplicity-rejoinder",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "He probes one mechanism but leaves Halper’s no-fine-tuning, brute-fact, and broader comparison-class objections unanswered."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "It engages the named model but incompletely represents its stated stars-to-black-holes selection connection."
+        }
+      }
+    },
+    {
+      "disputeId": "collins-simplicity-rejoinder:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "collins-simplicity-rejoinder",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 2,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "The rejoinder keeps the explanatory preference in play but only partially repairs the central comparative burden."
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "The rejoinder preserves a preference but does little to discharge the broader alternative-comparison burden."
+        }
+      }
+    },
+    {
+      "disputeId": "collins-simplicity-rejoinder:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "collins-simplicity-rejoinder",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 80,
+          "rationale": "The uncertainty and simplicity preference are clear, although the relevant selection criterion is not stated accurately enough."
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "His uncertainty and simplicity preference are clear, though the relevant selection criterion is blurred."
+        }
+      }
+    },
+    {
+      "disputeId": "collins-simplicity-rejoinder:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "collins-simplicity-rejoinder",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 83,
+          "rationale": "Collins admits he needs to read and understand the model, appropriately limiting his criticism rather than claiming refutation."
+        },
+        "option-b": {
+          "value": 79,
+          "rationale": "He openly acknowledges needing to read more, which appropriately tempers confidence despite the weak reply."
+        }
+      }
+    },
+    {
+      "disputeId": "halper-evolved-empathy:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "halper-evolved-empathy",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Collins’s debate-wide compatibility, ethics, and dialogue work is already captured in the individual moves and their linked burdens; no distinct unscored consequence remains.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No separate completion criterion remains beyond the scored move-level burden contacts.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "Any proposed debate-wide consequence duplicates effects already assessed within the move ratings.",
+            "alreadyCapturedBy": [
+              "move-level dimension ratings and locked burden contacts"
+            ],
+            "counterfactual": "Removing an alleged extra adjustment would not change burden completion beyond the scored moves."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No distinct debate-wide consequence remains outside the move ratings; compatibility, trust, ethics, and dialogue completion are already captured.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-motion",
+              "pro-compatibility",
+              "pro-explanatory",
+              "pro-ethics",
+              "pro-dialogue"
+            ],
+            "completionCriterion": "Complete the constructive case that Christian faith and science can jointly pursue truth.",
+            "relatedMoveIds": [
+              "collins-evolutionary-harmony",
+              "collins-levels-of-truth",
+              "collins-trust-criteria",
+              "collins-interpretive-resources"
+            ],
+            "distinctConsequence": "The overall constructive route is fully represented by the individually rated moves.",
+            "alreadyCapturedBy": [
+              "logicalCoherence",
+              "evidenceWarrant",
+              "responsiveness",
+              "relevanceBurden"
+            ],
+            "counterfactual": "Removing the rated constructive moves would remove the claimed burden completion itself."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Halper’s debate-wide evidential, religious-risk, secular-route, and practical-action work is already captured in the individual moves and their linked burdens; no distinct unscored consequence remains.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "No separate completion criterion remains beyond the scored move-level burden contacts.",
+            "relatedMoveIds": [],
+            "distinctConsequence": "Any proposed debate-wide consequence duplicates effects already assessed within the move ratings.",
+            "alreadyCapturedBy": [
+              "move-level dimension ratings and locked burden contacts"
+            ],
+            "counterfactual": "Removing an alleged extra adjustment would not change burden completion beyond the scored moves."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No unscored debate-wide consequence remains; the probabilistic conflict, evidence, religious-risk, secular-route, and practical claims are rated in their moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-motion",
+              "con-evidence",
+              "con-religious-risk",
+              "con-secular-routes",
+              "con-practical-truth"
+            ],
+            "completionCriterion": "Complete the critical case that some religious commitments probabilistically undermine evidence-sensitive inquiry.",
+            "relatedMoveIds": [
+              "halper-probabilistic-conflict",
+              "halper-beginning-and-causality",
+              "halper-qualified-religious-risk",
+              "halper-listening-plus-evidence"
+            ],
+            "distinctConsequence": "The critical route and its qualifications are fully represented by the individually rated moves.",
+            "alreadyCapturedBy": [
+              "logicalCoherence",
+              "evidenceWarrant",
+              "responsiveness",
+              "relevanceBurden"
+            ],
+            "counterfactual": "Removing the rated critical moves would remove the claimed burden completion itself."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 32,
+    "disputesExtracted": 10,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/inventory/inventory.json",
+      "sha256": "c58ea6ca1fc02b085d6cd205164ba05c57bdb0888b5ba0490690afe5b5da429e"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/judgments/pass-a/output.json",
+      "sha256": "def09e4200a2091c1bd5d0bf1880da69d17f265fb96c3aa01a2562efc9b7e69a"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-336/judgments/pass-b/output.json",
+      "sha256": "9d1b0608761f2f9c6b8949f0195bdfbfca29d2873113fedb555d5fdd68c98d16"
+    }
+  }
+}

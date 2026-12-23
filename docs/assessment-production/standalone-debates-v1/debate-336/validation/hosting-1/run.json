@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "pid": 75753,
+  "startedAt": "2026-12-23T03:55:11.518Z",
+  "inputs": {
+    "head": "bc65323213d3a5a0047803301f8523c526381360",
+    "trackedDiffSha256": "8c0570ca0df4ee8f1b52f7c8c84ef6e638d4c71b4078aae60a33a20047903d89",
+    "untrackedCount": 248,
+    "untrackedListSha256": "bd01155aa18dfc69a97605e09b6d5b4b4cc8f116052b015c6b7f2e96a438a7e7"
+  },
+  "concurrency": 1,
+  "results": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/build-cloudflare-pages.test.mjs"
+      ],
+      "startedAt": "2026-12-23T03:55:11.519Z",
+      "finishedAt": "2026-12-23T03:55:11.699Z",
+      "elapsedSeconds": 0.178,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-336/validation/hosting-1/01.log",
+        "sha256": "01d29996d8cc674472990f3cfd112fc6c39447766f8f5f77ef2c50102c103e17",
+        "bytes": 776
+      },
+      "originalLogSha256": "01d29996d8cc674472990f3cfd112fc6c39447766f8f5f77ef2c50102c103e17"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/build-cloudflare-pages.mjs"
+      ],
+      "startedAt": "2026-12-23T03:55:11.699Z",
+      "finishedAt": "2026-12-23T03:55:12.569Z",
+      "elapsedSeconds": 0.87,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-336/validation/hosting-1/02.log",
+        "sha256": "9b5ec60f81c00aa436df80f52fbddbb749700575133e91e9f253fc7898d88e1e",
+        "bytes": 98
+      },
+      "originalLogSha256": "9b5ec60f81c00aa436df80f52fbddbb749700575133e91e9f253fc7898d88e1e"
+    }
+  ],
+  "finishedAt": "2026-12-23T03:55:12.569Z",
+  "elapsedSeconds": 1.051,
+  "commandsSkipped": 0,
+  "notes": "Command output preserved with the private checkout prefix and trailing whitespace removed where present. Original input list retained privately by digest."
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "name": "apply",
+    "command": "node \"$W\" mechanical --step tags --debate 336",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:21.638120+00:00",
+    "finishedAt": "2026-12-23T03:54:22.054328+00:00",
+    "elapsedSeconds": 0.416,
+    "exitCode": 0,
+    "log": "apply.log",
+    "sha256": "aeb07253c7b2428edd52b32a05bac6f983fddc613fab41583e6bbc0237a330eb"
+  },
+  {
+    "name": "confirm",
+    "command": "node \"$W\" mechanical --step tags --debate 336 --check-only",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:22.054651+00:00",
+    "finishedAt": "2026-12-23T03:54:22.472281+00:00",
+    "elapsedSeconds": 0.418,
+    "exitCode": 0,
+    "log": "confirm.log",
+    "sha256": "66ab4e6edd7cc8068dcbfdf8ba83cd49c6b63be284b257a1b198710f17da0320"
+  },
+  {
+    "name": "measure",
+    "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs --debate 336 --candidate \"$D/publication/output.json\" --print > \"$I/parity.json\"",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:22.472543+00:00",
+    "finishedAt": "2026-12-23T03:54:22.659411+00:00",
+    "elapsedSeconds": 0.187,
+    "exitCode": 0,
+    "log": "measure.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

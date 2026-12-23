@@ -1,0 +1,46 @@
+[
+  {
+    "name": "parity",
+    "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs --debate 336 --candidate \"$D/publication/output.json\"",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:29.121555+00:00",
+    "finishedAt": "2026-12-23T03:54:29.311624+00:00",
+    "elapsedSeconds": 0.19,
+    "exitCode": 0,
+    "log": "parity.log",
+    "sha256": "52109ee3618f6498e013c51d3b6f97c5f6e597150a8c6d46a8548fd848145471"
+  },
+  {
+    "name": "upstream",
+    "command": "git fetch origin main --quiet && node \"$K/scripts/check-upstream.mjs\" --debate 336",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:29.312024+00:00",
+    "finishedAt": "2026-12-23T03:54:29.710351+00:00",
+    "elapsedSeconds": 0.398,
+    "exitCode": 0,
+    "log": "upstream.log",
+    "sha256": "328268d55e0591490894ef98acf7462eef41fc6810493beef6adbe15ce3dbd82"
+  },
+  {
+    "name": "integrate",
+    "command": "node \"$W\" mechanical --step integrate --debate 336",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:29.710612+00:00",
+    "finishedAt": "2026-12-23T03:54:30.174096+00:00",
+    "elapsedSeconds": 0.464,
+    "exitCode": 0,
+    "log": "integrate.log",
+    "sha256": "58b39a5bf14d5d007d15e92fbc62ec43f68503e24fb3120c9346a0b8ed5dff42"
+  },
+  {
+    "name": "check",
+    "command": "node \"$W\" mechanical --step integrate --debate 336 --check-only",
+    "revision": "bc65323213d3a5a0047803301f8523c526381360",
+    "startedAt": "2026-12-23T03:54:30.174432+00:00",
+    "finishedAt": "2026-12-23T03:54:30.435655+00:00",
+    "elapsedSeconds": 0.261,
+    "exitCode": 0,
+    "log": "check.log",
+    "sha256": "26f774ec11b6542c87f543b60b2662ae03e0dbd9f16d02ee12b9e2ca8d483f57"
+  }
+]
