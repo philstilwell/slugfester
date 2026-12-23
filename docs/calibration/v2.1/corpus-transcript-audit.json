@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "workflowVersion": "Slugfester Reassessment Workflow v2.1",
   "auditAsOf": "2026-12-22",
-  "corpusDebates": 334,
-  "locallySavedTranscripts": 334,
+  "corpusDebates": 335,
+  "locallySavedTranscripts": 335,
   "unavailableTranscripts": 0,
   "acquisitionRate": 1.0,
   "storagePolicy": "Full transcripts and timestamped events remain in ignored local cache. This committed audit retains paths, metadata, and hashes but no full transcript text.",
@@ -7478,6 +7478,29 @@
       "audioSourceUrl": null,
       "model": null,
       "scope": "We score only Keith Ward and Alex O'Connor, including their replies to audience questions. The chair and questioners provide context only. We checked the automatic captions against the recording and excluded unclear wording. Neither speaker loses points for a reply he had no chance to give."
+    },
+    {
+      "videoId": "e6y2V8e0uiQ",
+      "track": {
+        "languageCode": "en",
+        "name": "English (OpenAI diarized transcription)",
+        "kind": "api-diarized",
+        "isTranslatable": false
+      },
+      "extractionMethod": "OpenAI Audio API diarized transcription of locally saved, speech-optimized audio chunks",
+      "wordCount": 18524,
+      "eventCount": 1026,
+      "retrievedAt": "2026-09-05T15:28:03.022Z",
+      "transcriptSha256": "680eb119846c6e610e1560aa252749352d0fc51ae031673c3e1e1c2d180a18e1",
+      "normalizedEventsSha256": "206f10b5a59261a0168a8d3b1bdd8a7c5503978f81f2e82545dee5fa5656e6e9",
+      "debateNumber": "335",
+      "debateId": "loke-malpass-cosmological-first-cause-2019",
+      "status": "available",
+      "transcriptStorage": ".assessment-cache/captions/e6y2V8e0uiQ/transcript.txt",
+      "eventsStorage": ".assessment-cache/captions/e6y2V8e0uiQ/events.json",
+      "audioSourceUrl": "https://www.youtube.com/watch?v=e6y2V8e0uiQ",
+      "model": "gpt-4o-transcribe-diarize",
+      "scope": "We score Andrew Loke and Alex Malpass, including their replies to host Justin Brierley. His questions, arguments and summaries provide context only. We checked the transcript against the recording and set aside unclear words. Neither speaker loses points for a reply he had no chance to give."
     }
   ]
 }

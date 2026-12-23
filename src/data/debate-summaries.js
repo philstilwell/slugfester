@@ -16083,5 +16083,52 @@ export const debateSummaries = [
         "title": "Command, evaluative truth and practical inference"
       }
     ]
+  },
+  {
+    "id": "loke-malpass-cosmological-first-cause-2019",
+    "number": "335",
+    "title": "Andrew Loke vs Alex Malpass — Is God the Cause of the Universe?",
+    "year": 2019,
+    "label": "A divine first cause",
+    "date": "2026-12-22",
+    "duration": "43 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=e6y2V8e0uiQ",
+    "motion": "Is God the cause of the universe?",
+    "summary": "Loke argues for a free first cause, while Malpass exposes unresolved regress and agency inferences, winning 86 to 74.",
+    "topicCategory": "cosmological-arguments",
+    "sides": {
+      "pro": {
+        "name": "The universe requires a first cause with free will and the power to create it",
+        "speaker": "Andrew Loke",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The argument leaves open whether a first cause is necessary and whether it would be a personal creator",
+        "speaker": "Alex Malpass",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 74,
+      "con": 86,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Regress and possibility"
+      },
+      {
+        "title": "Capacity and the causal series"
+      },
+      {
+        "title": "Temporal order and dependence"
+      },
+      {
+        "title": "From first cause to agent"
+      },
+      {
+        "title": "Reasons, deliberation, and closings"
+      }
+    ]
   }
 ];
