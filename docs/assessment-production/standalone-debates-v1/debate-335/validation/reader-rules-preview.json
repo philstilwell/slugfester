@@ -1,0 +1,60 @@
+{
+  "debateNumber": "335",
+  "debateId": "loke-malpass-cosmological-first-cause-2019",
+  "videoId": "e6y2V8e0uiQ",
+  "at": "2026-12-23T03:18:03.080Z",
+  "status": "passed-reader-rules-pending-ledger",
+  "preview": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-335/validation/reader-preview/run.json",
+    "sha256": "d069083dd52c219940f3dfd88b723d27e9537a7330d0fa88e11f39244f2f9182",
+    "bytes": 59951
+  },
+  "publication": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-335/publication/output.json",
+    "sha256": "baf527a19c9323f41537e62fc30d4933aec27528a9eec26d574b6067ed377fc2",
+    "bytes": 50867
+  },
+  "capacity": [
+    {
+      "sectionId": "regress-and-possibility",
+      "rows": 4,
+      "pro": 4,
+      "con": 2
+    },
+    {
+      "sectionId": "capacity-and-causal-series",
+      "rows": 4,
+      "pro": 4,
+      "con": 3
+    },
+    {
+      "sectionId": "temporal-order-and-dependence",
+      "rows": 1,
+      "pro": 1,
+      "con": 1
+    },
+    {
+      "sectionId": "from-first-cause-to-agent",
+      "rows": 3,
+      "pro": 3,
+      "con": 2
+    },
+    {
+      "sectionId": "reasons-deliberation-and-closings",
+      "rows": 3,
+      "pro": 3,
+      "con": 2
+    }
+  ],
+  "expectedLedgerDiagnostics": [
+    "- debates.334.sections.0.exchanges: must contain no more than 3 items",
+    "- debates.334.sections.0.exchanges.2.con: must be an object",
+    "- debates.334.sections.0.exchanges.3.con: must be an object",
+    "- debates.334.sections.1.exchanges: must contain no more than 3 items",
+    "- debates.334.sections.1.exchanges.3.con: must be an object",
+    "- debates.334.sections.3.exchanges.2.con: must be an object",
+    "- debates.334.sections.4.exchanges.2.con: must be an object",
+    "- debates.334.assessmentRubric: requires a matching JSON assessment ledger"
+  ],
+  "notes": "Before the production ledger exists, the general reader validator flags the absent ledger and the extra or unpaired rows it authorizes. Compared every such case to its exact locked move sequence. The first two sections have four distinct Loke arguments and respectively two and three Malpass contributions. No public language, quotation, punctuation or other issue. Full validation required after attachment."
+}

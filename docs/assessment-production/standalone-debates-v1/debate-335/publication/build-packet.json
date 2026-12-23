@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "335",
+  "debateId": "loke-malpass-cosmological-first-cause-2019",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-335/inventory/inventory.json",
+      "sha256": "4323e747f9261155dcc6edb9cc72ff0fe68211ca88c557157bd4358f06625b02",
+      "bytes": 114176
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-335/score-pass/output.json",
+      "sha256": "06ba920bbd8449913d41aec252004819618110525ad237b03d9d16f2a693b0ee",
+      "bytes": 13352
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-335/publication/skeleton.json",
+      "sha256": "2c48386a509515b9af4602d5940e026af64a7cebabb68a05de293d954d1eefb0",
+      "bytes": 10475
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-335/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

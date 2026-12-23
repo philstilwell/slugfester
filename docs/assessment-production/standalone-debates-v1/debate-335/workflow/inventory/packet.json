@@ -1,0 +1,1042 @@
+{
+  "schemaVersion": "1.0-lossless-evidence-packet",
+  "documents": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-335/inventory/contract.md",
+      "format": "text",
+      "value": "# Score-blind inventory contract\n\nProduce one JSON object with exactly motion, routes, sections, moves, coverageAudit, speakerAttributionReview, selectionBalanceAudit, publicationCapacityAudit, moderatorContextAudit. No ratings, totals, winner, critiques, tags or AI contribution. The controller mechanically adds identity and exact source excerpts.\n\nRead the execution plan and complete maintained reader through bounded untruncated calls, including every canonical source event, source restriction and shared block. Transcript event indices are ZERO-BASED. The reader adds separate ONE-BASED line labels. startEvent/endEvent use canonical zero-based indices. Never inspect other debates, assessments, peer outputs, credentials, session logs or external sources. Checker implementation is pinned executable input, not mandatory reading.\n\n## Identity and scope\n\nExact motion “Is God the cause of the universe?” Pro is Andrew Loke. Con is Alex Malpass. Loke argues that the universe needs a beginningless first cause with freedom and power. Malpass challenges whether those conclusions follow. He need not establish an actual infinite past or supply a rival origin. We score Andrew Loke and Alex Malpass, including their replies to host Justin Brierley. His questions, arguments and summaries provide context only. We checked the transcript against the recording and set aside unclear words. Neither speaker loses points for a reply he had no chance to give.\n\n## Routes and sections\n\nExactly two routes {side,speaker,bridges}, each with 3–7 unique {bridgeId,tier,description}: exactly one motion tier, at least one central and one subsidiary. Bridge IDs globally unique and side-owned. Describe burdens and observable success criteria, not achievements.\n\nUse 4–7 coherent topical sections {sectionId,title,weightPercent,rationale}. Unique descriptive lowercase-slug IDs, never s1/s2. Positive integer weights total 100, reflecting motion importance before judgment. Each section has genuine moves from both sides. Three selected moves per side is ordinary, four maximum. Each fourth needs a source-specific distinct/nonmergeable/independently-assessable rationale. Keep coherent paired exchanges together and preserve chronology and reply meaning; do not manufacture symmetry or omit a material distinction for display.\n\n## Moves\n\nSelect 8–48 load-bearing moves in chronological order. Each has:\n- moveId: unique descriptive lowercase slug, never m1/m2.\n- side, speaker, sectionId: exact identities.\n- moveKind: constructive or reply.\n- claim, warrant, inference: separate faithful descriptions without ratings.\n- startEvent,endEvent: inclusive ZERO-BASED event indices, smallest complete contiguous passage supplying claim and reason.\n- sourceSpanSelectionRationale: specific boundaries, at least 40 characters. Over 2200 source characters needs a compelling complete-argument rationale of at least 100 characters.\n- quoteEligibleExactSpans: zero to two exact complete 3–18 word source substrings, [] when unsuitable. At least one complete-thought candidate per side. Clear referents, necessary qualifications; never silently fix caption words.\n- attributionConfidence: high/medium/low; attributionRationale; audioVerificationReason. Do not blanket-certify uncertain ownership. Below-high requires verification later.\n- importance: integer 1–3 and importanceRationale based on burden, not quality.\n- burdenContact: {bridgeId,tier,rationale}, side-owned.\n- respondsToIds: earlier selected IDs, or [] for constructive moves.\n- responseComponents: replies require {targetMoveId,description} for every selected target; constructive moves use [].\n\nRetain load-bearing selected reply targets. Repetition alone is not another move; new distinctions and substantive later answers matter. Review all concluding replies, without creating scored rows for simple recapitulation. Mixed spans must identify the scored voice and exclude other-speaker words from claims and quotations. Moderator prompts cannot become fictitious earlier primary-speaker moves. A primary answer to host context may be constructive unless it also answers an earlier selected opponent move. Preserve all mixed-caption ownership restrictions and the transcription limitations.\n\n## Audits\n\ncoverageAudit is a contiguous array of {startEvent,endEvent,selectedMoveIds,rationale} for the complete timeline in zero-based event order. Record specific omissions, recaps and reply opportunities. Track both closing statements, changes of emphasis and the role of earlier discussions in the central inference. Connect every move to its local coverage interval. Do not invent missing answers or concessions.\n\nspeakerAttributionReview is an object explaining the actual handoffs, named addressees, first-person continuity and mixed spans. The controller listened to the spoken exchange. Do not claim human review. Flag any remaining uncertainty. No benefit or penalty from captions or a third party’s point.\n\nselectionBalanceAudit: {thresholds:{totalAbsoluteDifference:3,sectionAbsoluteDifference:2},totals:{pro:N,con:N,absoluteDifference:N},sections:[{sectionId,pro:N,con:N,absoluteDifference:N}],rationaleRequired:boolean,rationale:string}. Sections in locked order. Rationale required when total difference >=3 or any section difference >=2; explain why asymmetric moves are load-bearing.\n\npublicationCapacityAudit: {maximumSelectedMovesPerSidePerSection:4,sections:[{sectionId,pro:N,con:N,withinCapacity:boolean,fourthRowRequired:boolean,fourthRowAuthorized:boolean,rationale:string}],allSectionsWithinCapacity:boolean,allFourthRowsPreauthorized:boolean}. fourthRowRequired means either side has four. fourthRowAuthorized true for ordinary rows or justified fourth rows. Controller independently recomputes every count.\n\nmoderatorContextAudit: {protocolId:\"editor-standing-principal-replies-v1\",contextOnlyParticipants:[\"Justin Brierley\"],primaryRepliesRemainEligible:true,noModeratorMoveSelected:true,allSelectedEvidenceOwnedByAssignedPrimarySpeaker:true,questioningAsymmetryTreatment:string,moves:[...]}. questioningAsymmetryTreatment has at least 80 source-specific characters. Audit moves exactly match selected move order and IDs. Each is {moveId,hostArgumentNotCredited:true,scoredClaimOwnership:string,moderatorPrompt:null|{startEvent,endEvent,summary}}. Ownership >=60 characters and specific to that move's actual voice; no boilerplate replacing review. Prompt indices must precede the selected move's startEvent and summary >=40 characters. Use null if no substantive outside prompt applies; a mixed initial prompt inside the selected source window is described in ownership instead. Never fabricate a separate prior interval.\n\n## One submission\n\nConfirm the plan's absolute destination. Read the complete packet, report a complete-reading checkpoint and WAIT for controller authentication before authoring. Then prepare the candidate in memory, check through stdin and send exact bytes to handoff hold. No candidate draft file. Controller alone reviews and releases its first save. Never self-approve, revise a saved output, spawn agents, make paid calls or inspect session logs. One fresh context, one attempt, zero automatic retries. Unsaved corrections remain within that same context and attempt.\n\n## Before handoff\n\nAfter authentication, check the first few items in memory for source specificity. Record concrete cues for each speaker, distinguish turns in mixed passages, and never put quotation marks around a paraphrase to establish who spoke. The quoted words must come from that speaker. Use the checker via standard input on the full candidate and inspect reviewHints before handoff. These hints prompt inspection only. A clean result still requires full source review. Use the separate source documents for the complete boundaries.\n\nUse the single motion word for word. Track who actually introduced each point and distinguish a new inference from repetition. Only the two principals can supply moves. For a response to an outside question, record the prior prompt or describe its mixed boundary in ownership. Explain actual cues such as address, explicit self-reference, the continuity of an example or named replies for each attribution. Avoid garbled wording, incomplete quotations, orphan pronouns and fragments. Use exact quotations only when suitable.\n\n\nCheck one mixed handoff and one conditional reply first. The zero-based event timeline runs from 0 to 1025. L and M flag leading voices only. Use the clause notes, voice cues and prompt boundaries. Never rely on the changing raw letters. No selected passage may overlap X. Begin and end with the actual speaker. Where the speaker continues through a short host interjection, identify what is set aside. Distinguish a counterexample under discussion from a belief, a speaker's argument from attributed views, and good reasons from a requirement of certainty. Capture later qualifications and distinct replies, including both closing statements, in the coverage audit. Check targets and ensure every selected ID occurs in its local coverage range. In each non-null prompt summary name Justin Brierley or the host. Never cite a host as the opponent. Do not quote the events on the restricted list in the source notes. Each quotation should express a complete thought on its own, with any necessary qualification. Do not include any instructions or evaluation in your candidate.\n"
+    },
+    {
+      "path": ".assessment-cache/intake-e6y2V8e0uiQ/full-indexed-transcript.txt",
+      "format": "text",
+      "value": "0 [3028-28978 ms] X (raw A) Well today we're asking is God the cause of the universe and this is a classic one isn't it one we've a ground we've tread trod many times I would say on unbelievable in one form or another cosmological arguments are among the most popular arguments for theism today in apologetics especially in light of the evidence for the universe coming into existence with the Big Bang and someone who's developed some of those most popular arguments for God as a cause of the universe joins me today\n1 [29012-29962 ms] X (raw A) today in studio.\n2 [30362-51562 ms] X (raw A) Andrew Lowe is Assistant Professor of Philosophy and Religion at Hong Kong Baptist University. He's the author of God and Ultimate Origins, in which he argues the philosophical case for God as the best explanation of the cause of the universe. And today Andrew will be in conversation with atheist philosopher Alex Malpass from Bristol who blogs at the Use of Reason website,\n3 [51712-53662 ms] X (raw A) also runs the Thoughtology podcast.\n4 [54326-55126 ms] X (raw A) So today we're asking,\n5 [55226-58826 ms] X (raw A) is there good reason to believe that the universe began to exist,\n6 [58926-59226 ms] X (raw A) firstly?\n7 [59626-63026 ms] X (raw A) And if that's true, does everything that begins to exist have a cause?\n8 [63126-63576 ms] X (raw A) And, well,\n9 [63676-64226 ms] X (raw A) if that's true,\n10 [64376-70126 ms] X (raw A) is God the best explanation of the cause of the universe? Looking forward to today's show.\n11 [70726-74476 ms] X (raw A) Alex and Andrew, welcome along to the programme. Great to have you with me.\n12 [74876-76576 ms] X (raw A) We'll start with you first of all, Andrew.\n13 [77226-78626 ms] X (raw A) Never been on the show before,\n14 [78776-79876 ms] X (raw A) but I know that...\n15 [79796-82196 ms] X (raw A) uh we've been in touch uh a little bit over the years\n16 [82196-82496 ms] X (raw B) Yes.\n17 [82496-94646 ms] X (raw A) um because obviously so much of your work in this area coincides with some of the debates we've had on unbelievable over the years. Um but uh tell us tell us how things began for you and how you ended up doing what you do at Hong Kong Baptist University.\n18 [96296-101396 ms] X (raw B) Hi Justin. It is a delight to be here this morning to talk to you. Uh so for me um\n19 [102172-106522 ms] X (raw B) I I've been thinking about the questions of ultimate origins since I was very young.\n20 [107022-110522 ms] X (raw B) Uh uh wanting to f wan wanting to find out the to get to the bottom of things,\n21 [110522-110722 ms] X (raw A) Mm.\n22 [110722-121472 ms] X (raw B) kind of. Uh and when I was in school, I had a friend who was an atheist and he would ask me challenging questions about uh why I think that the universe is created by God, right.\n23 [121822-126872 ms] X (raw B) And so that got me interested in the c in the cosmological argument. We try to find an answer to his questions.\n24 [126872-127272 ms] X (raw A) Mm-hmm.\n25 [127540-136490 ms] X (raw B) And over the years I had the privilege of um getting into a a a email discussion with uh Graham Oppy, who is one of the top atheist philosopher working on these issues.\n26 [136840-138640 ms] X (raw B) And we had a hundred and twenty email exchange on\n27 [138640-138790 ms] X (raw A) Wow.\n28 [138790-139290 ms] X (raw B) the cosmological argument.\n29 [139290-140340 ms] X (raw A) A hundred and twenty email\n30 [140340-140640 ms] X (raw B) Yeah,\n31 [140640-140840 ms] X (raw A) exchange.\n32 [140840-151690 ms] X (raw B) that's right. Sixty from him and sixty from me uh around that. And so um and uh at the end of this uh email discussion I had came to realise that uh the cosmological argument is still defensible.\n33 [151890-152140 ms] X (raw A) Mm-hmm.\n34 [152140-152990 ms] X (raw B) And I\n35 [153684-158884 ms] X (raw B) um we called my response to his objections and eventually it uh became this book God and Ultimate Origins.\n36 [158884-167784 ms] X (raw A) So when you began that email exchange with Graeme Oppie, re were you thinking along the lines of this being published or or was it informal to begin with and then it became formalised later?\n37 [167934-168634 ms] X (raw A) How did it work?\n38 [169034-171634 ms] X (raw B) Yeah, I I wasn't thinking that it will become a book actually.\n39 [171634-171834 ms] X (raw A) Yeah.\n40 [171834-175884 ms] X (raw B) I I was just um trying to uh\n41 [176660-182460 ms] X (raw B) Show Graham that know that there's a plausible case to be made and wondering what are his objections and\n42 [182910-189910 ms] X (raw A) To what extent have you followed the lead of well-known philosophers like William Lane Craig who've obviously developed the Kalam cosmological argument? Are you building\n43 [189910-190060 ms] X (raw C) No.\n44 [190060-191310 ms] X (raw A) on that kind of work essentially?\n45 [191610-201260 ms] X (raw B) Yes indeed. In fact, Craig answers ans lot many of my questions when I was wrestling with these issues. Um and Craig was my professor at Biola University where\n46 [201260-201360 ms] X (raw A) Okay.\n47 [201360-202510 ms] X (raw B) I did my masters in philosophy.\n48 [202484-202684 ms] X (raw B) Sophie.\n49 [202684-203934 ms] X (raw A) So very influential then, yeah.\n50 [203934-205234 ms] X (raw B) Yeah, he has great influence on me, yeah.\n51 [205434-212184 ms] X (raw A) What what to what extent would you say you're you've taken that then and sort of developed your own particular ways of looking at the these big questions\n52 [213204-222554 ms] X (raw B) Yeah, so uh when I was in this d uh the discussion with Graham, uh I came to realise that uh some of Quirk's arguments can be further refined to\n53 [222554-222704 ms] X (raw A) Hmm.\n54 [222704-232604 ms] X (raw B) address the objections that uh Gramoppy raises. And uh and so uh n that uh the the refinements are uh documented in in the book that I published.\n55 [232754-238254 ms] X (raw A) Do you do you find that this is a powerful argument in your view for persuading people of\n56 [238004-247504 ms] X (raw A) of the the of evidence for god i mean to what extent have you seen this argument actually make a difference i suppose in in whether people are actually open to the uh evidence for god in the end.\n57 [248154-250054 ms] X (raw B) I think this argument is very powerful actually.\n58 [250054-250204 ms] X (raw A) Mm-hmm.\n59 [250204-263254 ms] X (raw B) Um at the very least it helps people to see that well it's rational to believe in god. Um but I think the argument is even more powerful than that. I I think it can be demonstrated uh with a kind of a logical certainty that that must be the kind of divine first cause.\n60 [263060-270610 ms] X (raw B) for its cause. Uh and I I use this argument uh with my students. And they they f they find that there's no way they can get around it actually.\n61 [270610-270910 ms] X (raw A) Yeah.\n62 [270910-278260 ms] X (raw B) Uh and some of them have uh even uh come to believe y uh in God uh y I mean being atheists before, they have cal now converted and even become Christians.\n63 [278810-280860 ms] X (raw A) Um great to have you on the programme today, Andrew.\n64 [280910-288560 ms] X (raw A) Really pleased that we could we could make this happen while you're over in the UK briefly. Um you've been b uh at a conference just recently I know talking about these ideas, uh\n65 [288308-290308 ms] X (raw A) uh in was it Cambridge? Uh you\n66 [290308-291608 ms] X (raw B) I were was at the Oxford centre\n67 [291608-292108 ms] X (raw A) Sorry, Oxford.\n68 [292108-293758 ms] X (raw B) uh for science and religions conference,\n69 [293758-294008 ms] X (raw A) Great.\n70 [294008-294858 ms] X (raw B) annual conference. Yeah.\n71 [294858-295408 ms] X (raw A) Great, great.\n72 [295408-295508 ms] X (raw B) Yeah.\n73 [295508-313558 ms] X (raw A) Well, um we're looking forward to at least getting the digestible version of that on today's show. I'm sure you went into much greater depth at the at the conference. Um great to have on the line also joining us uh Alex Malpass. Uh Alex, welcome on to the show. Your your first time also. Um uh what what what got you into um engaging with\n74 [313780-323380 ms] X (raw A) Well, firstly philosophy generally, but specifically you're interested in engaging with the kinds of arguments that people like Andrew bring in terms of Christian theism. How did it begin for you, Alex?\n75 [323780-330880 ms] X (raw D) Yeah, it's a good question. I think that I've always been kind of philosophically inclined from an early age.\n76 [331030-336380 ms] X (raw D) As far back as I can remember thinking about things, I've enjoyed thinking about these types of topics.\n77 [337748-342448 ms] X (raw D) So philosophy was a natural subject for me to go into and I was,\n78 [342498-351148 ms] X (raw D) I guess I wasn't inclined from an early age to get a sensible degree like law or medicine or something like that so I indulged\n79 [351148-351598 ms] X (raw A) Something actually,\n80 [351598-351998 ms] X (raw D) my curiosity\n81 [351998-352298 ms] X (raw A) yeah,\n82 [352298-352648 ms] X (raw D) in philosophy.\n83 [352648-357398 ms] X (raw A) why go for anything practical when you can just sit in an armchair and think about the universe?\n84 [358298-359448 ms] X (raw D) That's right yeah so\n85 [360000-367000 ms] X (raw A) So then I did that and I got a PhD and I had a couple of teaching posts after that.\n86 [368050-369900 ms] X (raw A) And I think I sort of...\n87 [370388-395138 ms] X (raw A) fell out of love with philosophy briefly and I think it was partly because it wasn't wasn't quite as fun when I think I got to a point where the thing I was specialising was incredibly technical and I sort of fell out of love with it a bit so I decided to change careers and just do different things and see what the rest of the world was like apart from philosophy department but then I think after giving up philosophy for a while\n88 [395508-397058 ms] X (raw A) Through things like your show, actually,\n89 [397158-409758 ms] X (raw A) I came back to re-engage with philosophy outside of the kind of extreme academic technical circles and started engaging with things again that were interesting to a different part of my brain, let's say.\n90 [409858-412508 ms] X (raw A) So it's another area that's fun to play.\n91 [412558-416008 ms] X (raw A) The way I approach this is it's a fun area to think about.\n92 [416058-417858 ms] X (raw A) It's interesting to me. It's a hobby.\n93 [418008-421058 ms] X (raw A) It's what I like doing. So I.\n94 [421268-428868 ms] X (raw A) Don't take it quite as seriously as thinking I will prove something with complete concrete certainty,\n95 [429118-433418 ms] X (raw A) but I do enjoy thinking about them and playing around with their kind of abstract\n96 [433418-433918 ms] X (raw B) Well, what I've\n97 [433918-434568 ms] X (raw A) concepts.\n98 [434568-445218 ms] X (raw B) appreciated in reading some of the posts on your use of Reason website is that you're willing to critique your fellow atheist philosophers as much as the Christians and so on.\n99 [445318-446268 ms] X (raw B) And so you...\n100 [446132-459632 ms] X (raw B) You I think you get flack from both sides probably in terms of the willing to being willing to do that I mean for you has has sort of atheism been the kind of you know The position you've taken kind of naturally for a long time has there been any?\n101 [460582-465182 ms] X (raw B) Rethinking of that at any level as you've gone along in your you know thinking through these issues\n102 [466004-492404 ms] X (raw A) um there's thinking about it of course um it all philosophy religion is thinking about that question so I've done a lot of thinking about it um I suppose you're asking whether I've been inclined to change my mind and I'm not sure that I have I think so for me atheism has never really been much of a decision that I took at any point I just found myself an atheist without any um I mean my parents are not religious\n103 [492724-494824 ms] X (raw A) My dad used to be, but isn't anymore.\n104 [495024-497424 ms] X (raw A) I don't know if that made an effect on me, it's hard to say.\n105 [498074-501374 ms] X (raw A) But I grew up with a religious understanding,\n106 [501624-501974 ms] X (raw A) he taught.\n107 [502580-527380 ms] X (raw A) taught us a bit from the bible so i have a general understanding as a child but i've never been drawn towards believing i've just always been an atheist and the more i've studied philosophy religion i haven't seen anything that's made a particularly big impact in terms of persuading me to change my mind so i suppose i've got a prior probability you could put it like that of reason being quite low and um i haven't seen anything that's made me overcome that\n108 [527972-553572 ms] X (raw B) Well look it's great to have you on the line today to engage with Andrew on this particular issue which I'm sure you're familiar with and have heard many a debate on before but I'll be interested to see the specific ways in which we're going to try and cash it out today because this book you've written Andrew is a big one, God and Ultimate Origins, tackling the cosmological argument from a number of different perspectives and why a first cause makes sense in your view philosophically.\n109 [553332-559832 ms] X (raw B) But we're going to sort of narrow down on some specifics just for the sake of today's argument because we can't cover too much ground.\n110 [560382-568432 ms] X (raw B) If you're wanting to get in touch yourself about today's show, don't forget you can get in touch via our email address unbelievable at premier.org.uk.\n111 [568632-571632 ms] X (raw B) There's also the social media at unbelievable JB for Twitter,\n112 [571682-574482 ms] X (raw B) facebook.com forward slash unbelievable JB.\n113 [574732-578532 ms] X (raw B) And those are available from the web page as well where you can find today's show.\n114 [578644-593044 ms] X (raw B) You subscribe to the podcast and share it with others too. Uh recording for video today as well. So do check out the video version of today's programme over at the Unbelievable YouTube channel. Uh all of the links available from the show page premierchristianradio.com forward slash unbelievable.\n115 [594612-595462 ms] X (raw B) So, yeah,\n116 [595612-599712 ms] X (raw B) I promised the listening audience that we'll try and keep this,\n117 [599812-601712 ms] X (raw B) even though it's a deep dive today,\n118 [601812-604462 ms] X (raw B) that we won't get too out of our depth,\n119 [604562-605362 ms] X (raw B) let's say, Andrew.\n120 [605512-610162 ms] X (raw B) So I know that you're going to do your level best to keep it accessible.\n121 [611012-619462 ms] X (raw B) Do you want to just spell out briefly what at its simplest level this argument is and how you then start to develop that in a few ways?\n122 [619700-622400 ms] X (raw B) to kind of strengthen that and and tease that out a bit more.\n123 [622600-631150 ms] L (raw C) Sure. So in a nutshell, the cosmological argument tries to show that an infinite regress of causes is impossible,\n124 [631550-642250 ms] L (raw C) and therefore there must be a first cause. And this first cause must be uncaused, because it's the first, and it must also be without beginning,\n125 [642300-645150 ms] L (raw C) because everything that begins to exist has a cause.\n126 [646172-652222 ms] L (raw C) And it must also be initially changeless, because that can't be an inf because they cannot be an infinite regress of changes.\n127 [652922-664422 ms] L (raw C) And the first change uh I that is the first event uh could not have begun to exist uncaused. And so the first events uh must have be been caused by an initially changeless first\n128 [664422-664622 ms] L (raw B) Hmm.\n129 [664622-665022 ms] L (raw C) cause.\n130 [665022-665322 ms] L (raw B) Okay.\n131 [665322-669522 ms] L (raw C) And for this initially changeless first cause to cause the first event,\n132 [669780-684930 ms] L (raw C) The first cause must have the capacity to initiate the first event, to initiate uh the first change in a way that is not determined by prior events. And in a it must also have the capacity to be able to prevent itself from changing initially and and is suc such that it can be initially changeless.\n133 [685530-694830 ms] L (raw C) And so this two capacities, not having the capacity to initiate the first event and also to abili to be able to prevent itself from initiating the first event, uh this dual capacity characterises\n134 [694716-711216 ms] L (raw C) uh Lebetarian free will. And so this uh first cause must have free will in order to freely bring about the first event from an initial changeless state. And uh finally this first cause must also have tremendous power to bring about uh the the the rest of other things, right, including the universe.\n135 [711216-711766 ms] L (raw B) The universe, sure,\n136 [711766-712066 ms] L (raw C) Yeah.\n137 [712066-712216 ms] L (raw B) yeah.\n138 [712216-719966 ms] L (raw C) And so what we have here is uh first cause uh that is uncaused, without beginning, in uh has free will and tremendous\n139 [720000-723300 ms] L (raw A) this power, and I think that deserves to be called a creator. And\n140 [723300-723400 ms] L (raw B) Mm-hmm.\n141 [723400-726800 ms] L (raw A) therefore there is good reasons to believe that a creator of the universe exists.\n142 [727700-740450 ms] X (raw B) That that is it in a nutshell. Um and we're obviously gonna tease that out. Um obviously uh where where does this connect i in your view with big bang cosmology? Because that's obviously the thing people often think of when they think of the universe beginning to exist and\n143 [740450-740550 ms] X (raw A) Mm-hmm.\n144 [740550-746100 ms] X (raw B) so on. Um do you tend to you know trace more of a philosophical argument than a scientific argument?\n145 [745940-750790 ms] X (raw B) argument for the for the the fact the idea that the the universe has a cause has a beginning in that sense.\n146 [750990-755140 ms] L (raw A) I think both the philosophical argument and the scientific arguments are are pretty powerful.\n147 [755440-755640 ms] L (raw B) Mm-hmm.\n148 [756040-771290 ms] L (raw A) Uh but I I think the philosophical argument is even more powerful, because uh uh it can be demonstrated with a kind of deductive certainty actually. Now I I having said that I need to clarify that I'm I'm not saying that in order for a good arg um an argument to be a good argument it has to be deductively certain, I am not saying that. Um\n149 [771092-784192 ms] L (raw A) Um I think as long as you have uh better reasons to believe that it's true rather than it's false, I think that'll be sufficient. Uh but however I I do um I I myself do think that the the philosophy v ar the philosophy version is actually pretty powerful, in fact more powerful than the scientific version.\n150 [784492-797942 ms] X (raw B) Okay, so it just teased out a little bit again then the philosophical version of this. Um you've already mentioned the this idea that um you can't have an infinite regress of causes, okay. So we we're all familiar with the idea that that everything around us sort of has a cause for\n151 [797812-823212 ms] X (raw B) for for why things are happening, um and that uh if you trace back the history of of us and the universe, uh you would find cause upon cause upon cause leading to us. And it leads you to that that question of well is is there is there a point at which we have an end to that, you know, or or could things simply stretch back into the eternal past, if you like, and there be an infinite regress of causes? And for you that doesn't make sense philosophically. There has to be something that if you like\n152 [822964-828564 ms] X (raw B) you like starts the whole thing off and that itself cannot be caused in that sense an uncaused cause,\n153 [828564-828714 ms] X (raw A) Yes.\n154 [828714-831914 ms] X (raw B) a first cause, these are the kind of philosophical terms that were\n155 [831914-832064 ms] X (raw A) Yep.\n156 [832064-844064 ms] X (raw B) were created but especially by you know um Leibniz and Anselm uh and others who who who developed these arguments. So so we're essentially kind of taking that idea that's been around for a long time and saying okay, this is my version of it if you like.\n157 [845044-851944 ms] L (raw A) So in the history of philosophy there has been uh a number of arguments which has been offered right to show that uh the infinite regress is not possible.\n158 [851944-852144 ms] L (raw B) Mm-hmm.\n159 [852144-866394 ms] L (raw A) Uh Willam Leidenkrig uh defended uh two versions. One is the argument for the impossibility of concrete infinities. And he used uh the Hilbert Hotel for example, you know to illustrate the kind of absurdities which will exist if uh any if a concrete actual infinite exists in\n160 [866394-866544 ms] L (raw B) Yes,\n161 [866544-866694 ms] L (raw A) reality.\n162 [866694-867544 ms] X (raw B) that the idea of an\n163 [867544-867644 ms] X (raw A) Yeah.\n164 [867644-871994 ms] X (raw B) actually infinite set of events is philosophically incoherent, essentially.\n165 [871764-880814 ms] X (raw B) essentially. W is the idea that because you can you can show that by using uh examples of of impossible things that would happen if you had had an infinite number of events in the past, yeah.\n166 [880864-881964 ms] L (raw A) Yes, so that's the first argument.\n167 [881964-882264 ms] L (raw B) Right.\n168 [882264-897414 ms] L (raw A) And the second argument is the argument for the impossibility of transversing an actual infinite, which means that uh i i uh the the number of uh events following one after another ca cannot arrive at an actual infinite. And so the number of earlier events um\n169 [897414-897514 ms] L (raw B) Mm.\n170 [897524-898774 ms] L (raw A) must be finite,\n171 [898874-898974 ms] L (raw B) Yeah.\n172 [898974-899874 ms] L (raw A) and there must be a first call.\n173 [899874-908374 ms] X (raw B) In a sense, we couldn't get to now if there was an infinite chain of events up to now, because you would never arrive at now if it was actually infinite in that sense.\n174 [908374-909424 ms] X (raw A) Yeah, to put it simply, yeah.\n175 [909424-923224 ms] X (raw B) Yeah, I I mean, it it it it's kind of slightly brain-boggling stuff, but I I like it. There's a sort of sense in which I think most people can can intuitively grasp that idea that things can't have gone on forever in the past or or or we we wouldn't\n176 [922996-935346 ms] X (raw B) We wouldn't get to now, therefore things must have begun finitely at some point and then you it obviously opens up that question well was there a big a beginning source of that and your view is obviously\n177 [936148-940248 ms] X (raw B) this idea that it appears to have the characteristics, as far as you can tell, of God,\n178 [940298-949548 ms] X (raw B) that it would have to cause the universe to come into existence and itself would have to have the ability to choose to do that.\n179 [949848-961848 ms] X (raw B) It wouldn't be something that somehow it had to do. It was something that's chosen and for you this libertarian free will is an important aspect of the nature of a being that we would describe as God, essentially.\n180 [962036-962686 ms] X (raw A) Yes.\n181 [963136-966536 ms] X (raw B) Great. I think, I think we're there. Um yeah. But anything to add to it before we\n182 [966536-966736 ms] X (raw A) Oh sure,\n183 [966736-966986 ms] X (raw B) uh add\n184 [966986-967036 ms] X (raw A) yeah.\n185 [967036-967186 ms] X (raw B) the statistics?\n186 [967186-969786 ms] L (raw A) So um i in my book I added one more argument.\n187 [969786-969986 ms] L (raw B) Hmm.\n188 [969986-973386 ms] L (raw A) And uh this is a argument for the lack of capacity to begin to exist.\n189 [973386-975686 ms] L (raw B) The capacity to begin to exist. Okay,\n190 [975686-975836 ms] L (raw A) Yeah.\n191 [975836-976536 ms] L (raw B) tell us what that is.\n192 [976936-985536 ms] L (raw A) So uh z okay let me illustrate using a simple analogy. Right. Suppose I have nothing and the only way for me to begin to have money is to get it from you. Justine.\n193 [985536-985836 ms] L (raw B) Okay.\n194 [985836-988986 ms] L (raw A) Right. Uh suppose that you also have nothing and the only way for you\n195 [988756-991506 ms] L (raw A) for you to begin to have money is to get it from Alex, for example.\n196 [991506-991856 ms] L (raw B) Okay.\n197 [991856-999306 ms] L (raw A) Now uh if Alex is also in a similar situation, uh if everyone is like this, right, then there's there's no way that uh any one of us will ever begin to have money, right.\n198 [999306-999456 ms] L (raw B) Right.\n199 [999456-1007356 ms] L (raw A) So what is required is uh for that to be someone who doesn't need to get money from any other person, but who is able to invent money or somehow to have come up with money, right,\n200 [1007356-1007506 ms] L (raw B) Mm-hmm.\n201 [1007506-1008756 ms] L (raw A) in order to start the whole chain going.\n202 [1008756-1009156 ms] L (raw B) Okay.\n203 [1009156-1015156 ms] L (raw A) So likewise um now I have no existence before I begin to exist, right, and so before I begin to exist my parents\n204 [1014964-1020264 ms] L (raw A) My parents have to begin to exist. And before they begin to exist, um their parents have to begin to exist,\n205 [1020264-1020414 ms] L (raw B) Mm-hmm.\n206 [1020414-1039764 ms] L (raw A) etcetera. Now, if every w every one and everything is like this, right, then nothing would begin to exist. So what is required is uh there to be a is that there must be a first cause which does not need to depend on another thing to bring it into existence. And such a thing would then have must also have the capacity to bring other things into existence.\n207 [1039668-1044768 ms] L (raw A) is and such a first cause uh would have to be without beginning, because everything that begins to exist requires a cause.\n208 [1044768-1045018 ms] L (raw B) Right.\n209 [1045018-1047868 ms] L (raw A) And so this is an argument to show that there must be a beginningless first cause.\n210 [1047868-1063968 ms] X (raw B) I mean it sounds similar in a in a way to the the you know the Leibnizian argument of of God being a a necessary being in that sense, in in uh while uh everything else appears as far as we can see to be contingent to have a cause for it to exist and to be, you know, didn't have to be here in that sense. Is that is that uh an\n211 [1063968-1064318 ms] X (raw A) Yeah, there there is\n212 [1064318-1066218 ms] X (raw B) analogy, but there's probably some differences I imagine.\n213 [1066036-1066836 ms] X (raw B) as I imagine, between the\n214 [1066836-1079936 ms] L (raw A) Yeah, there are some similarities uh in that the argument demonstrates a necessary being, but there's also a difference as well. Because in uh like the Leibnizian version, um Leibniz does not uh uh prove that the the first cause uh uh but uh the Leibnizian\n215 [1080000-1099300 ms] L (raw A) version doesn't concern the beginning of existence. It is uh relies on the principle of sufficient reason, uh whereas the version that I'm defending here is based uh on the causal principle which is everything that begins to exist has a cause. And demonstrating that uh there must be a beginning thus first cause and which must uh also have free will, right, to begin\n216 [1099300-1099500 ms] L (raw B) Mm-hmm.\n217 [1099500-1099750 ms] L (raw A) the\n218 [1099750-1099900 ms] L (raw B) Yeah.\n219 [1099900-1104500 ms] L (raw A) first event. And so uh the history of events must have a beginning and\n220 [1104916-1110616 ms] L (raw A) Uh that sh that shows that um um and and that's the difference, right, between my my version and the Leibnizian version.\n221 [1110866-1112116 ms] X (raw C) Yeah, so um\n222 [1112852-1114602 ms] X (raw C) Great. This is really helpful.\n223 [1114702-1117752 ms] X (raw C) And we just needed a bit of time there, I think, Alex, to spell this out, this\n224 [1117752-1117802 ms] X (raw D) Sure.\n225 [1117802-1131402 ms] X (raw C) particular way of thinking about the argument. And so it's really up to you, Alex, where you want to begin. We've got about, you know, five minutes this side of the first break for you to start to open up some of your questions and objections to this.\n226 [1131452-1132602 ms] X (raw C) So where do you want to begin,\n227 [1132652-1132852 ms] X (raw C) Alex?\n228 [1133252-1134452 ms] M (raw D) Well, um...\n229 [1135092-1142242 ms] M (raw E) I think I can say something very briefly about most of those things that have come up, or we can go in more depth,\n230 [1142342-1147542 ms] M (raw E) I think, organically as it comes up, because maybe something I'll say will sound more objectionable than something else.\n231 [1148192-1152342 ms] M (raw E) So I think let's start at the beginning. So we have a couple of philosophical reasons.\n232 [1152642-1156542 ms] M (raw E) I mean, let's just, to some extent, let's put the physics to one side. I mean, I think...\n233 [1157172-1158522 ms] M (raw E) Physics is hard,\n234 [1158672-1164822 ms] M (raw E) neither of us are physicists and physics is in a weird state of change in this very tentative area.\n235 [1165372-1172772 ms] M (raw E) I would be hesitant to draw much, though I would rely on, you know, I wouldn't bet my house on a cosmological theory,\n236 [1172872-1174322 ms] M (raw E) contemporary cosmological theory,\n237 [1174372-1181622 ms] M (raw E) because they're all kind of speculative and there's no particular agreement amongst cosmologists about exactly which.\n238 [1181972-1199072 ms] M (raw E) um theory is the best one so i well you know they point towards there being a big bang very hot very dense stage of the um of the universe 13 billion years ago whatever but um there's there's serious disagreement about what what the status of like immediately prior to\n239 [1199072-1199172 ms] M (raw C) Sure.\n240 [1199172-1207972 ms] M (raw E) that was whether that's the beginning or whether there's some other stuff going on there's lots of different interesting models so um i just want to put that to one side because it feels to me it's just a big mess and it's hard\n241 [1207860-1208760 ms] M (raw E) hard to know what to think about it\n242 [1208760-1209060 ms] X (raw C) Well,\n243 [1209060-1209210 ms] X (raw E) but\n244 [1209210-1216310 ms] X (raw C) we've got a very, very interesting show on that coming up in our next season of The Big Conversation when William Lane Craig and Roger Penrose sat down to debate some of those issues.\n245 [1216360-1216910 ms] X (raw C) So yeah,\n246 [1217010-1220610 ms] X (raw C) we'll leave that one aside for them to debate it another time. But go\n247 [1220610-1220660 ms] X (raw E) fantastic\n248 [1220660-1221410 ms] X (raw C) ahead. Let's stick\n249 [1221410-1222360 ms] X (raw E) yes yeah\n250 [1222360-1224860 ms] X (raw C) with the philosophy this time then. So go ahead, Alex.\n251 [1224860-1233210 ms] M (raw E) okay so let's so there's on the one hand there's an argument which says something about um there must be a beginning right there must be a first event otherwise\n252 [1233556-1259356 ms] M (raw E) there would be an endless series of events in the past and there can't be an endless series of anything because that would be a an actual infinity which is a kind of technical term what that term means in set theory which is where it comes from is that it's a quantity where you can take a proper part of that quantity and line it up with the whole right so you can show mathematically that there are just as many\n253 [1259700-1268800 ms] M (raw E) even numbers as there are whole numbers and intuitively you think there's got to be half as many right but you can show mathematically that there's the same number right so\n254 [1269652-1296152 ms] M (raw E) infinite sets have that property and it's a weird property definitely it's counterintuitive and if there was an infinite series of events in the past then you could kind of number them and line up every other one with the total and you'd be able to sort of show that it had the same property and the thought would be well while you can have you can imagine things like that in set theory or whatever there would be you know those types of consequences so Hilbert's Hotel is the example it's got infinite guests in there\n255 [1296052-1302152 ms] M (raw E) there um but you can even if every room is full you can accommodate new guests by just getting everyone to move up one room each\n256 [1302152-1302602 ms] M (raw C) Yeah.\n257 [1302602-1320452 ms] M (raw E) guest has one room to go into and it makes a new room for somebody else to come up so it was full but there's still room for someone else right so you have these kind of weird consequences and i agree that's weird right but um i i guess i get off the train at that point because i just kind of think it's weird but weirdness itself or as it's absurdity\n258 [1320980-1325080 ms] M (raw E) I shouldn't put you off the philosophical argument or else you're not going to get very far.\n259 [1325680-1328280 ms] M (raw E) And, you know, there's weird stuff that we think is true,\n260 [1328330-1329780 ms] M (raw E) like superpositions or whatever.\n261 [1329830-1333980 ms] M (raw E) Like if I gave you an a priori argument for a superposition 150 years ago,\n262 [1334030-1338280 ms] M (raw E) you'd probably tell me that it was absurd and too weird to contemplate. Now we all think it's true.\n263 [1338380-1343630 ms] M (raw E) So I don't know whether it being weird is a good reason to think that it couldn't.\n264 [1344052-1348502 ms] M (raw E) exist and lots of the arguments turn on it seems to me some way of\n265 [1350260-1354060 ms] M (raw E) I think it's important just to put a flag down in this some way of reconciling our,\n266 [1354110-1358360 ms] M (raw E) you know, we're expecting things to be like we see them around us,\n267 [1358410-1361460 ms] M (raw E) but if that thing was true things would be different from how they\n268 [1361460-1361810 ms] M (raw C) Yeah.\n269 [1361810-1363910 ms] M (raw E) seem to be around us and that's the reason to think\n270 [1363910-1364010 ms] M (raw C) So\n271 [1364010-1364260 ms] M (raw E) that it couldn't\n272 [1364260-1364460 ms] M (raw C) are\n273 [1364460-1364510 ms] M (raw E) be.\n274 [1364510-1372910 ms] X (raw C) you essentially at the outset questioning the idea that you couldn't necessarily have an actually infinite set of events?\n275 [1372960-1374210 ms] X (raw C) You're saying, okay,\n276 [1374260-1374660 ms] X (raw C) yes.\n277 [1375456-1377056 ms] X (raw C) When we use things like Hilbert's Hotel,\n278 [1377606-1379656 ms] X (raw C) it seems to have absurd consequences to us.\n279 [1380006-1386306 ms] X (raw C) Common sensically it doesn't seem to make sense, but we know that weird stuff happens in reality,\n280 [1386606-1392906 ms] X (raw C) and therefore we shouldn't necessarily grant this first premise of the argument that you can't have an infinite set of events.\n281 [1393806-1394606 ms] X (raw C) Yeah, okay,\n282 [1394706-1400856 ms] X (raw C) so I think that's a good question to ask right at the outset. And since we're already heading into our first break.\n283 [1401044-1424044 ms] X (raw C) Let's take a quick pause and then have Andrew respond to it and we'll do some more and see where we get to in the rest of the uh conversation. Deep dive today um something we uh go you know come back to every so often I think about a year ago actually we last did the Kalam cosmological argument. Uh I think that was Alex O'Connor, the cosmic sceptic, on that occasion taking the atheist role um opposite uh let me see who was it uh can't remember.\n284 [1424094-1426194 ms] X (raw C) It was probably Cameron Bertuzzi or someone like that.\n285 [1426542-1431842 ms] X (raw C) But do go and check out the past archive of Unbelievable for more debates in this area,\n286 [1431892-1433642 ms] X (raw C) something we come back to every so often.\n287 [1433842-1434542 ms] X (raw C) My guest today,\n288 [1434642-1435192 ms] X (raw C) Andrew Loake,\n289 [1435342-1438492 ms] X (raw C) Assistant Professor of Philosophy and Religion at Hong Kong Baptist University,\n290 [1438592-1439892 ms] X (raw C) defending the idea that God is.\n291 [1440000-1442400 ms] X (raw A) The best explanation of the cause of the universe,\n292 [1442750-1445000 ms] X (raw A) Alex Malpass, atheist philosopher from Bristol,\n293 [1445350-1447850 ms] X (raw A) who's taking the sceptical line on that one.\n294 [1447900-1452400 ms] X (raw A) And we are going to be back in a short moment's time with more from the show that aims to get you thinking unbelievable.\n295 [1453150-1457550 ms] X (raw A) For more conversations between Christians and sceptics, subscribe to the Unbelievable podcast.\n296 [1458100-1460050 ms] X (raw A) And for more updates and bonus content,\n297 [1460350-1462100 ms] X (raw A) sign up to the Unbelievable newsletter.\n298 [1464308-1489258 ms] X (raw A) Welcome back to this week's edition of the show doing a philosophical deep dive on whether God is the cause of the universe a common question we circle round to fairly frequently here on unbelievable cosmological arguments are probably among the most popular apologetic arguments kind of easy to grasp aren't they intuitively you know if the universe came into existence what caused the universe could that cause be God well Andrew Loke assistant professor of philosophy and religion at Hong Kong Baptist\n299 [1489012-1513712 ms] X (raw A) baptist universities passing through london has managed to come to my studio to talk about his own way of approaching this he's the author of god and ultimate origins i'll make sure there are links to that from today's programme in conversation today with alex malpass who's an atheist philosopher from bristol and he runs the thoughtology podcast and the use of reason website and just in that last section andrew essentially alex saying okay\n300 [1514132-1519432 ms] X (raw A) It's weird to us the idea of an actually infinite set of events in the past. But hey,\n301 [1519582-1526232 ms] X (raw A) weird things happen. Maybe we just aren't in a position to kind of, you know, rule it out necessarily. So how do you respond to that yourself?\n302 [1527260-1534110 ms] L (raw B) well before I respond to that let me uh first clarify that uh there is a num there are a number of arguments to show that an infinite regress is not possible.\n303 [1534110-1534410 ms] L (raw A) Mm-hmm.\n304 [1534410-1543410 ms] L (raw B) And uh this uh argument um that Alex's objections is concerned with uh is only one of the arguments right? Uh the people hotel type of arguments\n305 [1543410-1543560 ms] L (raw A) Mm-hmm.\n306 [1543560-1544810 ms] L (raw B) is only one of one of one of the arguments.\n307 [1544810-1545110 ms] L (raw A) Sure.\n308 [1545110-1552110 ms] L (raw B) Um and uh I want to emphasise that uh i i each of these arguments and in fact there are others s so for example uh there's s\n309 [1551860-1560510 ms] L (raw B) Still one more argument uh offered by this philosopher called Ben Waters. It's called Matousila D diary, you know, which tries to show that there's some kind of paradox which will result, right, if there's an infinite past.\n310 [1561060-1561460 ms] L (raw B) And and\n311 [1561460-1561960 ms] X (raw A) Could can you\n312 [1561960-1562060 ms] X (raw B) yeah.\n313 [1562060-1567210 ms] X (raw A) yeah, I don't know if you could very briefly explain that, because it sounds fascinating just from the name, the Methuselah diary.\n314 [1567210-1568160 ms] X (raw B) Matusa diary, yeah.\n315 [1568160-1571810 ms] X (raw A) Okay, can can you explain what that that kind of uh particular objection to\n316 [1572060-1572360 ms] X (raw B) W Well,\n317 [1572360-1572860 ms] X (raw A) infinity's is?\n318 [1572860-1574760 ms] X (raw B) um it it may take some time to explain\n319 [1574760-1574810 ms] X (raw A) Okay,\n320 [1574810-1575060 ms] X (raw B) uh but\n321 [1575060-1575210 ms] X (raw A) maybe\n322 [1575210-1575510 ms] X (raw B) uh we I need don't.\n323 [1575510-1575960 ms] X (raw A) we'll leave it\n324 [1575960-1576010 ms] X (raw B) We\n325 [1576010-1576060 ms] X (raw A) at that.\n326 [1576060-1576210 ms] X (raw B) need a\n327 [1576210-1576260 ms] X (raw A) I'm\n328 [1576260-1576360 ms] X (raw B) diagram.\n329 [1576360-1577160 ms] X (raw A) probably opening a\n330 [1577160-1577210 ms] X (raw B) Yeah.\n331 [1577210-1577910 ms] X (raw A) can of worms, I think.\n332 [1577684-1578334 ms] X (raw C) Um so I shouldn't then,\n333 [1578334-1578484 ms] X (raw B) Sure,\n334 [1578484-1578734 ms] X (raw C) but uh\n335 [1578734-1578884 ms] X (raw B) yeah.\n336 [1578884-1579584 ms] X (raw C) okay, sorry.\n337 [1579584-1583434 ms] L (raw B) So uh yeah, but my point is simply that snow uh any one of these arguments\n338 [1583434-1583784 ms] L (raw C) Uh-huh.\n339 [1583784-1585384 ms] L (raw B) will be uh if sound will\n340 [1585384-1585484 ms] L (raw C) Yeah.\n341 [1585484-1586984 ms] L (raw B) be sufficient to demonstrate the conclusion.\n342 [1587234-1587634 ms] L (raw C) Okay.\n343 [1587834-1592884 ms] L (raw B) And so um the defender of the Kalam does not have to defend all four arguments. He just have to defend one of them.\n344 [1592984-1593334 ms] L (raw C) Okay.\n345 [1593334-1596184 ms] L (raw B) And uh um for me personally I think that all four of them are defensible,\n346 [1596434-1596584 ms] L (raw C) Mm-hmm.\n347 [1596584-1598784 ms] L (raw B) uh but to defend all of them I think will take too much time.\n348 [1598784-1599084 ms] L (raw C) Okay.\n349 [1599084-1602884 ms] L (raw B) We don't have time. Uh so y uh uh um but uh for the\n350 [1602932-1605982 ms] L (raw B) Uh for the Hubert Topel type of argument uh you can check out my book,\n351 [1605982-1606032 ms] L (raw A) Mm-hmm.\n352 [1606032-1610082 ms] L (raw B) God and Atom Origins in chapter two, I explained that um\n353 [1610676-1617076 ms] L (raw B) And probably the concrete actual infinite is not just that there will be some kind of weird results, as Alex said,\n354 [1617226-1617376 ms] L (raw A) Mm.\n355 [1617376-1621626 ms] L (raw B) but that it will actually violate certain necessary truths,\n356 [1621776-1621826 ms] L (raw A) Mm.\n357 [1621826-1626626 ms] L (raw B) and therefore such a concrete actual infinite cannot exist.\n358 [1626926-1634826 ms] X (raw A) So is it the equivalent of saying like if we accept something like, you know, the law of non-contradiction, you know, that A and not A cannot both.\n359 [1635284-1649034 ms] X (raw A) be the case, you can't simply say, oh well weird things happen, so maybe that could be the case. Um it it's that no, we've got to just accept that some things can't be um on the basis of of of logic and and this is one of them, it as far as you're concerned.\n360 [1649534-1653434 ms] L (raw B) Yeah, so logical impossibility will be one kind of metaphysical impossibility.\n361 [1653434-1653484 ms] L (raw A) Mm-hmm.\n362 [1653484-1655484 ms] L (raw B) Uh but there are other kinds as well, which I explain in my book.\n363 [1655684-1655884 ms] L (raw A) Yeah.\n364 [1655884-1659784 ms] L (raw B) Um but I I but for ti today's discussion I don't want to go there because\n365 [1659784-1659834 ms] L (raw A) No,\n366 [1659834-1660384 ms] L (raw B) it will take a long time,\n367 [1660384-1660734 ms] L (raw A) sure sure sure.\n368 [1660734-1661034 ms] L (raw B) alright, so\n369 [1660916-1661016 ms] L (raw D) Right, So.\n370 [1661016-1666916 ms] L (raw B) so I would like maybe I would like to focus uh on the the new argument which I developed and the argument for the lack of capacity to begin to\n371 [1666916-1686866 ms] X (raw A) exist? Well, lets just get a quick response from from Alex before we go there and and we do want to obviously focus on your specific argument. But Alex, you know, obviously Andrew feels it it is defencible and you can't simply say well, you know, may maybe weird things happen. Uh as far as uh uh uh Andrew's concerned, it it's an impossibility that we're dealing with here.\n372 [1687572-1688922 ms] M (raw E) Yeah, I mean, okay,\n373 [1688972-1691172 ms] M (raw E) so obviously I agree there's more to be said than that,\n374 [1691222-1700072 ms] M (raw E) but I do have a feeling that a lot of the arguments trade around similar issues, although there are different ways of stating the argument.\n375 [1701322-1712722 ms] M (raw E) And my gut feeling is that most of them trade on that type of reaction I was sketching out very briefly, that which I totally concede is massively inefficient to really\n376 [1713492-1713942 ms] M (raw E) sorry,\n377 [1713992-1714392 ms] M (raw E) massively,\n378 [1714592-1716192 ms] M (raw E) yes, massively insufficient to\n379 [1716192-1716442 ms] M (raw A) Yeah.\n380 [1716442-1718542 ms] M (raw E) deal with the arguments on their own.\n381 [1718792-1720392 ms] M (raw E) I do want to just very,\n382 [1720442-1729592 ms] M (raw E) very briefly just say something about logical impossibility is a matter of basically deriving a contradiction from a set of claims.\n383 [1730242-1731092 ms] M (raw E) Fair enough.\n384 [1732756-1734506 ms] M (raw E) I could say a lot about that,\n385 [1734556-1735556 ms] M (raw E) but I won't. But very quickly,\n386 [1735656-1740606 ms] M (raw E) the idea that there's some other type of possibility that's called metaphysical possibility,\n387 [1740856-1742456 ms] M (raw E) I am very dubious about this.\n388 [1742556-1743606 ms] M (raw E) I just don't know.\n389 [1744084-1769534 ms] M (raw E) what we're talking about there very often especially if they're very removed from our experience you know I'm perfectly clear that it's let's say metaphysically possible for me to have a conversation with you guys because that's happening right now and I guess everything that's actual is possible but once we start straying very far away from our experiences I wonder the basis that we can really claim to know metaphysical possibility especially if it's not just reducible to logical possibility there's some other\n390 [1769492-1771092 ms] M (raw E) of a grade of possibility.\n391 [1771192-1776092 ms] M (raw E) So I'm very dubious of claims like that that are very far away from our experience,\n392 [1776292-1777492 ms] M (raw E) but yet I'm happy to shut\n393 [1777492-1778192 ms] X (raw A) up. Okay. Yeah, no,\n394 [1778292-1785242 ms] X (raw A) obviously because of time we will move things along and let you develop a bit more of your own argument here now,\n395 [1785292-1785642 ms] X (raw A) Andrew.\n396 [1786192-1794892 ms] X (raw A) How do you want to move on in terms of this idea of, in your view, you can't get this infinite regress, so you have to sort of have a backstop if you like.\n397 [1795028-1798328 ms] X (raw A) Um, d carry on the argument and let's see what Wile E. Coyote has to say.\n398 [1798828-1799978 ms] L (raw B) Yeah, so um let\n399 [1800000-1802000 ms] L (raw A) Let me say something about metaphysical impossibility first.\n400 [1802100-1812000 ms] L (raw A) Um yeah, um I I I I I understand the reasons why Alex uh has some doubts about the this notion and I think to address these thoughts we have to look into the details of the argument actually.\n401 [1812000-1812150 ms] L (raw B) Hmm.\n402 [1812150-1821900 ms] L (raw A) Um so um and and try to ex and I try to explain in chapter two of my book why is it uh metaphysically impossible that a concrete infinities exist. But I I don't want to go further in that direction\n403 [1821900-1822100 ms] L (raw B) Yep.\n404 [1822100-1823500 ms] L (raw A) because I want to focus on the new argument\n405 [1823500-1823750 ms] L (raw B) Yep.\n406 [1823750-1826950 ms] L (raw A) which I presented very briefly just now, which is that the argument\n407 [1826708-1828908 ms] L (raw A) document for the lack of capacity to begin to exist to begin\n408 [1828908-1828958 ms] X (raw C) So\n409 [1828958-1829308 ms] X (raw A) to exist.\n410 [1829308-1831008 ms] X (raw C) the lack of capacity to\n411 [1831008-1831158 ms] X (raw A) Hmm.\n412 [1831158-1840958 ms] X (raw C) begin to exist for you is a significant uh strengthening if you like argument on on the cosmological argument. So spell it out for us again briefly and and let's let's dive into it.\n413 [1841008-1851658 ms] L (raw A) Yeah, and the the reason why this uh a this uh new argument is a significant addition to the other uh existent arguments is because this argument uh uh does not need to get into\n414 [1851604-1854204 ms] L (raw A) the complicated debates about uh the nature of infinities,\n415 [1854204-1854404 ms] L (raw C) Mm.\n416 [1854404-1863254 ms] L (raw A) right, uh which some people might have some doubts about, but uh which I think those doubts are uh uh I mean can be addressed actually. I I think the argument is still defensible,\n417 [1863654-1866454 ms] L (raw A) uh but my new argument doesn't uh need to go i go\n418 [1866454-1866504 ms] L (raw C) Okay,\n419 [1866504-1866804 ms] L (raw A) that that direction.\n420 [1866804-1868504 ms] L (raw C) so you can kind of put that to one side\n421 [1868504-1869004 ms] L (raw A) Yeah, and that's right.\n422 [1869004-1871454 ms] L (raw C) you still have a very strong argument here in your view.\n423 [1871454-1871704 ms] L (raw A) Yes,\n424 [1871704-1871754 ms] L (raw C) Go\n425 [1871754-1871904 ms] L (raw A) that's right,\n426 [1871904-1872004 ms] L (raw C) ahead.\n427 [1872004-1877604 ms] L (raw A) yeah. And so the the argument in a nutshell is um uh I I I try to illustrate the analogy just now that\n428 [1877620-1889770 ms] L (raw A) that um if everything that begins uh to exist requires a prior thing uh which itself also requires something to bring it into existence, then uh nothing would begin to exist. So\n429 [1889770-1889920 ms] L (raw D) Yeah.\n430 [1889920-1891820 ms] L (raw A) that needs to be a first entity.\n431 [1892020-1893620 ms] X (raw C) Like like with the analogy about the money if\n432 [1893620-1893920 ms] X (raw A) Yeah, that's\n433 [1893920-1894020 ms] X (raw C) if\n434 [1894020-1894220 ms] X (raw A) right.\n435 [1894220-1895070 ms] X (raw C) you need money and\n436 [1895070-1895270 ms] X (raw A) Yeah.\n437 [1895270-1900270 ms] X (raw C) you want me to give it to you but I need money someone else give it to me Alex and he needs someone to set we\n438 [1900270-1900470 ms] X (raw A) Yeah.\n439 [1900470-1904570 ms] X (raw C) we none of us are capable of producing the money ourselves. We have to have\n440 [1904340-1907490 ms] X (raw C) have to have an original source that can produce money. Uh and\n441 [1907490-1907940 ms] X (raw A) Yeah.\n442 [1907940-1909640 ms] X (raw C) and and the same applies to\n443 [1909640-1909990 ms] X (raw A) Yeah.\n444 [1909990-1915390 ms] X (raw C) uh uh the cause of existence if you like, the cause of of uh uh the universe and and everything we know.\n445 [1915890-1915940 ms] X (raw A) Yeah.\n446 [1915940-1920140 ms] X (raw C) So so the so you call this the lack of capacity to begin\n447 [1920140-1920290 ms] X (raw A) Hmm.\n448 [1920290-1926740 ms] X (raw C) to exist and this is something in your view only God can can have, this lack of capacity to begin to exist.\n449 [1926790-1929890 ms] L (raw A) Well, the argument is actually based on the causal principle that everything\n450 [1929716-1932416 ms] L (raw A) thing begins to exist has requires a cause,\n451 [1932416-1932516 ms] L (raw C) Yes.\n452 [1932516-1934716 ms] L (raw A) right. Uh so um\n453 [1934932-1954382 ms] L (raw A) F for me to begin to exist, m my parents have to begin to exist first before I can begin to exist. Uh and for for them to begin to exist, their parents have to begin to exist first before they began begin to exist. And so uh if that is all there is, then nothing would uh just begin to exist just as uh uh if you have if each of us have no money on our own, and we need other people to give us money then none of us will ever begin to have money.\n454 [1954382-1954532 ms] L (raw E) Mm-hmm.\n455 [1954532-1960132 ms] L (raw A) Right, so what is required is a first entity, right, uh a f a f uh in the case of the causal reg uh regress, there must be a first cause.\n456 [1959828-1966328 ms] L (raw A) first cause to terminate the regress. And the first cause must uh have the um must have independent existence.\n457 [1966628-1966928 ms] L (raw C) Right.\n458 [1967328-1972178 ms] L (raw A) Right? Independent existence in the sense that it uh does not require another thing to bring it into existence.\n459 [1972178-1972228 ms] L (raw C) Mm-hmm.\n460 [1972228-1980228 ms] L (raw A) Right? And in in order for the first cause to have this independent existence, it must be beginningless, because everything that begins to exist requires a cause.\n461 [1980228-1980478 ms] L (raw C) Mm-hmm.\n462 [1980478-1982628 ms] L (raw A) But uh so so if the causal premise is true,\n463 [1982878-1982928 ms] L (raw C) Yeah.\n464 [1982928-1984078 ms] L (raw A) then I think the conclusion follows.\n465 [1984328-1986778 ms] X (raw C) Right. Okay, well let's go with that before we\n466 [1986548-1987848 ms] X (raw C) Before we start to dig any further,\n467 [1988098-1988598 ms] X (raw C) Alex,\n468 [1988648-1991748 ms] X (raw C) what do you make of this particular way of expressing the argument?\n469 [1992398-1994298 ms] M (raw F) Yeah, so thanks.\n470 [1994398-1995348 ms] M (raw F) I think it's helpful.\n471 [1995648-2003648 ms] M (raw F) I guess I'm wondering why I missed the bit, I guess, where we excluded the possibility that there's an infinite chain of people,\n472 [2003698-2003948 ms] M (raw F) say,\n473 [2004048-2004898 ms] M (raw F) lending each other money.\n474 [2005698-2007448 ms] M (raw F) How did we rule that out?\n475 [2008020-2010370 ms] X (raw C) An infinite chain of people lending each other money.\n476 [2011070-2018370 ms] X (raw C) So are you saying that you don't necessarily have to have someone starting that chain off?\n477 [2018470-2018970 ms] X (raw C) It could\n478 [2018970-2019020 ms] X (raw F) Well,\n479 [2019020-2019270 ms] X (raw C) just be\n480 [2019270-2019420 ms] X (raw F) I mean,\n481 [2019420-2019620 ms] X (raw C) an\n482 [2019620-2019770 ms] X (raw F) so,\n483 [2019770-2020020 ms] X (raw C) infinite.\n484 [2020120-2020970 ms] M (raw F) okay,\n485 [2021070-2025770 ms] M (raw F) so obviously for me to exist, my parents needed to have existed first and for them to exist.\n486 [2025820-2032570 ms] M (raw F) But what I'm not catching the contradiction with the hypothesis that, I mean, we don't think this is actually true.\n487 [2032724-2045074 ms] M (raw F) logically just think about a situation where everybody has parents every and the changes goes on without any beginning like what what's the objection in this argument to that hypothesis how did we rule that out\n488 [2046836-2047436 ms] X (raw C) Go ahead and\n489 [2047436-2071386 ms] L (raw A) Okay, so the objection uh uh to that will be similar to the objection uh to to um say everybody uh who can begin to exist uh to to can can begin to have money will require another person to give it to him before he can have money. Uh in that case the n nobody uh and but the problem is that nobody has um money to begin with. It's like saying that each person has someone to give them money, but the problem is that each person has no money.\n490 [2072020-2079120 ms] L (raw A) And so there's no capacity for anybody to have money and likewise there's no capacity for anything to begin to exist if that's the case.\n491 [2080020-2080820 ms] M (raw F) But if everybody,\n492 [2080970-2083770 ms] M (raw F) if everybody borrows money from somebody,\n493 [2083870-2084420 ms] M (raw F) right,\n494 [2084520-2087220 ms] M (raw F) and then it feels like that first premise is satisfied,\n495 [2087370-2087670 ms] M (raw F) right,\n496 [2087720-2091220 ms] M (raw F) that no one has the capacity to make their own money or something,\n497 [2091370-2093220 ms] M (raw F) everybody borrows money off somebody else.\n498 [2093720-2094020 ms] X (raw A) Yeah, but\n499 [2094020-2094270 ms] X (raw F) So that\n500 [2094270-2094470 ms] X (raw A) if somebody\n501 [2094470-2094570 ms] X (raw F) first\n502 [2094570-2094820 ms] X (raw A) else also\n503 [2094820-2094970 ms] X (raw F) premise\n504 [2094970-2095120 ms] X (raw A) has no\n505 [2095120-2095170 ms] X (raw F) is\n506 [2095170-2095220 ms] X (raw A) money.\n507 [2095220-2095420 ms] X (raw F) true.\n508 [2096878-2098128 ms] X (raw F) Sorry, I missed that.\n509 [2098128-2109178 ms] X (raw C) So but the is Andrew saying but the problem is that there's somebody else in question doesn't have any money either they're they're going to be borrowing it but the the chain goes on no one in this this causal regress\n510 [2109178-2109928 ms] X (raw A) No, in this train has\n511 [2109928-2110028 ms] X (raw C) ever\n512 [2110028-2110178 ms] X (raw A) money.\n513 [2110178-2120178 ms] X (raw C) ever actually has any money they're waiting for the person who eventually can give the money um and and that person never comes in a in an infinite regress of of people borrowing\n514 [2120178-2120728 ms] X (raw F) Okay, I suppose\n515 [2120728-2120828 ms] X (raw C) money\n516 [2120828-2123528 ms] M (raw F) the way I'm seeing this is that there's this premise which says that nobody\n517 [2123348-2150248 ms] M (raw F) that nobody can generate their own money right let's assume that that premise is true and then it feels like it you want to say well it follows from that that nobody's got any money and I want to say well as if you could borrow money off someone that had money then you'd have money and I think you agree with that if somebody borrows money off someone who has money then they can have money and it feels like the first premise is going to be true still right just the fact that you can't make your own money it's\n518 [2150068-2151168 ms] M (raw F) That's going to be true,\n519 [2151268-2156718 ms] M (raw F) but you can still have money as long as everybody's borrowed money off somebody else.\n520 [2157018-2159568 ms] M (raw F) And I'm not saying that there's a logical contradiction.\n521 [2160000-2185300 ms] M (raw A) the hypothesis that there's just an infinite chain of people who borrowed money off the previous person and now you can say where did the money come from right but um i'd be careful about saying that in a way that doesn't beg the question right because you want you can't say well who had the first money because on this hypothesis there is no first money right there's just an infinite regress that just goes back forever so there is no first so it would be question begging to say where did the first bit of money come from\n522 [2185652-2188252 ms] M (raw A) But my question is just where's the contradiction?\n523 [2188502-2189552 ms] M (raw A) I mean, if there's no contradiction,\n524 [2189602-2200952 ms] M (raw A) it just feels like there is a consistent way of making the premise that you can't make your own money or you can't be a train that pulls itself without a car that's already moving pulling it or there can't be a cause,\n525 [2201052-2207502 ms] M (raw A) an effect that doesn't have a cause in all of these arguments of basically the same way of saying different ways of saying the same thing, which just feels like.\n526 [2208404-2216904 ms] M (raw A) I want a reason to rule out conceptually the idea that there's just a chain that goes back forever and we're still not quite getting it.\n527 [2217940-2236790 ms] L (raw B) Yeah, so the the reason that uh result is that uh zero plus zero plus zero is still equal zero, right. So w why where the money comes from, right. So I I'm not I'm not begging the question by assuming that there's a first guy who has money, but I'm saying that no nobody has money, right. And just like also in the in the analogy of the train you mentioned that just now I had mentioned in my book as well, no suppose uh there's a series of uh train cars, wagg wagons, right.\n528 [2236790-2236990 ms] L (raw C) Mm-hmm.\n529 [2236990-2241040 ms] L (raw B) So before the last wagon can begin to move, the w the wagon before it has to begin to move.\n530 [2241040-2241340 ms] L (raw C) Yes.\n531 [2241340-2244890 ms] L (raw B) And before that, the wagon before that has begin to move, the one before that has to begin to move.\n532 [2244660-2245060 ms] L (raw B) begin to move. If\n533 [2245060-2245360 ms] L (raw D) Yes.\n534 [2245360-2260460 ms] L (raw B) that's the case then no matter how many wagons we have, right, not of them will begin to move. What do you ha what you need is a is a engine, right? A first a first mover kind of, uh uh something that can begin to move by itself and doesn't require another thing to put it along for that to exist and begin to move and then the rest will begin to move. That's why it's required. Have\n535 [2260460-2271410 ms] X (raw D) Uh uh but but you're you'll you'll problem here Alex seems to be you you're satisfied that um you could in principle have an endless cause of things, th\n536 [2271380-2291580 ms] X (raw D) they are moving or where money is being handed along or things are being caused even if you never reached a first cause or an engine or someone with some money you could still have an endless chain of those things happening and obviously Andrew just fundamentally disagrees that you can't have that to start with without without a first cause\n537 [2271410-2271460 ms] X (raw B) Yeah.\n538 [2271460-2271610 ms] X (raw D) the\n539 [2291580-2292030 ms] M (raw A) Right, right, right.\n540 [2292380-2293130 ms] M (raw A) So, I mean,\n541 [2293230-2294830 ms] M (raw A) first of all,\n542 [2294880-2295680 ms] M (raw A) I don't know, right?\n543 [2295780-2296730 ms] M (raw A) I'm not saying I believe.\n544 [2296884-2322084 ms] M (raw A) that there's an endless cause of an endless chain of causes i don't know if there is or not right that's not my position but if um andrew wants to say that um you know such and such argument therefore there has to be a first cause um i just there needs to be something that's prevented this otherwise possible at least conceptually option that there isn't a first cause but you know everything is just caused by something else so let's go back to the train analogy because um\n545 [2322524-2325824 ms] M (raw A) The idea of the 0 plus 0 plus 0 whatever equals 0,\n546 [2325924-2341424 ms] M (raw A) that comes from the book and it's part of the book that I read prior to this and had some thoughts about it. So obviously it's true if you have a chain of train cars that's not moving, for them to start moving and let's say they can't generate their own motion,\n547 [2341574-2343524 ms] M (raw A) they have to be pulled in order to move,\n548 [2343574-2347674 ms] M (raw A) then they're not going to start moving unless there's one that can generate.\n549 [2347892-2372892 ms] M (raw A) pitch first motion my first pull-up as Andrew describes it in the book that's true so I think if you have a bunch of stationary cars that can't start moving unless there's a first puller then they're not going to start moving unless there's a first but I think that's sort of plain and straightforward and I agree with that that's right um but I don't you know I want to say well why can't there be a an infinite series of train train cars each of which can't move unless\n550 [2372980-2397630 ms] M (raw A) unless it's being pulled by one that's moving which is moving right and then each one is pulling the next one right and so each one the sort of explanation for its movement is is to be found in the one that's pulling it right and that explanation just goes all the way down the line and so to put you know Andrew's mathematical expression of that was naught plus naught plus naught equals naught and I kind of want to say you know one times one times one is one right if\n551 [2397684-2398784 ms] M (raw A) As long as they're all moving,\n552 [2398884-2403584 ms] M (raw A) then the movement of the whole thing will be the same speed as any of them in particular.\n553 [2403884-2407234 ms] M (raw A) So, you know, if we start off saying that they're not moving.\n554 [2407988-2409188 ms] M (raw A) Are they going to start moving?\n555 [2409338-2409988 ms] M (raw A) No, they're not.\n556 [2410188-2411938 ms] M (raw A) But what about if they were already moving,\n557 [2412088-2414988 ms] M (raw A) then there wouldn't be any need for a first mover,\n558 [2414988-2415188 ms] M (raw D) Okay.\n559 [2415188-2416138 ms] M (raw A) it seems to me.\n560 [2416138-2424688 ms] L (raw B) Yeah, so I address this objection in my book as well, and my response to this is that if you assume that the cars are already moving,\n561 [2424838-2428088 ms] L (raw B) then there will be this analogous to the situation we have here,\n562 [2428138-2432188 ms] L (raw B) which is things begin to exist and requires a cause,\n563 [2432338-2434088 ms] L (raw B) because if they're already moving then they don't\n564 [2433844-2435394 ms] L (raw B) They don't begin to move, right? They're already moving,\n565 [2435444-2443744 ms] L (raw B) right? But whereas the situation here is that things do begin to exist and they can't begin to exist by their own power and so they require something else to begin to exist first.\n566 [2443994-2446544 ms] L (raw B) And so, yeah, so I think your objection,\n567 [2446694-2456594 ms] L (raw B) the kind of alternative scenario that you mentioned will be disanalogous to my argument and therefore doesn't constitute a relevant objection to my argument.\n568 [2457294-2458194 ms] M (raw A) Okay, good.\n569 [2458294-2460744 ms] M (raw A) So I think I would\n570 [2460564-2463914 ms] M (raw A) I want to say two things, so let's see if I can keep them straight in my head.\n571 [2464114-2470414 ms] M (raw A) So I think the first thing to say is that saying that the causal chain,\n572 [2470664-2482864 ms] M (raw A) so saying that the kind of train car series where they're all moving is disanalogous, I find that claim quite puzzling because to me it seems quite,\n573 [2482964-2485114 ms] M (raw A) so let's just be clear about it,\n574 [2485164-2485964 ms] M (raw A) the train car,\n575 [2486014-2487514 ms] M (raw A) the infinite series of train cars.\n576 [2487284-2512334 ms] M (raw A) brain cells that are all moving seems quite analogous to me to an infinite series of causes each of which is sorry an infinite series of effects let's say where each one is caused by the previous effect and it just feels very similar like I'm not sure why it's disanalogous and if the the point of disanalogy is that they don't that there's no beginning to the movement then that feels like well it would be saying that it's disanalogous only that it doesn't have a beginning in it.\n577 [2512084-2517734 ms] M (raw A) beginning at it. But then, you know, my whole point here is that we're not considering a chain that doesn't have a beginning.\n578 [2518084-2518934 ms] M (raw A) I'm not sure why.\n579 [2520000-2525450 ms] M (raw A) it's unfair to talk about a chain that doesn't have a beginning in that context so I'm not really getting why\n580 [2525450-2525550 ms] M (raw B) Yeah,\n581 [2525550-2525900 ms] M (raw A) it's an analogy\n582 [2525900-2531850 ms] L (raw B) so the technology is in each of the individual members of the chain,\n583 [2531950-2532350 ms] L (raw B) right.\n584 [2532750-2535050 ms] L (raw B) So in each member,\n585 [2535150-2537450 ms] L (raw B) so in a causal series,\n586 [2537550-2539800 ms] L (raw B) so for me to begin to exist,\n587 [2539900-2541450 ms] L (raw B) because I don't always exist,\n588 [2541500-2541700 ms] L (raw B) right.\n589 [2543300-2544550 ms] L (raw B) It's just like the train cars,\n590 [2544600-2546450 ms] L (raw B) they are not always moving, they begin to move.\n591 [2546388-2568338 ms] L (raw B) move. Uh so um so I I don't always exist, and I began to exist. And for me to begin to exist, my parents have to begin to exist first, right. And so um to to have analogy that's to have an analog that's analogous to that, right, we have to think about a train car that begins uh to move rather than a train car that's always moving, right. To say that the train car is always moving seems to be assuming that I well, I s similar to I I always exist which is not the case. Yeah.\n592 [2568338-2572188 ms] M (raw A) Sure, okay. I gue I think I see clear more clearly now what what's going on here. Maybe\n593 [2571956-2597656 ms] M (raw A) okay maybe where the difference comes in so um there's this helpful um distinction in the philosophy of time which we could spend ages on of course as well but maybe very briefly just describe this you you know you can characterize the same sequence of events in two ways either in a dynamic way or in a static way right so you can say something like my trip to the dentist is future right and then you wait and then you say my trip to the dentist is present and then later on you say my trip\n594 [2597652-2624552 ms] M (raw A) trip to the dentist is passed or something once you have this dynamic way of describing things but then you've also you can describe exactly the same description at the same event so that within a different way because you can say something like you know my um my consoling myself about my sore tooth is before my trip to the dentist it's earlier than the trip to the dentist and my feeling a lot better after having my tooth taken out is after the later than the trip to the dentist right\n595 [2624372-2649172 ms] M (raw A) right and the first set of facts changes as time passes but the second set of facts doesn't change as time passes right and I guess I'm thinking about the sequence of causal events like in the second way right so I'm saying okay I begin to exist at say t0 that's true I don't exist at time earlier than t0 but on the other hand I'm just want to say from that static point of view\n596 [2649524-2673974 ms] M (raw A) earlier than my beginning to exist there's a cause and earlier than that there's a cause for whatever caused me to begin to exist and indeed later than me there'll be an effect that I have where I bring something into existence right and then after that that will so I'm just describing all of this sequence of causal events in a timeless perspective right in that kind of static way which seems equally valid and I don't see any reason why I can't talk about it like that and then if I do\n597 [2674420-2683470 ms] M (raw A) I now fail to see why, you know, all of those facts about the beginning and the ending, they just seem like they're all timelessly true,\n598 [2683520-2686770 ms] M (raw A) if you like, about what happens at particular times, right?\n599 [2686820-2688720 ms] M (raw A) Like I begin to exist at T0,\n600 [2688820-2691720 ms] M (raw A) that statement is true regardless of when I say it.\n601 [2691770-2697820 ms] M (raw A) So now I feel like there's, so I think the difference is that you want to talk about it in a dynamic way,\n602 [2697920-2700920 ms] M (raw A) whereas I think I'm talking about it in a kind of static way.\n603 [2701240-2703340 ms] M (raw A) and that might be where our disagreement comes\n604 [2703340-2703390 ms] M (raw C) Okay,\n605 [2703390-2703640 ms] M (raw A) in.\n606 [2703640-2703790 ms] M (raw C) I\n607 [2703790-2703840 ms] M (raw A) Does\n608 [2703840-2703940 ms] M (raw C) think\n609 [2703940-2704240 ms] M (raw A) that seem I right?\n610 [2704240-2718040 ms] X (raw C) sort I should just warn you I think I'm tracking with this but you may have slightly lost me and you that means you may have lost some of the audience But let's keep going and if you want to just maybe restate uh again Alex's position there just just for my benefit as much as anyone else's and\n611 [2718040-2721840 ms] L (raw B) Yeah, so Alex thinks that my argument is based on a dynamic view of time,\n612 [2721840-2722140 ms] L (raw C) Okay,\n613 [2722140-2724140 ms] L (raw B) whereas he's assuming a static view of time.\n614 [2724140-2725940 ms] X (raw C) and and just again the difference being that\n615 [2725876-2731076 ms] X (raw C) The dynamic view sees things as past, present and future, out out\n616 [2731076-2731276 ms] X (raw A) Mm-hmm.\n617 [2731276-2737026 ms] X (raw C) a and and a static view is more just just to get I'm not sure I quite grasped the the difference between\n618 [2737026-2737176 ms] X (raw A) Okay.\n619 [2737176-2738826 ms] X (raw C) the static. Uh, do you wanna try again there,\n620 [2738826-2738926 ms] X (raw A) Early\n621 [2738926-2739126 ms] X (raw C) Alex? Sorry.\n622 [2739126-2740326 ms] X (raw A) and later than. So\n623 [2740326-2740376 ms] X (raw C) Earlier\n624 [2740376-2740876 ms] X (raw A) like a than before\n625 [2740876-2740976 ms] X (raw C) and\n626 [2740976-2741026 ms] X (raw A) and\n627 [2741026-2742426 ms] X (raw C) later than and how is that different\n628 [2742426-2742476 ms] X (raw A) after.\n629 [2742476-2743376 ms] X (raw C) to past and future?\n630 [2743976-2747426 ms] M (raw A) Well because so take for instance World War One and World War Two.\n631 [2747426-2747526 ms] M (raw C) Mm\n632 [2747526-2747676 ms] M (raw A) Right,\n633 [2747676-2747826 ms] M (raw C) World-hmm.\n634 [2747826-2749476 ms] M (raw A) War One is earlier than World War Two\n635 [2749476-2749526 ms] M (raw C) Yeah.\n636 [2749526-2751376 ms] M (raw A) and World War Two is later than World War One.\n637 [2751348-2760798 ms] M (raw A) one like but that fact about their relation being earlier and later than each other is independent of whenever I'm speaking it doesn't make any difference by my current temporal\n638 [2760798-2761248 ms] M (raw C) Oh, see.\n639 [2761248-2761398 ms] M (raw A) location\n640 [2761398-2763998 ms] M (raw C) So from your position,\n641 [2764198-2765698 ms] M (raw C) they're both in the past.\n642 [2766598-2776198 ms] M (raw A) right and yes and that changes because I mean I wasn't ever in the future for me but you know presumably for some people it was in the future and then they experienced it and then it was in the past whereas\n643 [2776276-2780626 ms] M (raw A) Whereas the relational fact about which one's earlier and which one's later doesn't change, right?\n644 [2780626-2781176 ms] M (raw C) Right.\n645 [2781176-2782226 ms] M (raw A) It doesn't change as\n646 [2782226-2782726 ms] M (raw C) Okay.\n647 [2782726-2786126 ms] M (raw A) time passes. It's just a statement about what's related in time.\n648 [2786126-2787726 ms] X (raw C) And that's the static view.\n649 [2787826-2790226 ms] X (raw C) And you're saying you're thinking of it in the static way.\n650 [2790276-2799426 ms] X (raw C) Andrew's thinking of it in the dynamic way. And this is where we're having a difference of opinion on how you conceive this endless chain of potential cause and effect.\n651 [2799576-2799826 ms] X (raw C) Okay.\n652 [2799826-2800126 ms] X (raw B) Yeah,\n653 [2800126-2800276 ms] X (raw A) Does\n654 [2800276-2800476 ms] X (raw B) so let me\n655 [2800476-2800576 ms] X (raw A) that make\n656 [2800576-2800626 ms] X (raw B) respond\n657 [2800626-2800826 ms] X (raw A) sense?\n658 [2800826-2801226 ms] X (raw B) to that. Yeah,\n659 [2801226-2801276 ms] X (raw C) Okay.\n660 [2801276-2803076 ms] L (raw B) so I want to clarify by saying that my\n661 [2802996-2828446 ms] L (raw B) My argument doesn't depend on the dynamic view of time. Even on the static view, it is still the case that uh later the events ar de in a way dependent on earlier events. So for example um if um no hydrogen isn't formed uh in the earlier history of the universe, right, uh later on uh d there won't be uh water, right, that so the existence of water in our on Earth is requir requires that uh the hydrogen is\n662 [2828276-2835976 ms] L (raw B) is formed at the early history of the earth, right? So and and that is true require regardless of whether the dynamic view or static view is i uh is is true. Yeah.\n663 [2836276-2836376 ms] L (raw A) So Yeah.\n664 [2836376-2847076 ms] L (raw B) my argument is not based on a particular view of time, but is based on the notion of dependence, right? That later events are uh dep in a way dependent on earlier events. Later poi later events to begin to exist,\n665 [2847076-2847226 ms] L (raw C) Mm.\n666 [2847226-2850076 ms] L (raw B) earlier events have to begin to exist first, and that is the problem.\n667 [2850226-2850276 ms] X (raw A) Mm.\n668 [2850276-2853476 ms] X (raw C) And and that gives you your your infinite regress which in you you your view has\n669 [2853396-2866546 ms] X (raw C) has to be be terminated in a first cause um i mean i i don't want to maybe do we do we want to kind of accept that obviously you've you're not i'm not going to get you guys to agree on this in this in this section of\n670 [2866546-2866646 ms] X (raw A) Maybe\n671 [2866646-2866796 ms] X (raw C) the program\n672 [2866796-2870296 ms] X (raw A) it might be there's just a difference in perspective.\n673 [2870446-2872446 ms] X (raw A) It might just be me being thick as well. Let's remember that's\n674 [2872446-2872746 ms] X (raw C) no\n675 [2872746-2873046 ms] X (raw A) what i'm it is.\n676 [2873046-2877996 ms] X (raw C) sure it's not that i'm sure it's it's that you you guys obviously thinking about this in different directions\n677 [2879100-2880200 ms] X (raw C) Before we go to\n678 [2880000-2880500 ms] X (raw A) The final break.\n679 [2881350-2885000 ms] X (raw A) Where does this take us if we were to, again, try and just move it on a bit?\n680 [2886700-2889600 ms] X (raw A) Do you have any fundamental problems, Alex,\n681 [2889700-2900600 ms] X (raw A) with, you know, if you were to be convinced that there's a sort of first cause is necessary, that you have to have someone giving the money or starting the train off or whatever?\n682 [2901250-2903650 ms] X (raw A) And in the case of our existence,\n683 [2903800-2906250 ms] X (raw A) there has to be a first cause starting that.\n684 [2906484-2913084 ms] X (raw A) that that cause would would look something like God or do you contest that kind of a an outcome\n685 [2913084-2913284 ms] M (raw B) Oh, yeah,\n686 [2913284-2914284 ms] M (raw A) from this I\n687 [2914284-2916134 ms] M (raw B) that bit I also find very confusing.\n688 [2916184-2916684 ms] M (raw B) So I'm\n689 [2916684-2917184 ms] M (raw A) predicted you\n690 [2917184-2917284 ms] M (raw B) happy to,\n691 [2917284-2919534 ms] M (raw A) would somehow but well I'm happy\n692 [2919534-2920784 ms] M (raw B) I'm happy to talk about,\n693 [2920834-2927884 ms] M (raw B) let's put that to one side and let's just say for the sake of argument that we had established definitely that it was a first cause and then we can talk about what the problems are with that.\n694 [2928434-2931484 ms] X (raw A) why don't we do that and we'll give ourselves a little time now\n695 [2931444-2957444 ms] X (raw A) Now we'll go to our break slightly early and we'll we'll come back for for a good a good amount of time to to to flesh this one out because I think that's an important thing to also talk about on the show today. Is God the cause of the universe we're asking. It may have sounded at times like we were having a financial programme today with all this talk of lend lending money and who's going to pay the bill at the Yeah. end of the day. But no, this is a philosophical debate on unbelievable today and appreciate you being with us for this. Andrew Lo\n696 [2957364-2960964 ms] X (raw A) Loic, Assistant Professor of Philosophy and Religion at Hong Kong Baptist University,\n697 [2961014-2967414 ms] X (raw A) is making the case for God as the best explanation of how things came into beginning in the very first place.\n698 [2967764-2969814 ms] X (raw A) And Alex Malpas, atheist philosopher,\n699 [2970164-2973264 ms] X (raw A) is doing his job trying to make the case against.\n700 [2973364-2979114 ms] X (raw A) So we'll continue this discussion in a short moment's time here on the show that aims to get you thinking very hard this week.\n701 [2979364-2979964 ms] X (raw A) Unbelievable.\n702 [2981114-2984314 ms] X (raw C) If you listen to Unbelievable with Justin Briley on Premier Christian.\n703 [2984084-2987784 ms] X (raw C) Christian Radio and enjoy the conversations between Christians and skeptics,\n704 [2988134-2990184 ms] X (raw C) then this is the perfect app for you.\n705 [2990434-2991534 ms] X (raw C) For the latest updates,\n706 [2991784-2992384 ms] X (raw C) podcasts,\n707 [2992634-2992934 ms] X (raw C) videos,\n708 [2993284-2993684 ms] X (raw C) articles,\n709 [2993934-2995384 ms] X (raw C) bonus content and much more,\n710 [2995684-2997984 ms] X (raw C) download Premier Unbelievable app today.\n711 [3003892-3005892 ms] X (raw A) So in the final part of today's discussion,\n712 [3005992-3009042 ms] X (raw A) big philosophical discussion on whether God is the cause of the universe,\n713 [3009192-3013442 ms] X (raw A) we've been hearing from Andrew Loweck from Hong Kong Baptist University and Alex Malpass,\n714 [3013542-3024692 ms] X (raw A) atheist philosopher. Again, do make sure check out the links from today's show to both of their works. God and Ultimate Origins is the big book from Andrew arguing the philosophical case for God as the cause of the universe.\n715 [3024892-3028792 ms] X (raw A) And Alex runs the Use of Reason website and the Thoughtology podcast,\n716 [3028992-3030342 ms] X (raw A) which you might want to check out as well.\n717 [3030420-3055870 ms] X (raw A) uh premiershiprayerchristianradio.com forward slash unbelievable for today's show and the links there. Um and uh just in that l last section I I think we decided uh by consensus that we'd maybe agree to disagree on um th this idea of of whether you know you d uh it's necessarily wrong to talk of an infinite series of causes and effects, um and say well let's say we are agreed, maybe we need a first cause. Okay, let's move to that part of the argument.\n718 [3055636-3067436 ms] X (raw A) given and in your view that first cause would be uh God would be the best explanation of of this first cause. Do you wanna just spell it out briefly again and then we'll we'll get Alex to respond, Andrew.\n719 [3067736-3080836 ms] L (raw D) Yeah, so um uh earlier on I explained that uh infinite regress uh of causes is not possible and that uh I also explained that my argument is not dependent on a dynamic or eschatic view of time. That regardless w w no matter what\n720 [3080756-3087706 ms] L (raw D) But real time is true uh the the the the notion uh the the um the dependence relation yeah. will still requires a first cause that's independent from\n721 [3087706-3087856 ms] L (raw C) Mm-hmm.\n722 [3087856-3092306 ms] L (raw D) of anything else. And so this independent first cause must be uncaused obviously,\n723 [3092306-3092356 ms] L (raw C) Right.\n724 [3092356-3093456 ms] L (raw D) right, because it's the first, right.\n725 [3093456-3093656 ms] L (raw C) Mm-hmm.\n726 [3093656-3106456 ms] L (raw D) Uh it can exist independently, uh and n i uh and in order for it to exist independently, it must also be without beginning, because everything that begins to exist requires a cause. And I defend this key premise in chapter five of my book.\n727 [3106292-3106392 ms] L (raw A) Okay.\n728 [3106542-3116842 ms] L (raw D) I give a deductive argument to prove that everything that begins to exist has a cause. Um I I'm I'm not sure I I'm I'm we we have time to discuss this uh I I and and just then you said we are short time.\n729 [3116842-3117442 ms] X (raw A) W we yeah.\n730 [3117442-3117892 ms] X (raw D) Uh and so\n731 [3117892-3118592 ms] X (raw A) We we'll leave that one\n732 [3118592-3118692 ms] X (raw C) Yeah, we\n733 [3118692-3118742 ms] X (raw A) to\n734 [3118742-3118792 ms] X (raw D) we'll\n735 [3118792-3118842 ms] X (raw A) one\n736 [3118842-3118892 ms] X (raw D) leave\n737 [3118892-3118992 ms] X (raw A) side.\n738 [3118992-3119292 ms] X (raw D) that one yeah. So\n739 [3119292-3119492 ms] X (raw A) Yeah.\n740 [3119492-3121892 ms] X (raw D) for anyone who is interested to find out uh they can check out my book,\n741 [3121892-3121942 ms] X (raw A) Sure.\n742 [3121942-3128042 ms] L (raw D) my Sure. chapter five of my book. Uh so uh given that uh that is the case, uh the first cause must be without beginning.\n743 [3128540-3154040 ms] L (raw D) Uh and the first cause must also be initially changeless because uh an infinite regress of changes is not possible. Uh uh and I I define a change as an event uh that is uh something that has b beginning of existence. You c you can't have the infinite regress of that. Um um and therefore there must be uh and and also the first events, right, must have c can can't begin to exist uncaused as well, uh on the basis of the causal principle.\n744 [3154068-3159568 ms] L (raw D) Right? And so uh the first event must have been brought about, right, by a first cause which is initially changeless.\n745 [3159768-3159968 ms] L (raw A) Mm.\n746 [3160068-3173818 ms] L (raw D) And for the initially changeless first cause to cause the first event to change and cause the first events, the first cause must have the capacity to initiate the first event and also have the capacity to prevent itself from changing initially,\n747 [3173818-3173968 ms] L (raw A) right, Mm.\n748 [3173968-3180318 ms] L (raw D) so such that you can be initially changeless. And so uh the first cause must have this dual capacity, right, to initiate\n749 [3180180-3184130 ms] L (raw D) get the first event and also to be able to prevent itself from initiating from initiating the first event.\n750 [3184130-3184330 ms] L (raw A) Mm-hmm.\n751 [3184330-3185430 ms] L (raw D) And this two this\n752 [3185430-3186980 ms] L (raw A) The capacity to choose, essentially.\n753 [3186980-3190380 ms] L (raw D) is essentially yes. Yeah, to to just freely start\n754 [3190380-3190480 ms] L (raw A) Yeah.\n755 [3190480-3191430 ms] L (raw D) things off.\n756 [3191430-3191630 ms] L (raw A) Mm-hmm.\n757 [3191630-3193780 ms] L (raw D) Right? And this characterise uh free will.\n758 [3194080-3194230 ms] L (raw A) Mm-hmm.\n759 [3194230-3205930 ms] L (raw D) And so the first cause must have free will. And finally the first cause must have also have tremendous power right to bring about this uh entire universe. Uh and actually at this juncture some uh w what one might also bring in\n760 [3205908-3211658 ms] L (raw D) um uh say uh uh considerations based on fine tuning for example, but that that would take us another way. Um,\n761 [3211658-3211708 ms] L (raw A) Mm.\n762 [3211708-3215308 ms] L (raw D) that that would uh and and and also argue that this first course must be highly intelligent as well,\n763 [3215308-3215358 ms] L (raw A) Mm.\n764 [3215358-3217758 ms] L (raw D) in order to bring about a universe that is highly ordered\n765 [3217758-3217808 ms] L (raw A) Mm.\n766 [3217808-3219808 ms] L (raw D) and fine-tuned, right. Um yeah, but\n767 [3219808-3219958 ms] X (raw A) But you so\n768 [3219958-3220208 ms] X (raw D) that that will would\n769 [3220208-3220358 ms] X (raw A) you could\n770 [3220358-3220508 ms] X (raw D) provide\n771 [3220508-3221908 ms] X (raw A) add potentially other c\n772 [3221908-3221958 ms] X (raw D) yeah.\n773 [3221958-3224758 ms] X (raw A) uh capabilities and things to this this first cause,\n774 [3224758-3224808 ms] X (raw E) Yes,\n775 [3224808-3229458 ms] X (raw A) um but in the end, even just with the the idea of this first cause having free will and enormous\n776 [3229458-3229558 ms] X (raw E) yes.\n777 [3229558-3231158 ms] X (raw A) power, you're already looking at something\n778 [3230964-3232664 ms] X (raw A) something that looks like the classical view\n779 [3232664-3232914 ms] X (raw D) A of creator,\n780 [3232914-3233464 ms] X (raw A) God, essentially,\n781 [3233464-3233664 ms] X (raw D) yeah.\n782 [3233664-3235014 ms] X (raw A) of a creator God.\n783 [3235164-3235314 ms] X (raw D) Yeah.\n784 [3235314-3239864 ms] X (raw A) So, yeah, I I mean, so basically, Alex Checkmate, atheist. Uh\n785 [3240000-3255200 ms] X (raw A) um there you go not really i i know that there's lots you want to say about how we got here but let's go with this first cause idea what's what's your view does would would this first cause have to look like a god a creator god in the way that andrew is spelled out here\n786 [3255800-3260400 ms] M (raw B) Yeah, so I'm not convinced, obviously no surprise,\n787 [3260500-3260700 ms] M (raw B) right,\n788 [3260800-3262600 ms] M (raw B) but so it's\n789 [3263092-3265942 ms] M (raw B) I've just been trying to think about the clearest way of stating.\n790 [3266192-3273942 ms] M (raw B) So to me, there's something kind of difficult to grasp about the notion of a,\n791 [3274092-3278692 ms] M (raw B) so let's be clear about it. The first cause is being\n792 [3279508-3305308 ms] M (raw B) posited as a personal being right who has free will libertarian free will and makes a decision chooses to cause the world to come into existence so it's not a mechanism that's forced to do it because the cogs were turning and it just did it eventually or something it's an agent making free choice um now i am dubious here as as to the legitimacy of that concept\n793 [3305748-3310948 ms] M (raw B) Once we've deviated so far away from our ordinary experience of agents,\n794 [3311148-3311948 ms] M (raw B) so for instance,\n795 [3312048-3318598 ms] M (raw B) I don't, I've obviously never experienced any agents that weren't located in time, right,\n796 [3318748-3320748 ms] M (raw B) and certainly not located in space as well.\n797 [3321198-3327398 ms] M (raw B) And I'm not completely convinced that it makes sense to say that you could decide, make a choice based on a reason,\n798 [3327498-3330548 ms] M (raw B) unless you're already in time. I'm not sure what that.\n799 [3330740-3333540 ms] M (raw B) can really mean I'm happy to go into more detail\n800 [3333540-3333740 ms] M (raw A) Yeah,\n801 [3333740-3334090 ms] M (raw B) about that\n802 [3334090-3334190 ms] M (raw A) but\n803 [3334190-3335040 ms] M (raw B) but it does strike me as\n804 [3335040-3335090 ms] M (raw A) at\n805 [3335090-3335440 ms] M (raw B) a very uh\n806 [3335440-3344790 ms] X (raw A) the very same thought struck me as well that can you even speak of choosing something if the concept of time hasn't yet kind of been created,\n807 [3344940-3350640 ms] X (raw A) you know, because it does appear that when I choose something, there's a passage of time and a sequence of events,\n808 [3350840-3351390 ms] X (raw A) if you like.\n809 [3351740-3357590 ms] M (raw B) yeah and if I could just develop the thought a very tiny bit further so that it's not just simply me saying all that\n810 [3357460-3361860 ms] M (raw B) Well, that's weird because I objected a minute ago to saying everything that's weird is false,\n811 [3362060-3362210 ms] M (raw B) right?\n812 [3362310-3371410 ms] M (raw B) But I do think, just I want to just start that off by saying it is weird and I'm not quite sure whether it makes sense to say that there's an agent that can make choices that doesn't exist in time.\n813 [3371460-3378660 ms] M (raw B) But I also want to point out that it feels to me like there's a kind of a move which strikes me as...\n814 [3379860-3406610 ms] M (raw B) at least worth bringing up right so there's a point in Andrew's book where he refers to an objection by Quentin Smith I'm going to very briefly read this out so Smith contends that there's no standard theory of causation according to which an agent could have caused the universe to exist and so he's saying what does it mean to say an agent caused the universe to exist and then you quote Craig you're saying in reply to Smith Craig observes that the definitions discussed by Smith are exclusively concerned with natural physical causes and are not intended to cover such recognized\n815 [3406580-3433480 ms] M (raw B) in like cases as divine causation of the origin of the universe dot dot dot one must be careful not to beg the question against a divine cause by defining causality in such a way that the definition expresses a prejudice against the possibility of divine cause right so what i take that to mean is it's smith saying look take causation from like physics or whatever and there's no special bit in that that like our agents doing stuff right or agent causes as described by physics which is\n816 [3433300-3444150 ms] M (raw B) So just normal types of physical causation, right? There's no additional type of causation. So agent causation is already a type of causation that doesn't fit into our best physical understanding of what causation is.\n817 [3444200-3445050 ms] M (raw B) And Craig's saying,\n818 [3445150-3445500 ms] M (raw B) yeah,\n819 [3445550-3454400 ms] M (raw B) but you shouldn't expect our best physical description of causation to be the one that's relevant here because we're talking about the beginning of the universe. So it's going to be different from our normal experience of things.\n820 [3454550-3455800 ms] M (raw B) And I think, OK,\n821 [3456000-3457100 ms] M (raw B) that's fair enough, right?\n822 [3457200-3459100 ms] M (raw B) It is possible, of course,\n823 [3459200-3460250 ms] M (raw B) that there's a different type of...\n824 [3460020-3483720 ms] M (raw B) type of causation that's at play here but I just want to note that if the if the move is to abandon the normal type of causation at that point and to say that it's not that we should expect it to not be the type of causation that we see in everyday life then the inference from all of those things we say everything that begins to exist around me has a cause well that's a different type of cause right so it already makes me think that you know we've shifted away from\n825 [3483720-3483920 ms] M (raw A) Okay.\n826 [3483920-3485870 ms] M (raw B) the good inductive basis that we had\n827 [3485652-3485852 ms] M (raw B) We had,\n828 [3485902-3488352 ms] M (raw B) and now we're talking about agents making choices,\n829 [3488502-3490702 ms] M (raw B) but of course it's not an agent like one we know about,\n830 [3490752-3493752 ms] M (raw B) right, because all the ones we know about are in time\n831 [3493752-3494052 ms] M (raw A) located\n832 [3494052-3494452 ms] M (raw B) and space.\n833 [3494452-3494952 ms] M (raw A) in time and\n834 [3494952-3495002 ms] M (raw B) This\n835 [3495002-3495152 ms] M (raw A) space.\n836 [3495152-3496952 ms] M (raw B) seems to be different to that, right? And so, I mean...\n837 [3496952-3500802 ms] M (raw A) And so does this amount to kind of a sort of special pleading for God?\n838 [3501780-3509430 ms] M (raw A) by you know that we're okay we're if there's a problem talking about causation in time and space we're just going to say well that's something different here and\n839 [3509430-3509880 ms] M (raw B) Yeah,\n840 [3509930-3515880 ms] M (raw B) it feels to me like if the door has been opened to start talking about things that are completely different to anything we've experienced before,\n841 [3516030-3518130 ms] M (raw B) then there are other options out there.\n842 [3518180-3518680 ms] M (raw B) So, for instance,\n843 [3518780-3524080 ms] M (raw B) there's this nice paper by Alexander Vilenkin from 1987, I think, where he talks,\n844 [3524180-3527580 ms] M (raw B) it's a four page paper, it's mainly equations, a basic picture of it.\n845 [3527444-3553044 ms] M (raw B) with it is that the universe tunneled into existence from nothing right crazy idea but it's quite cool but basically what he has to have there is that there are laws of physics pre-existing that the universe coming into being and that they somehow have a causal input input into that tunneling event but you know someone might want to say laws of physics they don't cause stuff right they're like abstract objects that don't cause anything but to quote uh andrew you one must be careful not to beg the question against uh\n846 [3553044-3564144 ms] M (raw B) the theory of laws of nature causing stuff right even though we've no experience of that happening before maybe that's just what happened you know we shouldn't be prejudiced against the possibility so i feel like once you've opened the doors there you're limitless\n847 [3564144-3564744 ms] M (raw A) Right. And\n848 [3564744-3565144 ms] M (raw B) human imagination\n849 [3565144-3565444 ms] M (raw A) yeah,\n850 [3565444-3567044 ms] M (raw B) could have anything right\n851 [3567244-3569344 ms] X (raw A) and it feels like we've approached,\n852 [3569494-3578294 ms] X (raw A) you know, I did a show with that was more in the scientific realm with Sean Carroll and Luke Barnes a while ago where they basically got down to the point about.\n853 [3578196-3590496 ms] X (raw A) about brute facts. Are you going to just have a brute fact that reality exists or that God is the brute fact behind reality and so on? And it feels a bit like, you know, well, I'm just going to choose my special cause and you'll choose your special cause and we'll both agree to.\n854 [3590746-3599696 ms] X (raw A) So where do we go with this, Andrew? How do you reconcile this idea that, you know, are you begging the question by saying, well, we're talking about different kind of cause?\n855 [3600000-3608800 ms] X (raw A) it comes to a an agent like God who exists outside of time and space whereas all the other causes we know about you know exist within that particular kind of framework.\n856 [3609350-3626150 ms] L (raw B) Yeah, so let me clarify by first saying that uh th the c my conclusion that s there must be a first cause with free will is arrive at deductively. Right so I deduce right um that that it must have the capacity to initiate the first events, right in a way that is not determined by prior events and also have the capacity to\n857 [3626004-3627254 ms] L (raw B) to prevent yourself from changing.\n858 [3627754-3647954 ms] L (raw B) Now Alex is concerned that uh in in our ordinary experiences we we have no experience of such such a thing. Um but my response is that well, you know there are there are things that we can know without having to experience ourselves. So for example uh I can know that there is no such things as a shapeless square for example. Right because it violates the laws of logic, right?\n859 [3647954-3648054 ms] L (raw A) Mm-hmm.\n860 [3648054-3652954 ms] L (raw B) And so I don't have to experience the whole universe. I don't have to check every part of the universe to make sure oh you know there's\n861 [3652724-3657074 ms] L (raw B) You know, there's no shapeless square here, there's no shapeless square there. In order to to know that there can't be such a thing.\n862 [3657074-3657274 ms] L (raw C) Right.\n863 [3657274-3657324 ms] L (raw A) Mm-hmm.\n864 [3657324-3661124 ms] L (raw B) I just had to understand it. I just had to understand what a shape means and\n865 [3661124-3661274 ms] L (raw A) Mm-hmm.\n866 [3661274-3666374 ms] L (raw B) what a s a square means and then I'll be able to deduce that there cannot be such a thing as a shapeless square.\n867 [3666374-3666624 ms] L (raw A) Mm-hmm.\n868 [3666624-3679074 ms] L (raw B) Right. Um so likewise, um I don't have to experience the first cause myself or to under know that oh, you know, it has free will, but I can, you know, arrive it by laws of logic, by deduction, and by have clear sense of the the t and so and so um\n869 [3679804-3680004 ms] X (raw A) So you\n870 [3680004-3680054 ms] X (raw B) By\n871 [3680054-3680104 ms] X (raw A) get\n872 [3680104-3680154 ms] X (raw B) understanding,\n873 [3680154-3682054 ms] X (raw A) to the first cause by this deductive process.\n874 [3682054-3683554 ms] X (raw B) yeah, that's right, by understanding actually.\n875 [3683604-3684204 ms] X (raw A) Yeah, and\n876 [3684204-3684354 ms] X (raw B) And\n877 [3684354-3687254 ms] X (raw A) and and then what about the actual agency though? Okay, and that's the thing\n878 [3687254-3687404 ms] X (raw B) Yeah.\n879 [3687404-3687954 ms] X (raw A) that that that\n880 [3687954-3688004 ms] X (raw B) So\n881 [3688004-3688304 ms] X (raw A) Alex objects\n882 [3688304-3688904 ms] X (raw B) yeah. So\n883 [3688904-3689004 ms] X (raw A) to.\n884 [3689004-3689804 ms] X (raw B) so let me move on, yeah.\n885 [3689804-3689854 ms] X (raw A) Yeah.\n886 [3689854-3705054 ms] L (raw B) So that's my first point of response. And my second point of response it to s is to say that um you know i in in fact agent causation is not all that unfamiliar to us. In fact our basic notion of causation is primarily agent causation. So um for example for me\n887 [3704852-3724002 ms] L (raw B) And it d d uh I I it it seems to me that no I I can choose to come here this morning and I can choose not to come here this morning. No, so agent causation is in fact something from very familiar to us. Now some um of of course no there'll be people who uh say that well no that's just an illusion, right. Agent causation is an illusion and everything can be uh explained by the deterministic law of physics.\n888 [3724002-3724152 ms] L (raw A) Mm-hmm.\n889 [3724152-3726902 ms] L (raw B) Right. And I think that's where s uh Quentin Smith is coming from.\n890 [3726902-3727052 ms] L (raw A) Mm.\n891 [3727052-3731852 ms] L (raw B) Yeah, but um um well, but w regardless of whether that true or not,\n892 [3731572-3734572 ms] L (raw B) True or not, alright, this notion itself is intelligible,\n893 [3734572-3734622 ms] L (raw A) Mm-hmm.\n894 [3734622-3734822 ms] L (raw B) right?\n895 [3734822-3735122 ms] L (raw A) Mm-hmm.\n896 [3735122-3738672 ms] L (raw B) Whether it can be explained but by uh causal determinism, that is another question.\n897 [3738672-3738822 ms] L (raw A) Mm-hmm.\n898 [3738822-3742772 ms] L (raw B) What we are saying is that this notion is familiar to us, is intelligible and\n899 [3743124-3745524 ms] L (raw B) The first cause must have this in order\n900 [3745524-3745674 ms] L (raw A) Okay.\n901 [3745674-3747174 ms] L (raw B) to bring about the first event.\n902 [3747174-3747224 ms] L (raw A) Okay.\n903 [3747224-3752474 ms] L (raw B) Right. And d and um the reason why the first cause must have this is it follows from the premises of my argument.\n904 [3752474-3752724 ms] X (raw D) Right.\n905 [3752774-3768574 ms] X (raw A) Right, so the first cause must have this ae capacity for agent causation just in order for there to be something that that begins everything and and gets us here. Um and Alex though I think is saying but the only way we understand agent causation is in terms of time and space and and\n906 [3768340-3779390 ms] X (raw A) random things following sequentially in events and you're talking about something that that seems to exist outside of that reality uh beyond that reality. So at that point, it you know who knows what we could posit,\n907 [3779390-3779690 ms] X (raw B) Okay, so\n908 [3779690-3779840 ms] X (raw A) you know.\n909 [3779840-3784040 ms] L (raw B) this brings me to the third uh my third point of response, right? Um so\n910 [3785116-3810166 ms] L (raw B) I I don't think there's anything essential to the definition of agent causation that requires it to be always in time. I don't think there's anything essential to the to the definition. I think it's just an accidental property, you know, that we we in our in our world we happen to to you know we we are in time and therefore, no, we uh understand ourselves to be acting in time. But I don't think it's essential to the d to the definition itself that requires it to be in that it must be in time, right? Uh so um that's that's uh on on the one hand. On the other hand, you know,\n911 [3809940-3816040 ms] L (raw B) I know again I said not what follows deductively from my my the premises that is that there must be such a first cause right\n912 [3816040-3816090 ms] L (raw A) Hmm.\n913 [3816090-3834390 ms] L (raw B) uh that uh has this um ability to to bring about other things and in order for it to start the first event it must have this free will. And let me just add also that uh I don't think the notion of deliberation is necessary for agents as well. So just now um Justin I think you mentioned that for us, right, uh making a decision takes time.\n914 [3834540-3834790 ms] L (raw A) Hmm.\n915 [3834868-3858968 ms] L (raw B) And we need to dele delete deliberates, right before we decide, right. But for uh uh but uh uh the notion of deliberation is not n essential to uh libertarian free choice. Uh in fact uh if if a divine first cause exist, if God uh is o or or omniscient for example, it doesn't have if he wou wouldn't need to deliberate. Right, oh should I do should I create an X or should I not create ah Alex? Uh he doesn't need to deliberately, right? He would have known from eternity.\n916 [3858968-3859068 ms] L (raw A) Hmm.\n917 [3859068-3859918 ms] L (raw B) And so uh\n918 [3859732-3867582 ms] L (raw B) Well, I I if if such a divine first cause exists, uh it it wouldn't need uh deliberation. And I have already shown by my argument that then then must be such a first cause. You know.\n919 [3867632-3874882 ms] X (raw A) We are going to have to start wrapping this up, I'm afraid, and and uh that's a shame, 'cause we c we there's so many more uh things that we could uncover here, I'm sure, Alex. Do you uh\n920 [3874882-3875082 ms] X (raw E) Can I\n921 [3875082-3875132 ms] X (raw A) with\n922 [3875132-3875332 ms] X (raw E) jump\n923 [3875332-3875432 ms] X (raw A) that\n924 [3875432-3875482 ms] X (raw E) in\n925 [3875482-3875582 ms] X (raw A) in\n926 [3875582-3875632 ms] X (raw E) very\n927 [3875632-3875782 ms] X (raw A) mind,\n928 [3875782-3876032 ms] X (raw E) quickly\n929 [3876032-3876182 ms] X (raw A) jump\n930 [3876182-3876632 ms] X (raw E) with the jump response?\n931 [3876632-3881182 ms] X (raw A) in, quick response and then we'll we'll I'll ask you to start sort of concluding, gentlemen. Uh sorry,\n932 [3881182-3881332 ms] X (raw E) Okay.\n933 [3881332-3886732 ms] X (raw A) uh like all these things uh you know, I can't have an infinite chain of arguments on my programme. I I\n934 [3886452-3889152 ms] X (raw A) And that's just the reality for carrying\n935 [3889152-3889252 ms] X (raw F) Which\n936 [3889252-3889302 ms] X (raw A) on.\n937 [3889302-3890852 ms] X (raw F) should be the only way of settling this.\n938 [3890852-3891502 ms] X (raw A) Absolutely.\n939 [3892552-3895502 ms] M (raw F) Um, but okay, so it does feel to me like uh\n940 [3896372-3901972 ms] M (raw F) I guess you can have libertarian free choice without deliberation, but it does,\n941 [3902072-3906622 ms] M (raw F) I can pick things at random, I guess, if I have libertarian choice.\n942 [3906822-3910772 ms] M (raw F) But if I'm doing things for reasons, but there's no process of deliberation first,\n943 [3911022-3914272 ms] M (raw F) I then start to wonder why it's different from a random choice,\n944 [3914422-3917072 ms] M (raw F) you know, and it's all,\n945 [3917172-3922772 ms] M (raw F) so you can say maybe God considers the reasons for doing the action simultaneously.\n946 [3923092-3948142 ms] M (raw F) with doing the action that feels to me very much like I mean so if you take any other case of somebody doing something not thinking about why they're doing it first but thinking about it whilst they're doing it well certainly take someone who thought who says well I chose to have coffee instead of tea I'm going to make my mind up about why I did that after I make that choice you'd say that was nonsense right you can't it's too late to make your mind up about it right if you had reasons for it they have to be\n947 [3948052-3959702 ms] M (raw F) before the event we maybe they can be simultaneous with but I think that what you've got there is someone's considering the actions as they're doing it I think that's basically indistinguishable from somebody doing something\n948 [3960084-3984434 ms] M (raw A) For no reason. I'm not sure that there's I think that's a distinction without a difference So I think that in that case I'd be I'd be questioning whether or not you end up with a theology the way God just makes the world randomly and then I kind of think what's the difference in that and just saying it happened for no reason So I think you know you have to have a process of deliberation in the first place in order for it to fit into the the idea of it being done for a reason Right, and I think that's crucial to the account\n949 [3984434-3985834 ms] X (raw B) You know, quick response,\n950 [3986034-3986734 ms] X (raw B) Andrew, then we will.\n951 [3986676-3986926 ms] X (raw B) will put\n952 [3986926-3987026 ms] X (raw C) Okay,\n953 [3987026-3987226 ms] X (raw B) a fine\n954 [3987226-3987476 ms] X (raw C) so um\n955 [3987476-3988226 ms] X (raw B) point for us.\n956 [3988226-4013026 ms] L (raw C) yeah for uh uh fine fine human minds, you know, we we uh for us to make decision, we need to we need time to do it, but for uh infinite mind, uh God does God has reasons, but God doesn't have to require time in order to make up his mind to to think through these things. He can have all these reasons in eternity. Uh and so my view of God is that God exists uh beginninglessly, timelessly and changelessly without the first events.\n957 [4013044-4019194 ms] L (raw C) And in that state, now God is already aware of all the reasons. He doesn't need time to think about them.\n958 [4019544-4021294 ms] L (raw C) And then he freely choose to undertake,\n959 [4021494-4025894 ms] L (raw C) right, to bring about the first event, and that's with with a reason, yeah, with reason to do so.\n960 [4026494-4037844 ms] X (raw B) We we will leave it there and I I fully understand you would you would disagree and and have further questions on that Alex. Um final thoughts from you Alex as we as we close out today's show, and thank you so much for being such a willing participant and uh and\n961 [4037748-4040948 ms] X (raw B) and keeping things at a level where I was able to follow as well.\n962 [4040998-4041348 ms] X (raw B) Yeah,\n963 [4041448-4042348 ms] X (raw B) go ahead.\n964 [4042598-4043648 ms] M (raw A) All right. Yeah, well,\n965 [4043698-4045748 ms] M (raw A) thanks very much for having me. It's been an enjoyable conversation.\n966 [4045998-4050098 ms] M (raw A) And I guess I want to say that I think a lot of these arguments,\n967 [4050298-4055498 ms] M (raw A) while they look ironclad and deductive on paper,\n968 [4055598-4058598 ms] M (raw A) they often end up requiring a kind of\n969 [4060180-4083630 ms] M (raw A) intangible like gestalt shift between perspectives right so like the duck rabbit thing where you can see it in two different directions as a duck or as a rabbit and you just sort of adopt a way of looking at a perspective or something things seem different so for instance with the notion of the traversing the infinite I totally understand you know does feel like you know\n970 [4084276-4089826 ms] M (raw A) If the moving now had to traverse an infinite number of previous moments,\n971 [4089926-4091026 ms] M (raw A) it would never arrive here.\n972 [4091076-4094676 ms] M (raw A) That does feel completely convincing to me. I totally understand that.\n973 [4094776-4100476 ms] M (raw A) But then I then shift from looking at it as a duck to looking at it as a rabbit and I see, I think, well,\n974 [4100526-4103226 ms] M (raw A) if it had been doing it for an infinite amount of time already,\n975 [4103376-4105126 ms] M (raw A) that would have been enough time for it to get here.\n976 [4105226-4108826 ms] M (raw A) And that seems perfectly fine as an intuition. So they're both going to dissolve.\n977 [4109236-4133436 ms] M (raw A) um on contact with each other and I'm left wondering well I just I don't know so that's where I feel with these things is that we can only go so far before um I think that my perspective and there are people who are much cleverer than me but my perspective is that at some point my brain is incapable unable to um clasp onto anything with enough solidity to form a concrete um opinion about it\n978 [4133436-4136086 ms] X (raw B) That's sometimes the way I feel at the end of a philosophical discussion.\n979 [4135956-4137806 ms] X (raw B) discussion an unbelievable as well, but there\n980 [4137806-4141106 ms] X (raw A) Let's all go to the end of every philosophical discussion I've ever had about anything.\n981 [4141806-4144456 ms] X (raw B) Um final thought, Andrew, as as we close out the show.\n982 [4144906-4161356 ms] L (raw C) Well uh what I'm gonna say is that yes, our our minds are finite, um but we do have the ability to know certain truths. So such for example the truth of logic for example. Um and on the basis of this truth we can deduce that a divine uh first cause exists. Uh at\n983 [4161396-4184946 ms] L (raw C) And I wuh uh also want to say that it's not in order for us to um uh we so we need to have a better uh and and so the the solution to the the the issues that Alex raises is actually to have a better understanding of of the issues of what causality means, or what the causal principle means, uh what Libertarian favour means. And once we get these notions clear, I think the conclusions follows. And the conclusion will be undeniable actually\n984 [4184946-4185196 ms] L (raw B) Okay.\n985 [4185196-4186046 ms] L (raw C) uh in that sense. And\n986 [4186046-4188096 ms] X (raw B) You you I mean you really see this as a really\n987 [4188084-4188884 ms] X (raw B) really strong.\n988 [4188884-4188934 ms] X (raw C) Yeah.\n989 [4188934-4193834 ms] X (raw B) I mean I i i i to use Alex's phrase, ironclad argument in that sense for God.\n990 [4193834-4193884 ms] X (raw C) Yeah,\n991 [4193884-4194034 ms] X (raw B) You know you\n992 [4194034-4194184 ms] X (raw C) it it is\n993 [4194184-4198834 ms] X (raw B) you think it's it's pretty unavoidable if you follow the the evidence as far as you're concerned\n994 [4198834-4213134 ms] L (raw C) Yeah, it's uh it's just like um I can know that there can't be anything like a sheetless square. I mentioned just now, alright? Uh once we understand what shape means and what square means, alright, we we come can come to that conclusion. And likewise when we understand the relevant notions for the cosmological argument, I think we will come to the conclusion that a divine first cause must exist as well.\n995 [4212852-4214002 ms] L (raw C) as well. And\n996 [4214002-4214802 ms] X (raw B) Well look um I\n997 [4214802-4215602 ms] X (raw C) let me see if I if something\n998 [4215602-4215802 ms] X (raw B) Yeah.\n999 [4215802-4216502 ms] X (raw C) could find out as well. And\n1000 [4216502-4216702 ms] X (raw B) Yeah, please\n1001 [4216702-4225102 ms] L (raw C) I if so for me this divine first cause right, uh it's not just some kind of abstract uh philosophical notion, but rather it's something uh it's a it's a con something concrete,\n1002 [4225352-4225402 ms] L (raw B) Mm.\n1003 [4225402-4234302 ms] L (raw C) something that brings about the entire universe. And also uh uh is a divine person right whom I can know personally as well, right, so I can have this relationship with him,\n1004 [4234302-4234402 ms] L (raw B) Mm.\n1005 [4234402-4236502 ms] L (raw C) right um through Jesus Christ.\n1006 [4236602-4239802 ms] L (raw C) And for for and to experience this divine first cause\n1007 [4239572-4254872 ms] L (raw C) The first cause, right, is is really the the greatest blessing uh in the whole entire universe, right, to know the source of all joy and goodness and blessing. You know, that that that's the most wonderful thing in the whole universe. And it is uh my prayer and hope that uh um uh Alex and all the listeners, you know, can experience this.\n1008 [4254872-4258172 ms] X (raw B) Yeah of course, because for you this is far more than just a analytical philosophical argument\n1009 [4258172-4258572 ms] X (raw C) Yes, exactly.\n1010 [4258572-4260472 ms] X (raw B) uh in the end it it's it's it's the source\n1011 [4260472-4260772 ms] X (raw C) It yes, existential\n1012 [4260772-4261072 ms] X (raw D) of Yeah.\n1013 [4261072-4261822 ms] X (raw C) significance,\n1014 [4261822-4262022 ms] X (raw B) Yeah.\n1015 [4262022-4262172 ms] X (raw C) yeah.\n1016 [4262172-4266422 ms] X (raw B) Appreciate you uh saying that and thank you very much for being on the show today, Andrew.\n1017 [4266292-4267592 ms] X (raw B) Andrew, Alex, thanks for being with\n1018 [4267592-4267642 ms] X (raw E) Thank\n1019 [4267642-4267842 ms] X (raw B) us today\n1020 [4267842-4268042 ms] X (raw E) you.\n1021 [4268042-4269242 ms] X (raw B) as well. Uh\n1022 [4269242-4269892 ms] X (raw E) Thank and, you very much.\n1023 [4269892-4283892 ms] X (raw B) uh it's been great to have you both on. Do make sure to check out the websites of both my guests today. Uh make sure there are links from today's show and look forward to hearing your thoughts as well, uh as feedback to this today's programme. Uh but for the moment, Andrew and Alex, all the very best and see you next time.\n1024 [4284092-4292992 ms] X (raw B) For more conversations between Christians and sceptics, subscribe to the Unbelievable podcast. And for more updates and bonus content, sign up to the Unbelievable newsletter.\n1025 [4293012-4293212 ms] X (raw A) letter.\n"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-335/source/assessment-source-notes.md",
+      "format": "text",
+      "value": "# Is God the cause of the universe?\n\nWe score Andrew Loke and Alex Malpass, including their replies to host Justin Brierley. His questions, arguments and summaries provide context only. We checked the transcript against the recording and set aside unclear words. Neither speaker loses points for a reply he had no chance to give.\n\nLoke argues that the universe needs a beginningless first cause with freedom and power. Malpass challenges whether those conclusions follow. He need not establish an actual infinite past or supply a rival origin.\n\nL indicates a Loke-led interval, M a Malpass-led interval and X outside the scored evidence. The lead is a guide only. The original labels in parentheses are local transcription labels. Use the voice and clause limits below.\n\nThe indexed transcript keeps every timed event. Indices are zero-based. The letters in the raw transcript restart every six minutes and can change even within one voice. Follow the named handoffs and the listening map here. The host addresses Andrew at 12 and receives a studio greeting to Justin at 18. He introduces Alex on the line at 73–74. The quieter remote voice continues across 84–85. Biographical material, the preliminary forecast at 57–62, promotions, jokes, overlapping fragments and signoff supply context only. Compare the stronger forecast with 148–149. The first argument begins at 123. The final full answer ends at 1007.\n\nA retained interval names the speaker leading the exchange. It never assigns every interjection to that speaker. Ignore short acknowledgments and repeated syllables. Exclude other voices inside spans. Attribute only complete, independently audible reasoning. Apply these limits to ratings, explanation, confidence, burdens, quotations, critiques and tags. Give no credit, penalty, missed-reply inference or inferred concession for any excluded material, unreported book argument, transcription problem or unequal opportunity. Keep qualifications with the claims. Only quote unaltered, intelligible, complete thoughts with clear referents in the named speaker’s voice. Avoid corrected wording, overlaps and quotations within quotations.\n\n## First exchange\n\n115–122 is Justin’s request. Andrew leads 123–141 across the reset, with Justin at 128, 130, 135, 137 and 140. At 133 disregard the apparent negative before having. He affirms both initiating and refraining as 132 and 746–759 confirm. Read libertarian free will at 134. The duplicated tail at 139 continues his summary. Justin asks about cosmology at 142–145. Andrew at 146–149 prefers the philosophical case and distinguishes his claim to certainty from the standard for a good argument.\n\nJustin frames regress at 150–156. Andrew at 157–172 reports Craig’s hotel and traversal arguments. Read first cause at 172. The incoherence gloss at 162–165 and arrival, choice and God paraphrases at 173–185 belong to Justin. Andrew’s brief confirmations add no independent argument. Andrew introduces his additional argument at 186–209. Justin’s questions at 189–191 and 210–213 are context. Andrew distinguishes the causal principle and sufficient reason at 214–220. Read beginningless at 215.\n\nJustin invites Alex at 221–227. Alex gives his physics reservation at 228–241. Justin redirects at 242–250. Alex reconstructs an objection before challenging it at 251–273. The hotel is initially presented as an opponent’s illustration. At 258 ignore the spurious initial pronoun. Alex grants strangeness and questions what follows from it. Justin takes over in the overlap from 270, sums up and returns after a break at 298–301.\n\n## Possibility and dependence\n\nAndrew replies at 302–310 and 337–357. Read Hilbert’s Hotel at 304 and 350, God and Ultimate Origins at 352. Ignore garbled starts at 337 and 353. His distinction is between odd consequences and a violation of necessary truths. The diary is mentioned but not developed. Justin supplies the noncontradiction example at 358–359. Andrew distinguishes logical and wider impossibility at 360–370. The last word runs into Justin’s 371. Alex at 372–392 corrects himself to insufficient at 378. He questions the basis for remote possibility judgments. Justin moves on at 393–397. Ignore the garbled name. Andrew continues over 398–399, acknowledges doubts and turns back to capacity. After Justin’s prompt 408–412 Andrew distinguishes his route at 413–430, interrupted by Justin 418–426.\n\nJustin’s money restatement and only-God formulation at 431–448 are context. Andrew’s own conditional reasoning runs 449–464. Justin invites Alex 465–468. Alex challenges the exclusion of an infinite chain at 469–474 and gives hypothetical parents at 484–487 after Justin’s clarification 475–483. Read chain at 487. Andrew answers 489–490. Alex replies 491–497. Exclude overlapping fragments 498–508. Justin supplies the waiting gloss 509–515. Exclude Andrew’s short interjection. Alex continues 516–526. He is not seeing a contradiction at 520. The question about the first money would assume a first lender. He asks for grounds to exclude the chain.\n\nAndrew gives the zero and wagon reply at 527–534. At 534 read none of them will begin to move. Justin alone supplies the summary 535–538. Event 536 spans the apparent gap before 539. Alex at 539–559 disavows belief in an actual infinite chain, grants the stationary case and considers cars already moving. At 549 the phrase refers to a first puller. Andrew says disanalogous at 561, confirmed by 567. Alex 568–581 discusses train cars at 576 and corrects causes to effects. Avoid the tangled negation at 577. Follow his question at 579. At 582 Andrew says disanalogy and locates it in individual members, continuing through 591.\n\n## Temporal order and a first cause\n\nAlex 592–609 grants his own beginning at a particular time and proposes a static description. Justin requests clarification at 610. Andrew 611–613 reports Alex’s diagnosis. Justin asks again 614–629, interleaved with short answers. Alex 630–647 uses the two world wars. Justin 648–651 summarizes. Andrew replies 660–666 that dependence holds either way. Use only prior hydrogen as a condition of later water. Avoid the shifting astronomical wording at 661–662. Justin supplies termination and moves on 668–684. Alex’s joke is no concession. In 685–693 he grants a first cause for argument alone. The transition at 710–711 is a programme break. Justin at 717–718 continues the hypothetical.\n\nAndrew 719–728 restates dependence regardless of time theory and the causal premise. Justin and Andrew put the proposed chapter five proof aside at 729–741. Andrew 742–759 describes change as an event with a beginning and asserts the two capacities. The phrase about choosing at 752 is Justin’s. Andrew himself says free will and power. Intelligence from fine tuning at 759–766 is only a possible extension. Justin’s classical God gloss and checkmate joke at 767–785 are context.\n\n## Agency and closing replies\n\nAlex describes the proposal before questioning it at 786–805. Justin adds temporal sequence 806–808. Alex explicitly distinguishes doubt from a weirdness test at 809–813. At 814–815 he reads from a book about Smith and Craig and begins interpreting it. Separate these attributed views and the reconstruction through 819 from his own conditional challenge at 820–836. Justin supplies the special pleading label at 837–838. Alex at 839–850 uses tunnelling and causal laws as a parity test, including a hypothetical objection and an adapted phrase. Do not infer a settled physics claim, rely on bibliographic details or transfer the adaptation to Andrew. Justin brings up brute facts and frames his question at 851–855.\n\nAndrew at 856–868 invokes deduction and a shapeless square. Justin prompts at 869–885. Andrew 886–903 distinguishes intelligibility from the question of determinism. Justin paraphrases at 905–908. Andrew at 909–918 regards temporal location as incidental. Ignore the stray negative at 911. He explicitly answers Justin about deliberation. Omniscience is a conditional illustration. Avoid garbled words at 915.\n\nJustin limits time at 919–938 amid jokes and requests. Alex leads 939–948 across the reset. Preserve the tentative grant of libertarian choice without deliberation and his separate question about acting for reasons. Distinguish the retrospective coffee example and simultaneous consideration. Justin invites a short response at 949–955. Andrew 956–959 contrasts finite minds with reasons eternally known. Justin closes that exchange 960–963. Alex 964–977 contrasts intuitions about traversal and suspends judgment. Justin prompts Andrew at 981. Andrew 982–985 affirms logical knowledge and refers to libertarian free will at 983. The ironclad gloss is Justin’s at 986–993. Read shapeless square at 994. Treat the personal application and prayer at 1001–1007 as testimony with no further opportunity for rebuttal. Thanks and signoff follow.\n\nDo not quote from these mixed, interrupted, reported or uncertain events, even when their meaning is secure in context.\n\n128, 130, 133, 134, 135, 137, 139, 140, 147, 158, 159, 160, 167, 168, 169, 171, 172, 187, 189, 190, 191, 192, 193, 196, 198, 200, 202, 205, 208, 215, 216, 217, 218, 219, 239, 256, 258, 268, 270, 271, 272, 273, 303, 304, 305, 307, 309, 337, 338, 340, 342, 344, 346, 348, 350, 351, 352, 353, 354, 356, 361, 363, 365, 367, 369, 370, 375, 376, 377, 379, 392, 398, 401, 403, 405, 407, 415, 418, 420, 421, 422, 423, 424, 425, 426, 429, 451, 454, 456, 457, 459, 461, 463, 487, 520, 524, 525, 527, 528, 530, 532, 533, 534, 549, 558, 561, 563, 576, 577, 580, 581, 582, 604, 605, 606, 607, 608, 609, 612, 631, 633, 634, 635, 638, 640, 641, 644, 646, 661, 662, 663, 665, 685, 686, 687, 688, 689, 690, 691, 692, 719, 720, 721, 723, 725, 727, 742, 745, 747, 749, 750, 751, 752, 753, 754, 755, 756, 758, 761, 763, 765, 800, 801, 802, 803, 804, 805, 814, 815, 816, 817, 818, 819, 825, 827, 831, 832, 833, 834, 835, 836, 837, 838, 843, 844, 845, 846, 847, 848, 849, 850, 857, 859, 862, 863, 865, 867, 868, 888, 890, 893, 895, 897, 900, 902, 911, 912, 914, 915, 948, 956, 983, 984, 985, 994, 995, 1002, 1004, 1006, 1007.\n"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-335/source/source-lock.json",
+      "format": "json",
+      "value": {
+        "schemaVersion": "1.0-standalone-source-lock",
+        "protocolId": "assessment-production-standalone-debate-v1",
+        "status": "complete-and-hash-locked",
+        "identity": {
+          "canonicalUrl": "https://www.youtube.com/watch?v=e6y2V8e0uiQ",
+          "videoId": "e6y2V8e0uiQ",
+          "title": "Is God the cause of the Universe? Andrew T Loke vs Alex Malpass",
+          "channel": "Premier Unbelievable?",
+          "eventYear": 2019,
+          "dateBasis": "Premier’s programme listing dates the Loke and Malpass episode to August 16, 2019. https://www.premier.plus/unbelievable/podcasts/episodes/is-god-the-cause-of-the-universe-andrew-t-loke-vs-alex-malpass",
+          "speakerIdentityBasis": "Brierley introduces Loke in studio and Malpass on the line. Their distinct voices follow the named handoffs across changes in the raw speaker letters."
+        },
+        "acquisition": {
+          "method": "OpenAI Audio API diarized transcription of locally saved, speech-optimized audio chunks",
+          "language": "en",
+          "trackName": "English (OpenAI diarized transcription)",
+          "captionKind": "api-diarized",
+          "retrievedAt": "2026-09-05T15:28:03.022Z",
+          "availableLanguageMatchingTracks": [
+            "English (auto-generated)"
+          ],
+          "alternateEnglishCheck": "The sole public English track covers the episode but corrupts substantive wording. Used the previously recovered timed transcript and checked it against the original voices. No retranscription.",
+          "paidTranscriptionUsedForCanonicalText": true,
+          "paidAuxiliarySourceVerification": false
+        },
+        "content": {
+          "eventCount": 1026,
+          "firstStartMs": 3028,
+          "maxEndMs": 4293212,
+          "lastStartMs": 4293012,
+          "sourceDurationMs": 4303041,
+          "maxCaptionStartSpacingMs": 26720,
+          "maxAdjacentGapMs": 5908,
+          "gapsAbove10000Ms": [],
+          "gapsOverTwoSecondsIncludingTail": [
+            [
+              0,
+              3028
+            ],
+            [
+              1462100,
+              1464308
+            ],
+            [
+              2997984,
+              3003892
+            ],
+            [
+              4293212,
+              4303041
+            ]
+          ],
+          "wordCount": 18524,
+          "captionWordCountWithoutTimestamps": 15446,
+          "eventsChronological": true,
+          "eventsNonempty": true,
+          "timestampCoverageComplete": true,
+          "retainedSubstantiveWindowComplete": true,
+          "coverageNote": "The original recording lasts 4,303.041 seconds. The transcript manifest rounds up the last timed event to 4,294 seconds. The question, three programme segments, both closing answers, final thanks and promotional outro are present. A long overlapping host summary at 536 covers the apparent gap to 539. The gap after 710 is a programme transition. No substantive gap remains."
+        },
+        "participants": {
+          "pro": "Andrew Loke",
+          "con": "Alex Malpass",
+          "moderators": [
+            "Justin Brierley"
+          ],
+          "guestQuestioners": [],
+          "substantiveAdvocatesInAssessedScope": 2,
+          "moderatorsAdvancedIndependentArgument": true,
+          "guestAdvancedIndependentArgument": false,
+          "dyadicGatePassed": true,
+          "originalRecordingStrictlyDyadic": false,
+          "controllerReadAllRetainedDebateEvents": true,
+          "assessedDebateWindowMs": {
+            "start": 622600,
+            "end": 4254872
+          },
+          "editorApprovedScope": {
+            "protocolId": "editor-standing-principal-replies-v1",
+            "explicitDebateSpecificApproval": false,
+            "standingInstructionDate": "2026-12-18",
+            "twoPrincipalDebatersConfirmed": true,
+            "videoId": "e6y2V8e0uiQ",
+            "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+            "originalRecordingIsStrictlyDyadic": false,
+            "automaticPrimarySpeakerExceptionClaimed": false,
+            "contextOnlyParticipants": [
+              "Justin Brierley"
+            ],
+            "primaryRepliesRemainEligible": true,
+            "moderatorArgumentsAssignableToPrimarySpeakers": false,
+            "moderatorScored": false,
+            "readerDisclosureRequired": true,
+            "assessedWindow": {
+              "startMs": 622600,
+              "endMs": 4254872,
+              "durationMs": 3632272
+            },
+            "requiredReaderDisclosure": {
+              "$workflowRef": "22f7dc659debb1cf7ba3fa22adbc7128afd0b59234cb0c1cfa023e2a84edb686"
+            },
+            "scopeInterpretation": "Loke argues that the universe needs a beginningless first cause with freedom and power. Malpass challenges whether those conclusions follow. He need not establish an actual infinite past or supply a rival origin."
+          }
+        },
+        "duplicateAudit": {
+          "identityDuplicateFound": false,
+          "videoIdFoundInProduction": false,
+          "priorDebates": 334,
+          "intake": "No prior publication or assessment of this pair on this recording. Earlier recovery was source screening only."
+        },
+        "files": {
+          "events": {
+            "path": ".assessment-cache/captions/e6y2V8e0uiQ/events.json",
+            "sha256": "206f10b5a59261a0168a8d3b1bdd8a7c5503978f81f2e82545dee5fa5656e6e9",
+            "bytes": 174326
+          },
+          "rawCaptions": {
+            "path": ".assessment-cache/captions/e6y2V8e0uiQ/openai-diarized-chunks.json",
+            "sha256": "f08f895b7977a7e9507941f9b34e3d39194c7a818b26cc37ea7f7719305aa254",
+            "bytes": 389840
+          },
+          "transcript": {
+            "path": ".assessment-cache/captions/e6y2V8e0uiQ/transcript.txt",
+            "sha256": "680eb119846c6e610e1560aa252749352d0fc51ae031673c3e1e1c2d180a18e1",
+            "bytes": 102576
+          },
+          "captionManifest": {
+            "path": ".assessment-cache/captions/e6y2V8e0uiQ/manifest.json",
+            "sha256": "a9fe588a0ac1ea2febc75144b9d5bc0b5b5c2a500d4054ce37a1d6662bf84457",
+            "bytes": 1527
+          }
+        },
+        "sourceRestrictions": [
+          {
+            "$workflowRef": "22f7dc659debb1cf7ba3fa22adbc7128afd0b59234cb0c1cfa023e2a84edb686"
+          },
+          "Loke argues that the universe needs a beginningless first cause with freedom and power. Malpass challenges whether those conclusions follow. He need not establish an actual infinite past or supply a rival origin.",
+          "Consult the complete source notes for intervening voices, conditionals and exclusions. Lead windows partition by event start. Use individual event times for excerpts."
+        ],
+        "retainedIntervals": [
+          {
+            "startEvent": 123,
+            "endEvent": 141,
+            "startMs": 622600,
+            "endMs": 727700,
+            "durationMs": 105100,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 146,
+            "endEvent": 149,
+            "startMs": 750990,
+            "endMs": 784492,
+            "durationMs": 33502,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 157,
+            "endEvent": 161,
+            "startMs": 845044,
+            "endMs": 866694,
+            "durationMs": 21650,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 166,
+            "endEvent": 172,
+            "startMs": 880864,
+            "endMs": 899874,
+            "durationMs": 19010,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 186,
+            "endEvent": 209,
+            "startMs": 967186,
+            "endMs": 1047868,
+            "durationMs": 80682,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 214,
+            "endEvent": 220,
+            "startMs": 1066836,
+            "endMs": 1110866,
+            "durationMs": 44030,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 228,
+            "endEvent": 241,
+            "startMs": 1133252,
+            "endMs": 1208760,
+            "durationMs": 75508,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 251,
+            "endEvent": 273,
+            "startMs": 1224860,
+            "endMs": 1364510,
+            "durationMs": 139650,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 302,
+            "endEvent": 310,
+            "startMs": 1527260,
+            "endMs": 1561460,
+            "durationMs": 34200,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 337,
+            "endEvent": 357,
+            "startMs": 1579584,
+            "endMs": 1626926,
+            "durationMs": 47342,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 360,
+            "endEvent": 370,
+            "startMs": 1649534,
+            "endMs": 1666916,
+            "durationMs": 17382,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 372,
+            "endEvent": 392,
+            "startMs": 1687572,
+            "endMs": 1777492,
+            "durationMs": 89920,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 398,
+            "endEvent": 407,
+            "startMs": 1798828,
+            "endMs": 1828908,
+            "durationMs": 30080,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 413,
+            "endEvent": 430,
+            "startMs": 1841008,
+            "endMs": 1892020,
+            "durationMs": 51012,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 449,
+            "endEvent": 464,
+            "startMs": 1926790,
+            "endMs": 1984328,
+            "durationMs": 57538,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 469,
+            "endEvent": 474,
+            "startMs": 1992398,
+            "endMs": 2008020,
+            "durationMs": 15622,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 484,
+            "endEvent": 487,
+            "startMs": 2020120,
+            "endMs": 2046836,
+            "durationMs": 26716,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 489,
+            "endEvent": 490,
+            "startMs": 2047436,
+            "endMs": 2080020,
+            "durationMs": 32584,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 491,
+            "endEvent": 497,
+            "startMs": 2080020,
+            "endMs": 2093720,
+            "durationMs": 13700,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 516,
+            "endEvent": 526,
+            "startMs": 2120828,
+            "endMs": 2217940,
+            "durationMs": 97112,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 527,
+            "endEvent": 534,
+            "startMs": 2217940,
+            "endMs": 2260460,
+            "durationMs": 42520,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 539,
+            "endEvent": 559,
+            "startMs": 2291580,
+            "endMs": 2416138,
+            "durationMs": 124558,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 560,
+            "endEvent": 567,
+            "startMs": 2416138,
+            "endMs": 2457294,
+            "durationMs": 41156,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 568,
+            "endEvent": 581,
+            "startMs": 2457294,
+            "endMs": 2525900,
+            "durationMs": 68606,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 582,
+            "endEvent": 591,
+            "startMs": 2525900,
+            "endMs": 2568338,
+            "durationMs": 42438,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 592,
+            "endEvent": 609,
+            "startMs": 2568338,
+            "endMs": 2704240,
+            "durationMs": 135902,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 611,
+            "endEvent": 613,
+            "startMs": 2718040,
+            "endMs": 2724140,
+            "durationMs": 6100,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 630,
+            "endEvent": 647,
+            "startMs": 2743976,
+            "endMs": 2786126,
+            "durationMs": 42150,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 660,
+            "endEvent": 666,
+            "startMs": 2801276,
+            "endMs": 2850226,
+            "durationMs": 48950,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 685,
+            "endEvent": 693,
+            "startMs": 2913084,
+            "endMs": 2928434,
+            "durationMs": 15350,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 719,
+            "endEvent": 728,
+            "startMs": 3067736,
+            "endMs": 3116842,
+            "durationMs": 49106,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 742,
+            "endEvent": 766,
+            "startMs": 3121942,
+            "endMs": 3219808,
+            "durationMs": 97866,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 786,
+            "endEvent": 805,
+            "startMs": 3255800,
+            "endMs": 3335440,
+            "durationMs": 79640,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 809,
+            "endEvent": 850,
+            "startMs": 3351740,
+            "endMs": 3567244,
+            "durationMs": 215504,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 856,
+            "endEvent": 868,
+            "startMs": 3609350,
+            "endMs": 3679804,
+            "durationMs": 70454,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 886,
+            "endEvent": 903,
+            "startMs": 3689854,
+            "endMs": 3752474,
+            "durationMs": 62620,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 909,
+            "endEvent": 918,
+            "startMs": 3779840,
+            "endMs": 3867632,
+            "durationMs": 87792,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 939,
+            "endEvent": 948,
+            "startMs": 3892552,
+            "endMs": 3984434,
+            "durationMs": 91882,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 956,
+            "endEvent": 959,
+            "startMs": 3988226,
+            "endMs": 4026494,
+            "durationMs": 38268,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 964,
+            "endEvent": 977,
+            "startMs": 4042598,
+            "endMs": 4133436,
+            "durationMs": 90838,
+            "lead": "Alex Malpass"
+          },
+          {
+            "startEvent": 982,
+            "endEvent": 985,
+            "startMs": 4144906,
+            "endMs": 4186046,
+            "durationMs": 41140,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 994,
+            "endEvent": 995,
+            "startMs": 4198834,
+            "endMs": 4214002,
+            "durationMs": 15168,
+            "lead": "Andrew Loke"
+          },
+          {
+            "startEvent": 1001,
+            "endEvent": 1007,
+            "startMs": 4216702,
+            "endMs": 4254872,
+            "durationMs": 38170,
+            "lead": "Andrew Loke"
+          }
+        ],
+        "excludedIntervals": [
+          {
+            "startEvent": 0,
+            "endEvent": 122,
+            "startMs": 0,
+            "endMs": 622600,
+            "durationMs": 622600,
+            "reason": "Introductions, backgrounds, preview, and the host’s opening question"
+          },
+          {
+            "startEvent": 142,
+            "endEvent": 145,
+            "startMs": 727700,
+            "endMs": 750990,
+            "durationMs": 23290,
+            "reason": "Cosmology question"
+          },
+          {
+            "startEvent": 150,
+            "endEvent": 156,
+            "startMs": 784492,
+            "endMs": 845044,
+            "durationMs": 60552,
+            "reason": "Regress prompt"
+          },
+          {
+            "startEvent": 162,
+            "endEvent": 165,
+            "startMs": 866694,
+            "endMs": 880864,
+            "durationMs": 14170,
+            "reason": "Host gloss on infinity"
+          },
+          {
+            "startEvent": 173,
+            "endEvent": 185,
+            "startMs": 899874,
+            "endMs": 967186,
+            "durationMs": 67312,
+            "reason": "Arrival and choice paraphrases"
+          },
+          {
+            "startEvent": 210,
+            "endEvent": 213,
+            "startMs": 1047868,
+            "endMs": 1066836,
+            "durationMs": 18968,
+            "reason": "Leibniz question"
+          },
+          {
+            "startEvent": 221,
+            "endEvent": 227,
+            "startMs": 1110866,
+            "endMs": 1133252,
+            "durationMs": 22386,
+            "reason": "Invitation to Alex"
+          },
+          {
+            "startEvent": 242,
+            "endEvent": 250,
+            "startMs": 1208760,
+            "endMs": 1224860,
+            "durationMs": 16100,
+            "reason": "Host redirects to philosophy"
+          },
+          {
+            "startEvent": 274,
+            "endEvent": 301,
+            "startMs": 1364510,
+            "endMs": 1527260,
+            "durationMs": 162750,
+            "reason": "Summary, break and question to Andrew"
+          },
+          {
+            "startEvent": 311,
+            "endEvent": 336,
+            "startMs": 1561460,
+            "endMs": 1579584,
+            "durationMs": 18124,
+            "reason": "Diary digression and cross-talk"
+          },
+          {
+            "startEvent": 358,
+            "endEvent": 359,
+            "startMs": 1626926,
+            "endMs": 1649534,
+            "durationMs": 22608,
+            "reason": "Host supplies a logical example"
+          },
+          {
+            "startEvent": 371,
+            "endEvent": 371,
+            "startMs": 1666916,
+            "endMs": 1687572,
+            "durationMs": 20656,
+            "reason": "Mixed handoff to Alex"
+          },
+          {
+            "startEvent": 393,
+            "endEvent": 397,
+            "startMs": 1777492,
+            "endMs": 1798828,
+            "durationMs": 21336,
+            "reason": "Host asks Andrew to proceed"
+          },
+          {
+            "startEvent": 408,
+            "endEvent": 412,
+            "startMs": 1828908,
+            "endMs": 1841008,
+            "durationMs": 12100,
+            "reason": "Invitation to restate capacity"
+          },
+          {
+            "startEvent": 431,
+            "endEvent": 448,
+            "startMs": 1892020,
+            "endMs": 1926790,
+            "durationMs": 34770,
+            "reason": "Host develops the money analogy"
+          },
+          {
+            "startEvent": 465,
+            "endEvent": 468,
+            "startMs": 1984328,
+            "endMs": 1992398,
+            "durationMs": 8070,
+            "reason": "Host invites response"
+          },
+          {
+            "startEvent": 475,
+            "endEvent": 483,
+            "startMs": 2008020,
+            "endMs": 2020120,
+            "durationMs": 12100,
+            "reason": "Mixed question about a first lender"
+          },
+          {
+            "startEvent": 488,
+            "endEvent": 488,
+            "startMs": 2046836,
+            "endMs": 2047436,
+            "durationMs": 600,
+            "reason": "Handoff"
+          },
+          {
+            "startEvent": 498,
+            "endEvent": 515,
+            "startMs": 2093720,
+            "endMs": 2120828,
+            "durationMs": 27108,
+            "reason": "Overlap, missed words and presenter’s borrowing gloss"
+          },
+          {
+            "startEvent": 535,
+            "endEvent": 538,
+            "startMs": 2260460,
+            "endMs": 2291580,
+            "durationMs": 31120,
+            "reason": "Host summarizes the competing pictures"
+          },
+          {
+            "startEvent": 610,
+            "endEvent": 610,
+            "startMs": 2704240,
+            "endMs": 2718040,
+            "durationMs": 13800,
+            "reason": "Request for restatement"
+          },
+          {
+            "startEvent": 614,
+            "endEvent": 629,
+            "startMs": 2724140,
+            "endMs": 2743976,
+            "durationMs": 19836,
+            "reason": "Host asks for a comparison amid cross-talk"
+          },
+          {
+            "startEvent": 648,
+            "endEvent": 659,
+            "startMs": 2786126,
+            "endMs": 2801276,
+            "durationMs": 15150,
+            "reason": "Host restatement and overlap"
+          },
+          {
+            "startEvent": 667,
+            "endEvent": 684,
+            "startMs": 2850226,
+            "endMs": 2913084,
+            "durationMs": 62858,
+            "reason": "Presenter changes subject after a brief aside"
+          },
+          {
+            "startEvent": 694,
+            "endEvent": 718,
+            "startMs": 2928434,
+            "endMs": 3067736,
+            "durationMs": 139302,
+            "reason": "Break, promotions and conditional reset"
+          },
+          {
+            "startEvent": 729,
+            "endEvent": 741,
+            "startMs": 3116842,
+            "endMs": 3121942,
+            "durationMs": 5100,
+            "reason": "Time limit and book referral"
+          },
+          {
+            "startEvent": 767,
+            "endEvent": 785,
+            "startMs": 3219808,
+            "endMs": 3255800,
+            "durationMs": 35992,
+            "reason": "Host gloss on a creator and invitation"
+          },
+          {
+            "startEvent": 806,
+            "endEvent": 808,
+            "startMs": 3335440,
+            "endMs": 3351740,
+            "durationMs": 16300,
+            "reason": "Host introduces temporal sequence"
+          },
+          {
+            "startEvent": 851,
+            "endEvent": 855,
+            "startMs": 3567244,
+            "endMs": 3609350,
+            "durationMs": 42106,
+            "reason": "Host on brute facts and unfamiliar causes"
+          },
+          {
+            "startEvent": 869,
+            "endEvent": 885,
+            "startMs": 3679804,
+            "endMs": 3689854,
+            "durationMs": 10050,
+            "reason": "Mixed exchange and agency prompt"
+          },
+          {
+            "startEvent": 904,
+            "endEvent": 908,
+            "startMs": 3752474,
+            "endMs": 3779840,
+            "durationMs": 27366,
+            "reason": "Host reformulates the objection"
+          },
+          {
+            "startEvent": 919,
+            "endEvent": 938,
+            "startMs": 3867632,
+            "endMs": 3892552,
+            "durationMs": 24920,
+            "reason": "Request to reply and time limit"
+          },
+          {
+            "startEvent": 949,
+            "endEvent": 955,
+            "startMs": 3984434,
+            "endMs": 3988226,
+            "durationMs": 3792,
+            "reason": "Quick response invitation"
+          },
+          {
+            "startEvent": 960,
+            "endEvent": 963,
+            "startMs": 4026494,
+            "endMs": 4042598,
+            "durationMs": 16104,
+            "reason": "Closure and final thoughts prompt"
+          },
+          {
+            "startEvent": 978,
+            "endEvent": 981,
+            "startMs": 4133436,
+            "endMs": 4144906,
+            "durationMs": 11470,
+            "reason": "Banter and handoff to Andrew"
+          },
+          {
+            "startEvent": 986,
+            "endEvent": 993,
+            "startMs": 4186046,
+            "endMs": 4198834,
+            "durationMs": 12788,
+            "reason": "Host characterization of certainty"
+          },
+          {
+            "startEvent": 996,
+            "endEvent": 1000,
+            "startMs": 4214002,
+            "endMs": 4216702,
+            "durationMs": 2700,
+            "reason": "Mixed request to add a thought"
+          },
+          {
+            "startEvent": 1008,
+            "endEvent": 1025,
+            "startMs": 4254872,
+            "endMs": 4303041,
+            "durationMs": 48169,
+            "reason": "Thanks, signoff and promotion"
+          }
+        ],
+        "quotationExcludedEvents": [
+          128,
+          130,
+          133,
+          134,
+          135,
+          137,
+          139,
+          140,
+          147,
+          158,
+          159,
+          160,
+          167,
+          168,
+          169,
+          171,
+          172,
+          187,
+          189,
+          190,
+          191,
+          192,
+          193,
+          196,
+          198,
+          200,
+          202,
+          205,
+          208,
+          215,
+          216,
+          217,
+          218,
+          219,
+          239,
+          256,
+          258,
+          268,
+          270,
+          271,
+          272,
+          273,
+          303,
+          304,
+          305,
+          307,
+          309,
+          337,
+          338,
+          340,
+          342,
+          344,
+          346,
+          348,
+          350,
+          351,
+          352,
+          353,
+          354,
+          356,
+          361,
+          363,
+          365,
+          367,
+          369,
+          370,
+          375,
+          376,
+          377,
+          379,
+          392,
+          398,
+          401,
+          403,
+          405,
+          407,
+          415,
+          418,
+          420,
+          421,
+          422,
+          423,
+          424,
+          425,
+          426,
+          429,
+          451,
+          454,
+          456,
+          457,
+          459,
+          461,
+          463,
+          487,
+          520,
+          524,
+          525,
+          527,
+          528,
+          530,
+          532,
+          533,
+          534,
+          549,
+          558,
+          561,
+          563,
+          576,
+          577,
+          580,
+          581,
+          582,
+          604,
+          605,
+          606,
+          607,
+          608,
+          609,
+          612,
+          631,
+          633,
+          634,
+          635,
+          638,
+          640,
+          641,
+          644,
+          646,
+          661,
+          662,
+          663,
+          665,
+          685,
+          686,
+          687,
+          688,
+          689,
+          690,
+          691,
+          692,
+          719,
+          720,
+          721,
+          723,
+          725,
+          727,
+          742,
+          745,
+          747,
+          749,
+          750,
+          751,
+          752,
+          753,
+          754,
+          755,
+          756,
+          758,
+          761,
+          763,
+          765,
+          800,
+          801,
+          802,
+          803,
+          804,
+          805,
+          814,
+          815,
+          816,
+          817,
+          818,
+          819,
+          825,
+          827,
+          831,
+          832,
+          833,
+          834,
+          835,
+          836,
+          837,
+          838,
+          843,
+          844,
+          845,
+          846,
+          847,
+          848,
+          849,
+          850,
+          857,
+          859,
+          862,
+          863,
+          865,
+          867,
+          868,
+          888,
+          890,
+          893,
+          895,
+          897,
+          900,
+          902,
+          911,
+          912,
+          914,
+          915,
+          948,
+          956,
+          983,
+          984,
+          985,
+          994,
+          995,
+          1002,
+          1004,
+          1006,
+          1007
+        ]
+      }
+    }
+  ],
+  "shared": {
+    "22f7dc659debb1cf7ba3fa22adbc7128afd0b59234cb0c1cfa023e2a84edb686": "We score Andrew Loke and Alex Malpass, including their replies to host Justin Brierley. His questions, arguments and summaries provide context only. We checked the transcript against the recording and set aside unclear words. Neither speaker loses points for a reply he had no chance to give."
+  }
+}

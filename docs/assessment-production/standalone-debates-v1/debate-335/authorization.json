@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": true,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 2,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 1,
+    "consumedRetryCount": 1,
+    "knownSuccessfulCallCostUsd": 1.521755,
+    "uncertainPriorCallCount": 1,
+    "newPaidCallsAuthorized": 0,
+    "estimateBasis": "September 5 recovery used the recording-specific $2 authority and the single replacement for interrupted chunk 2. The estimate for 12 completed calls excludes the interrupted call of unknown cost. The $0.20 reserve was not a verified cap on that charge. This addition reuses those files and subscription reviewers at $0 incremental cost. No more paid calls or retries."
+  },
+  "authorizedAt": "2026-12-23T02:04:56.527Z",
+  "userAuthorization": "Phil submitted https://www.youtube.com/watch?v=e6y2V8e0uiQ for verified publication and specified “This will be #335.”",
+  "repositoryBaseline": {
+    "head": "fba8bcb3c12ab796684ae113b82e19ea5e1f334e",
+    "originMain": "fba8bcb3c12ab796684ae113b82e19ea5e1f334e",
+    "initialHead": "933d02705baa0bd558087a258bdd40f7665059ed",
+    "branch": "codex/debate-e6y2V8e0uiQ",
+    "workingCopyRoot": "/private/tmp/slugfester-e6y2V8e0uiQ.tNkrXKwc",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean copy. Advanced to verified main after #334 published and repeated intake and compatibility checks before authorization."
+  },
+  "identity": {
+    "debateNumber": "335",
+    "debateId": "loke-malpass-cosmological-first-cause-2019",
+    "videoId": "e6y2V8e0uiQ",
+    "title": "Andrew Loke vs Alex Malpass — Is God the Cause of the Universe? (2019)",
+    "label": "A divine first cause",
+    "motion": "Is God the cause of the universe?",
+    "pro": {
+      "speaker": "Andrew Loke",
+      "position": "The universe requires a first cause with free will and the power to create it"
+    },
+    "con": {
+      "speaker": "Alex Malpass",
+      "position": "The argument leaves open whether a first cause is necessary and whether it would be a personal creator"
+    },
+    "eventYear": 2019,
+    "yearBasis": "Premier’s programme listing dates the Loke and Malpass episode to August 16, 2019. https://www.premier.plus/unbelievable/podcasts/episodes/is-god-the-cause-of-the-universe-andrew-t-loke-vs-alex-malpass",
+    "canonicalUrl": "https://www.youtube.com/watch?v=e6y2V8e0uiQ",
+    "sourceTitle": "Is God the cause of the Universe? Andrew T Loke vs Alex Malpass",
+    "topicCategory": "cosmological-arguments",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "e6y2V8e0uiQ",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Justin Brierley"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 622600,
+        "endMs": 4254872,
+        "durationMs": 3632272
+      },
+      "requiredReaderDisclosure": "We score Andrew Loke and Alex Malpass, including their replies to host Justin Brierley. His questions, arguments and summaries provide context only. We checked the transcript against the recording and set aside unclear words. Neither speaker loses points for a reply he had no chance to give.",
+      "scopeInterpretation": "Loke argues that the universe needs a beginningless first cause with freedom and power. Malpass challenges whether those conclusions follow. He need not establish an actual infinite past or supply a rival origin."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-335",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/loke-malpass-cosmological-first-cause-2019.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/loke-malpass-cosmological-first-cause-2019.js",
+    "generated site output for this addition"
+  ]
+}
