@@ -1,0 +1,984 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "337",
+  "debateId": "dyer-horn-natural-theology-2021",
+  "videoId": "pzv-hPzPYYI",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/manifest.json",
+      "sha256": "715d5d216cd41928feb8f664945c058d573594dbf4e911e3b7056f8acc1219c5",
+      "bytes": 11301
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/authorization.json",
+      "sha256": "53011be44ba58022a97e394246449b1deaafe8564cd5e135867ae295c447649b",
+      "bytes": 5859
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/source/source-lock.json",
+      "sha256": "35803fb0879c9ebe8287c40c42576a7f6b5584e97d870430ad5db2f359730b17",
+      "bytes": 39575
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-pzv-hPzPYYI/full-indexed-transcript.txt",
+      "bytes": 192748,
+      "sha256": "2628e50cf907cf33dac1c02ffb33e0ff5cc0ca0aea276564256c6f81d31ad589"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/source/assessment-source-notes.md",
+      "bytes": 11632,
+      "sha256": "1c1422b24f7f5539c2227c11380da647b0ceede1a6017e158e7d43aa1f608e71"
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/inventory/inventory.json",
+      "sha256": "197bd68f75fb883f9b93f8b3951117345df57f3ba5bd8c8d0d3be35106d4143e",
+      "bytes": 182077
+    }
+  },
+  "review": {
+    "coverageAndGaps": "Read all 3,446 events including logistics, prompts, both closings and the final clarification. Music ends before the moderator. Pauses following 2563 and 3075 are changes of turn. Rolling intervals overlap, and the final duration extends past the audio only at signoff. No substantive gap. The spoken resolution asks about rejection.",
+    "speakerAnchors": "The moderator names Horn and Dyer at introduction and addresses each at timed transitions. Dyer thanks Trent in a lower grainy voice, Horn replies with a brighter voice and addresses Jay. Direct questions and the same voices continuing after each time signal identify rapid reversals as well as the uninterrupted openings. Prompts are read in the moderator’s separate voice.",
+    "audioMethod": "Original default English audio, format 250-15, checked continuously from 0 to 7191541 ms after full text review. Gated, hash-checked playback. Failed deliveries were logged and covered by shorter listens. See listening-evidence.json for actual listening notes and move-playback.json for exact argument, prompt, quotation and reply target references with surrounding turns.",
+    "issues": [
+      {
+        "location": "0–71 and 3432–3445. Moderator and principals",
+        "finding": "The upload asks about acceptance, the moderator asks about rejection. Music, setup and signoff share the caption track.",
+        "basis": "The audible question and named affirmative fix orientation. Neither setup nor the possible future discussion carries a burden.",
+        "action": "excluded",
+        "instruction": "Use the question the moderator announces at 4–7. Jay Dyer affirms rejection. Trent Horn opposes it.",
+        "affectedMoveIds": [
+          "pro-method-scope",
+          "con-definition-grace"
+        ]
+      },
+      {
+        "location": "72–189, 271–291, 3105–3167. Dyer and Horn on scope",
+        "finding": "A categorical ban would erase the qualifications at the opening. Dyer ascribes a position to Horn from elsewhere.",
+        "basis": "Dyer allows reasoning, invites correction about Horn, and narrows his target again near the close. Use Horn’s own account of multiple approaches.",
+        "action": "narrowed",
+        "instruction": "Dyer allows natural revelation, argument, and evidence. Horn defends a family of methods and distinguishes knowing that God exists from saving faith or exhaustive knowledge.",
+        "affectedMoveIds": [
+          "pro-method-scope",
+          "pro-pure-act-incarnation",
+          "pro-epistemology-priority",
+          "con-definition-grace",
+          "con-freedom-default",
+          "con-presupposition-dilemma",
+          "con-abstraction-breadth",
+          "pro-personhood-reply",
+          "con-fallen-reason",
+          "pro-closing-dependency-list",
+          "con-closing-retention"
+        ]
+      },
+      {
+        "location": "85–189, 1141–1184, 2757–2782, 3227–3255. Dyer",
+        "finding": "Logy, news and noose distort names for principles, Christ and the faculty of perception.",
+        "basis": "Dyer audibly distinguishes the many principles from the second person of the Trinity. His later explanation of cleansing names the faculty. No repaired quotations.",
+        "action": "corrected",
+        "instruction": "At 85–189 logoi are principles in creation, Logos refers to Christ, nous to the faculty he associates with the heart. Read logy, noose or news only from that sustained explanation.",
+        "affectedMoveIds": [
+          "pro-method-scope",
+          "pro-noetic-cleansing",
+          "pro-acts-romans-reading",
+          "pro-closing-logoi"
+        ]
+      },
+      {
+        "location": "194–331. Dyer",
+        "finding": "Sun for Son and a rolling negative across 199–200 obscure a claim about power. A reported concession on creation could be mistaken for Horn’s.",
+        "basis": "The Incarnation and kenosis fix the subject. The clear restatement distinguishes having a power and exercising it. The eternal world is a purported implication.",
+        "action": "corrected",
+        "instruction": "At 200–270 distinguish divine power from its exercise, the Son entering time, kenosis, one hypostasis, and pure act. Sun here means Son.",
+        "affectedMoveIds": [
+          "pro-pure-act-incarnation",
+          "pro-eternal-actualizer"
+        ]
+      },
+      {
+        "location": "332–439, 993–1184 and 1191–1322. Dyer and Horn",
+        "finding": "Citation names wobble and the automatic text joins dissimilar examples of shared predicates, shared names and one object.",
+        "basis": "The two quantified examples challenge entailment. Horn’s astronomical comparisons supply an extra uniqueness claim. Keep only each speaker’s use of examples.",
+        "action": "narrowed",
+        "instruction": "At 332–439 attributes alone do not guarantee a common referent. The two quantifier examples are distinct from coincidence of names or a common religion.",
+        "affectedMoveIds": [
+          "pro-generic-reference",
+          "pro-personhood-reply",
+          "con-sense-referent",
+          "con-shared-attributes",
+          "con-abraham-differing-knowledge",
+          "pro-abraham-theophany",
+          "pro-belief-set-identity",
+          "con-water-symmetry",
+          "pro-system-comparison",
+          "con-platonist-reply"
+        ]
+      },
+      {
+        "location": "465–541, 1385–1502 and 2568–2620. Dyer",
+        "finding": "Humankind and probably obscure philosophical challenges and basic beliefs. The timer splits the first list.",
+        "basis": "The continuation and closing name Hume and Kant. Dyer says he is pressing questions and treats incompleteness as an analogy.",
+        "action": "corrected",
+        "instruction": "At 465–541 Hume and Kant supply questions. The peripatetic axiom about the senses and properly basic beliefs are at issue.",
+        "affectedMoveIds": [
+          "pro-epistemology-priority",
+          "con-abstraction-breadth",
+          "con-foundational-positive-case",
+          "pro-foundational-challenge",
+          "pro-evidence-paradigm",
+          "pro-closing-dependency-list"
+        ]
+      },
+      {
+        "location": "515–552, 966–977, 1185–1190, 1381–1385, 1503–1506, 1621–1634 and 1899–1926. Moderator and principals",
+        "finding": "Timing calls sometimes share a line with the start or end of an argument.",
+        "basis": "Named floor changes and the distinct voices separate the clock from substantive speech. No inference from a cutoff.",
+        "action": "excluded",
+        "instruction": "Only intelligible clauses belonging to the stated principal may carry reasoning. Trim where possible.",
+        "affectedMoveIds": [
+          "pro-epistemology-priority",
+          "con-definition-grace",
+          "con-abstraction-breadth",
+          "pro-personhood-reply",
+          "pro-foundational-challenge"
+        ]
+      },
+      {
+        "location": "552–805 and 1507–1553. Horn",
+        "finding": "The caption “I wanted to worship him” gives the wrong subject for the Greeks seeking to worship Paul. The track runs scriptural reports together with the two Gregorys, motion and witness language. Investigation could sound like established history.",
+        "basis": "Horn’s account of Acts identifies the Greeks as the actors. He changes sources and explicitly signals the inference from reported miracles. His freedom argument distinguishes Catholic obligation.",
+        "action": "narrowed",
+        "instruction": "Separate the two Gregorys, one on order and Gregory of Nyssa on addressing outsiders. John of Damascus and motion follow. His inference about investigating miracles is tentative.",
+        "affectedMoveIds": [
+          "con-definition-grace",
+          "con-freedom-default",
+          "con-scripture-design",
+          "con-motion-tradition",
+          "pro-seventh-council-argument",
+          "pro-miracles-attestation",
+          "pro-acts-romans-reading",
+          "con-wisdom-acts-reading",
+          "con-closing-church-claim"
+        ]
+      },
+      {
+        "location": "806–966, 1330–1380 and 3369–3408. Horn",
+        "finding": "A comparison with another argument and the repetition of Jay’s name can sound like a concession by Dyer.",
+        "basis": "Alternatives are given in Horn’s own voice. His later return to reasoning in reverse establishes the conditional scope.",
+        "action": "narrowed",
+        "instruction": "At 816–894 he poses alternative interpretations and competing starting points. Do not assign either hypothetical to Dyer.",
+        "affectedMoveIds": [
+          "con-presupposition-dilemma",
+          "con-presupposition-circle",
+          "con-foundational-positive-case",
+          "con-trilemma-foundations",
+          "con-reverse-theology",
+          "con-circle-followup",
+          "con-closing-retention"
+        ]
+      },
+      {
+        "location": "1635–1758. Dyer and Horn",
+        "finding": "Encourageable misstates the criterion. A question opens the shared line at 1653. A short assent and hesitation near 1681 do not establish agreement on the rule.",
+        "basis": "Dyer repeats the test. Horn separately distinguishes an experience from its description, then rejects relying on a vote. Use the clean first-person clauses.",
+        "action": "corrected",
+        "instruction": "His criterion is self-evident, incorrigible or evident to the senses (1654, repeated 1672). Horn asks for clarification at 1651–1653 and 1666, 1670.",
+        "affectedMoveIds": [
+          "con-foundational-positive-case",
+          "pro-foundational-challenge",
+          "con-trilemma-foundations",
+          "pro-basic-belief-criterion",
+          "con-experience-rule-distinction",
+          "pro-metalogical-followup",
+          "pro-closing-dependency-list"
+        ]
+      },
+      {
+        "location": "1759–1813, 2508–2563 and 2676–2719. Dyer and Horn",
+        "finding": "Metallurgical obscures a distinction of levels. Horn’s God-only objection runs into Dyer’s first word in 1804.",
+        "basis": "Repeated language and the later definition establish the level of Dyer’s claim. Keep it distinct from Horn’s charge of a special exception.",
+        "action": "corrected",
+        "instruction": "Read metallurgical as metalogical here and at 2551–2553, confirmed by the later explicit definition.",
+        "affectedMoveIds": [
+          "con-presupposition-circle",
+          "con-trilemma-foundations",
+          "pro-root-circularity",
+          "con-substitution-challenge",
+          "pro-internal-critique",
+          "con-reverse-theology",
+          "con-circle-followup",
+          "pro-metalogical-followup",
+          "con-water-symmetry",
+          "con-closing-retention"
+        ]
+      },
+      {
+        "location": "1827–1898. Dyer and Horn",
+        "finding": "Compressed turns on person and Father risk making Horn affirm what he denies.",
+        "basis": "Horn first expressly denies calling God a person, then lists shared qualities. Dyer asks about hypostasis. The rapid reactions add no independent concession.",
+        "action": "narrowed",
+        "instruction": "Horn 1836–1853 denies calling God a person and affirms shared intellect and will. At 1854–1868 separate Dyer's point about the Father from Horn on shared attributes.",
+        "affectedMoveIds": [
+          "pro-personhood-reply",
+          "con-sense-referent",
+          "con-shared-attributes"
+        ]
+      },
+      {
+        "location": "1927–1961, 3335–3357 and 3426–3431. Dyer and Horn",
+        "finding": "Domestic obscures Thomistic. The end of Dyer’s denial shares 1956 with Horn. Horn later reports agreement.",
+        "basis": "The council reply distinguishes implication from an express formula. Dyer’s full postscript confirms his narrower claim and supersedes the cut-off objection.",
+        "action": "corrected",
+        "instruction": "Dyer 1930–1931, 1934–1942 and 1946–1956 distinguishes a Thomistic version (domestic in the captions), an implied Seventh Council rejection, and the absence of an explicit formulation.",
+        "affectedMoveIds": [
+          "con-freedom-default",
+          "pro-seventh-council-argument",
+          "con-closing-church-claim",
+          "pro-final-council-clarification"
+        ]
+      },
+      {
+        "location": "1975–2175. Horn and Dyer",
+        "finding": "Horn’s substitutions, restatement and question about reason run against Dyer’s answers at 2014, 2067, 2102, 2129 and 2139.",
+        "basis": "Use the uninterrupted question about interchangeable rivals and Dyer’s distinct answers on grounding and priority. The later question about history gives no reason of its own to Dyer.",
+        "action": "narrowed",
+        "instruction": "At 2102–2107 Horn proposes a reading Dyer immediately rejects. Keep Dyer's answer through 2112, exclude indistinct overlap 2113–2123.",
+        "affectedMoveIds": [
+          "con-substitution-challenge",
+          "pro-holistic-account",
+          "pro-paradigm-account",
+          "pro-use-not-priority",
+          "pro-miracles-attestation",
+          "pro-internal-critique",
+          "pro-evidence-paradigm",
+          "con-evidence-repertoire",
+          "con-closing-retention"
+        ]
+      },
+      {
+        "location": "2176–3096. Moderator, audience, Dyer and Horn",
+        "finding": "Audience premises, secondary invitations and replies are adjacent. The microphone stays with the moderator when he reads questions.",
+        "basis": "Track the original prompt through both replies, including the invitation in 2283, book request at 2621 and 2624 and permission at 2936–2942. No substantive credit for these transitions.",
+        "action": "excluded",
+        "instruction": "Identify the originating prompt, including for a second answer, and note any later invitation separately. No procedural invitation creates a new argument.",
+        "affectedMoveIds": [
+          "con-abraham-differing-knowledge",
+          "pro-abraham-theophany",
+          "pro-internal-critique",
+          "con-reverse-theology",
+          "con-circle-followup",
+          "pro-metalogical-followup",
+          "pro-evidence-paradigm",
+          "con-evidence-repertoire",
+          "con-fallen-reason",
+          "pro-noetic-cleansing",
+          "pro-belief-set-identity",
+          "con-water-symmetry",
+          "pro-system-comparison",
+          "con-platonist-reply",
+          "pro-acts-romans-reading",
+          "con-wisdom-acts-reading"
+        ]
+      },
+      {
+        "location": "2144, 2180–2257 and Horn’s closing. Dyer and Horn",
+        "finding": "Yes to an Abraham question alone might imply equality of knowledge.",
+        "basis": "Horn allows typology and Dyer distinguishes degrees in his extended answer. The exile example is a challenge to consider in that light.",
+        "action": "narrowed",
+        "instruction": "Dyer 2212–2257 invokes theophanies and direct perception, allowing differing degrees. Preserve alongside 2144 and Horn’s exile example in closing.",
+        "affectedMoveIds": [
+          "con-sense-referent",
+          "con-abraham-differing-knowledge",
+          "pro-abraham-theophany"
+        ]
+      },
+      {
+        "location": "2305–2502. Horn and Dyer",
+        "finding": "The brief answer about pure act repairs a misplaced distinction. Further prompts discuss deception and death.",
+        "basis": "Horn expressly locates the distinction in creatures. Neither the abandoned wording nor a premise supplied by a questioner can become evidence.",
+        "action": "excluded",
+        "instruction": "Horn 2354–2357 expressly corrects himself. The distinction is in creatures, not in God. Do not retain the earlier wording as his position.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "2955–3096. Dyer and Horn",
+        "finding": "The initial Acts answer can suggest a denial that Paul preached the resurrection. Speakers trade short interruptions.",
+        "basis": "Dyer challenges the statement. Horn expressly affirms the resurrection in the address and limits his point to the altar passage. Do not credit or charge the abandoned reading.",
+        "action": "corrected",
+        "instruction": "After 3073–3075 Horn explicitly affirms Jesus and resurrection at 3076–3081 and 3087–3096, narrowing his point to a specific part of the address.",
+        "affectedMoveIds": [
+          "con-scripture-design",
+          "pro-acts-romans-reading",
+          "con-wisdom-acts-reading"
+        ]
+      },
+      {
+        "location": "3105–3255. Dyer",
+        "finding": "A stumbled negative near 3130 and a corrupted label for the axiom could turn his closing into a charge of strict empiricism.",
+        "basis": "The later explicit disclaimer resolves the negative. The complaint concerns the role of sensory input and its justification. The moderator takes over within 3255.",
+        "action": "narrowed",
+        "instruction": "Follow his later explicit disclaimer of strict Humean empiricism over the stumbled negative near 3130.",
+        "affectedMoveIds": [
+          "pro-epistemology-priority",
+          "con-abstraction-breadth",
+          "pro-closing-dependency-list",
+          "pro-closing-logoi"
+        ]
+      },
+      {
+        "location": "3255–3445. Moderator, Horn and Dyer",
+        "finding": "The late objection at 3356 is deferred. A final clarification follows the apparent close.",
+        "basis": "Horn finishes his recommendation. Dyer returns briefly to the council question and the moderator ends substantive discussion. No other reply opportunity is available.",
+        "action": "excluded",
+        "instruction": "Exclude the interjection and deferral at 3356–3357. Host 3415–3425. Dyer 3426–3431 insists on an implicit condemnation of the particular method. Host ends discussion at 3432.",
+        "affectedMoveIds": [
+          "pro-closing-logoi",
+          "con-closing-church-claim",
+          "con-closing-retention",
+          "pro-final-council-clarification"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "pro-method-scope",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 151,
+        "endEvent": 176,
+        "startMs": 339840,
+        "endMs": 392160,
+        "respondsToIds": [],
+        "audioAndContext": "Dyer’s lower opening voice says reasoning about nature is permissible. He locates the disagreement in reference and how knowledge is grounded, immediately applying this to the faculty he calls the heart.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "pro-pure-act-incarnation",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 201,
+        "endEvent": 258,
+        "startMs": 437919,
+        "endMs": 555120,
+        "respondsToIds": [],
+        "audioAndContext": "In the same voice the example that God need not create completes the preceding negative. The Son entering time and several different acts are Dyer’s tests for a particular theory of pure act.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "pro-eternal-actualizer",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 315,
+        "endEvent": 331,
+        "startMs": 668640,
+        "endMs": 704959,
+        "respondsToIds": [],
+        "audioAndContext": "Still in his opening, Dyer reports the need for an eternal other to actualize. He distinguishes this objection from a reported limit on proving creation from nothing.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-generic-reference",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 355,
+        "endEvent": 386,
+        "startMs": 757600,
+        "endMs": 820000,
+        "respondsToIds": [],
+        "audioAndContext": "Before he moves to names, Dyer changes examples from each girl loving a boy to each person having a mother. The audible contrast concerns whether the same object follows in every case.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-epistemology-priority",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 468,
+        "endEvent": 514,
+        "startMs": 982000,
+        "endMs": 1075520,
+        "respondsToIds": [],
+        "audioAndContext": "Dyer asks how first principles are known, qualifies his attribution to Trent and applies the sensory rule to itself before the time signal. His later examples and disclaimer fix the scope.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "con-definition-grace",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 555,
+        "endEvent": 584,
+        "startMs": 1154880,
+        "endMs": 1223760,
+        "respondsToIds": [],
+        "audioAndContext": "After the timer Horn introduces the council and common propositions in his brighter voice. He reserves intimate faith for grace even while defending knowledge available to reason.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-freedom-default",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 590,
+        "endEvent": 618,
+        "startMs": 1232559,
+        "endMs": 1291360,
+        "respondsToIds": [],
+        "audioAndContext": "Horn numbers his first reason and uses observance and food as analogies for freedom. He separates a hypothetical moral duty from prudence, then addresses Catholics specifically.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-scripture-design",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 634,
+        "endEvent": 683,
+        "startMs": 1323840,
+        "endMs": 1438240,
+        "respondsToIds": [],
+        "audioAndContext": "Horn’s continuous third reason connects texts about visible things to a design inference. The Greeks are the ones seeking to worship Paul. The order argument belongs to Gregory the Theologian. The later example about addressing outsiders comes from Gregory of Nyssa.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "con-motion-tradition",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 725,
+        "endEvent": 737,
+        "startMs": 1526400,
+        "endMs": 1557440,
+        "respondsToIds": [],
+        "audioAndContext": "Horn names John of Damascus and follows a series of movers back to a motionless source. His dating of this argument answers the idea of an exclusively late Western origin.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-presupposition-dilemma",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 806,
+        "endEvent": 839,
+        "startMs": 1695440,
+        "endMs": 1773919,
+        "respondsToIds": [],
+        "audioAndContext": "The numbered alternative in Horn’s opening is conditional. He compares arguing from logic, knowledge and morality to reasoning from moral facts, asking what must be shown about those premises.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-presupposition-circle",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 840,
+        "endEvent": 886,
+        "startMs": 1772000,
+        "endMs": 1876720,
+        "respondsToIds": [],
+        "audioAndContext": "Horn audibly changes hypotheses with “but maybe” and names rival starting points. He challenges the choice between them without establishing Dyer’s endorsement of either reconstruction.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-abstraction-breadth",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 923,
+        "endEvent": 966,
+        "startMs": 1953840,
+        "endMs": 2055520,
+        "respondsToIds": [
+          "pro-epistemology-priority"
+        ],
+        "audioAndContext": "Horn responds to the sensory maxim with the triangle and causation examples. He also permits other methods. Dyer later denies charging Horn or Aquinas with strict empiricism. Ignore the host at the end.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-personhood-reply",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 993,
+        "endEvent": 1015,
+        "startMs": 2101680,
+        "endMs": 2152560,
+        "respondsToIds": [
+          "con-definition-grace"
+        ],
+        "audioAndContext": "Dyer’s entire line about theory-laden personhood is audible at 993–994. He attributes a way around the Trinity to Horn on his reading of the opening. Horn’s later denial controls what Horn actually asserts.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-sense-referent",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 1219,
+        "endEvent": 1260,
+        "startMs": 2588000,
+        "endMs": 2684240,
+        "respondsToIds": [
+          "pro-generic-reference",
+          "pro-personhood-reply"
+        ],
+        "audioAndContext": "Horn asks about Abraham and Moses and allows implicit knowledge. His examples of Venus and water answer the objection about shared terms by distinguishing the object from descriptions of it.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-foundational-positive-case",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 1344,
+        "endEvent": 1361,
+        "startMs": 2866079,
+        "endMs": 2908160,
+        "respondsToIds": [],
+        "audioAndContext": "Before the handover Horn distinguishes having perceptions from their accuracy. He gives existence and change as immediate starting points to avoid regress, then asks for an explanation of contingency.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-foundational-challenge",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 1390,
+        "endEvent": 1408,
+        "startMs": 2966079,
+        "endMs": 3006480,
+        "respondsToIds": [
+          "con-foundational-positive-case"
+        ],
+        "audioAndContext": "On receiving the floor Dyer singles out Trent’s appeal to his own existence. He says this assertion needs unargued commitments under its own test. The detailed examples come later in that turn.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-trilemma-foundations",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 1554,
+        "endEvent": 1583,
+        "startMs": 3300240,
+        "endMs": 3365520,
+        "respondsToIds": [
+          "pro-foundational-challenge"
+        ],
+        "audioAndContext": "Horn names Agrippa in his second rebuttal. Against the challenge to foundations he rejects an infinite chain and then an enlarged circle, moving on to a new question about reference.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-basic-belief-criterion",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 1653,
+        "endEvent": 1661,
+        "startMs": 3505119,
+        "endMs": 3527680,
+        "respondsToIds": [
+          "con-trilemma-foundations"
+        ],
+        "audioAndContext": "The first syllables finish Horn’s clarification. After it Dyer actually formulates and tests the restrictive rule, repeating incorrigibility later. This tests the escape from regress, without attributing the entire rule to Horn.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "con-experience-rule-distinction",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 1683,
+        "endEvent": 1685,
+        "startMs": 3570799,
+        "endMs": 3581520,
+        "respondsToIds": [
+          "pro-basic-belief-criterion"
+        ],
+        "audioAndContext": "Horn says he does not know about the status of the description but that the experience is basic. He is replying to the criterion question. The later broken exchange supplies no extra assent.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-root-circularity",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 1805,
+        "endEvent": 1813,
+        "startMs": 3810000,
+        "endMs": 3827599,
+        "respondsToIds": [
+          "con-trilemma-foundations"
+        ],
+        "audioAndContext": "After Horn’s clause in 1804 Dyer distinctly says every system is circular at root and proposes comparing systems. This addresses the exceptional-circle charge. The earlier discussion of categories remains context.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-shared-attributes",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 1836,
+        "endEvent": 1853,
+        "startMs": 3864799,
+        "endMs": 3898079,
+        "respondsToIds": [
+          "pro-personhood-reply"
+        ],
+        "audioAndContext": "In answer to Dyer’s personhood challenge Horn denies he would call God a person. He affirms knowledge of intellect, will and goodness before the overlapping discussion of the Father.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-seventh-council-argument",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 1946,
+        "endEvent": 1955,
+        "startMs": 4082240,
+        "endMs": 4104799,
+        "respondsToIds": [
+          "con-freedom-default"
+        ],
+        "audioAndContext": "In response to the demand for a prohibition Dyer appeals to the creation-as-icon reading of the Seventh Council. The contrast between implication and express wording is audible before Horn’s Scripture question.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "con-substitution-challenge",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2027,
+        "endEvent": 2036,
+        "startMs": 4246400,
+        "endMs": 4270880,
+        "respondsToIds": [
+          "pro-root-circularity"
+        ],
+        "audioAndContext": "Horn resumes after brief overlap and asks what breaks the symmetry between rival presuppositions. His question directly tests how comparing systems selects one starting point.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-holistic-account",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2037,
+        "endEvent": 2057,
+        "startMs": 4268239,
+        "endMs": 4313120,
+        "respondsToIds": [
+          "con-substitution-challenge"
+        ],
+        "audioAndContext": "Dyer replies that the entire Christian framework, including its metaphysics of nature, is the unit being defended. His separate Maximus example follows this initial answer to the substitution test.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-paradigm-account",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2078,
+        "endEvent": 2101,
+        "startMs": 4352640,
+        "endMs": 4407679,
+        "respondsToIds": [
+          "con-substitution-challenge"
+        ],
+        "audioAndContext": "After Horn presses both why a Trinity and why Orthodoxy, Dyer lists unity and plurality, universals, ethics and the structure of the world. Stop before Horn’s disputed restatement.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-use-not-priority",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2130,
+        "endEvent": 2138,
+        "startMs": 4466239,
+        "endMs": 4486400,
+        "respondsToIds": [
+          "con-substitution-challenge"
+        ],
+        "audioAndContext": "Horn asks whether reason excludes rivals. Dyer’s response begins with the category-error objection. Using an argument is distinct for him from granting it priority. His answer to the later metalogic prompt confirms this.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-miracles-attestation",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2161,
+        "endEvent": 2175,
+        "startMs": 4528880,
+        "endMs": 4562320,
+        "respondsToIds": [],
+        "audioAndContext": "Horn asks about evidential support. Dyer gives fire, the possibility of unbelief even after a resurrection and his use of prophecy. His qualification distinguishes testimony from a proof compelling faith.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-abraham-differing-knowledge",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2187,
+        "endEvent": 2210,
+        "startMs": 4585520,
+        "endMs": 4639360,
+        "respondsToIds": [],
+        "audioAndContext": "Following the audience prompt Horn grants the three visitors as typology and contrasts this with articulated knowledge of generation and procession. He asks about equality of knowledge before the Incarnation.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-abraham-theophany",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2212,
+        "endEvent": 2257,
+        "startMs": 4639360,
+        "endMs": 4732159,
+        "respondsToIds": [
+          "con-abraham-differing-knowledge"
+        ],
+        "audioAndContext": "After the moderator calls on Jay, Dyer invokes appearances of the Logos and Abraham’s rejoicing. He allows differences of degree while disputing Horn’s use of the example.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-internal-critique",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2263,
+        "endEvent": 2282,
+        "startMs": 4740800,
+        "endMs": 4784719,
+        "respondsToIds": [],
+        "audioAndContext": "Dyer responds to the choice-of-systems question with an internal test. He corrects his own list to epistemology, ethics and metaphysics. He states an exclusion criterion and defers further detail.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-reverse-theology",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2285,
+        "endEvent": 2304,
+        "startMs": 4786480,
+        "endMs": 4829199,
+        "respondsToIds": [
+          "pro-internal-critique"
+        ],
+        "audioAndContext": "Horn’s reply follows a separate moderator invitation in 2283. He compares Dyer’s just-described exclusion of competitors with his own forward reasoning and raises circularity as the other possibility.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-circle-followup",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2508,
+        "endEvent": 2544,
+        "startMs": 5261040,
+        "endMs": 5343199,
+        "respondsToIds": [
+          "pro-root-circularity",
+          "pro-internal-critique"
+        ],
+        "audioAndContext": "Answering the virtuous-circle question, Horn traces a series of propositions back to P and asks why one should privilege one system. Dyer’s earlier all-systems statement remains relevant to this criticism.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-metalogical-followup",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2545,
+        "endEvent": 2563,
+        "startMs": 5341120,
+        "endMs": 5379840,
+        "respondsToIds": [
+          "con-circle-followup"
+        ],
+        "audioAndContext": "Dyer addresses Trent directly and distinguishes reasoning within logic from asking about the method itself. The later definition resolves the automatic text and confirms the level of his objection.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "pro-evidence-paradigm",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2568,
+        "endEvent": 2620,
+        "startMs": 5391679,
+        "endMs": 5504360,
+        "respondsToIds": [],
+        "audioAndContext": "Asked about evidence, Dyer affirms using arguments but asks what governs their interpretation. He separates asking skeptical questions from adopting skepticism. The book request comes after his answer.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-evidence-repertoire",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2636,
+        "endEvent": 2658,
+        "startMs": 5534560,
+        "endMs": 5580960,
+        "respondsToIds": [
+          "pro-evidence-paradigm"
+        ],
+        "audioAndContext": "Horn moves from the book to Jay’s use of evidence, which he acknowledges. He recommends ancillary arguments to reach those unconvinced by a paradigm alone. The moderator and Dyer’s brief procedural yes are outside.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-fallen-reason",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2726,
+        "endEvent": 2755,
+        "startMs": 5717199,
+        "endMs": 5780320,
+        "respondsToIds": [],
+        "audioAndContext": "Horn answers the fallen-intellect question by arguing that suppression requires apprehension. He distinguishes impaired understanding from total loss and appeals to remaining natural light.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-noetic-cleansing",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2757,
+        "endEvent": 2782,
+        "startMs": 5782880,
+        "endMs": 5838639,
+        "respondsToIds": [
+          "con-fallen-reason"
+        ],
+        "audioAndContext": "After the invitation Dyer identifies the faculty again and calls for its purification in reading both nature and Scripture. His condition for right understanding answers Horn’s residual-light argument.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "pro-belief-set-identity",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2790,
+        "endEvent": 2851,
+        "startMs": 5853040,
+        "endMs": 5975920,
+        "respondsToIds": [],
+        "audioAndContext": "Dyer answers the question about revelation and shifts to the conjunction constituting a system. He uses a change to omniscience to explain how altering a member changes the set.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-water-symmetry",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2852,
+        "endEvent": 2890,
+        "startMs": 5976080,
+        "endMs": 6054480,
+        "respondsToIds": [
+          "pro-belief-set-identity"
+        ],
+        "audioAndContext": "Horn returns to the familiar wet substance known under different descriptions and then asks how to choose between systems. Both steps answer Dyer’s appeal to differences in sets of beliefs.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-system-comparison",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2909,
+        "endEvent": 2935,
+        "startMs": 6087199,
+        "endMs": 6148560,
+        "respondsToIds": [
+          "con-water-symmetry"
+        ],
+        "audioAndContext": "Dyer answers the water example by contrasting discovery of physical properties with a creed whose contents define a belief system. His denial of neutral access completes the response before procedure resumes.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "con-platonist-reply",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 2943,
+        "endEvent": 2954,
+        "startMs": 6158080,
+        "endMs": 6182159,
+        "respondsToIds": [
+          "pro-system-comparison"
+        ],
+        "audioAndContext": "Given a further turn, Horn explicitly replaces water with ancient and modern Platonists. The same numbers despite later discoveries form his reply to the physical-object objection.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "pro-acts-romans-reading",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 2960,
+        "endEvent": 3018,
+        "startMs": 6190480,
+        "endMs": 6316639,
+        "respondsToIds": [],
+        "audioAndContext": "Responding to the question about access to revelation, Dyer returns to Trent’s reading of Acts, then Romans. He contrasts awareness of the unknown God with a formal inference and qualifies what sinners know.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-wisdom-acts-reading",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 3021,
+        "endEvent": 3058,
+        "startMs": 6317520,
+        "endMs": 6398080,
+        "respondsToIds": [
+          "pro-acts-romans-reading"
+        ],
+        "audioAndContext": "Horn answers Dyer with Wisdom, the visible works and the altar. On challenge he expressly affirms Jesus and the resurrection were preached, restricting his point to that part of the speech.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "pro-closing-dependency-list",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 3174,
+        "endEvent": 3226,
+        "startMs": 6641280,
+        "endMs": 6750159,
+        "respondsToIds": [
+          "con-abstraction-breadth"
+        ],
+        "audioAndContext": "Dyer asks how perception, induction, basic beliefs and universals are justified. His explicit closing denial of accusing Horn or Aquinas of strict empiricism limits the reply to foundational methods.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-closing-logoi",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 3227,
+        "endEvent": 3254,
+        "startMs": 6748800,
+        "endMs": 6808159,
+        "respondsToIds": [],
+        "audioAndContext": "Dyer ends his closing by taking the logoi back to the Logos and presenting nature as a revelation of Christ. His theophany statement is clear before the final short Thomism comment and moderator takeover.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "con-closing-church-claim",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 3335,
+        "endEvent": 3355,
+        "startMs": 6966000,
+        "endMs": 7012480,
+        "respondsToIds": [
+          "pro-seventh-council-argument"
+        ],
+        "audioAndContext": "Horn returns to liberty, asks where condemnation would be expected and reports agreement about councils. Dyer’s earlier claim concerned implication only and his postscript expressly disputes the summary.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "con-closing-retention",
+        "speaker": "Trent Horn",
+        "side": "con",
+        "startEvent": 3369,
+        "endEvent": 3402,
+        "startMs": 7039360,
+        "endMs": 7113280,
+        "respondsToIds": [
+          "pro-internal-critique",
+          "pro-use-not-priority"
+        ],
+        "audioAndContext": "Horn returns to rival starting points and argues that reasoning against them would reverse the order of his own method. The complete conditional at 3392–3393 refers to rival presuppositionalists. He recommends improving the method.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "pro-final-council-clarification",
+        "speaker": "Jay Dyer",
+        "side": "pro",
+        "startEvent": 3426,
+        "endEvent": 3431,
+        "startMs": 7154639,
+        "endMs": 7168000,
+        "respondsToIds": [
+          "con-closing-church-claim"
+        ],
+        "audioAndContext": "The moderator allows Dyer a final clarification after Horn’s summary. Dyer says he claimed an implicit condemnation of that version. The moderator then stops discussion. This corrects the record without a further independent proof.",
+        "disposition": "narrowed"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}

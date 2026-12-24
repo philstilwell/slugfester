@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "337",
+  "debateId": "dyer-horn-natural-theology-2021",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/inventory/inventory.json",
+      "sha256": "197bd68f75fb883f9b93f8b3951117345df57f3ba5bd8c8d0d3be35106d4143e",
+      "bytes": 182077
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/score-pass/output.json",
+      "sha256": "c17206ca5caf5aba11d0efcd77a4787c41dc2f2ba0b05f583316d8ce6c08f1ec",
+      "bytes": 23445
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/publication/skeleton.json",
+      "sha256": "cd175865f588d07d01b0000c337e0aa9af19fc711175c5eeb78ee08e155173fb",
+      "bytes": 16628
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

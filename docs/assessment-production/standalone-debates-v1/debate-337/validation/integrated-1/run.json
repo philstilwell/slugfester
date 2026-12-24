@@ -1,0 +1,71 @@
+{
+  "status": "failed",
+  "pid": 38244,
+  "startedAt": "2026-12-24T01:08:42.083Z",
+  "inputs": {
+    "head": "7c15f9b1b31b2e23e847399f16cb7789c7da4632",
+    "debateNumber": "337",
+    "videoId": "pzv-hPzPYYI",
+    "trackedDiffSha256": "a9680730757dbe85a00fe76fbe0cefb2d43ad53ea5afa247f05036eef6934893",
+    "registry": {
+      "path": "docs/assessment-production/standalone-debates-v1/registry.json",
+      "bytes": 262831,
+      "sha256": "0acd8219f6319706d06516e44e005fb435e5af4c5fb4b21cd13501869aa5f531"
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/publication/output.json",
+      "bytes": 81594,
+      "sha256": "2950bdb794afed2d36e51a69a76f4649064921d85bc7be562628a2c198b6ab4b"
+    }
+  },
+  "concurrency": 2,
+  "results": [
+    {
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "mechanical",
+        "--step",
+        "integrate",
+        "--debate",
+        "337",
+        "--check-only"
+      ],
+      "startedAt": "2026-12-24T01:08:42.084Z",
+      "finishedAt": "2026-12-24T01:08:42.365Z",
+      "elapsedSeconds": 0.28,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/integrated-1/01.log",
+        "bytes": 178,
+        "sha256": "d30146dd2ae5641843add9d1680380f504d591d83a00b35b08b7498e637cbacc"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/validate-debates.mjs"
+      ],
+      "startedAt": "2026-12-24T01:08:42.086Z",
+      "finishedAt": "2026-12-24T01:08:44.278Z",
+      "elapsedSeconds": 2.192,
+      "status": "failed",
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/integrated-1/02.log",
+        "bytes": 1250,
+        "sha256": "4142893d2733761150d2c5188c71bd8c17c0f6f539b5e5e3b5e3fe51af528792"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-24T01:08:44.278Z",
+  "elapsedSeconds": 2.195,
+  "commandsSkipped": 0
+}

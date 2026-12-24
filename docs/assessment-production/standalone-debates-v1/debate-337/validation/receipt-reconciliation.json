@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-24T01:13:05.261Z",
+  "debateNumber": "337",
+  "status": "passed",
+  "post": [
+    "npm run assessment:campaign:closure:repository:check",
+    "npm run assessment:calibration-promotion:repository:check",
+    "npm run assessment:standalone:repository:check",
+    "npm run assessment:standalone:content-parity:check",
+    "npm run assessment:standalone:rhetorical-tags:check",
+    "npm run assessment:standalone:primary-speaker-scope:check",
+    "npm run assessment:multi-speaker:v1:check"
+  ],
+  "matched": [
+    {
+      "intake": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only",
+      "final": "npm run assessment:standalone:repository:check"
+    },
+    {
+      "intake": "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only",
+      "final": "npm run assessment:calibration-promotion:repository:check"
+    },
+    {
+      "intake": "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only",
+      "final": "npm run assessment:campaign:closure:repository:check"
+    },
+    {
+      "intake": "npm run assessment:standalone:content-parity:check",
+      "final": "npm run assessment:standalone:content-parity:check"
+    },
+    {
+      "intake": "npm run assessment:standalone:rhetorical-tags:check",
+      "final": "npm run assessment:standalone:rhetorical-tags:check"
+    }
+  ],
+  "logs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/verification-1/01.log",
+      "bytes": 95344,
+      "sha256": "c09a092a54cb97f6a8553c7fd7f6d93ce105bdca7032d95c80a272d5f76cf14b"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/verification-1/02.log",
+      "bytes": 5002,
+      "sha256": "1db9c087e98750d5f3a1485efe2b2e0e6f9df904a08a4e1f632c43494cb0c62f"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/compatibility-1/01.log",
+      "bytes": 33433,
+      "sha256": "80886c0d0c1c9c8e984c1b60ac3953c88dc1d14a8476d4324a9ae75b9d395faa"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/compatibility-1/02.log",
+      "bytes": 266,
+      "sha256": "8c496d928c515103c804fafecd637f4108cd6700290474a576413744db42713f"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/compatibility-1/03.log",
+      "bytes": 259,
+      "sha256": "f33a24c6fa603cab61e264f9d2ef9eea4af73c2e0ad442adbcd40984f1125605"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/compatibility-1/04.log",
+      "bytes": 17488,
+      "sha256": "57dfd6b4cffb2ba2108210bfa58c1bca6c215bb26ee04895a04e4da50ba04e3e"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-337/validation/compatibility-1/05.log",
+      "bytes": 17499,
+      "sha256": "d95e7266d6042de82ff783f8dce3d1fcb6dbdb5d125c81dc71271845a7753373"
+    }
+  ],
+  "notes": "The repository check ran the historical closure, calibration, standalone registry, content depth, rhetorical, principal-speaker and team checks after the addition. Matched the five intake commands to those final tasks and verified their successful logs separately. The dedicated single-debate audit and immediate website check have separate receipts."
+}

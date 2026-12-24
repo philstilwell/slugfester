@@ -16183,5 +16183,58 @@ export const debateSummaries = [
         "title": "Ethics, technology, and dialogue"
       }
     ]
+  },
+  {
+    "id": "dyer-horn-natural-theology-2021",
+    "number": "337",
+    "title": "Jay Dyer vs Trent Horn — Should Christians Reject Natural Theology?",
+    "year": 2021,
+    "label": "Natural theology",
+    "date": "2026-12-23",
+    "duration": "1 hr 50 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=pzv-hPzPYYI",
+    "motion": "Should Christians reject natural theology?",
+    "summary": "Dyer challenged natural theology through questions about reference, revelation, and foundations, while Horn performed more strongly by limiting its claims and pressing how Dyer could choose among rival systems.",
+    "topicCategory": "logic-reason-presuppositions",
+    "sides": {
+      "pro": {
+        "name": "Christians should reject natural theology grounded in unaided reason",
+        "speaker": "Jay Dyer",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Christians can use reason to know that God exists",
+        "speaker": "Trent Horn",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 85,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Definition, scope, and motion burden"
+      },
+      {
+        "title": "Creation, Logos, and divine metaphysics"
+      },
+      {
+        "title": "Reference and knowledge of God"
+      },
+      {
+        "title": "Foundations and warrant"
+      },
+      {
+        "title": "Scripture, councils, and tradition"
+      },
+      {
+        "title": "Paradigms and rival systems"
+      },
+      {
+        "title": "Evidence, noesis, and persuasion"
+      }
+    ]
   }
 ];

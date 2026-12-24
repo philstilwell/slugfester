@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-23T23:19:30.110Z",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=pzv-hPzPYYI under the project instruction to take a single link through verified publication. Keep simultaneous work separate.",
+  "repositoryBaseline": {
+    "head": "7c15f9b1b31b2e23e847399f16cb7789c7da4632",
+    "originMain": "7c15f9b1b31b2e23e847399f16cb7789c7da4632",
+    "initialHead": "7c15f9b1b31b2e23e847399f16cb7789c7da4632",
+    "branch": "codex/debate-pzv-hPzPYYI",
+    "workingCopyRoot": "/private/tmp/slugfester-pzv-hPzPYYI.mHCIvnPh",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean checkout based on verified origin/main, with all existing debates preserved."
+  },
+  "identity": {
+    "debateNumber": "337",
+    "debateId": "dyer-horn-natural-theology-2021",
+    "videoId": "pzv-hPzPYYI",
+    "title": "Jay Dyer vs Trent Horn — Should Christians Reject Natural Theology? (2021)",
+    "label": "Natural theology",
+    "motion": "Should Christians reject natural theology?",
+    "pro": {
+      "speaker": "Jay Dyer",
+      "position": "Christians should reject natural theology grounded in unaided reason"
+    },
+    "con": {
+      "speaker": "Trent Horn",
+      "position": "Christians can use reason to know that God exists"
+    },
+    "eventYear": 2021,
+    "yearBasis": "Jay Dyer published this authorized recording on November 1, 2021. The 2021 Counsel of Trent edition independently identifies the same exchange and resolution at https://www.catholic.com/audio/cot/debate-should-christians-reject-natural-theology-with-jay-dyer",
+    "canonicalUrl": "https://www.youtube.com/watch?v=pzv-hPzPYYI",
+    "sourceTitle": "DEBATE: TRENT HORN VS. JAY DYER: SHOULD CHRISTIANS ACCEPT NATURAL THEOLOGY?",
+    "topicCategory": "logic-reason-presuppositions",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "pzv-hPzPYYI",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Moderator",
+        "Audience questioners"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 169680,
+        "endMs": 7168000,
+        "durationMs": 6998320
+      },
+      "requiredReaderDisclosure": "We score only Jay Dyer and Trent Horn, including their answers to audience questions. The moderator’s comments and the questions he reads provide context only. We checked the automatic captions against the recording and excluded unclear words and overlapping speech. Neither speaker loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Dyer argues that Christians should reject natural theology as he understands the disputed method. He accepts natural revelation and reasoning within a revealed framework. Horn opposes rejection, defending reason as a way to know that God exists without claiming it can establish every Christian doctrine. The spoken resolution sets the direction even though the upload title asks about acceptance."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-337",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/dyer-horn-natural-theology-2021.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/dyer-horn-natural-theology-2021.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}
