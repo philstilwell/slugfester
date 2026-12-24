@@ -18,14 +18,28 @@ Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, 
 3. Follow [efficient execution](references/efficient-execution.md): establish local prerequisites and baseline compatibility before paid work or frozen worker plans. Record the selected workflow and existing approvals once. The local readiness check does not prove model availability; honor any user-specified model condition separately.
 4. Read current production workflow, rubric, publication contract, score policy, schemas, relevant validators, package commands, registry, and newest accepted standalone record. Freeze exact model, effort, source/control hashes, allowed outputs, cost estimate, and attempt limits before assessment.
 
+For each new eligible two-person assessment or matching resume, check the [next five debates](references/timing-comparison.md) at intake. Preserve original request times and track each claimed video through live verification. Report each phase and the final five-run comparison privately. Keep measurements out of all reviewer packets.
+
+Use the [controller tools](references/controller-tools.md) at the indicated boundaries. Plan temporary storage at intake, verify numbered reading before authentication, and compare each revised draft with the controller’s correction checklist. After scoring, classify the voice and timing of each claim in the writing index. Use the maintained browser replay and preserve its evidence. Keep both clean package audits.
+
 ## Phase routing
 
 | Phase | Read and do |
 |---|---|
-| Source, inventory, judgments, scoring | [Source and assessment](references/source-assessment.md). Resolve source eligibility before launching reviewers. |
+| Source, inventory, judgments, scoring | [Source and assessment](references/source-assessment.md). Follow [attribution and transcript review](references/pre-score-source-review.md) before freezing evidence, before either primary and before scoring. |
 | Writing, fallacies, cognitive biases | [Publication and rhetorical review](references/publication-review.md). Start only after scores lock. |
 | Pages, graph, validation, publication | [Validation and release](references/validation-release.md). Test static and interactive pages before the first publication commit. |
 | Explicitly authorized two-team recording | [Team runbook](references/team-debate-runbook.md), plus repository team controls. Use its dedicated assessment tools. |
+
+## Mandatory checks before scoring
+
+Read the complete timed transcript first. For new two-person debates, use the [listening plan](references/pre-score-source-review.md#plan-listening-by-exchange) to cover source risks, every proposed passage, its reply targets, prompts, quotations and surrounding context in as few separate listens as the evidence permits. Extend to continuous listening wherever needed. Reconcile every change before accepting the inventory.
+
+Before the first clip and after any interruption or chat condensation, use the [playback checkpoint](references/pre-score-source-review.md#playback-checkpoint) in the same checkout. Route every controller listening request through [audio-review.mjs](scripts/audio-review.mjs). Play only the range it releases. Save what you heard immediately, then continue from uncovered audio or a specific unresolved question. Never restart a pass because earlier messages disappeared.
+
+For every new debate, including authorized teams, [verify ownership and wording](references/pre-score-source-review.md) before judgment. Check all selected arguments and reply targets against audio and surrounding turns, regardless of confidence. Correct supported readings or narrow or exclude unreliable evidence and all dependent inferences. Preserve the original source. Stop if a material effect remains. Never reward or penalize a speaker for a source defect.
+
+Use the controller’s [source review helper](scripts/source-review.mjs) for judgment packets, primary and adjudication plans, ledger assembly and the single score call. It requires a recorded inventory review before judgments and a separate review of every rating and reason before calculation. Verify agreements as well as disputes. Preserve all standard checks and attempt limits. Never bypass failure with a direct runner call.
 
 ## Authority and safeguards
 
@@ -42,9 +56,11 @@ Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, 
 
 ## Efficient execution and completion
 
-Follow the [parallel schedule](references/efficient-execution.md#run-independent-work-together) from intake through deployment. Prepare draft warnings before freezing each new inventory, primary and writing checker. Give each reviewer only their own reading ranges and release them individually after authentication. Check for upstream changes before editing the shared catalogue and generating pages. Keep those checks outside blind contexts. Report the locked result and verified publication as separate milestones. Aim for an hour without cutting evidence, review, or release checks.
+Use the [first-draft checks](references/efficient-execution.md#reduce-avoidable-revisions) for each new two-person phase, including both blind tag passes and tag adjudication. Account for every substantive exchange and distinct reason before holding the first inventory. Resolve source and timing issues before scoring. Give the writer the [speaking order and reply links](references/efficient-execution.md#prepare-the-writers-index) after score lock. Use the [reviewer brief](references/efficient-execution.md#prepare-each-reviewer-once) and [held draft comparison](references/efficient-execution.md#review-a-held-draft-or-revision) to avoid rebuilding commands and tracing edits by hand. Review each complete draft against the source, including unflagged and unchanged material. Keep frozen plans intact.
 
-Use lossless role packets: each shared evidence block is present once and fully read, with reversible references where duplicated. Keep executable checker source hash-pinned as tool input; reviewers need its result and contract, not repeated implementation reads. Never compact by summarizing away source evidence or exposing peer judgments.
+Follow the [parallel schedule](references/efficient-execution.md#run-independent-work-together) from intake through deployment. Give each reviewer only their own reading ranges and release them individually after authentication. Check for upstream changes before editing the shared catalogue and generating pages. Keep those checks outside blind contexts. After interruption, resume at the first unfinished dependency using the recorded evidence. Report the locked result and verified publication as separate milestones. Aim for an hour without cutting evidence, review, or release checks.
+
+Use lossless role packets so that each shared evidence block is present once and fully read, with reversible references where duplicated. Keep executable checker source hash-pinned as tool input; reviewers need its result and contract, not repeated implementation reads. Never compact by summarizing away source evidence or exposing peer judgments.
 
 Record active work, waiting, and repairs with stage timers; close each interval when its activity ends, before changing phases. Check for open intervals on resume and before completion. Preserve an accidentally open interval with an honest qualification, never backdate it. Overlapping worker time is reported separately from elapsed time. Inspect each focused-check result before starting a dependent broad check. Use the maintained release runner for durable execution logs and clean staged/committed-package audits. Preserve an interrupted attempt and resume valid artifacts; status reporting is not permission to rerun.
 
