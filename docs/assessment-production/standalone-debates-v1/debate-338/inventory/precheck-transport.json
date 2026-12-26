@@ -1,0 +1,26 @@
+{
+  "debateNumber": "338",
+  "debateId": "giunta-woodford-kalam-cosmological-argument-2018",
+  "videoId": "-gg54zKeKjw",
+  "at": "2026-12-24T03:32:46.763923+00:00",
+  "agent": "/root/invgg54",
+  "plan": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-338/inventory/execution-plan.json",
+    "sha256": "aa4e4706d15723d3019d1454ad63d22a3d67825fee6dd531b64abdf30a5d40b8",
+    "bytes": 7825
+  },
+  "reading": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-338/inventory/reading-release.json",
+    "bytes": 5566,
+    "sha256": "f1afa94b593fcfb8426503cd9a48f5d7c449a5790ee45dca9b10c01718a59fa3"
+  },
+  "originalCheckerCall": "call_e77cccf7210843668f77bfe4083ff7b0",
+  "assemblySha256": "bdaee0d29128873cae5c9aa44028726364d3252632cfa8afba1612ad5a40a53b",
+  "originalCheckerStdinSha256": "d7c7f17d887f0465f03d0ca89c41cc1a1a32e90ab12b4d5d6a1e9a5261c6fb29",
+  "bytes": 72329,
+  "checkerStatus": 1,
+  "diagnostic": " [ERR_ASSERTION]: Quote crosses a restricted boundary direct-evidence-can-establish-first-case",
+  "diagnosticSha256": "19b7a985ecf85f89e7f929a43223cd787fce90a5218a5eba6be4b2742e6eccc0",
+  "reason": "The original checker input was a shell variable that expired on exit. Its deterministic assembly in the same reviewer session was intact. Controller inspected the expression and reproduced only its standard input, verified the same quote-boundary rejection, and piped the bytes back to that reviewer. No session material or new evidence provided to the reviewer. No hold, save, release, replacement or retry of a submitted assessment.",
+  "returnedAt": "2026-12-24T03:32:59.943768+00:00"
+}

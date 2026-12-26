@@ -16236,5 +16236,58 @@ export const debateSummaries = [
         "title": "Evidence, noesis, and persuasion"
       }
     ]
+  },
+  {
+    "id": "giunta-woodford-kalam-cosmological-argument-2018",
+    "number": "338",
+    "title": "Blake Giunta vs Stephen Woodford — Does the Kalam cosmological argument provide evidence for God?",
+    "year": 2018,
+    "label": "The Kalam argument",
+    "date": "2026-12-23",
+    "duration": "37 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=-gg54zKeKjw",
+    "motion": "Does the Kalam cosmological argument provide evidence for God?",
+    "summary": "Giunta combines causal, philosophical, and scientific reasons for a beginning and says it favors God, but Woodford’s origin and underdetermination challenges win narrowly.",
+    "topicCategory": "cosmological-arguments",
+    "sides": {
+      "pro": {
+        "name": "The Kalam argument gives evidence for God",
+        "speaker": "Blake Giunta",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The Kalam argument does not establish that a divine cause is more likely",
+        "speaker": "Stephen Woodford",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 78,
+      "con": 81,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "The causal rule and its scope"
+      },
+      {
+        "title": "What counts as beginning to exist"
+      },
+      {
+        "title": "Quantum cases and causation without earlier time"
+      },
+      {
+        "title": "Scientific support for an absolute beginning"
+      },
+      {
+        "title": "Philosophical arguments against an infinite past"
+      },
+      {
+        "title": "From a cause to God"
+      },
+      {
+        "title": "Comparing theism, atheism, and nonbelief"
+      }
+    ]
   }
 ];

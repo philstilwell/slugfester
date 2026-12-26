@@ -1,0 +1,941 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "338",
+  "debateId": "giunta-woodford-kalam-cosmological-argument-2018",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "additional-argument-required:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "additional-argument-required",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "Woodford correctly requests separate support, but his phrasing assumes the others should already accept his classification."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "Woodford accurately treats the properties as requiring further argument and does not claim that such further reasons are impossible."
+        }
+      }
+    },
+    {
+      "disputeId": "bayesian-god-evidence:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "bayesian-god-evidence",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "conditional-circularity:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "conditional-circularity",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "It flags a possible local circularity but does not engage Giunta's intended answer to the material analogy."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "Against Giunta's immediately preceding claim that they had made the causal argument, the conditional question directly tests whether the conclusion was being assumed."
+        }
+      }
+    },
+    {
+      "disputeId": "composition-wall-flock:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "composition-wall-flock",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 1,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 58,
+          "rationale": "The examples correctly illustrate composition, but Kalam's stated universal conditional applies directly to any beginning and does not infer causation from constituent parts."
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "The examples explain composition, but the objection misfits a universal premise applied directly to the universe rather than inferred from its parts."
+        }
+      }
+    },
+    {
+      "disputeId": "expert-reliance-australia:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "expert-reliance-australia",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "shared-prediction-evidence:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "shared-prediction-evidence",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "actual-infinity-impossible:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "actual-infinity-impossible",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 16,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 68,
+          "rationale": "The conditional application to past events is valid, but the crucial impossibility of an actual infinity is simply stated."
+        },
+        "option-b": {
+          "value": 84,
+          "rationale": "If actual infinities cannot exist, a past with infinitely many events cannot exist; the conditional inference is valid."
+        }
+      }
+    },
+    {
+      "disputeId": "actual-infinity-impossible:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "actual-infinity-impossible",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 46,
+          "rationale": "No paradox, defense, or evidence is supplied for the metaphysical prohibition in this compressed presentation."
+        },
+        "option-b": {
+          "value": 45,
+          "rationale": "The crucial metaphysical prohibition is merely stated and receives no supporting paradox or defense in this move."
+        }
+      }
+    },
+    {
+      "disputeId": "actual-infinity-impossible:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "actual-infinity-impossible",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "As a constructive route it addresses the finite-past burden, though it does not engage the competing views already raised."
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "As an earlier constructive route, it addresses the finite-past burden without being judged against Woodford's later intuition reply."
+        }
+      }
+    },
+    {
+      "disputeId": "actual-infinity-impossible:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "actual-infinity-impossible",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 84,
+          "rationale": "The premise and its consequence for the number of past events are concise and intelligible."
+        },
+        "option-b": {
+          "value": 87,
+          "rationale": "The premise and application to past events are compact and clear."
+        }
+      }
+    },
+    {
+      "disputeId": "actual-infinity-impossible:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "actual-infinity-impossible",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "Giunta marks the conclusion conditionally, but the confident opening does not acknowledge live mathematical or metaphysical alternatives."
+        },
+        "option-b": {
+          "value": 77,
+          "rationale": "Giunta states the conditional rather than disguising the dependency, but initially treats the prohibition with more confidence than shown."
+        }
+      }
+    },
+    {
+      "disputeId": "successive-addition-infinity:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "successive-addition-infinity",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 62,
+          "rationale": "Finite plus finite remains finite at every stage, but that does not by itself show a beginningless series had to be formed from a first finite stage."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "Finite-plus-finite remains finite, but an eternal past need not be understood as starting finite and then completing an infinity."
+        }
+      }
+    },
+    {
+      "disputeId": "successive-addition-infinity:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "successive-addition-infinity",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 48,
+          "rationale": "The arithmetic observation is correct but insufficient warrant for the contested formation premise about an eternal past."
+        },
+        "option-b": {
+          "value": 52,
+          "rationale": "The arithmetic observation is true yet does not warrant the disputed model of a beginningless temporal series."
+        }
+      }
+    },
+    {
+      "disputeId": "successive-addition-infinity:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "successive-addition-infinity",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "The move supplies a second route to a finite past but anticipates no live objection to its model of formation."
+        },
+        "option-b": {
+          "value": 77,
+          "rationale": "It supplies the promised second philosophical route and conditionally grants actual infinities."
+        }
+      }
+    },
+    {
+      "disputeId": "successive-addition-infinity:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "successive-addition-infinity",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "It bears directly on premise two, yet its key transition from successive events to formation is underdeveloped."
+        },
+        "option-b": {
+          "value": 67,
+          "rationale": "The move is central to pro-infinity but leaves the formation-versus-beginningless distinction unresolved."
+        }
+      }
+    },
+    {
+      "disputeId": "successive-addition-infinity:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "successive-addition-infinity",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 81,
+          "rationale": "The finite-addition intuition is clear, though formed and beginningless are not precisely distinguished."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "The finite-addition reasoning is easy to follow, though the phrase 'formed by adding' conceals the key temporal assumption."
+        }
+      }
+    },
+    {
+      "disputeId": "successive-addition-infinity:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "successive-addition-infinity",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 63,
+          "rationale": "The move presents the arithmetic as decisive without acknowledging that a past-eternal series is not ordinarily posited as completed from a starting point."
+        },
+        "option-b": {
+          "value": 75,
+          "rationale": "Giunta fairly distinguishes it from the first argument, but presents the conclusion more strongly than the compressed warrant supports."
+        }
+      }
+    },
+    {
+      "disputeId": "contradictory-infinite-subtraction:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "contradictory-infinite-subtraction",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 8,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 64,
+          "rationale": "Different results from infinite subtraction can reflect operation-dependent definitions rather than a violation of non-contradiction, a missing distinction central to the inference."
+        },
+        "option-b": {
+          "value": 72,
+          "rationale": "Different infinite subtractions can yield different results, but calling these contradictory requires specifying operations and set structure."
+        }
+      }
+    },
+    {
+      "disputeId": "contradictory-infinite-subtraction:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "contradictory-infinite-subtraction",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 52,
+          "rationale": "The alleged contradictory answers are not exhibited or defended, so the logical cost is asserted more than demonstrated."
+        },
+        "option-b": {
+          "value": 57,
+          "rationale": "The move supplies a paradox sketch but no worked example, so the alleged violation of non-contradiction remains underdeveloped."
+        }
+      }
+    },
+    {
+      "disputeId": "contradictory-infinite-subtraction:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "contradictory-infinite-subtraction",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "It directly answers the intuition objection by offering a purported logical rather than physical problem."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "It directly answers the intuition objection by recasting the concern as logical rather than merely scale-dependent."
+        }
+      }
+    },
+    {
+      "disputeId": "contradictory-infinite-subtraction:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "contradictory-infinite-subtraction",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "The intended distinction from ordinary intuition is clear, though the unspecified equal subtractions obscure the exact contradiction."
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "The intended equal-subtraction concern is recoverable, though 'contradictory answers' is too vague to audit fully."
+        }
+      }
+    },
+    {
+      "disputeId": "contradictory-infinite-subtraction:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "contradictory-infinite-subtraction",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 61,
+          "rationale": "Calling the consequence non-contradiction overstates a controversial treatment of infinite arithmetic and weakens charity toward alternatives."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "Invoking non-contradiction overstates the brief paradox and does not acknowledge standard ways different infinite operations are defined."
+        }
+      }
+    },
+    {
+      "disputeId": "verifiable-evidence-reply:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "verifiable-evidence-reply",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "academic-positive-atheism:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "academic-positive-atheism",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 74,
+          "rationale": "It directly addresses the definition dispute but replies to an academic category rather than Woodford's actual stated alternative."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "It directly answers Woodford's prior minimal definition by offering an academic positive-belief usage and rerunning the comparison without naturalism."
+        }
+      }
+    },
+    {
+      "disputeId": "nonbelief-default:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "nonbelief-default",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 73,
+          "rationale": "It challenges Giunta's positive-atheism framing but does not directly evaluate the beginning evidence."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "It directly challenges Giunta's assumption that the rival must be a positive no-God belief."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-closing-comparison:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "pro-closing-comparison",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 10,
+        "moveScoreDelta": 3,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 70,
+          "rationale": "Giunta appropriately calls the beginning a reason rather than proof, but still treats the disputed beginning and likelihood as established."
+        },
+        "option-b": {
+          "value": 80,
+          "rationale": "The conclusion is modestly framed as a reason to say yes, though confidence in the likelihood comparison exceeds its displayed support."
+        }
+      }
+    },
+    {
+      "disputeId": "cause-underdetermines-attributes:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "cause-underdetermines-attributes",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 89,
+          "rationale": "The causal conclusion does not entail number, agency, maximal properties, goodness, or religious involvement; the listed non-entailments are logically sound."
+        },
+        "option-b": {
+          "value": 92,
+          "rationale": "Granting a cause does not entail its number, agency, causal status, maximal powers, goodness, or religious involvement."
+        }
+      }
+    },
+    {
+      "disputeId": "cause-underdetermines-attributes:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "cause-underdetermines-attributes",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 76,
+          "rationale": "The argument is mainly scope analysis and needs little empirical evidence, though several listed attributes exceed what the broad God motion requires."
+        },
+        "option-b": {
+          "value": 85,
+          "rationale": "The support is the transparent logical gap between a generic cause and each listed attribute, though some attributes exceed the broad God motion."
+        }
+      }
+    },
+    {
+      "disputeId": "cause-underdetermines-attributes:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "cause-underdetermines-attributes",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "It directly answers Giunta's closing probability claim by stressing unresolved alternatives, but focuses partly on stronger claims Giunta disclaimed."
+        },
+        "option-b": {
+          "value": 91,
+          "rationale": "It directly answers Giunta's closing comparison by showing how many target-defining features remain open."
+        }
+      }
+    },
+    {
+      "disputeId": "cause-underdetermines-attributes:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "cause-underdetermines-attributes",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 8,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "Underdetermination is central, yet omnibenevolence and scripture are not required to show some evidence for God broadly."
+        },
+        "option-b": {
+          "value": 90,
+          "rationale": "It strongly advances con-motion, especially on personality and divinity, while some Christianity-specific details go beyond the question."
+        }
+      }
+    },
+    {
+      "disputeId": "cause-underdetermines-attributes:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "cause-underdetermines-attributes",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 5,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "Woodford fairly grants the cause for argument, but the Christianity-oriented extensions somewhat overstate Giunta's actual burden."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "Woodford conditions the point on a caused universe and does not claim an alternative cause, though scripture rhetoric broadens the target."
+        }
+      }
+    },
+    {
+      "disputeId": "headache-christianity-analogy:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "headache-christianity-analogy",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 8,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 74,
+          "rationale": "The analogy correctly shows broad compatibility can yield weak discrimination, but evidence shared by many hypotheses need not be literally no evidence."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "The analogy correctly shows that compatibility with many causes can yield weak discrimination, but 'evidence for everything is evidence for nothing' is too absolute."
+        }
+      }
+    },
+    {
+      "disputeId": "headache-christianity-analogy:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "headache-christianity-analogy",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 66,
+          "rationale": "Several alternative headache causes illustrate underdetermination, yet no parallel rival cosmic explanations or likelihoods are developed."
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "Multiple medical alternatives illustrate dilution, though their prevalence and relation to cosmological hypotheses are not developed."
+        }
+      }
+    },
+    {
+      "disputeId": "headache-christianity-analogy:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "headache-christianity-analogy",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 15,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 69,
+          "rationale": "It challenges the weight of Giunta's evidence claim, but explicitly targets Christianity after Giunta was asked only about God broadly."
+        },
+        "option-b": {
+          "value": 84,
+          "rationale": "It directly challenges the evidential weight of Giunta's closing probability claim by stressing many rival explanations, although it frames the target as Christianity."
+        }
+      }
+    },
+    {
+      "disputeId": "headache-christianity-analogy:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "headache-christianity-analogy",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 62,
+          "rationale": "The Christianity-specific conclusion is narrower and partly off the locked motion, although its specificity lesson remains relevant."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "The specificity lesson is relevant, yet the Christianity focus only partly bears on the locked motion."
+        }
+      }
+    },
+    {
+      "disputeId": "headache-christianity-analogy:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "headache-christianity-analogy",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "The medical analogy makes the distinction between compatibility and discrimination vivid."
+        },
+        "option-b": {
+          "value": 87,
+          "rationale": "Headache, cancer, and alternative explanations communicate the likelihood issue vividly."
+        }
+      }
+    },
+    {
+      "disputeId": "headache-christianity-analogy:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "headache-christianity-analogy",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 8,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 58,
+          "rationale": "The slogan that evidence for everything is evidence for nothing overstates weak discrimination, and the target shifts from God broadly to Christianity."
+        },
+        "option-b": {
+          "value": 63,
+          "rationale": "Woodford overstates broad compatibility as zero evidence and narrows the target to Christianity beyond Giunta's final broad-God claim."
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Giunta's debate-wide completion turns on whether the asserted comparative likelihood from a beginning to theism is actually warranted; that consequence is already scored in his prediction-fit and closing moves, so no separate adjustment is eligible.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-motion",
+              "pro-evidence"
+            ],
+            "completionCriterion": "Show that a cosmic beginning or cause is more expected on theism than on not-theism.",
+            "relatedMoveIds": [
+              "rival-prediction-fit",
+              "pro-closing-comparison"
+            ],
+            "distinctConsequence": "The unresolved likelihood comparison limits completion of the motion-level evidential bridge.",
+            "alreadyCapturedBy": [
+              "rival-prediction-fit.evidenceWarrant",
+              "pro-closing-comparison.evidenceWarrant"
+            ],
+            "counterfactual": "If those move ratings did not capture the missing likelihood warrant, pro burden completion would be overstated."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Giunta's debate-wide success depends on whether the beginning and cause comparatively favor theism; that consequence is already scored in his prediction-fit and closing moves.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-motion",
+              "pro-evidence"
+            ],
+            "completionCriterion": "Establish that a beginning or cosmic cause is more expected on theism than on not-theism.",
+            "relatedMoveIds": [
+              "rival-prediction-fit",
+              "pro-closing-comparison"
+            ],
+            "distinctConsequence": "No additional pro consequence remains separate from the scored comparative-likelihood moves.",
+            "alreadyCapturedBy": [
+              "rival-prediction-fit",
+              "pro-closing-comparison"
+            ],
+            "counterfactual": "Without those comparative moves, pro would not connect a cosmic beginning to evidence for God."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Woodford's debate-wide success in preserving underdetermination and a withholding alternative is already reflected in his scope, model-limit, and nonbelief moves; adding an adjustment would duplicate those scored consequences.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-beginning",
+              "con-gap",
+              "con-motion"
+            ],
+            "completionCriterion": "Show that the premises or causal conclusion do not discriminate enough to make God more likely.",
+            "relatedMoveIds": [
+              "big-bang-not-absolute-beginning",
+              "general-relativity-limit",
+              "cause-underdetermines-attributes",
+              "nonbelief-loch-ness-clarification"
+            ],
+            "distinctConsequence": "The combined case leaves both absolute beginning and divine identification materially underdetermined.",
+            "alreadyCapturedBy": [
+              "big-bang-not-absolute-beginning.relevanceBurden",
+              "general-relativity-limit.relevanceBurden",
+              "cause-underdetermines-attributes.relevanceBurden",
+              "nonbelief-loch-ness-clarification.relevanceBurden"
+            ],
+            "counterfactual": "Without those move-level burden ratings, con's combined preservation of uncertainty would need separate recognition."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "Woodford's debate-wide case rests on uncertainty about an absolute beginning and underdetermination from cause to God; both consequences are already scored directly.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-beginning",
+              "con-gap",
+              "con-motion"
+            ],
+            "completionCriterion": "Show that the premises or causal conclusion do not discriminate enough to make God more likely.",
+            "relatedMoveIds": [
+              "big-bang-not-absolute-beginning",
+              "cause-underdetermines-attributes"
+            ],
+            "distinctConsequence": "No additional con consequence remains separate from the scored origin-scope and divine-attribute objections.",
+            "alreadyCapturedBy": [
+              "big-bang-not-absolute-beginning",
+              "cause-underdetermines-attributes"
+            ],
+            "counterfactual": "Without those two objections, con would lose its central challenges to both the beginning premise and the inference to God."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 48,
+    "disputesExtracted": 39,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/inventory/inventory.json",
+      "sha256": "d7aa9e015db11e3becb55d880fffd657c6d86efd1b488703c9f04a4b4a632cc4"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/judgments/pass-a/output.json",
+      "sha256": "fcc7d21300c4f9fe80ccf5e2658a0f794de56dedab32e16175d0014f3033ee8c"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/judgments/pass-b/output.json",
+      "sha256": "5b6a4a142c807186137f423cb3cd143b9c322514c9bfbd6b05ddc95919ce6a6e"
+    }
+  }
+}
