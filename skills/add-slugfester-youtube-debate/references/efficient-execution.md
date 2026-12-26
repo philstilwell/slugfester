@@ -39,18 +39,26 @@ Start the next independent task as soon as its inputs are ready. Preserve the or
 | When | Run together | Wait for |
 |---|---|---|
 | New, unique video | Check local readiness and run baseline probes while reviewing free public sources, attribution and scope. | Readiness, scope and any required spending authority before paid work. Lock evidence before inventory. |
-| Inventory in progress | Prepare the next empty checker and contract from the existing schema. Check the proposed disclosure and catalogue identities separately. | Approved inventory, exclusions, row capacity and all locked inputs before preparing primary plans. |
+| Inventory in progress | Check remaining candidate audio against the [listening plan](pre-score-source-review.md#plan-listening-by-exchange) while the isolated worker reads. Prepare the next empty checker and contract and check the disclosure and catalogue identities. | Complete source review, approved inventory, exclusions, row capacity and all locked inputs before preparing primary plans. |
 | Primary or tag passes | Launch the two independent reviewers together. Authenticate and release each reader as soon as ready. Review each held draft promptly while the other reviewer works. Keep every response private to its worker. | Both authenticated submissions before extracting disputes or the tag union. Keep required audio checks and fresh adjudication. |
 | Score locked | Report the result. While the writer works, inspect upstream changes, confirm references and prepare the independent comparison window and release tools. | Approved writing and frozen critiques before starting the two tag reviews. Keep one writer and one score calculation. |
 | Tag review | Prepare independent historical comparisons and check hosting prerequisites. Keep the candidate and every worker input unchanged. | Adjudicated tags, final editorial review and comparison before integration. One controller owns edits to shared pages and data. |
 | Generated site ready | Run independent read-only focused validations together. Inspect them, then run repository and early website checks together on the same unchanged files. | All required results before dependent work. Keep browser replays with shared ports or result folders separate. Run hosting tests before building. |
 | After merge | Track Site Quality and Cloudflare deployment for the same revision together. | Both successes, matching live marker and full live replay before reporting completion. |
 
-### Batch evidence without skipping lines
+### Prepare each reviewer once
 
-For a new isolated plan, the controller runs `node "$SKILL_DIR/scripts/reading-ranges.mjs" PLAN` in the checkout. Give the corresponding worker just the numeric batches with its existing plan instructions. Each batch contains one or two `[start,count]` pairs. After reading its entire plan, the worker runs the existing `node scripts/standalone-workflow.mjs read --debate NNN --plan PLAN --start FIRST --count COUNT` for each pair. Use the literal plan path in each tool call. Issue paired reads concurrently in one response only when both complete outputs fit. Present both numbered outputs in order, with footers, and read every line before continuing. Never share a session or evidence across reviewers.
+Set `SKILL_DIR` to the directory containing this skill's `SKILL.md`. In the verified checkout use one role directory relative to the debate. The choices are `inventory`, `judgments/pass-a`, `judgments/pass-b`, `adjudication`, `publication`, or `publication/rhetorical-tag-review-1/` followed by `pass-a`, `pass-b` or `adjudication`. Use [review-handoff.mjs](../scripts/review-handoff.mjs) as the controller, never inside a worker.
 
-The helper checks the reader hash and budgets up to 40,000 bytes per batch, including numbering. Bytes and tokens differ. Lower the optional byte limit or split ranges for smaller tool limits, dense text or truncation. Read any uncovered lines in full. For an unsupported plan use the existing individual reads. Investigate a hash mismatch before continuing. Only the unchanged authenticator and controller inspection can release a worker. A range list or local replay cannot prove reviewer reading.
+```sh
+node "$SKILL_DIR/scripts/review-handoff.mjs" --debate NNN --role ROLE --brief
+```
+
+After freezing a new two-person plan, use this one result to supply just that worker's plan path, model, effort, literal read commands and numeric batches, checker arguments, hold command and instructions. Check them against the manifest. Retain fresh isolated contexts, existing permissions and phase boundaries. The brief grants no authority. For other layouts use the [original commands](single-debate-runbook.md) and [reading ranges](../scripts/reading-ranges.mjs) where supported. Investigate any identity, hash or output conflict.
+
+Each worker reads the entire plan first. For each batch, fill in the literal `FIRST` and `COUNT` for each `[start,count]` pair. Keep the plan path literal on every call. Run a pair concurrently in one tool response when both full outputs fit. Display both numbered outputs with footers in order and read every line. Batches budget up to 40,000 bytes including numbering. Bytes and tokens differ. Split for smaller limits or dense text. Recover any truncated or missing lines in full. Never batch listening requests.
+
+Check isolation and authenticate the worker's real reading before authoring. A range list, brief or replay cannot prove reading. Release each worker as soon as verified. Never wait for its peer to finish reading or share responses across reviewers.
 
 ## Route and prepare once
 
@@ -62,15 +70,57 @@ Before the writer's first submission, read the entire unsaved candidate. Check e
 
 ## Reduce avoidable revisions
 
-Apply these steps to new two-person runs. Preserve already frozen plans. Set `SKILL_DIR` to the folder containing this skill's `SKILL.md`. The controller prepares the checks. Workers keep their existing evidence boundaries.
+Use this for new two-person plans. Preserve frozen plans and their helpers on resume. The controller inserts the pure function from [draft-review.mjs](../scripts/draft-review.mjs) once at module scope in each new checker, before pinning it. Read the code directly from the skill file during preparation. Never import a local skill path from repository code. After all original validation succeeds add only `reviewHints` to the existing success result. Test with disposable inputs including an invalid one. Preserve all validations, fields, exit behavior, candidate bytes and hashes.
 
-* Before preparing each inventory, primary or publication plan, inline the pure function from [draft-review.mjs](../scripts/draft-review.mjs) once at module scope in its new checker. Add `reviewHints: draftReviewHints(phase, candidate)` to the existing success result after validation, using the phase literal `'inventory'`, `'primary'` or `'publication'` and the original parsed input. Keep the original checks, result fields, exit behavior, candidate bytes and hash. Use the same checker for both primary passes. Test on disposable inputs before pinning. Never import a local skill path in repository code or give workers access to the skill or another review.
-* Put the relevant instruction below in each phase contract. After authenticated reading, have the worker check the first few items for specificity in memory before carrying the style across the whole set. Run the pinned checker on the complete candidate via standard input. Examine its hints before handoff. Hints flag possible problems for inspection, carry no scoring weight, and never require a rewrite just to silence a pattern. A clean report still needs full source and editorial review.
-  * Inventory. Give actual turn cues for each speaker. In mixed passages, distinguish who said what. Never put quotation marks around an argument summary as evidence of identity.
-  * Primary. For each criterion, explain the particular inference or evidence that justifies the rating. A changed subject label on a stock reason is insufficient. Recheck exclusions and deliberate excerpt endings before attributing a weakness to the speaker.
-  * Publication. Explain the actual remaining question and how the answer bears on the score. Check both word and character counts together. If short, develop a specific missing comparison or qualification. Avoid length-only endings and mechanically varied score phrases. Read the revised sentence with its neighbors and check for changed burdens, truncated words and repeated words.
-* Group all identified issues from a complete review into one precise response to that same isolated worker where possible. Preserve rejected bytes, recheck the full candidate and review any remaining problems under the original limits. Never share peer feedback, negotiate judgments or authorize extra submissions.
-* Before freezing publication inputs, check the proposed note with the repository's `hasInternalDebateMetadata(note, 'sourceNote')` from `scripts/lib/publication-source-language.mjs`. Use plain, accurate wording for source limitations and preserve the exact required scope disclosure. Resolve any conflict before writing. Keep the production validator intact.
+| Checker | Expression for the parsed candidate | Already permitted evidence |
+|---|---|---|
+| Inventory | `draftReviewHints('inventory', candidate, {inventory, lock, events})` | Assembly with exact excerpts, source lock and complete indexed events. |
+| Both primaries | `draftReviewHints('primary', candidate, {inventory})` | Same checker, locked inventory and that pass's own reasons. |
+| Adjudication | `draftReviewHints('adjudication', candidate, {inventory, disputes: packet.disputes})` | Already pinned inventory and anonymous disputes. Review only those disputes. |
+| Publication | `draftReviewHints('publication', candidate, {inventory})` | Scored inventory from the writing packet. |
+| Both tag passes and tag adjudication | `draftReviewHints(packet.mode === 'blind-review' ? 'rhetorical' : 'rhetorical-adjudication', out, {inventory: source})` | Use only the stripped `source-packet.json` for this lookup. Never open the scored inventory, original judgments or peer decisions. |
+
+Use the actual variable names. Only use evidence already pinned for that role. If an input is absent, omit the optional lookup and inspect the issue manually within the existing scope. Do not expand a packet for a hint.
+
+### Draft from the evidence once
+
+Put only the relevant instructions in each phase contract. In the same authenticated, unsaved attempt, test the approach on a difficult exchange from each applicable side. Keep notes in memory. Avoid a partial handoff or extra approval. Build each entry from that argument's evidence. Derive only mechanical values such as counts, order and exact boundaries automatically. Never manufacture explanations by slicing claims, rotating clauses, swapping names or appending stock text.
+
+* **Inventory.** Work through the complete timed source in order. For each proposed move check the preceding and following words, voice changes inside captions, split denials and conditions. Identify who supplied the premise, including an outside question behind a second answer. Give the actual voice cue, endpoint, importance, burden and earlier target separately. Confirm complete exact quotations with surrounding words. Resolve overlap and account for local material in every coverage interval, including repetitions and exclusions. After any boundary or ownership change revisit the claim, warrant, inference, source and voice reasons, quotes, prompt range, earlier targets, later replies, coverage, listening requirements, counts and capacity together. Keep genuine distinctions.
+* **Primaries and adjudication.** For each decision establish what the speaker argued, what had already been put to them, and their actual opportunity to respond. Use later replies for clarification only. Never charge a speaker for failing to anticipate one. Exclude caption defects, repairs, uncertain names, restarts, alerts, interruptions and third-party conduct from merit, confidence and burden. Reconsider the decision itself and every dependent field if removing that material changes its basis. Escalate unresolved attribution or transcript effects before submission. Keep full criterion review and the adjudicator's dispute limits.
+* **Publication.** Draft by move ID from the index below. Verify identity and pronoun referents, each example, the actual speaker's reason and inference, concessions, timing, qualifications, hypothetical status and remaining burden before composing the description and critique. Trace any third-party premise separately. Adjacent cards need independent summaries. Make the remaining test coherent and explain the score through the contribution and limitation. Check word and character counts while drafting. Develop the substance if short. Assemble in skeleton order, read each edited sentence for grammar and review all endings and both sides of the AI Contribution together.
+* **Blind tags.** Assess every move independently against the frozen catalogue and critique. Locate the actual inference for each serious possibility, including what distinguishes it from a missing premise or an open alternative. Explain no-tag decisions specifically. Check each label on its own evidence. Preserve rejected candidates, the full union, and fresh anonymous adjudication. No target rate.
+
+Run the pinned checker on the complete candidate via standard input. Inspect every hint in context before holding it. A shared word, a timing match, mixed pronouns or a missing phrase cannot establish an error. Check both source locations, actual speaker and definition where applicable. Keep justified wording. Recheck the complete candidate after any edit and mention material findings or uncertainties once in the handoff message. The checker never assigns a rating or label and a clean result grants no approval.
+
+Use the same retained UTF-8 JSON and exact final newline for checking and holding, without an interactive terminal. Report the raw byte count and SHA-256 hash, not a character count or a digest of reserialized JSON. Keep the holder alive for controller review.
+
+### Review a held draft or revision
+
+The controller can use the same helper for every new two-person handoff. The first command displays all fields in pages. Use the second instead for a revision with an already preserved, unsubmitted predecessor from this same role. Use its recorded hash and actual filename. Supported filenames are `reviewed-unsubmitted-candidate.json`, `rejected-unsaved.json` and `rejected.json`.
+
+```sh
+node "$SKILL_DIR/scripts/review-handoff.mjs" --debate NNN --role ROLE --sha256 HASH --bytes BYTES
+node "$SKILL_DIR/scripts/review-handoff.mjs" --debate NNN --role ROLE --sha256 HASH --bytes BYTES --previous unsaved-review-1/rejected.json --previous-sha256 PRIOR_HASH
+```
+
+Each call checks the plan, authenticated reading record, absent output and held state, reads the full draft in memory and verifies the exact bytes. The display uses parsed fields. Formatting and JSON key order remain covered by the byte hash. Follow `next` with `--start N` until null, checking the last numbered row and footer on each page. Adjust `--count N` to fit the output window. For truncated results repeat only the missing rows. Page numbers start at one and array paths at zero.
+
+For a revision use the second command alone. Read the changed paths, prior values and related inventory links first. The full current draft follows at row `fullStarts`, so the new values need only be displayed once. Check every difference against its source, including additions, removals, reordering, unrelated edits, linked fields and changes to tag context. Check all unchanged fields, agreements and unflagged passages too. Never send the comparison to a peer. Preserve earlier bytes and consumed attempts. For unsupported layouts use the original bounded reads. Resolve a mismatch or unavailable holder through [the existing recovery process](single-debate-runbook.md#2-hold-review-then-save-exact-bytes).
+
+After a complete review, consolidate corrections in one message to the same worker where possible. Give the exact move ID, field, event, speaker, relevant qualification and, for tags, type and name. Never supply a preferred rating or label. Reconsider affected decisions and related fields together within the existing attempt. Preserve unrelated text. Only the controller can authorize recovery or release after the full source and editorial checks. The helper cannot save, approve, release or restart anything.
+
+Before freezing publication inputs check the proposed note with the repository's `hasInternalDebateMetadata(note, 'sourceNote')` from `scripts/lib/publication-source-language.mjs`. Keep accurate source limitations and exact required scope wording. Resolve conflicts before writing. Keep the production validator intact.
+
+### Prepare the writer's index
+
+After verifying the score lock and building the publication skeleton, run [writing-order.mjs](../scripts/writing-order.mjs) from the authenticated checkout before freezing the writing contract.
+
+```sh
+node "$SKILL_DIR/scripts/writing-order.mjs" --debate NNN
+```
+
+Check the output against the skeleton and include the short table once in the writer's contract. This replaces reconstructing the order from memory. The first column counts displayed cards from one. All event ranges use the original zero-based index. The two reply columns show explicit links in the inventory, which may differ from what appears on the adjacent card. A dash means no recorded link in that column. Check the full evidence for indirect replies, mixed lines and distant qualifications. Never infer an omission from a dash. Resolve identity, input or order mismatches against the frozen evidence before writing. For an unsupported layout, verify the same links manually. Keep the full authenticated reader. Never put publication order, scores or prose into a blind judgment packet.
 
 ## Detect concurrent publication early
 
@@ -82,7 +132,11 @@ git fetch origin main && node "$SKILL_DIR/scripts/check-upstream.mjs" --debate N
 
 [check-upstream.mjs](../scripts/check-upstream.mjs) compares committed history with the fetched main branch and never changes files. A result of 2 calls for inspection. Other failures require diagnosis. Check the actual differences and local edits, including uncommitted evidence. On a new number, video or slug collision, changed locked controls or uncertain ownership, apply the existing identity and recovery rules before integration. Do not automatically merge, renumber or restart. For independent changes, reconcile them in the topic checkout before generating pages, preserve original evidence and upstream corrections, and verify prior catalogue entries against the updated base. Do not change an active worker's inputs. If files would overlap, wait for authenticating that worker and preserve the local changes before reconciliation. Confirm no unresolved paths or conflict markers remain before generating pages. Build once on the combined inputs and keep all required release checks.
 
+The same report forecasts the next scheduled catalogue performance review from the fetched site test and assigned number. If due or unrecognized, inspect the actual test and generated catalogue count before the early website check. When due, measure all required routes, preserve the results and effective limits and follow the existing site policy. Never update a baseline from this forecast or suppress a failure.
+
 ## Bounded checks and exact packages
+
+Once the local page checks, graph comparison, and desktop and mobile review pass, save the rendering audit and `validation-summary.json` with the completed checks and actual direct cost. Both assessment audits read these files. Run them next and keep their results and later release evidence separately. Never claim a pending check has passed.
 
 Use a fresh output directory for every execution. The runner never replaces a failed record or reruns it automatically. It stores full logs with hashes, commands, input revision/diff, start/finish times, and elapsed time; normal output contains only a short result. Inspect a failing log's relevant tail or search matches, not the entire echoed browser script. Preserve interruption evidence and inspect any `running` receipt before deciding whether its process is still alive.
 
@@ -94,6 +148,8 @@ node scripts/standalone-release.mjs check --suite precommit --output .assessment
 ```
 
 The verification suite runs `npm run check` and the earlier `npm run site:preflight` together. Check both results and preserve both logs. On checkouts that lack `verification` in the release help, use the existing `repository` and `precommit` suites in separate directories for these early checks. Always run the fresh immediate precommit check at its own boundary. No other browser job may use the same port or output folder during either preflight.
+
+For the final repository checks, compare the current `postcheck` commands and their successful log entries with the compatibility suite. Record matching results once when the command, inputs, environment, evidence requirements and boundary are identical. Run any missing checks separately. Preserve intake compatibility, target-specific and full audits, both site checks, both package exports and all online checks.
 
 Use focused tests while repairing a defect. Read their result before launching a dependent full check. Dependent commands stop on failure. Independent compatibility and verification checks collect failures, with at most two jobs in each suite. Reuse successful evidence while its relevant inputs remain unchanged, except at explicit precommit, committed-package, and deployment boundaries. A recorded revision is evidence, not an automatic cache of passing results. None of these suites substitutes for the source/editorial, target-specific local/live replay, staging reconciliation, or independent comparison requirements.
 
@@ -109,7 +165,9 @@ Browser tests now own `scripts/serve-site.py`, with a larger request queue, fres
 
 ## Completion and cleanup
 
-Once scores and the scope are verified, report the provisional result in the next progress update and identify what remains before publication. Track intake, assessment, publication preparation and online waiting separately from timestamps. After evidence freezes, use release receipts and check timestamps outside the frozen record. Count parallel intervals once for elapsed time. Distinguish time spent reviewing and revising a draft from any estimate of avoidable delay.
+Record the intake start in private run evidence even before a debate number exists. Record source review, first inventory, calculation, writing, tags, release checks, online checks and final verification from their actual boundaries. Keep private progress pointers to the last verified artifact and outstanding dependency. On resumption reconcile them with the source hash, listening journal, worker status, remaining attempts and open timers. Do not recreate an active handoff or rerun a completed check to reconstruct timing. Count simultaneous activities once. Report elapsed time separately from recorded repair time, confirmed audio duration and untracked intervals.
+
+Use the intake timestamp and private listening journal for the period before the first assessment timer. Record the first draft hold, first correction request and final acceptance separately using existing timestamps. Time original drafting as work, and distinguish reviewer corrections from interrupted transfers. Close the integration timer and inspect open intervals before registering the assessment as frozen. Keep subsequent release timestamps outside it. Once the scores and scope are verified, report the result in the next update and identify the remaining checks. At completion distinguish intake to score lock, writing, tag review, local checks, remote checks and live verification. Give the duration of the recording reviewed separately. Count overlapping intervals once and leave gaps unattributed. Time spent checking corrections includes necessary review and cannot be claimed as time saved.
 
 Follow all protected-branch and Cloudflare gates in `validation-release.md`. Use normally verified `curl` for the live deployment marker as documented in the hosting guide; a local Python certificate error is not permission to disable HTTPS verification. Publication and deployment repairs never restart judgment or scoring.
 
