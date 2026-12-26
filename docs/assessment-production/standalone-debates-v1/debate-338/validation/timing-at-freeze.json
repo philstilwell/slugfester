@@ -1,0 +1,133 @@
+{
+  "trackedWallMs": 6679204,
+  "summedIntervalMs": 8608138,
+  "summedWorkMs": 5788924,
+  "waitingWallMs": 2819214,
+  "byStageAndKind": {
+    "adjudication/repair": {
+      "wallMs": 46029,
+      "summedMs": 46029
+    },
+    "rhetorical-adjudication/active": {
+      "wallMs": 165244,
+      "summedMs": 165244
+    },
+    "assemble-ledger/active": {
+      "wallMs": 192,
+      "summedMs": 192
+    },
+    "publication/active": {
+      "wallMs": 754402,
+      "summedMs": 754402
+    },
+    "adjudication/active": {
+      "wallMs": 222080,
+      "summedMs": 222080
+    },
+    "build-adapter/active": {
+      "wallMs": 162,
+      "summedMs": 162
+    },
+    "inventory/repair": {
+      "wallMs": 550184,
+      "summedMs": 550184
+    },
+    "judgments/repair": {
+      "wallMs": 141606,
+      "summedMs": 141606
+    },
+    "rhetorical-adjudication/repair": {
+      "wallMs": 46487,
+      "summedMs": 46487
+    },
+    "publication/repair": {
+      "wallMs": 1672618,
+      "summedMs": 1672618
+    },
+    "disagreements/active": {
+      "wallMs": 215,
+      "summedMs": 215
+    },
+    "inventory/wait": {
+      "wallMs": 1467715,
+      "summedMs": 1467715
+    },
+    "inventory/active": {
+      "wallMs": 752328,
+      "summedMs": 752328
+    },
+    "judgment-packet/active": {
+      "wallMs": 196,
+      "summedMs": 196
+    },
+    "integration/active": {
+      "wallMs": 249327,
+      "summedMs": 249327
+    },
+    "rhetorical/active": {
+      "wallMs": 253963,
+      "summedMs": 456260
+    },
+    "judgments/active": {
+      "wallMs": 430204,
+      "summedMs": 731396
+    },
+    "adjudication/wait": {
+      "wallMs": 125344,
+      "summedMs": 125344
+    },
+    "judgments/wait": {
+      "wallMs": 148113,
+      "summedMs": 148113
+    },
+    "rhetorical-adjudication/wait": {
+      "wallMs": 50162,
+      "summedMs": 50162
+    },
+    "publication/wait": {
+      "wallMs": 1027880,
+      "summedMs": 1027880
+    },
+    "score-once/active": {
+      "wallMs": 198,
+      "summedMs": 198
+    }
+  },
+  "openIntervals": [],
+  "untrackedTimeNotAttributed": true,
+  "at": "2026-12-26T03:23:03.055253+00:00",
+  "intake": "2026-12-24T03:04:28.000Z",
+  "firstEvent": "2026-12-24T03:26:37.781Z",
+  "lastEvent": "2026-12-26T03:22:58.475Z",
+  "intakeToFirstEventMs": 1329781,
+  "score": "2026-12-24T04:25:50.539Z",
+  "intakeToScoreMs": 4882539,
+  "inventory": {
+    "firstHeld": "2026-12-24T03:35:09.064Z",
+    "correctionReviewStart": "2026-12-24T03:35:20.373Z",
+    "firstCorrection": "2026-12-24T03:36:29.812569+00:00",
+    "released": "2026-12-24T04:12:17.087Z",
+    "returnedDrafts": 4
+  },
+  "publication": {
+    "firstHeld": "2026-12-24T04:36:49.145Z",
+    "correctionReviewStart": "2026-12-24T04:36:58.097Z",
+    "firstCorrection": "2026-12-24T04:38:06.869125+00:00",
+    "released": "2026-12-26T03:10:36.819Z",
+    "returnedDrafts": 5
+  },
+  "reviewedSpeechMs": 3154600,
+  "additionalRecheckMs": 36900,
+  "unattributedBetweenEventsMs": 165901490,
+  "source": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-338/source/listening-evidence.json",
+    "bytes": 26535,
+    "sha256": "9cfb4a08f518ce94854783bef27727a89b3a5562b541aadf7eb3473053d97ad1"
+  },
+  "notes": "The opening interval includes the transcript and recording checks. The targeted replay overlaps previously heard material. Inventory timing includes the interrupted draft, time for permission and the authorized replacement. Worker and checking times can overlap. Neither the sum of individual intervals nor the duration of the audio measures elapsed time. Subsequent release checks have their own records. The pause is measured between the last timer stop and the first restart. This gap includes checkpoint and resume verification. It is included in elapsed time but excluded from tracked work and reviewer waiting.",
+  "userRequestedPause": {
+    "lastTimerStop": "2026-12-24T04:47:53.798Z",
+    "firstTimerRestart": "2026-12-26T02:52:27.988Z",
+    "elapsedMs": 165874190
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-24T03:26:17.855988+00:00",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=-gg54zKeKjw under the standing single-link publication instruction. Preserve parallel work.",
+  "repositoryBaseline": {
+    "head": "3638b44fcc992d669a79b9ebdf8aed4964a95a4b",
+    "originMain": "3638b44fcc992d669a79b9ebdf8aed4964a95a4b",
+    "initialHead": "3638b44fcc992d669a79b9ebdf8aed4964a95a4b",
+    "branch": "codex/debate--gg54zKeKjw",
+    "workingCopyRoot": "/private/tmp/slugfester--gg54zKeKjw.AAp3fO2d",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean checkout of verified origin/main."
+  },
+  "identity": {
+    "debateNumber": "338",
+    "debateId": "giunta-woodford-kalam-cosmological-argument-2018",
+    "videoId": "-gg54zKeKjw",
+    "title": "Blake Giunta vs Stephen Woodford — Does the Kalam cosmological argument provide evidence for God? (2018)",
+    "label": "The Kalam argument",
+    "motion": "Does the Kalam cosmological argument provide evidence for God?",
+    "pro": {
+      "speaker": "Blake Giunta",
+      "position": "The Kalam argument gives evidence for God"
+    },
+    "con": {
+      "speaker": "Stephen Woodford",
+      "position": "The Kalam argument does not establish that a divine cause is more likely"
+    },
+    "eventYear": 2018,
+    "yearBasis": "Rationality Rules published this Unbelievable discussion on August 18, 2018. Brierley identifies the guests and subject in the opening.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=-gg54zKeKjw",
+    "sourceTitle": "Blake Giunta VS Stephen Woodford on The Kalam Cosmological Argument (The Unbelievable Show)",
+    "topicCategory": "cosmological-arguments",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "videoId": "-gg54zKeKjw",
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "contextOnlyParticipants": [
+        "Justin Brierley",
+        "Reasonable Faith video narrator"
+      ],
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "assessedWindow": {
+        "startMs": 484800,
+        "endMs": 3981920,
+        "durationMs": 3497120
+      },
+      "requiredReaderDisclosure": "We score only Blake Giunta and Stephen Woodford, including their replies to the host. Justin Brierley’s comments and the prerecorded Reasonable Faith presentation provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither guest loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Giunta argues that a beginning and its cause favor theism over alternatives. Woodford challenges the support for the premises and the inference to God. His burden does not require him to establish an eternal universe or deny God. The question concerns evidence for God broadly, not a proof of Christianity."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-338",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/giunta-woodford-kalam-cosmological-argument-2018.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/giunta-woodford-kalam-cosmological-argument-2018.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}

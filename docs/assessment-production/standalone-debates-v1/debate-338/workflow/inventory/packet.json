@@ -1,0 +1,927 @@
+{
+  "schemaVersion": "1.0-lossless-evidence-packet",
+  "documents": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/inventory/contract.md",
+      "format": "text",
+      "value": "# Score-blind inventory\n\nUse only the execution plan and its complete numbered packet. The leftmost reader line number begins at one. Each indexed caption inside it begins with a separate zero-based event number. Use the latter for all event fields. Read every line and shared block. Confirm the absolute destination in the reading checkpoint and wait for release before drafting. Never inspect peers, prior debates, credentials, session logs, external sources or other files. No judgments, scores, critiques, winner, tags or extensions. Use only the pinned checker and memory handoff via standard input after release. Never save or release a candidate. No paid calls, delegation or retries.\n\n## Scope\n\nExact question “Does the Kalam cosmological argument provide evidence for God?”\n\npro is Blake Giunta. con is Stephen Woodford. Giunta argues that a beginning and its cause favor theism over alternatives. Woodford challenges the support for the premises and the inference to God. His burden does not require him to establish an eternal universe or deny God. The question concerns evidence for God broadly, not a proof of Christianity. We score only Blake Giunta and Stephen Woodford, including their replies to the host. Justin Brierley’s comments and the prerecorded Reasonable Faith presentation provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither guest loses credit for a reply he had no chance to give.\n\nRead every event and guide. Before drafting, map each exchange in order in memory. Distinguish independent reasons within a long answer, an earlier challenge, a later reply, an unrelated aside and genuine repetition. Check the first and last clauses against both neighboring turns. Voice leads are anchors only. Cite only the principal's words and use only uncontested verbatim self-contained quotations outside noQuoteEvents. Respect the opportunity each speaker actually had. Give local reasons for retaining, repeating or declining material across the entire source including each close. Check all cross-links and speaker changes again after edits. No quotas. Verify the evidence and every hint before holding.\n\n## Return exactly nine top-level fields\n\n- motion must be byte-identical to the question.\n- routes is an array of two {side,speaker,bridges} with 3–7 {bridgeId,tier,description} apiece. Use globally unique IDs. Exactly one motion tier and at least one central and one subsidiary per side. State burdens and observable success conditions.\n- sections contains 4–7 coherent topics {sectionId,title,weightPercent,rationale} with positive integer weights totaling 100. Both voices in each, three moves per side ordinarily, four maximum. Use unique semantic lowercase slugs for sectionId and moveId, never numbered placeholders.\n- moves contains 8–48 chronological, distinct, load-bearing moves, including material replies and developments through both closings. Never merge distinct arguments merely to fit. Each object has exactly moveId, side, speaker, sectionId, moveKind, claim, warrant, inference, startEvent, endEvent, sourceSpanSelectionRationale, quoteEligibleExactSpans, attributionConfidence, attributionRationale, audioVerificationReason, importance, importanceRationale, burdenContact, respondsToIds, responseComponents. No sourceSpan object. Use inclusive zero-based caption indices, the smallest complete passage with reasoning, in an eligible turn, no excluded rows. Give each span a specific rationale of 40+ characters, 100+ for essential spans over 2200 characters. Use the assigned voice only. Give a distinct voice cue and handle mixed clauses. quoteEligibleExactSpans is [] or up to two exact complete thoughts, each 3–18 words and self-contained. At least one per side across the record. Exclude noQuoteEvents, fragments and any correction. attributionConfidence is high, medium or low. Give the actual basis, never force high. importance is 1, 2 or 3 for burden impact with explanation. burdenContact is {bridgeId,tier,rationale} from own route. For moveKind constructive use two empty reply arrays. For reply list prior opponent move IDs and {targetMoveId,description} per target respectively. Answers to host questions can be constructive unless also replying to an earlier selected opposing argument.\n- coverageAudit is a contiguous array of {startEvent,endEvent,selectedMoveIds,rationale} across all events including omissions and closing opportunities. Explain how each cited move covers that local passage. Distinguish recaps from new reasons.\n- speakerAttributionReview is an object explaining actual boundaries and ownership, first-person cues, uncertainties and treatment of the checked audio. Never claim that you listened personally.\n- selectionBalanceAudit is {thresholds:{totalAbsoluteDifference:3,sectionAbsoluteDifference:2},totals:{pro:N,con:N,absoluteDifference:N},sections:[{sectionId,pro:N,con:N,absoluteDifference:N}],rationaleRequired:boolean,rationale:string}. Required if total difference >=3 or any section difference >=2. Explain every material asymmetry with source-specific reasons. Recompute from moves.\n- publicationCapacityAudit is {maximumSelectedMovesPerSidePerSection:4,sections:[{sectionId,pro:N,con:N,withinCapacity:boolean,fourthRowRequired:boolean,fourthRowAuthorized:boolean,rationale:string}],allSectionsWithinCapacity:boolean,allFourthRowsPreauthorized:boolean}. Use section order for both audits. A fourth row on either side requires a specific account of independent, nonmergeable content of at least 40 characters. fourthRowAuthorized is true on ordinary rows too.\n- moderatorContextAudit is {protocolId:\"editor-standing-principal-replies-v1\",contextOnlyParticipants:[\"Justin Brierley\", \"Reasonable Faith video narrator\"],primaryRepliesRemainEligible:true,noModeratorMoveSelected:true,allSelectedEvidenceOwnedByAssignedPrimarySpeaker:true,questioningAsymmetryTreatment:string,moves:[{moveId,hostArgumentNotCredited:true,scoredClaimOwnership:string,moderatorPrompt:null|{startEvent,endEvent,summary}}]}. Explain unequal opportunities in 80+ characters. Exactly one row in order per move. Specific ownership >=60 characters, outside prompt summary >=40 characters and prompt end strictly before move start. Include the actual speaker and question range even on later answers. If necessary describe a mixed ending in ownership. Do not create a preceding prompt where none applies. No opponent reply link to a host.\n\nCheck the complete candidate including every reviewHints item and its dependencies while it is still in memory. Resolve actual issues, then send the same checked bytes with a final newline to hold. The controller alone may release the first submission.\n"
+    },
+    {
+      "path": ".assessment-cache/intake--gg54zKeKjw/full-indexed-transcript.txt",
+      "format": "text",
+      "value": "0\t800\t4880\tWell, today we're debating the Kalam\n1\t2800\t7880\tCosmological Argument in the second of\n2\t4880\t9960\ttwo philosophical deep dive shows on\n3\t7880\t11680\tcosmological arguments. We're debating\n4\t9960\t13640\twhat has effectively become one of the\n5\t11680\t16600\tmost popular arguments in Christian\n6\t13640\t18840\tapologetics in recent years. The Kalam\n7\t16600\t20600\tCosmological Argument posits that\n8\t18840\t23440\teverything that begins to exist has a\n9\t20600\t25600\tcause. The universe began to exist. The\n10\t23440\t27720\tuniverse has a cause and that cause is\n11\t25600\t29400\tGod. Well, we'll be diving a lot deeper\n12\t27720\t31320\tinto those premises and seeing how my\n13\t29400\t32880\tguest actually formulate them in the\n14\t31320\t34000\tcourse of today's show. But, this is an\n15\t32880\t36200\targument that was actually first\n16\t34000\t37320\tdeveloped by medieval Islamic scholars\n17\t36200\t39520\tand it's enjoyed something of a\n18\t37320\t40800\trenaissance in recent years thanks to\n19\t39520\t42960\tleading Christian philosopher William\n20\t40800\t45680\tLane Craig who's combined it with modern\n21\t42960\t47760\tBig Bang Theory positing a beginning of\n22\t45680\t49680\tthe universe and often uses it as part\n23\t47760\t51920\tof his cumulative case for God's\n24\t49680\t53760\texistence in numerous debates. In fact,\n25\t51920\t56320\tI've hosted one or two of those debates\n26\t53760\t57720\tmyself and he's used it there. Um, the\n27\t56320\t59480\targument has of course received a lot of\n28\t57720\t61240\tcoverage from both skeptics and\n29\t59480\t63360\tChristians over the years. Among those\n30\t61240\t65080\tskeptics is Stephen Woodford who joins\n31\t63360\t66840\tme on the show today. He's\n32\t65080\t68960\tan atheist who has a YouTube channel\n33\t66840\t71280\tcalled Rationality Rules aiming to\n34\t68960\t73080\tdebunk many apologetic and philosophical\n35\t71280\t74840\targuments for Christianity. Indeed, last\n36\t73080\t77320\tyear he published a video called the\n37\t74840\t78880\tKalam Cosmological Argument Debunked.\n38\t77320\t80720\tSo, we'll be hearing what he has to say\n39\t78880\t82120\tabout this particular argument and\n40\t80720\t84240\topposite Stephen today is Christian\n41\t82120\t86680\tguest Blake Giunta whose Belief Map\n42\t84240\t89560\twebsite is an apologetics tool for\n43\t86680\t91600\tnavigating the key questions, evidence,\n44\t89560\t93320\tand objections around Christianity. He's\n45\t91600\t96440\tgoing to be defending the Kalam\n46\t93320\t98480\tCosmological Argument on the show today.\n47\t96440\t100480\tAnd in a way we we began this last week\n48\t98480\t102200\twith the the Cosmological Argument made\n49\t100480\t104400\tfamous by Leibniz, the argument from\n50\t102200\t106560\tcontingency, why there is something\n51\t104400\t107760\trather than nothing.\n52\t106560\t109920\tBut, this time asking whether the\n53\t107760\t111840\tuniverse began to exist and if so,\n54\t109920\t113880\twhether that points to a cause beyond\n55\t111840\t115640\titself, namely God. I'm looking forward\n56\t113880\t117800\tto this, the second of two of these\n57\t115640\t120320\tphilosophical shows and uh introduce my\n58\t117800\t122120\tguest for the program today. Uh on the\n59\t120320\t123840\tshow for the first time, um Stephen,\n60\t122120\t125720\twelcome to the program. Uh thank you\n61\t123840\t127240\tvery much for having me, Justin. It's a\n62\t125720\t127400\tpleasure to be here. I really appreciate\n63\t127240\t129320\tit.\n64\t127400\t130600\tNo, I appreciate you coming in, and uh\n65\t129320\t132840\tI've been able to watch some of your\n66\t130600\t134920\tvideos on YouTube, and as I say, last\n67\t132840\t136640\tweek, someone you also know, Alex\n68\t134920\t139040\tO'Connor, was with us, the the Cosmic\n69\t136640\t140440\tSkeptic. And your your channel, like\n70\t139040\t142200\this, seems to have been enjoying a lot\n71\t140440\t143840\tof popularity in the last year or so. I\n72\t142200\t146440\tthink you've gone from a handful of\n73\t143840\t146840\tsubscribers to over 100,000 in in just a\n74\t146440\t148360\tyear.\n75\t146840\t149080\tYeah, I've been following in his\n76\t148360\t149480\tfootsteps.\n77\t149080\t151520\tIndeed.\n78\t149480\t153200\tUh largely thanks to the help of Hemant\n79\t151520\t154120\tMehta to begin with, who I know you've\n80\t153200\t155240\ttalked to\n81\t154120\t157800\tbefore.\n82\t155240\t159840\tUm so, yeah, just it seems to be a cry\n83\t157800\t161520\tout for it. So, Hemant has been posting\n84\t159840\t163200\tsome of your stuff on his blog, the\n85\t161520\t165160\tFriendly Atheist blog, and so on. Yeah,\n86\t163200\t166760\tfor sure. He gave me the initial boost.\n87\t165160\t168440\tI ended up with a couple of thousand\n88\t166760\t171240\tsubscribers, and then YouTube's\n89\t168440\t171480\talgorithm then basically pays attention\n90\t171240\t173400\tto\n91\t171480\t174600\tI see. It's all about the algorithms,\n92\t173400\t176240\tisn't it?\n93\t174600\t177840\tAs I'm experiencing as we try to grow\n94\t176240\t178520\tour own YouTube channel.\n95\t177840\t180519\tUm\n96\t178520\t182400\tbut yeah, it's a fascinating, and I\n97\t180519\t184080\tthink you're a great example of someone\n98\t182400\t186880\twho, I'm assuming, doesn't necessarily\n99\t184080\t188320\thave any formal philosophical training,\n100\t186880\t189840\tbut who's kind of putting it out there\n101\t188320\t191760\tin a kind of the public forum in a kind\n102\t189840\t194080\tof accessible way, essentially.\n103\t191760\t195640\tSo, I studied in university advertising,\n104\t194080\t197160\tbut I managed to push it as far as I\n105\t195640\t199800\tcould into philosophy, to the point that\n106\t197160\t201320\tphilosophers were marking my stuff. My\n107\t199800\t201480\tdissertation was in philosophy, as well.\n108\t201320\t202959\tSo,\n109\t201480\t203840\tAh, there you go. but yeah. There you\n110\t202959\t205200\tgo. Yeah, I\n111\t203840\t206640\toften find that's the way people start\n112\t205200\t207560\toff in something like medicine or\n113\t206640\t211320\tsomething and end up becoming\n114\t207560\t212959\tphilosophers. Um I mean, um speaking of\n115\t211320\t215680\tthe person we had on last week in in in\n116\t212959\t217480\tyour chair, as it were, Alex, the Cosmic\n117\t215680\t219080\tSkeptic. Um\n118\t217480\t220440\tyou've done stuff together, haven't you?\n119\t219080\t221959\tI know you've had one of cuz you have\n120\t220440\t223000\tdisagreements yourselves about certain\n121\t221959\t224280\taspects of things like\n122\t223000\t226239\tYeah, we we tend to agree on pretty much\n123\t224280\t228560\teverything, including the fact that we\n124\t226239\t229519\tdon't have free will and big big topics,\n125\t228560\t231600\twhich I'm sure aren't going to be\n126\t229519\t232960\trelevant to today's discussion.\n127\t231600\t235400\tUm but the only thing we seem to\n128\t232960\t237360\tdisagree on is whether or not morality\n129\t235400\t239040\tis objective. I think it is, but\n130\t237360\t240960\tYou sort of take a Sam Harris line on\n131\t239040\t243800\tthat. Essentially, I think Sam Harris\n132\t240960\t245120\tfails in a few areas, but I Yeah, it's\n133\t243800\t247400\tthat's the only disagreement we have.\n134\t245120\t248680\tBut Alex is a incredibly talented young\n135\t247400\t249880\tman, and\n136\t248680\t251000\tif he thinks I'm wrong, I need to pay\n137\t249880\t252000\tattention.\n138\t251000\t253400\tUm, well, I think you've been learning\n139\t252000\t254520\tfrom each other by the sounds of it. And\n140\t253400\t256239\tand um,\n141\t254520\t259000\tin a sense, you you are both what I\n142\t256239\t260519\twould see as as the good end, if you\n143\t259000\t262360\tlike, the the the the respectable end,\n144\t260519\t264720\tlet's say, of the the atheist YouTube\n145\t262360\t266640\tsort of arena, because not everything is\n146\t264720\t269000\tgreat quality, let's let's let let's\n147\t266640\t270640\tadmit. But but I'm glad to see both of\n148\t269000\t271640\tyou kind of taking arguments seriously,\n149\t270640\t273240\ttrying to engage Yeah, I was going to\n150\t271640\t275280\tsay on that note that a lot of what you\n151\t273240\t277520\tsee on YouTube is derogatory towards\n152\t275280\t279040\tChristianity, towards people, and\n153\t277520\t281160\tthe approach that I take, and I think\n154\t279040\t282280\tAlex does it even better than I, is that\n155\t281160\t283760\tat the end of the day, these are people\n156\t282280\t285200\tyou're speaking to, and whether or not\n157\t283760\t286360\tyou think the argument is stupid, or\n158\t285200\t288120\twhether or not it you think people\n159\t286360\t290520\thaven't thought of thought it through,\n160\t288120\t292760\tthe answer is not to be nasty. You need\n161\t290520\t294320\tto say, \"Listen, here's the facts, and\n162\t292760\t295560\there's the sensitivity to your state of\n163\t294320\t297560\tmind.\" And if you're going to make any\n164\t295560\t299000\timpact at all, that's how you make it. A\n165\t297560\t300480\tlot of people don't respond to just\n166\t299000\t302040\tyou're wrong, and that's just It's not\n167\t300480\t303560\tnot a way not a way to go. I appreciate\n168\t302040\t306240\tthe way you you try to undertake the\n169\t303560\t307240\tdiscussion. Um, and um, it's not just\n170\t306240\t308800\tatheists though that you're friends\n171\t307240\t310760\twith. I know that you the the kind of\n172\t308800\t312960\tconnection for you coming to here was\n173\t310760\t315480\tthrough um, someone a pastor that you're\n174\t312960\t317120\tfriends with. Um, so, have you had these\n175\t315480\t318560\tkinds of conversations not just over\n176\t317120\t320200\tYouTube, but but in person with\n177\t318560\t321960\tYes, that's my friend Jim. He's my\n178\t320200\t323800\tping-pong buddy, and he's slowly but\n179\t321960\t325120\tsurely getting better than me, which I\n180\t323800\t327160\tput down to his praying.\n181\t325120\t328280\the Is he slowly and surely converting\n182\t327160\t329800\tyou, or is it going in the opposite\n183\t328280\t331640\tdirection? Not really. I'm I'm\n184\t329800\t333360\tinterested in the arguments for God,\n185\t331640\t336400\twhich is something we're doing today.\n186\t333360\t338520\tBut But Jim's more of um, he comes at it\n187\t336400\t339960\tmore from an emotional\n188\t338520\t341960\taspect. I hope he doesn't mind me saying\n189\t339960\t344080\tthat. And this is why he reached out to\n190\t341960\t346600\tyou and to others. He says, \"This guy\n191\t344080\t347440\twants to be converted, essentially.\n192\t346600\t349160\tCould you show him the\n193\t347440\t351000\tDo Do you I mean that's an interesting\n194\t349160\t352920\tway of putting it. I mean\n195\t351000\t354160\twould you say that you are genuinely\n196\t352920\t356640\topen to\n197\t354160\t358880\tbelieving in Christianity? I'm I'm I\n198\t356640\t360880\twant to know the truth and I would go\n199\t358880\t363000\twhere the truth takes me. What I'm very\n200\t360880\t366400\tsensitive of is that we're a pattern\n201\t363000\t368120\tseeking evolved me evolved ape and we\n202\t366400\t369040\tsee things when they're not there and we\n203\t368120\t370440\tknow this is true and I'm sure\n204\t369040\t372840\tChristians would admit this is true when\n205\t370440\t374240\tit comes to confirmation bias and seeing\n206\t372840\t376240\tthings in other religions that are\n207\t374240\t378520\tmutually exclusive with their own. I\n208\t376240\t380960\tjust do my best to understand the\n209\t378520\t382720\tsubstrate of epistemology and be\n210\t380960\t385000\thonestly true to myself when I'm asking\n211\t382720\t387240\tquestions not that fits what I want to\n212\t385000\t388520\tbe true. Like I'd love for example for\n213\t387240\t390800\tthere to be a heaven Mhm.\n214\t388520\t393000\twhere I can exist afterwards and see\n215\t390800\t395160\tloved ones. The problem is is that my\n216\t393000\t396520\twanting that there's no truth on whether\n217\t395160\t398360\tor not it's true and I I know I know\n218\t396520\t399919\tthat you appreciate that as well but\n219\t398360\t401600\tthat's just the way I approach it.\n220\t399919\t403600\tYeah. Well, um I'm looking forward to\n221\t401600\t405040\tgetting into um another deep\n222\t403600\t406320\tphilosophical issue the cosmological\n223\t405040\t408680\tcosmological argument which you've given\n224\t406320\t409960\ta brief treatment on on your channel but\n225\t408680\t411760\twe'll obviously give a little bit more\n226\t409960\t413960\ttime to today in the form of this\n227\t411760\t416960\tdialogue with our other guest at Blake\n228\t413960\t418320\tGiunta from the Belief Map website. He I\n229\t416960\t419760\tthink you were on\n230\t418320\t421480\tbeginning of last year with Justin\n231\t419760\t423400\tSchieber if memory serves Blake talking\n232\t421480\t425160\tabout the hiddenness of God another\n233\t423400\t426480\tphilosophical issue.\n234\t425160\t428440\tUm tell us what you've been up to in the\n235\t426480\t429919\tmeantime. Um\n236\t428440\t431880\tand and just remind us as well what\n237\t429919\t433480\tBelief Map is all about.\n238\t431880\t436840\tYeah. Well, what I've been up to I\n239\t433480\t438200\tactually had a debate two days ago with\n240\t436840\t439680\tatheist\n241\t438200\t442200\tand also YouTube personality Matt\n242\t439680\t444480\tDillahunty. So that came out of nowhere.\n243\t442200\t446640\tHe was scheduled to debate an apologist\n244\t444480\t447760\tnamed John Mark Reynolds and and he\n245\t446640\t449440\tapparently\n246\t447760\t451120\tdouble booked and so\n247\t449440\t453080\tI got pulled in last second and and that\n248\t451120\t453960\twas fun. So that's one thing I I've been\n249\t453080\t456000\tup to recently.\n250\t453960\t458880\tWow. Um\n251\t456000\t460520\tAnd yeah, Belief Map.org you you want me\n252\t458880\t461800\tto say a little bit about what that is?\n253\t460520\t463760\tYeah and tell us what's been going on\n254\t461800\t466120\twith beliefmap.org.\n255\t463760\t467480\tOh, man, all all kinds of stuff. Uh\n256\t466120\t470840\tso, I mean, for those who haven't\n257\t467480\t473160\tvisited before, beliefmap.org is kind of\n258\t470840\t475680\tan apologetics flowchart on steroids, is\n259\t473160\t477160\thow I like to describe it. So, um if you\n260\t475680\t479040\tgo there, uh there's what's called a\n261\t477160\t480680\tmega menu on the left, and it's\n262\t479040\t482680\tbasically got four green speech bubbles\n263\t480680\t484800\tyou can choose from, which represent\n264\t482680\t487240\tfour different conversation starters.\n265\t484800\t489880\tSo, like, uh one conversation is does\n266\t487240\t491560\tGod exist? And sure enough, today we're\n267\t489880\t493040\ttalking about one evidence for God's\n268\t491560\t495240\texistence, namely that the universe\n269\t493040\t497040\tbegan to exist. Um and we're going to\n270\t495240\t499120\tsee that this is relevant because it\n271\t497040\t500360\targuably suggests that it had a god-like\n272\t499120\t502160\tcause.\n273\t500360\t503960\tSo, anyways, um I'll be using beliefmap\n274\t502160\t505840\ttoday, and I'll I'll just click on the\n275\t503960\t508360\tGod ex- exist speech bubble here, and\n276\t505840\t510720\tit's going to procedurally generate the\n277\t508360\t512800\tevidences and counter-evidences for that\n278\t510720\t516400\tclaim. Green is the Christian, red is\n279\t512800\t518760\talways the non-Christian. Um and so, uh\n280\t516400\t520200\tthis is uh going to have just the\n281\t518760\t522440\tevidence that I need that the universe\n282\t520200\t524480\tbegan to exist. And and if I click it,\n283\t522440\t526320\tthat's It's it's it's a very innovative\n284\t524480\t527920\tsystem, um and I've used it myself, and\n285\t526320\t529360\tand it is very kind of logical,\n286\t527920\t531280\tprogressive, you know, it'll take you in\n287\t529360\t533200\tthe directions that that a conversation\n288\t531280\t535240\tmight naturally progress if you were in\n289\t533200\t536560\tin discussion. So, um\n290\t535240\t539400\tand and\n291\t536560\t540920\tin that sense, to to what extent do you,\n292\t539400\t543000\tand I'll ask this question of of my\n293\t540920\t545360\tguest last week as well, believe, Blake,\n294\t543000\t547920\tthat these kinds of evidences, um\n295\t545360\t550839\tphilosophical arguments, and so on, um\n296\t547920\t552520\tare, if you like, important in bringing\n297\t550839\t554680\tpeople to faith. I mean,\n298\t552520\t556440\ta lot of people sort of when it comes to\n299\t554680\t558160\tsort of some of the the higher, more\n300\t556440\t559320\tesoteric philosophical arguments for\n301\t558160\t561040\tGod, think,\n302\t559320\t563000\tare we really making any difference by\n303\t561040\t564280\tkind of having these discussions and\n304\t563000\t565680\tdebates and arguments about this? Is\n305\t564280\t567800\tthis really the way in which people come\n306\t565680\t569440\tto believe in in Christianity? What's\n307\t567800\t570839\tyour view on that, Blake?\n308\t569440\t572400\tYeah, I mean, I think everybody is\n309\t570839\t575120\tdifferent. Everybody needs something\n310\t572400\t578200\tdifferent. Uh but certainly, in early\n311\t575120\t579960\tChristianity, the modus operandi was uh\n312\t578200\t581200\tfrankly apologetics. If you go through\n313\t579960\t583240\tthe book of Acts, you're going to see\n314\t581200\t584920\tthat that's what Paul and these early\n315\t583240\t588120\tChristians did. They went in and they\n316\t584920\t589560\tlovingly debated out the issues. Um\n317\t588120\t591440\tthere actually wasn't a lot and\n318\t589560\t593240\thistorically speaking of this making\n319\t591440\t594360\tfriends and very slowly introducing the\n320\t593240\t595680\tidea,\n321\t594360\t597200\tum they were very interested in the\n322\t595680\t599280\ttruth and then they engaged in those\n323\t597200\t601320\timportant discussions and they reasoned\n324\t599280\t603120\tconstantly along the way. Uh so I think\n325\t601320\t605560\tit's a very important thing and if you\n326\t603120\t606800\tdon't tend to the uh intellectual\n327\t605560\t609840\tculture,\n328\t606800\t611320\tum then you'll reach um a situation\n329\t609840\t612960\twhere the culture isn't even going to\n330\t611320\t614760\ttake seriously your claims. So I think\n331\t612960\t616720\tapologetics is really important, very\n332\t614760\t617920\timportant. Thank you so much for being\n333\t616720\t619200\ton the program with me today. I'm\n334\t617920\t621480\tlooking forward to our discussion. We'll\n335\t619200\t623200\ttry as we did last week,\n336\t621480\t625160\tmaybe with a bit of limited success last\n337\t623200\t627680\tweek to to keep it fairly, if you like,\n338\t625160\t630080\tgrounded in uh and accessible for the\n339\t627680\t631920\tlayperson. I think the good thing is\n340\t630080\t634280\tthat whereas last week's is inevitably\n341\t631920\t635920\tquite a conceptual abstract argument,\n342\t634280\t637080\tthe argument from contingency, I think\n343\t635920\t638320\tthere's something about the Kalam\n344\t637080\t639720\tcosmological argument because it's\n345\t638320\t641440\ttalking about the universe coming to\n346\t639720\t643480\texistence and we can sort of imagine\n347\t641440\t645440\tthat in the Big Bang that tends to grab\n348\t643480\t647240\tpeople. It's a bit more of a sort of uh\n349\t645440\t648839\tsomething I think that's probably why\n350\t647240\t651080\tit's become quite popular as well. It it\n351\t648839\t652760\tkind of it sparks the imagination to\n352\t651080\t654920\tsome extent. Um and what we're going to\n353\t652760\t656520\tdo in a short moment is actually hear um\n354\t654920\t657800\thow William Lane Craig himself often\n355\t656520\t659760\tpresents the argument through an\n356\t657800\t661760\tanimated video that his organization,\n357\t659760\t663400\tReasonable Faith, put out a few years\n358\t661760\t665520\tago on their YouTube channel. It's all\n359\t663400\t667560\tabout YouTube these days, isn't it?\n360\t665520\t669480\tRadio is still good, but YouTube is is\n361\t667560\t671520\tdefinitely the big the big place to be\n362\t669480\t673160\tas well. Um so uh we're we're going to\n363\t671520\t674480\tgo to that in a moment. Just uh to say\n364\t673160\t676240\tbefore we get to that, if you're\n365\t674480\t678080\tlistening and you'd like your say on\n366\t676240\t681400\ttoday's subject, as ever, you can email\n367\t678080\t681400\tin unbelievable@premier.org.uk\n368\t681440\t684360\tand I'll try and read out as many\n369\t682680\t686520\tresponses to today's show in a future\n370\t684360\t689040\teditions of the program as I can. You\n371\t686520\t691440\tcan also tweet me @unbelievablejb\n372\t689040\t693200\tor facebook.com/unbelievablejb\n373\t691440\t694880\tfor the Facebook page. All of those\n374\t693200\t696680\tlinks and of course links to my guests\n375\t694880\t698840\tas well. Blake Giunta with Belief Map\n376\t696680\t700960\tand Stephen Woodford with Rationality\n377\t698840\t703960\tRules available from today's show at\n378\t700960\t703960\tpremierchristianradio.com/unbelievable.\n379\t705600\t709360\tSo why don't we as we get into our\n380\t707240\t712040\tsubject today on the Kalam cosmological\n381\t709360\t713480\targument we're debating whether the fact\n382\t712040\t714880\tof the universe coming into existence,\n383\t713480\t717240\tif indeed it did,\n384\t714880\t719400\tis evidence for God. Let's hear how this\n385\t717240\t721680\tis often put by the probably the the\n386\t719400\t723600\tmost prominent advocate of this argument\n387\t721680\t725960\ttoday, William Lane Craig, in an\n388\t723600\t728800\tanimated video available from Dr. Craig\n389\t725960\t732960\tvideos on YouTube that is simply called\n390\t728800\t732960\tthe Kalam cosmological argument.\n391\t745960\t750960\tDoes God exist?\n392\t748360\t753920\tOr is the material universe all that is\n393\t750960\t755600\tor ever was or ever will be?\n394\t753920\t758440\tOne approach to answering this question\n395\t755600\t761520\tis the cosmological argument. It goes\n396\t758440\t762839\tlike this. Whatever begins to exist has\n397\t761520\t766080\ta cause.\n398\t762839\t769360\tThe universe began to exist. Therefore,\n399\t766080\t771720\tthe universe has a cause.\n400\t769360\t773280\tIs the first premise true?\n401\t771720\t775120\tLet's consider.\n402\t773280\t777760\tBelieving that something can pop into\n403\t775120\t780320\texistence without a cause is more of a\n404\t777760\t782480\tstretch than believing in magic.\n405\t780320\t783839\tAt least with magic you've got a hat and\n406\t782480\t785440\ta magician.\n407\t783839\t787800\tAnd if something can come into being\n408\t785440\t790480\tfrom nothing, then why don't we see this\n409\t787800\t793720\thappening all the time?\n410\t790480\t796480\tNo. Everyday experience and scientific\n411\t793720\t799360\tevidence confirm our first premise. If\n412\t796480\t802040\tsomething begins to exist, it must have\n413\t799360\t802040\ta cause.\n414\t802120\t807600\tBut what about our second premise?\n415\t805360\t810200\tDid the universe begin?\n416\t807600\t811880\tOr has it always existed?\n417\t810200\t814880\tAtheists have typically said that the\n418\t811880\t817320\tuniverse has been here forever.\n419\t814880\t818840\tThe universe is just there, and that's\n420\t817320\t820600\tall.\n421\t818840\t823600\tFirst, let's consider the second law of\n422\t820600\t823600\tthermodynamics.\n423\t823720\t828160\tIt tells us the universe is slowly\n424\t825720\t831480\trunning out of usable energy.\n425\t828160\t831480\tAnd that's the point.\n426\t831680\t835600\tIf the universe had been here forever,\n427\t833920\t837360\tit would have run out of usable energy\n428\t835600\t839360\tby now.\n429\t837360\t841800\tThe second law points us to a universe\n430\t839360\t843840\tthat has a definite beginning.\n431\t841800\t846880\tThis is further confirmed by a series of\n432\t843840\t849240\tremarkable scientific discoveries. In\n433\t846880\t851480\t1915, Albert Einstein presented his\n434\t849240\t853840\tgeneral theory of relativity. This\n435\t851480\t856160\tallowed us, for the first time, to talk\n436\t853840\t857600\tmeaningfully about the past history of\n437\t856160\t859880\tthe universe.\n438\t857600\t862120\tNext, Alexander Friedmann and Georges\n439\t859880\t864400\tLemaître, each working with Einstein's\n440\t862120\t865960\tequations, predicted that the universe\n441\t864400\t868840\tis expanding.\n442\t865960\t871760\tThen in 1929, Edwin Hubble measured the\n443\t868840\t874280\tredshift in light from distant galaxies.\n444\t871760\t876839\tThis empirical evidence confirmed not\n445\t874280\t878920\tonly that the universe is expanding, but\n446\t876839\t881560\tthat it sprang into being from a single\n447\t878920\t884280\tpoint in the finite past.\n448\t881560\t886760\tIt was a monumental discovery, almost\n449\t884280\t889400\tbeyond comprehension.\n450\t886760\t891880\tHowever, not everyone is fond of a\n451\t889400\t893920\tfinite universe. So, it wasn't long\n452\t891880\t897080\tbefore alternative models popped into\n453\t893920\t900040\texistence. But one by one, these models\n454\t897080\t901760\tfailed to stand the test of time.\n455\t900040\t904480\tMore recently, three leading\n456\t901760\t907040\tcosmologists, Arvind Borde, Alan Guth,\n457\t904480\t908760\tand Alexander Vilenkin, proved that any\n458\t907040\t911280\tuniverse which has on average been\n459\t908760\t914080\texpanding throughout its history cannot\n460\t911280\t916200\tbe eternal in the past, but must have an\n461\t914080\t918680\tabsolute beginning.\n462\t916200\t920320\tThis even applies to the multiverse, if\n463\t918680\t922880\tthere is such a thing.\n464\t920320\t925840\tThis means that scientists can no longer\n465\t922880\t928200\thide behind a past eternal universe.\n466\t925840\t930800\tThere is no escape. They have to face\n467\t928200\t932640\tthe problem of a cosmic beginning.\n468\t930800\t935920\tAny adequate model must have a\n469\t932640\t937880\tbeginning, just like the standard model.\n470\t935920\t940280\tIt's quite plausible then that both\n471\t937880\t943240\tpremises of the argument are true. This\n472\t940280\t945760\tmeans that the conclusion is also true.\n473\t943240\t947360\tThe universe has a cause.\n474\t945760\t950040\tAnd since the universe can't cause\n475\t947360\t952320\titself, its cause must be beyond the\n476\t950040\t954920\tspace-time universe.\n477\t952320\t958560\tIt must be spaceless, timeless,\n478\t954920\t961160\timmaterial, uncaused, and unimaginably\n479\t958560\t963680\tpowerful. Much like\n480\t961160\t963680\tGod.\n481\t965840\t970560\tThe cosmological argument shows that in\n482\t967800\t974720\tfact, it is quite reasonable to believe\n483\t970560\t974720\tthat God does exist.\n484\t979960\t984360\tThere you go, the Kalam cosmological\n485\t981600\t987560\targument as represented in a short video\n486\t984360\t989200\tfrom Reasonable Faith on YouTube. Um and\n487\t987560\t991280\tuh what I want to make sure though is\n488\t989200\t993720\tthat uh having had that sort of helpful\n489\t991280\t995400\tsummary uh in in those particular words\n490\t993720\t997680\tof the argument that we hear from you,\n491\t995400\t999520\tBlake, as well, what you actually make\n492\t997680\t1001080\tyourself where how you conceive the\n493\t999520\t1002760\targument and obviously we want to hear\n494\t1001080\t1004240\tthe objections that we're going to be\n495\t1002760\t1006839\thearing from Stephen in the course of\n496\t1004240\t1009520\tthe program. Um so probably good good\n497\t1006839\t1011760\tmoment to lay out um just uh if you can\n498\t1009520\t1013960\treasonably briefly, Blake, um where you\n499\t1011760\t1015680\tstand on this argument um uh whether you\n500\t1013960\t1017800\tkind of agree more or less with the way\n501\t1015680\t1019240\tit's presented in that piece I played or\n502\t1017800\t1020839\tor whether you'd have any differences to\n503\t1019240\t1022560\tsay in in the way that you would present\n504\t1020839\t1024600\tit.\n505\t1022560\t1026199\tI think that for pretty much any\n506\t1024600\t1029640\targument you can represent it\n507\t1026199\t1031160\tdeductively or inductively. Uh and so I\n508\t1029640\t1033400\tmean that deductive form is great cuz\n509\t1031160\t1035040\tyou can really understand um how the\n510\t1033400\t1036680\tevidence is working pretty quickly. So\n511\t1035040\t1038319\tI'm I'm perfectly fine with starting\n512\t1036680\t1040800\tthat way, for sure.\n513\t1038319\t1042439\tSo, when it comes then to to this this\n514\t1040800\t1044880\targument, is it is it reasonably simple\n515\t1042439\t1046920\tone? The idea that you know, anything\n516\t1044880\t1050720\tthat begins to exist has a cause. That's\n517\t1046920\t1052160\tthe first premise normally as as stated.\n518\t1050720\t1053680\tDo you want to talk to that to the that\n519\t1052160\t1055760\tthe first and second premise and and why\n520\t1053680\t1057640\tyou you find that the conclusion that\n521\t1055760\t1059000\tthat God exists it makes sense on the\n522\t1057640\t1061600\tback of that?\n523\t1059000\t1063520\tUh yeah, so I\n524\t1061600\t1066520\tthe video covered a few of those\n525\t1063520\t1069800\treasons. I I would add one more,\n526\t1066520\t1072960\tI suppose, and and that's this is if you\n527\t1069800\t1074520\twant to question the causal principle,\n528\t1072960\t1076120\tessentially that whatever begins to\n529\t1074520\t1078320\texist has a cause, then you end up\n530\t1076120\t1081520\trunning into uh what gets called in\n531\t1078320\t1083400\tphilosophy uh philosophical skepticism\n532\t1081520\t1085640\tor an egocentric predicament. And so,\n533\t1083400\t1087120\tthese are the situations kind of like\n534\t1085640\t1088560\tyou know, how do you know you're not in\n535\t1087120\t1091240\tthe matrix?\n536\t1088560\t1094520\tUm and and when your philosophy runs\n537\t1091240\t1097120\tinto additional of these that it wasn't\n538\t1094520\t1098320\trequired, that's a problem. And well,\n539\t1097120\t1100280\thow does that relate to the causal\n540\t1098320\t1103280\tprinciple? Well, if you question the\n541\t1100280\t1106040\tcausal principle, then suddenly you you\n542\t1103280\t1107240\tyou face this challenge that perhaps\n543\t1106040\t1109400\tyour\n544\t1107240\t1111200\tphenomenological state right now, your\n545\t1109400\t1113200\tmental state or your brain state, if you\n546\t1111200\t1115400\twant to be really physicalist about it,\n547\t1113200\t1116720\tum just occurred for no reason\n548\t1115400\t1118920\twhatsoever.\n549\t1116720\t1122040\tUh and of course, this is a a really bad\n550\t1118920\t1123720\tsituation to be in and because you're\n551\t1122040\t1124920\tsaying that there's no cause whatsoever,\n552\t1123720\t1125880\tyou're essentially saying that there's\n553\t1124920\t1126600\tno\n554\t1125880\t1128520\tum\n555\t1126600\t1130320\tlaws behind it or objective\n556\t1128520\t1131920\tprobabilities behind it. You can't even\n557\t1130320\t1133600\tsay it's improbable that you're in this\n558\t1131920\t1135320\tsituation. So, this is an argument from\n559\t1133600\t1138520\tCoons and Alexander Pruss that I think\n560\t1135320\t1141000\tis really um effective. Um as for why\n561\t1138520\t1142560\tit's evidence for God, just very\n562\t1141000\t1144440\tbriefly, I mean, if space, time, and\n563\t1142560\t1146920\tmatter began to exist, then the cause of\n564\t1144440\t1148240\tthose things obviously can't depend\n565\t1146920\t1150240\ton those three things. That's going to\n566\t1148240\t1152240\trequire self-causation.\n567\t1150240\t1154840\tSo, the cause is spaceless, timeless,\n568\t1152240\t1158080\tand immaterial, and moreover, it's going\n569\t1154840\t1160440\tto have both the ability and disposition\n570\t1158080\t1161280\tto cause space-time and matter to exist.\n571\t1160440\t1162600\tAnd\n572\t1161280\t1165520\tkind of like the video alluded to, this\n573\t1162600\t1168560\tsounds very suspiciously like God and\n574\t1165520\t1170720\tfunctions as a powerfully fulfilled\n575\t1168560\t1173560\ttheistic prediction. And if you contrast\n576\t1170720\t1175800\tthat with atheism, it's uniquely awkward\n577\t1173560\t1178080\tfor them, very surprising development.\n578\t1175800\t1180440\tOkay. Um well,\n579\t1178080\t1182360\tlet's let's pass the baton at this point\n580\t1180440\t1183840\tto to Stephen. Um I don't know where you\n581\t1182360\t1185360\twant to begin, Stephen. I'll just allow\n582\t1183840\t1187480\tyou really to to decide where you want\n583\t1185360\t1188720\tto to begin in terms of your critique of\n584\t1187480\t1190800\tthe Kalam cosmological\n585\t1188720\t1192120\tI I almost have paralysis analysis in\n586\t1190800\t1194720\tthe sense where I don't know where to\n587\t1192120\t1196480\tstart. Um I'll start with complimenting\n588\t1194720\t1197760\tthe Kalam cosmological argument by\n589\t1196480\t1199160\tsaying that\n590\t1197760\t1201760\tI think, as you were saying, one of the\n591\t1199160\t1203440\treasons it's so popular is it's simple.\n592\t1201760\t1205040\tIt's premise one, whatever begins to\n593\t1203440\t1206840\texist has a cause. Premise two, the\n594\t1205040\t1208760\tuniverse began to exist. Conclusion,\n595\t1206840\t1210080\ttherefore the universe had a cause.\n596\t1208760\t1211600\tOne of the other reasons I think I think\n597\t1210080\t1213360\tit's so popular is that it doesn't bite\n598\t1211600\t1214560\toff more than it can chew cuz it's only\n599\t1213360\t1216320\ttrying to prove that there's a first\n600\t1214560\t1217760\tcause. It's not trying to prove that\n601\t1216320\t1219240\tthere's a god that cares about who you\n602\t1217760\t1221800\tsleep with and in what position. You\n603\t1219240\t1223920\tknow, you've heard all of that before.\n604\t1221800\t1225120\tUm my aim today is to\n605\t1223920\t1228480\tObviously, what William Lane Craig does\n606\t1225120\t1230600\tis is expand it to it cuz he adds, in a\n607\t1228480\t1232400\tsense, this sense of well, if this cause\n608\t1230600\t1234480\tis outside the universe, it's timeless,\n609\t1232400\t1235960\timmaterial, powerful, and so on.\n610\t1234480\t1237520\tWouldn't you consider those additions\n611\t1235960\t1239760\tthat he adds, which is where he starts\n612\t1237520\t1242520\tinvoking um fine-tuning, which is like\n613\t1239760\t1244560\tthe conversation that Alex had,\n614\t1242520\t1246720\tthat's an additional argument on top of\n615\t1244560\t1248520\tthe Kalam cosmological argument, even\n616\t1246720\t1249640\tthough Craig hasn't presented it as such\n617\t1248520\t1250520\tbefore.\n618\t1249640\t1252640\tUm\n619\t1250520\t1254720\tI I assume that you two would appreciate\n620\t1252640\t1257600\tthat that seems to be the case. Well, um\n621\t1254720\t1260200\twhat do you reckon, um Blake? It is it\n622\t1257600\t1261560\tis is it a stretch beyond simply saying\n623\t1260200\t1263680\tthere's a cause of the universe to say\n624\t1261560\t1264960\tthat cause has the characteristics of\n625\t1263680\t1267400\tGod? Um\n626\t1264960\t1269160\tobviously, um Stephen here thinks that\n627\t1267400\t1271000\tthat you've got to have extra arguments\n628\t1269160\t1273240\tin a sense beyond the Kalam cosmological\n629\t1271000\t1274800\targument to make to make that leap.\n630\t1273240\t1276280\tYeah, so, uh, kind of the way you\n631\t1274800\t1278000\trepresented the Kalam at the beginning,\n632\t1276280\t1279760\tJustin, is you added a fourth premise\n633\t1278000\t1281520\tthat basically takes you from if the\n634\t1279760\t1285200\tuniverse has a cause then the cause is\n635\t1281520\t1286960\tGod. But, uh, sort of the canonical\n636\t1285200\t1289000\tkernel version just ends with the\n637\t1286960\t1290520\tuniverse has a cause and then Craig\n638\t1289000\t1292120\tfollows that up with reasons to think\n639\t1290520\t1293600\tthat the cause is God. And so, the\n640\t1292120\t1296000\tquestion is, is this really an argument\n641\t1293600\t1299400\tfor God? Mhm. Uh, and I would say it is.\n642\t1296000\t1302360\tAnd and the way the reason that it is is\n643\t1299400\t1304960\tif you\n644\t1302360\t1306880\tget evidence for a proposition, I think\n645\t1304960\t1308840\tthat that's enough for, uh,\n646\t1306880\t1311320\tum, it to count as an argument. And if,\n647\t1308840\t1312120\tuh, you have reason to think that,\n648\t1311320\t1314120\tum,\n649\t1312120\t1316040\tthe universe having a cause is evidence\n650\t1314120\t1319840\tfor God, if it's more probable on the\n651\t1316040\t1322480\tGod hypothesis um, than on competitors,\n652\t1319840\t1324200\tthen it can be as considered as evidence\n653\t1322480\t1326000\tfor God over those competitors. So, in\n654\t1324200\t1328080\tthat sense, I think it's, uh, it is an\n655\t1326000\t1329760\targument for God. And and, you know, we\n656\t1328080\t1331000\tcan just, you know, skip past this and\n657\t1329760\t1332680\tsay, \"Well,\n658\t1331000\t1334400\tuh, you know, whenever people talk about\n659\t1332680\t1336040\tthis, they go ahead and give the reasons\n660\t1334400\t1337240\tto think it is God.\"\n661\t1336040\t1338640\tYeah.\n662\t1337240\t1340680\tStephen, yeah. Yes, I was just going to\n663\t1338640\t1343240\tsay that with that fourth premise of\n664\t1340680\t1344560\tsaying we call this God, a lot of people\n665\t1343240\t1346320\tThe problem with the word God is that\n666\t1344560\t1349040\tit's a label that's filled with\n667\t1346320\t1349800\tconnotations of a being that cares and,\n668\t1349040\t1351320\tum,\n669\t1349800\t1353320\tthat may be associated with certain\n670\t1351320\t1355040\tbooks, whatever it might be. Whereas, if\n671\t1353320\t1358840\tthe argument is just that if the fourth\n672\t1355040\t1360600\tpremise is that we just call this cause\n673\t1358840\t1363120\tof the universe God, that doesn't\n674\t1360600\t1364920\tlogically infer whatsoever. It's just\n675\t1363120\t1368720\tIt's It's essentially like new age\n676\t1364920\t1371480\tspirituality where they name energy God.\n677\t1368720\t1373720\tIt It's almost, um, disingenuous to do\n678\t1371480\t1375240\tso, but I understand that with\n679\t1373720\t1377400\tadditional arguments such as what\n680\t1375240\t1378800\tWilliam Lane Craig has added, that's\n681\t1377400\t1381720\twhere you can start arguing that it's\n682\t1378800\t1383600\tpersonal. I I this this idea though,\n683\t1381720\t1385680\tyour one of your main concerns as I\n684\t1383600\t1386960\tunderstand it with the Kalam argument is\n685\t1385680\t1389360\tsimply that\n686\t1386960\t1390760\tyes, it may if it's if it's valid, it\n687\t1389360\t1391960\tmay show that there is a cause, but it\n688\t1390760\t1393800\tdoesn't show that that cause is\n689\t1391960\t1395800\ttherefore God. It could be any other\n690\t1393800\t1397320\tcause potentially. Is that is that your\n691\t1395800\t1399280\tkind of Essentially. So, what I'd like\n692\t1397320\t1401160\tto do within this conversation is to\n693\t1399280\t1403400\tfirst show that um\n694\t1401160\t1404840\tthe premises are unsubstantiated despite\n695\t1403400\t1407160\twhat the video said and what Blake\n696\t1404840\t1408280\tthinks. And therefore, the argument is\n697\t1407160\t1409720\tflawed if you're trying to get a\n698\t1408280\t1413000\tconclusion from it. We don't have the\n699\t1409720\t1414320\tinformation required to be so um have\n700\t1413000\t1415720\tsuch a conviction on it.\n701\t1414320\t1417640\twhy don't we kind of park the the\n702\t1415720\t1419400\tquestion of is the cause God maybe for a\n703\t1417640\t1420920\tlittle bit later on in the conversation\n704\t1419400\t1422360\tand start with some of your concerns\n705\t1420920\t1426320\twith the premises themselves, if you\n706\t1422360\t1428920\tlike. Yes, I'm absolutely. So,\n707\t1426320\t1431360\tlet's start with premise one then.\n708\t1428920\t1432920\tUm that being, just to remind people,\n709\t1431360\t1435920\teverything that begins to exist has a\n710\t1432920\t1438640\tcause. Or as Blake has put it, if the\n711\t1435920\t1440600\tuniverse began to exist, it had a cause.\n712\t1438640\t1443600\tI'm wondering, Blake, what do you mean\n713\t1440600\t1446040\tby begins to exist?\n714\t1443600\t1450120\tBy begins to Let's define it this way. X\n715\t1446040\t1454400\tbegins to exist at time T if and only if\n716\t1450120\t1456160\tX exists at T and X has no temporally\n717\t1454400\t1457760\tprior existence. There are more careful\n718\t1456160\t1458280\tanalysis, but I think that's a a good\n719\t1457760\t1460920\tstart.\n720\t1458280\t1462120\tOkay. So, just to clarify here, clarify\n721\t1460920\t1465080\tthat. Yeah, go ahead. Has no temporally\n722\t1462120\t1466480\tprior existence. Mhm. Um but go ahead.\n723\t1465080\t1468480\tYeah, I I was just going to say, do do\n724\t1466480\t1469680\tclarify cuz you used obviously\n725\t1468480\t1471560\timmediately we're getting into some\n726\t1469680\t1472880\tterminology that that may leave people\n727\t1471560\t1473200\tfloundering a bit, but yeah, what what\n728\t1472880\t1474480\twhat\n729\t1473200\t1476160\tIf I could quickly add to that as well\n730\t1474480\t1477680\tby saying that the strength of the Kalam\n731\t1476160\t1480360\tcosmological argument that it is that\n732\t1477680\t1481880\tit's simple and then when you mire it in\n733\t1480360\t1484120\tum sophisticated language, which is\n734\t1481880\t1486160\tperfectly fine in academia, you suffer\n735\t1484120\t1488360\tthe risk of of making it lose its great\n736\t1486160\t1489920\tgreatest asset, which is its simplicity.\n737\t1488360\t1491840\tSo, it would be good if we can keep this\n738\t1489920\t1493400\tas colloquial as possible. Well, yeah,\n739\t1491840\t1494640\twe'll we'll aim to do that. But but what\n740\t1493400\t1496200\twhat are you trying to express with that\n741\t1494640\t1499320\tparticular formulation of of what we\n742\t1496200\t1500200\tmean by begins to exist there. Um Blake\n743\t1499320\t1501880\tWell\n744\t1500200\t1505080\tI mean I'm I'm essentially saying\n745\t1501880\t1507400\tsomething uh begins to exist if uh it\n746\t1505080\t1510680\texisted at a particular time\n747\t1507400\t1512880\tand it has no temporally prior existence\n748\t1510680\t1514840\tto that time. Mhm.\n749\t1512880\t1516760\tSo it doesn't exist before that time.\n750\t1514840\t1518840\tWould Would I be correct in thinking\n751\t1516760\t1521360\tthat you're describing creatio ex\n752\t1518840\t1522760\tnihilo, which is the term that's used in\n753\t1521360\t1524800\ttheology and philosophy, which just\n754\t1522760\t1526000\tmeans creation out of nothing?\n755\t1524800\t1528200\tIs Is that what you're essentially\n756\t1526000\t1530960\tsaying?\n757\t1528200\t1533080\tUm no, because\n758\t1530960\t1535040\tsomething can begin to exist even if\n759\t1533080\t1536920\teven if it's I mean again here we might\n760\t1535040\t1537760\thave to ask what you mean by nothing. So\n761\t1536920\t1539360\tfor example\n762\t1537760\t1541640\tMhm. Yeah. um\n763\t1539360\t1543800\twhen, you know, a baby comes into\n764\t1541640\t1546400\texistence, uh there's a sense in which\n765\t1543800\t1548000\tit's a brand new thing, but it's not\n766\t1546400\t1549160\tnecessarily creation out of nothing\n767\t1548000\t1551880\tdepending on how you're defining\n768\t1549160\t1553520\tnothing. Yeah. Yeah. But it's still a\n769\t1551880\t1554880\tbrand new It begins to exist.\n770\t1553520\t1556400\tYou You would You would speak of it as\n771\t1554880\t1558320\tbeginning to exist, but you acknowledge\n772\t1556400\t1560800\tthat obviously um it's it's actually\n773\t1558320\t1562160\tcome from other constituent parts uh to\n774\t1560800\t1564120\tcreate something\n775\t1562160\t1565720\tnew in that sense. Well, that's that's\n776\t1564120\t1567480\tthe point I'm essentially driving at.\n777\t1565720\t1569000\tAnd I've got a quote from Professor\n778\t1567480\t1570760\tPeter Millican, and that is that we've\n779\t1569000\t1572360\tall experienced change in the world and\n780\t1570760\t1574280\tnew things coming from old, such as when\n781\t1572360\t1576280\ta house is built or a plant grows from\n782\t1574280\t1578400\tseed. And as far as I can tell, such\n783\t1576280\t1580840\tchanges are indeed causally governed.\n784\t1578400\t1582640\tBut these creations were rearrangements\n785\t1580840\t1583560\tof already existing matter. You know, we\n786\t1582640\t1585760\thave like the first law of\n787\t1583560\t1588160\tthermodynamics and its relation to the\n788\t1585760\t1590120\tconservation and conservation of energy.\n789\t1588160\t1593200\tWe know that we can't create or destroy\n790\t1590120\t1596040\tthings. So it seems to me that every\n791\t1593200\t1597480\texample we have of something coming from\n792\t1596040\t1600040\tnothing, depending on how we define the\n793\t1597480\t1602000\tterms, is something coming from material\n794\t1600040\t1603560\tthat already existed.\n795\t1602000\t1604880\tAnd And so the We're We're going to have\n796\t1603560\t1606520\tto go to a break, but but where I want\n797\t1604880\t1608400\tto leave us just just to say that we can\n798\t1606520\t1609800\tthrow this back to uh to Blake in the\n799\t1608400\t1611160\tnext section is\n800\t1609800\t1612880\tas I understand it, your your main\n801\t1611160\t1613720\tconcern here is that\n802\t1612880\t1614840\tum\n803\t1613720\t1616560\twhen we talk of things beginning to\n804\t1614840\t1618680\texist, actually what we're really\n805\t1616560\t1620040\tusually using that to mean is things\n806\t1618680\t1621360\tmaterial that already exists being\n807\t1620040\t1624120\trearranged into something that we might\n808\t1621360\t1625880\tcall new. But, so the universe beginning\n809\t1624120\t1627840\tto exist is the only example we\n810\t1625880\t1629440\tpotentially have of anything genuinely\n811\t1627840\t1631640\tcoming to exist from nothing.\n812\t1629440\t1633400\tAnother way of putting it is that all we\n813\t1631640\t1634800\thave observed, all of the information\n814\t1633400\t1636960\tthat we have to plug into any kind of\n815\t1634800\t1639200\tprobabilistic argument whatsoever, has\n816\t1636960\t1641400\tbeen material rearranging to make other\n817\t1639200\t1642920\tmaterial. So, to assert that something\n818\t1641400\t1644960\tcomes from nothing is a far bigger\n819\t1642920\t1646800\tburden than our intuition would make us\n820\t1644960\t1648720\tfeel. Okay. We're going to go to a\n821\t1646800\t1650600\tbreak. We're doing another deep dive\n822\t1648720\t1652560\tepisode of Unbelievable today, looking\n823\t1650600\t1654480\tat a classic argument, a popular\n824\t1652560\t1656600\targument, the Kalam cosmological\n825\t1654480\t1658560\targument today, in the second of two\n826\t1656600\t1660440\tshows looking at these sorts of family\n827\t1658560\t1662280\tof philosophical arguments. My guests\n828\t1660440\t1664480\tare atheist Stephen Woodford and\n829\t1662280\t1666200\tChristian Blake Giunta, and I hope you\n830\t1664480\t1667800\tcan continue with us on the other side\n831\t1666200\t1669400\tof a short break.\n832\t1667800\t1670680\tGot a very uh interesting program for\n833\t1669400\t1672800\tyou today on Unbelievable, where we're\n834\t1670680\t1674600\tdebating the Kalam cosmological\n835\t1672800\t1676440\targument. First developed by medieval\n836\t1674600\t1678120\tIslamic scholars, it's really had a a\n837\t1676440\t1680040\trenaissance in recent years through\n838\t1678120\t1682080\tChristian philosopher William Lane\n839\t1680040\t1684520\tCraig, who's combined it with Big Bang\n840\t1682080\t1686200\ttheory to say that actually the fact\n841\t1684520\t1687520\tthat we can see a beginning to the\n842\t1686200\t1689520\tuniverse means that there must be a\n843\t1687520\t1691280\tcause, and that cause is God. That's a\n844\t1689520\t1692000\tvery simplistic way of putting it, but\n845\t1691280\t1693600\tum\n846\t1692000\t1696120\tuh it it's often used in arguments. It's\n847\t1693600\t1697200\tbeen picked up by many people, and um uh\n848\t1696120\t1699200\tas uh\n849\t1697200\t1701640\twe're trying to kind of dig into it,\n850\t1699200\t1703480\tasking is it legit? Can uh\n851\t1701640\t1705480\twhy do many atheists like Stephen\n852\t1703480\t1707440\tWoodford, my guest who runs the YouTube\n853\t1705480\t1708840\tchannel Rationality Rules, disagree with\n854\t1707440\t1710520\tit? He's got a number of problems with\n855\t1708840\t1712840\tit, and he put up a video to that effect\n856\t1710520\t1714320\tlast year. Um we're going to pull pull\n857\t1712840\t1716920\tup some of those objections on the show\n858\t1714320\t1718560\ttoday. Blake Giunta from Belief Map, uh\n859\t1716920\t1720160\tthe website for uh those who want to\n860\t1718560\t1722120\tnavigate questions around evidence and\n861\t1720160\t1723480\tobjections for Christianity, uh he's\n862\t1722120\t1726080\tgoing to be defending the Kalam\n863\t1723480\t1727640\tcosmological argument today. And uh\n864\t1726080\t1729480\tdon't forget you can email your thoughts\n865\t1727640\t1731600\tas well. We'll make sure to give the way\n866\t1729480\t1733200\tto get in touch again a little later.\n867\t1731600\t1735360\tWe're trying to keep this as well um as\n868\t1733200\t1737920\tas sort of accessible as possible on the\n869\t1735360\t1739440\tprogram today. And um so these kinds of\n870\t1737920\t1741600\tprograms inevitably you have to use\n871\t1739440\t1743400\tterms and terminology and uh get it get\n872\t1741600\t1744920\ta little bit technical at times. The\n873\t1743400\t1747040\tgood news is you can always listen back\n874\t1744920\t1749200\tagain via the podcast uh if if you miss\n875\t1747040\t1751160\tanything. Um so in that last section uh\n876\t1749200\t1753760\tBlake uh I think you know there there's\n877\t1751160\t1755880\tthis very important sort of objection\n878\t1753760\t1758200\tthat Stephen's raising which is\n879\t1755880\t1760720\tbut whenever we see anything coming into\n880\t1758200\t1762160\texistence in in everyday life, it's\n881\t1760720\t1765760\talways a rearrangement of matter that\n882\t1762160\t1767880\talready exists. Um uh so we just don't\n883\t1765760\t1770080\thave any other examples of things\n884\t1767880\t1771560\tbeginning to exist in the sense that a\n885\t1770080\t1773080\tphilosopher like William Lane Craig is\n886\t1771560\t1777400\tspeaking of the universe beginning to\n887\t1773080\t1778680\texist. Um so are we justified in\n888\t1777400\t1780200\thaving this first premise, you know,\n889\t1778680\t1781360\tthat whatever begins to exist has a\n890\t1780200\t1781920\tcause\n891\t1781360\t1783880\tuh\n892\t1781920\t1786520\tgiven that that the type of beginning to\n893\t1783880\t1788480\texist that we're actually talking about\n894\t1786520\t1790200\tum always observing is is not the same\n895\t1788480\t1793240\tas what we're proposing with the the\n896\t1790200\t1793240\tuniverse itself.\n897\t1793560\t1798080\tYeah, so uh very good. I think what's\n898\t1796400\t1799760\timportant here is to remember the\n899\t1798080\t1800960\tstructure of the argument and what's\n900\t1799760\t1803600\thappening.\n901\t1800960\t1806280\tUh so we just made an argument that the\n902\t1803600\t1808440\tuniverse had a cause and then we're\n903\t1806280\t1811960\tnoting how this is more probable on\n904\t1808440\t1813520\ttheism than on I would say atheism to\n905\t1811960\t1815880\tkeep it simple. Sorry, did you just say\n906\t1813520\t1817480\tthat the universe had a cause?\n907\t1815880\t1818880\tMhm. Well, that would be begging the\n908\t1817480\t1820240\tquestion if you're trying to prove that\n909\t1818880\t1821480\tthe universe had a cause and you said\n910\t1820240\t1823240\tthat we've just demonstrated that the\n911\t1821480\t1824240\tuniverse had a cause,\n912\t1823240\t1825640\tthat means you're starting with your\n913\t1824240\t1828040\tconclusion, right?\n914\t1825640\t1829480\tjust for now I'm I'm starting with the\n915\t1828040\t1831000\tthis other question that you had just\n916\t1829480\t1834520\tbrought up. And essentially what you're\n917\t1831000\t1836360\tsaying is even if it had a cause, um you\n918\t1834520\t1838560\tknow, we the cause isn't going to be God\n919\t1836360\t1841720\tbecause all caused things are material\n920\t1838560\t1843880\tcauses. Well, I was more focusing on the\n921\t1841720\t1845440\tidea of beginning to exist because we\n922\t1843880\t1847720\tcan talk about causality and I'm sure we\n923\t1845440\t1849800\twill, but I'm putting the emphasis on\n924\t1847720\t1852000\tthe idea of beginning to exist because\n925\t1849800\t1853520\twe don't have any examples of something\n926\t1852000\t1855720\tcoming from nothing.\n927\t1853520\t1858120\tUm, and so considering that you're\n928\t1855720\t1859760\tproposing that one has happened with the\n929\t1858120\t1861400\tuniverse, I'm wondering how you're\n930\t1859760\t1863040\tinferring that considering you have no\n931\t1861400\t1864640\texamples.\n932\t1863040\t1866920\tIf we follow the evidence, it would say\n933\t1864640\t1868240\tthat the universe itself must be must\n934\t1866920\t1870200\thave\n935\t1868240\t1871640\tessentially always existed if we just\n936\t1870200\t1873440\trun on that logic. I'm not going that\n937\t1871640\t1875880\tfar. I don't claim to know things in in\n938\t1873440\t1879120\tareas where the laws themselves break\n939\t1875880\t1879120\tdown, but but you do.\n940\t1880240\t1883800\tYeah, so on the one hand, I'd question\n941\t1882560\t1886320\tthis assumption about whether you're\n942\t1883800\t1887560\tgoing to need prior examples and what\n943\t1886320\t1889080\tthis is going to come down to is two\n944\t1887560\t1892640\tthings. One is what are what is the\n945\t1889080\t1894120\tactual evidence that the universe began\n946\t1892640\t1895480\tto exist? And if the evidence is\n947\t1894120\t1897320\toverwhelming, then we're just going to\n948\t1895480\t1898680\thave a case of something of the universe\n949\t1897320\t1900040\tbeginning to exist and you can't get\n950\t1898680\t1902640\taround it by saying, \"Well, we haven't\n951\t1900040\t1904360\thad previous examples.\" And real quick,\n952\t1902640\t1906200\tand the other thing I would point out is\n953\t1904360\t1907920\tyou got to be very careful when making\n954\t1906200\t1909560\tyour argument not to beg the question\n955\t1907920\t1911120\tagainst the person you're speaking with.\n956\t1909560\t1913280\tSo, you wouldn't want to you know, when\n957\t1911120\t1914520\ttalking about whether God exists,\n958\t1913280\t1916640\tum, you know, come across a Christian\n959\t1914520\t1918240\twho says, \"Well, the Bible says that God\n960\t1916640\t1920000\tdoes exist because he's obviously\n961\t1918240\t1921600\tmissing something important, namely that\n962\t1920000\t1923480\tyou don't believe in the Bible.\"\n963\t1921600\t1925720\tSo, when you say that basically all\n964\t1923480\t1927680\teffects are ex materia, remember that\n965\t1925720\t1929240\tyou're talking to a Christian here.\n966\t1927680\t1930720\tWell, I understand\n967\t1929240\t1931800\tSo, I don't I don't Except real quick,\n968\t1930720\t1934480\treal quick, real quick.\n969\t1931800\t1937480\tReal quick. Yeah. So, for instance,\n970\t1934480\t1940440\tI I reject the assumption\n971\t1937480\t1942400\tthat there are no supernatural beings\n972\t1940440\t1944160\tand I reject the assumption that, you\n973\t1942400\t1945640\tknow, my thoughts are just rearranged\n974\t1944160\t1947720\tmaterial. I think my thoughts were\n975\t1945640\t1949680\tproduced by an immaterial soul. And\n976\t1947720\t1951440\texamples could go on. You're already\n977\t1949680\t1952560\tyour amount of science I've seen before\n978\t1951440\t1953640\twhen you speak on these topics and\n979\t1952560\t1956040\tyou're I'm sure you're going to bring up\n980\t1953640\t1958320\tmany scientific evidences for the Big\n981\t1956040\t1959680\tBang in just a second. Surely you\n982\t1958320\t1961760\tunderstand that if you and I find\n983\t1959680\t1964160\tourselves living this experience on\n984\t1961760\t1966560\tEarth and we find that the evidence is\n985\t1964160\t1969480\toverwhelmingly showing that absolutely\n986\t1966560\t1972000\teverything we find is a re-composition\n987\t1969480\t1974720\tof atoms that were already existing,\n988\t1972000\t1977320\tthen it's not good enough to just say,\n989\t1974720\t1980480\t\"Well, it must have started somewhere.\"\n990\t1977320\t1982920\tYou surely do realize that I'm not even\n991\t1980480\t1984680\thaving a specific opinion on this\n992\t1982920\t1988600\tmatter. I'm just saying how do you\n993\t1984680\t1990240\tovercome um creatio ex materia? It's We\n994\t1988600\t1991520\tcan bypass it if you like for the sake\n995\t1990240\t1993800\tof conversation cuz I have many other\n996\t1991520\t1995720\tproblems, but I think this one on its\n997\t1993800\t1998200\town is enough to make the Kalam\n998\t1995720\t1999680\tcosmological argument um\n999\t1998200\t2001400\tenough to allow for someone to have big\n1000\t1999680\t2004040\tdoubts in it.\n1001\t2001400\t2006280\tYeah, and to reiterate, one is there are\n1002\t2004040\t2007800\talways firsts.\n1003\t2006280\t2009880\tAnd I don't even think this is a first\n1004\t2007800\t2011240\tbecause I just noted that there are many\n1005\t2009880\t2012960\tthings which I disagree are\n1006\t2011240\t2014720\trearrangement of atoms. I gave a couple\n1007\t2012960\t2016040\texamples. And I think we have a proof\n1008\t2014720\t2017560\tthat the universe isn't just a\n1009\t2016040\t2020240\trearrangement of atoms if you trace it\n1010\t2017560\t2022440\tback to a a singular state. Um there's\n1011\t2020240\t2023720\tno way to rearrange atoms cuz there are\n1012\t2022440\t2024800\tno atoms. So\n1013\t2023720\t2027120\tMoreover, you can make like a\n1014\t2024800\t2028520\tphilosophical argument from uh last\n1015\t2027120\t2030880\tweek's show where you can get back to\n1016\t2028520\t2032720\tsomething necessary and arguably that's\n1017\t2030880\t2034200\tnot going to be a rearrangement either.\n1018\t2032720\t2036320\tNo, that becomes of course a different\n1019\t2034200\t2037840\targument and I'm you know, I understand\n1020\t2036320\t2039680\tthat you treat the Kalam cosmological\n1021\t2037840\t2041840\targument as does many people like one of\n1022\t2039680\t2043200\tmany arguments to lead as pieces of\n1023\t2041840\t2044920\tevidence towards\n1024\t2043200\t2047040\tuh the hypothesis of the Christian God\n1025\t2044920\t2050760\tor whatever it may be that you're trying\n1026\t2047040\t2052800\tto um I mean if if if if I can just\n1027\t2050760\t2053800\tleap in with maybe moving on a little\n1028\t2052800\t2055840\tbit little bit to the question of\n1029\t2053800\t2056800\tcauses. I I would appreciate Yeah, do do\n1030\t2055840\t2057679\tyou want to come up with something\n1031\t2056800\t2059240\tquickly?\n1032\t2057679\t2060879\tDo forgive me for butting in a lot cuz I\n1033\t2059240\t2061720\tjust There's There's too much going on\n1034\t2060879\t2063040\tup here.\n1035\t2061720\t2064600\tUm and it's all You're going to need a\n1036\t2063040\t2064720\tsecond show to to fit it all in, but\n1037\t2064600\t2066040\tyeah,\n1038\t2064720\t2068080\tYeah, I just want to add one more\n1039\t2066040\t2069840\tproblem that we have with the first that\n1040\t2068080\t2071240\tI have with the first\n1041\t2069840\t2074120\tpremise premise and this is pretty\n1042\t2071240\t2075879\tdamning as well. Um it was voiced by\n1043\t2074120\t2077040\tAlex to Cameron yesterday, and so I'm\n1044\t2075879\t2078800\tactually going to use pretty similar\n1045\t2077040\t2080040\texamples, but it's more applicable here,\n1046\t2078800\t2081280\tI find, and that is the fallacy of\n1047\t2080040\t2082840\tcomposition.\n1048\t2081280\t2084560\tSo, the fallacy of composition occurs\n1049\t2082840\t2086159\twhen someone infers that something is\n1050\t2084560\t2088480\ttrue of a whole from the fact that it's\n1051\t2086159\t2090639\ttrue of one of its parts. So, for\n1052\t2088480\t2092639\texample, if a wall was comprised of\n1053\t2090639\t2094040\tsmall bricks, um\n1054\t2092639\t2096000\tit would be it doesn't logically follow\n1055\t2094040\t2097840\tto say that the wall itself is small.\n1056\t2096000\t2099720\tYeah. We understand that that would be a\n1057\t2097840\t2101520\tfallacy, and another example would be\n1058\t2099720\t2103280\tthat while it's true that every sheep in\n1059\t2101520\t2105680\ta flock has a mother, it doesn't follow\n1060\t2103280\t2107720\tthat the flock itself has a mother. So,\n1061\t2105680\t2109840\teven if every physical thing had a\n1062\t2107720\t2111360\tcause, it doesn't follow that the univer\n1063\t2109840\t2113440\tthat the entirety of physical things has\n1064\t2111360\t2113840\ta cause. Right. To say so is a fallacy\n1065\t2113440\t2115200\tof composition.\n1066\t2113840\t2116880\twhat what I wanted to move us onto\n1067\t2115200\t2118440\tanyway, so you've you've preempted I\n1068\t2116880\t2119960\twanted to talk about this cause thing,\n1069\t2118440\t2121400\tbecause I think that's a that's a key\n1070\t2119960\t2123760\tthing, as well. One of your objections\n1071\t2121400\t2126440\tis this this notion that everything has\n1072\t2123760\t2127560\ta cause. Well, yes, we can maybe agree\n1073\t2126440\t2129160\tthat um\n1074\t2127560\t2131000\twhen we look around us,\n1075\t2129160\t2133720\tit's causal cause and effect happens all\n1076\t2131000\t2135560\tthe time, yeah, but are we entitled to\n1077\t2133720\t2137760\tapply that same principle to the\n1078\t2135560\t2139760\tuniverse as a whole? Um\n1079\t2137760\t2141360\twhich, as as people like Sean Carroll\n1080\t2139760\t2144600\tand many others have pointed out, uh\n1081\t2141360\t2146280\tBlake, the the law the kind of physical\n1082\t2144600\t2148080\tlaws kind of break down as you reach\n1083\t2146280\t2150640\tthat that crunch point that we call the\n1084\t2148080\t2153160\tBig Bang, anyway. Um\n1085\t2150640\t2154840\tand and are we entitled to start to\n1086\t2153160\t2156480\tcontinue to speak even of cause and\n1087\t2154840\t2158720\teffect when we're we're kind of getting\n1088\t2156480\t2160120\tbeyond the time barrier itself, and and\n1089\t2158720\t2162240\tthat kind of thing. These these are you\n1090\t2160120\t2163680\tknow, some of the typical criticisms of\n1091\t2162240\t2164920\tthe Kalam cosmological argument. So,\n1092\t2163680\t2167600\twhere where do you go when it comes to\n1093\t2164920\t2168280\tthe the cause-effect issue um in that\n1094\t2167600\t2171480\tfirst premise?\n1095\t2168280\t2173120\tCool. Yeah, so um on this question of\n1096\t2171480\t2175920\tthe fallacy of composition, I don't\n1097\t2173120\t2178800\tthink it applies here. We're using uh\n1098\t2175920\t2181320\tthis premise, whatever begins to exist\n1099\t2178800\t2183120\thas a cause.\n1100\t2181320\t2185400\tUh so, this is a deductive argument. If\n1101\t2183120\t2186800\tthat's true, um then it follows that the\n1102\t2185400\t2188480\tuniverse has a cause as long as it\n1103\t2186800\t2190320\tbegins to exist. And I say that because\n1104\t2188480\t2191800\tI'm not I'm not trying to make some\n1105\t2190320\t2192520\tcompositional argument here. It's\n1106\t2191800\t2195240\tdeductive.\n1107\t2192520\t2196880\tYeah. Um I would just add that while we\n1108\t2195240\t2198960\tdon't know much about quantum mechanics,\n1109\t2196880\t2200600\tthere are interpretations of it that do\n1110\t2198960\t2202720\tshow that something can come out of\n1111\t2200600\t2204720\tnothing, which of course puts this whole\n1112\t2202720\t2205960\targument to rest. Um but there's not\n1113\t2204720\t2207200\tenough evidence to conclude that that's\n1114\t2205960\t2209320\tdefinitely the case. There's others\n1115\t2207200\t2210920\twhich um still think it's deterministic.\n1116\t2209320\t2212680\tI think that's worth emphasizing because\n1117\t2210920\t2214720\tit may just we may just find that\n1118\t2212680\t2217080\tquantum mechanics really does end this\n1119\t2214720\t2218800\tdebate. Period.\n1120\t2217080\t2220800\tYeah, and I think you might be um\n1121\t2218800\t2222240\tconflating two possible kinds of\n1122\t2220800\t2223560\tresponses. One is I think you're\n1123\t2222240\t2226080\tessentially appealing to virtual\n1124\t2223560\t2227680\tparticles. Is that right? Y- Y- Y- Y-\n1125\t2226080\t2229840\tYou can appeal to anything. If something\n1126\t2227680\t2231600\tcomes from nothing in the quantum world,\n1127\t2229840\t2233040\tthen we have something that wasn't\n1128\t2231600\t2234560\tcaused.\n1129\t2233040\t2236320\tYeah. I I mean, if you map it out, there\n1130\t2234560\t2238360\tare two kinds of responses here. One is,\n1131\t2236320\t2240800\t\"Hey, something can begin to exist,\n1132\t2238360\t2242280\tnamely virtual particles, and they come\n1133\t2240800\t2243960\tout of nothing.\" Then there's a\n1134\t2242280\t2246520\tcompletely different objection is that\n1135\t2243960\t2248400\tsome events are seen, quote unquote,\n1136\t2246520\t2250480\tuncaused uh because they're\n1137\t2248400\t2251760\tindeterminate, namely quantum events.\n1138\t2250480\t2254000\tAre you wanting to talk about both of\n1139\t2251760\t2255960\tthose? Not so much talk about either\n1140\t2254000\t2258800\tbecause you and I are not physicists.\n1141\t2255960\t2260600\tI'm sure you'd agree. Um and the entire\n1142\t2258800\t2262960\tarea itself is actually relatively\n1143\t2260600\t2264840\tunknown. So, going to those areas to\n1144\t2262960\t2266440\thave definitive answers probably isn't\n1145\t2264840\t2268360\tthe best thing, but just acknowledging\n1146\t2266440\t2270880\tthat there's there's movement in those\n1147\t2268360\t2272160\tfields and that there's people coming at\n1148\t2270880\t2274400\tit from different angles with different\n1149\t2272160\t2276720\tinterpretations is just worth noting.\n1150\t2274400\t2278160\tWell, here's the thing is um that I\n1151\t2276720\t2280560\tdon't think that's entirely true. We\n1152\t2278160\t2283040\tknow enough to know that this is not a\n1153\t2280560\t2284760\tcounterexample to uh the idea that\n1154\t2283040\t2287360\twhatever begins to exist has a cause.\n1155\t2284760\t2289400\tSo, this is a a quote from a a really\n1156\t2287360\t2291920\tprominent cosmologist physicist, John\n1157\t2289400\t2294240\tBarrow. He says, \"In a quantum system,\n1158\t2291920\t2296200\tthe notion of a vacuum is a little\n1159\t2294240\t2298680\tdifferent from our usual conception of\n1160\t2296200\t2301360\tsuch a state. It's not simply nothing at\n1161\t2298680\t2303320\tall. Rather, it is what is left when\n1162\t2301360\t2304960\teverything that can be removed from the\n1163\t2303320\t2307480\tsystem has been removed. It is the\n1164\t2304960\t2310760\tlowest state of energy. And my point is\n1165\t2307480\t2313240\there that virtual particles are caused\n1166\t2310760\t2316080\tby the subatomic vacuum. They come from\n1167\t2313240\t2317840\tthis sea of fluctuating energy.\n1168\t2316080\t2319800\tSo, this is not a counterexample to the\n1169\t2317840\t2321520\tidea, you know, that that something\n1170\t2319800\t2323080\tcan't come from nothing. But what about\n1171\t2321520\t2325480\tthe indeterminism? Is this going to\n1172\t2323080\t2327880\tfurnish an example where something can\n1173\t2325480\t2329560\tbegin to exist without a cause? And at\n1174\t2327880\t2331200\tthe quantum level, you got to understand\n1175\t2329560\t2333800\tthat this only is going to work on the\n1176\t2331200\t2336080\tCopenhagen interpretation of quantum\n1177\t2333800\t2337600\tmechanics, which talks about this deep\n1178\t2336080\t2340720\tindeterminism\n1179\t2337600\t2343520\tum that's associated um with the wave\n1180\t2340720\t2344800\tfunction. And this is not, you know,\n1181\t2343520\t2346520\talthough it gets brought up in\n1182\t2344800\t2348320\ttextbooks, this is really, really\n1183\t2346520\t2350240\tdisputed. And I I don't I don't think\n1184\t2348320\t2351800\tit's a majority position.\n1185\t2350240\t2353960\tIt's also worth noting, you know, for\n1186\t2351800\t2356480\tinstance, Sean Carroll rejects this, um\n1187\t2353960\t2358320\twho I know you admire a lot. Um and\n1188\t2356480\t2360760\twhat's finally as a final point here,\n1189\t2358320\t2363160\teven if the Copenhagen interpretation is\n1190\t2360760\t2366760\ttrue, there's still a cause because it\n1191\t2363160\t2367400\tis um the preceding wave state.\n1192\t2366760\t2369280\tUm\n1193\t2367400\t2371080\tSo, What what about the\n1194\t2369280\t2373360\tthe issue Blake that I've often hear,\n1195\t2371080\t2375440\twhich is, but can we even speak of cause\n1196\t2373360\t2378120\tand effect if we're kind of getting to a\n1197\t2375440\t2379320\tpoint where time itself breaks down?\n1198\t2378120\t2381800\tDoesn't cause and effect have to be\n1199\t2379320\t2383960\ttemporal in that sense? Can you speak of\n1200\t2381800\t2386320\tthe universe having a cause if you've\n1201\t2383960\t2388360\tgone back to a point where time doesn't\n1202\t2386320\t2390240\tactually exist?\n1203\t2388360\t2391640\tYeah, and there's a couple ways to\n1204\t2390240\t2393360\tinterpret this. Like some people want to\n1205\t2391640\t2396240\ttalk about whether you have a\n1206\t2393360\t2397400\tdeconstruction of time itself,\n1207\t2396240\t2399000\tum you know, if you've gotten to the\n1208\t2397400\t2399960\tpoint of talking about wave functions.\n1209\t2399000\t2402640\tBut I think what you're bringing up,\n1210\t2399960\t2405320\tJustin, is you're you're asking, well,\n1211\t2402640\t2408440\tif the universe is the very introduction\n1212\t2405320\t2410320\tof space and time itself, then in what\n1213\t2408440\t2413960\tsense can we say that the universe had a\n1214\t2410320\t2415760\tcause given that causation depends on\n1215\t2413960\t2416960\tthe preexistence of time? Is that kind\n1216\t2415760\t2417800\tof what you're getting at?\n1217\t2416960\t2421000\tYeah.\n1218\t2417800\t2424480\tOkay, excellent. And here I I think it's\n1219\t2421000\t2429200\timportant to bring up what's called\n1220\t2424480\t2430840\tsimultaneous causation. So, think about\n1221\t2429200\t2434280\ta chandelier that's being held up by a\n1222\t2430840\t2435880\tchain. There's a causal relationship,\n1223\t2434280\t2438440\tright, between the chain links and the\n1224\t2435880\t2441040\tchandelier, but there's no temporal\n1225\t2438440\t2443600\tduration that governs that causal\n1226\t2441040\t2446480\trelationship. And in the same way, when\n1227\t2443600\t2448040\twe talk about God standing as the cause\n1228\t2446480\t2451240\tof the universe, we're not saying that\n1229\t2448040\t2454520\the exists temporally prior\n1230\t2451240\t2456760\tto the Big Bang or that first moment and\n1231\t2454520\t2458640\tthen over a period of time causes the\n1232\t2456760\t2461520\tuniverse to exist. Rather, we're saying\n1233\t2458640\t2464520\tthat God exists causally or logically\n1234\t2461520\t2466640\tprior to the universe. And this resolves\n1235\t2464520\t2468160\tany any of the problems with that worry.\n1236\t2466640\t2469240\tOkay. What do you want to say to some of\n1237\t2468160\t2471280\tthis\n1238\t2469240\t2472680\tthe the way that the I think, you know,\n1239\t2471280\t2474800\tBlake is attempting to deal with the\n1240\t2472680\t2476280\tquestions of the quantum world and and\n1241\t2474800\t2477680\twhether that does or doesn't disprove a\n1242\t2476280\t2479040\tkind of\n1243\t2477680\t2481160\tyou know, things coming to existence out\n1244\t2479040\t2483720\tof nothing and and this question of\n1245\t2481160\t2485320\ttemporal causality, too.\n1246\t2483720\t2487240\tThe best way to respond is that when it\n1247\t2485320\t2489240\tcomes to quantum mechanics, I don't know\n1248\t2487240\t2491000\tenough. And\n1249\t2489240\t2492680\tthe thing is the the greatest physicists\n1250\t2491000\t2494320\tthemselves say that if you think you\n1251\t2492680\t2496080\tunderstand quantum mechanics, you don't\n1252\t2494320\t2497760\tunderstand quantum mechanics.\n1253\t2496080\t2499480\tWhen we're talking about the super small\n1254\t2497760\t2501560\tand the super large, our intuitions\n1255\t2499480\t2503280\tcompletely break down. This has been\n1256\t2501560\t2505400\twhat the breakthrough's been with the\n1257\t2503280\t2507440\twith these kinds of discoveries.\n1258\t2505400\t2508920\tI personally, with sensitivity to time,\n1259\t2507440\t2511360\twould like to move to premise two if\n1260\t2508920\t2512480\tBlake is willing. Yeah, we can we can do\n1261\t2511360\t2514400\tthat.\n1262\t2512480\t2516320\tWhy don't we do that in fact? Let's It's\n1263\t2514400\t2518200\ta good idea. So,\n1264\t2516320\t2520120\tremind us of premise two and give us\n1265\t2518200\t2522160\twhat one of your objections to it.\n1266\t2520120\t2524720\tAbsolutely. So, premise two is the\n1267\t2522160\t2526000\tuniverse began to exist and we've been\n1268\t2524720\t2527000\tprematurely talking about this, of\n1269\t2526000\t2528280\tcourse, because it's necessarily\n1270\t2527000\t2529880\trelated, especially if you we\n1271\t2528280\t2531560\trestructure the first premise in the way\n1272\t2529880\t2534320\tthat Blake likes to.\n1273\t2531560\t2536280\tUm, understand that we have very strong\n1274\t2534320\t2538480\tevidence indicating that the observable\n1275\t2536280\t2540440\tuniverse once coalesced into a minuscule\n1276\t2538480\t2542480\thot dense state such as the red shifting\n1277\t2540440\t2544080\tof celestial bodies, the cosmic\n1278\t2542480\t2545520\tmicrowave background, there's plenty.\n1279\t2544080\t2548120\tThere's really good reason to think that\n1280\t2545520\t2549840\tit was once in a very small state. But\n1281\t2548120\t2551560\twe have nowhere near sufficient reason\n1282\t2549840\t2553840\tto believe that the observable universe\n1283\t2551560\t2555480\tbegan at such a time.\n1284\t2553840\t2556760\tTo quote the renowned physicist and\n1285\t2555480\t2558240\tmathematician\n1286\t2556760\t2559840\tBrian Greene,\n1287\t2558240\t2561320\t\"When we speak of the Big Bang, we often\n1288\t2559840\t2563320\thave an image of a kind of cosmic\n1289\t2561320\t2565280\texplosion that created our universe and\n1290\t2563320\t2566960\tsent space rushing outwards, but there's\n1291\t2565280\t2570080\ta little secret. The Big Bang leaves out\n1292\t2566960\t2571800\tsomething very important, the bang.\"\n1293\t2570080\t2573840\tIt tells us how the universe universe\n1294\t2571800\t2575360\tevolved after the bang, but it gives us\n1295\t2573840\t2577720\tno insight into what would have powered\n1296\t2575360\t2578960\tthe bang itself. So this just echoes\n1297\t2577720\t2580520\twhat I was saying earlier where\n1298\t2578960\t2582400\teverything is breaking down at this\n1299\t2580520\t2585040\tpoint. And you can see why people would\n1300\t2582400\t2586720\taccuse others of having a god of the god\n1301\t2585040\t2588640\tgod of the gaps argument here because\n1302\t2586720\t2590920\tYeah, and you said it's in the video you\n1303\t2588640\t2592120\tyou the final objection you have is that\n1304\t2590920\t2593480\tthis is essentially an argument from\n1305\t2592120\t2595800\tignorance as far as you're concerned\n1306\t2593480\t2598280\tbecause we simply don't know we we don't\n1307\t2595800\t2600800\thave access to what that stage of the\n1308\t2598280\t2601960\tuniverse is, people are simply inserting\n1309\t2600800\t2603480\tgod into a mystery.\n1310\t2601960\t2604960\tWhat I tend to do with my videos and\n1311\t2603480\t2606680\twhat I try I'm going to try more and\n1312\t2604960\t2609280\tmore in the future is show that\n1313\t2606680\t2610960\targuments have flaws themselves, but the\n1314\t2609280\t2612800\tpeople that use the arguments often\n1315\t2610960\t2615280\tcommit additional flaws because of the\n1316\t2612800\t2616800\tway in which they're presented. And\n1317\t2615280\t2618440\targument from ignorance is one of them.\n1318\t2616800\t2619920\tI don't think it's necessarily intrinsic\n1319\t2618440\t2621240\tto the argument itself especially just\n1320\t2619920\t2624640\tthe Kalam cosmological argument as\n1321\t2621240\t2627880\tpresented is when it's applied by\n1322\t2624640\t2629000\tcertain people. So I haven't heard Blake\n1323\t2627880\t2629520\tmake an argument from ignorance for\n1324\t2629000\t2631960\texample.\n1325\t2629520\t2633960\tRight, but but as it stands\n1326\t2631960\t2637080\tthe the premise the universe began to\n1327\t2633960\t2639200\texist for you is not supported by the\n1328\t2637080\t2641400\tscience itself because we don't know\n1329\t2639200\t2642920\tactually we just don't really have know\n1330\t2641400\t2645160\twhat what was going on in that those\n1331\t2642920\t2645600\tvery first micro seconds of of the\n1332\t2645160\t2647600\tuniverse.\n1333\t2645600\t2649320\tCorrect, and the reason why I'm quoting\n1334\t2647600\t2651040\tothers here is because I want to stress\n1335\t2649320\t2652760\tagain we're not astrophysicists. These\n1336\t2651040\t2654200\tare the hardest topics to know and it is\n1337\t2652760\t2655920\tfrustrating me to hear people,\n1338\t2654200\t2657640\tespecially theologians if I'm honest,\n1339\t2655920\t2659120\tspeak as if we know these answers and\n1340\t2657640\t2660040\tspeak with authority. It's quite\n1341\t2659120\t2661200\tfrustrating.\n1342\t2660040\t2662920\tI mean, you're more of a philosopher\n1343\t2661200\t2665240\tthan an astrophysicist, Blake, but do\n1344\t2662920\t2667080\tyou think we are entitled to kind of say\n1345\t2665240\t2669040\tsomething as definite as the universe\n1346\t2667080\t2671120\tbegan to exist from what we do know of\n1347\t2669040\t2672720\tthe scientific literature?\n1348\t2671120\t2675440\tSure. Sure. I mean,\n1349\t2672720\t2677120\ta lot of our beliefs aren't necessarily\n1350\t2675440\t2679080\tformed by us\n1351\t2677120\t2681000\tperforming the experiments ourselves.\n1352\t2679080\t2683160\tI've never been to Australia, but I have\n1353\t2681000\t2685000\tgood reason to think Australia is there.\n1354\t2683160\t2686200\tAnd I mean, so\n1355\t2685000\t2687880\twhen you want to say something like\n1356\t2686200\t2689080\tvirtual particles come into being from\n1357\t2687880\t2691200\tnothing,\n1358\t2689080\t2692600\tyou you know, interrogate any physicist\n1359\t2691200\t2693920\tthat said that says that and at the end\n1360\t2692600\t2694480\tof the day they'll grant it comes from\n1361\t2693920\t2695800\tsomething.\n1362\t2694480\t2697520\tI'm not saying the same thing. Something\n1363\t2695800\t2698520\tcomes from nothing.\n1364\t2697520\t2699640\tIn fact, you are.\n1365\t2698520\t2703120\tSame same\n1366\t2699640\t2705400\tSame thing for an indeterministic or\n1367\t2703120\t2707440\tan uncaused event. So, anyways, I think\n1368\t2705400\t2710240\tI think we know enough.\n1369\t2707440\t2711800\tWhen you get a consensus of experts on\n1370\t2710240\t2715240\ton a particular issue.\n1371\t2711800\t2717000\tRegarding the this Big Bang issue\n1372\t2715240\t2718440\tSteven's alluding to is that you have\n1373\t2717000\t2719800\tkind of two ways to think about the Big\n1374\t2718440\t2723160\tBang model.\n1375\t2719800\t2726480\tThe standard FLRW Big Bang model traces\n1376\t2723160\t2727360\tall the way back to a singularity. And\n1377\t2726480\t2729080\tsome people have a hard time\n1378\t2727360\t2731720\tconceptualizing what a singularity is,\n1379\t2729080\t2733640\tbut it's essentially a nothing point. If\n1380\t2731720\t2736480\tyou trace all of universe the expanding\n1381\t2733640\t2738040\tuniverse history backwards it reaches\n1382\t2736480\t2739840\ta point where all of the quantities\n1383\t2738040\t2742120\tbecome infinite and this is understood\n1384\t2739840\t2743280\tby physicists to basically be nothing.\n1385\t2742120\t2745160\tThis is the standard model.\n1386\t2743280\t2746520\tpiece of evidence, Blake?\n1387\t2745160\t2748240\tReal quick. Okay, let let's allow Blake\n1388\t2746520\t2749160\tto finish his thought and then we'll\n1389\t2748240\t2750160\tbring you back.\n1390\t2749160\t2751720\tThat's fine.\n1391\t2750160\t2753600\tYeah, no worries. And\n1392\t2751720\t2756560\twhat I want to say though is you get to\n1393\t2753600\t2759680\ta point where you know, on on this\n1394\t2756560\t2762440\tPlanck scale, unimaginably small.\n1395\t2759680\t2764920\tRight like the like if you turned a\n1396\t2762440\t2766440\ta proton into the size of the universe\n1397\t2764920\t2768480\tand then you had a proton inside of that\n1398\t2766440\t2771160\tuniverse, that's the Planck scale.\n1399\t2768480\t2773520\tWhen you get down to this scale,\n1400\t2771160\t2775720\tum physicists say we need a theory of\n1401\t2773520\t2778280\tquantum gravity to be absolutely sure\n1402\t2775720\t2780560\tthat the big that this actually reaches\n1403\t2778280\t2781920\ta singular state. And so, sometimes when\n1404\t2780560\t2784280\ttalking about Big Bang Theory, you don't\n1405\t2781920\t2787120\tnecessarily mean the full-blown FLRW\n1406\t2784280\t2788400\tfully extrapolated backwards. You might\n1407\t2787120\t2790360\tjust say\n1408\t2788400\t2792600\tafter that Planck time, after that\n1409\t2790360\t2795440\tPlanck scale. And that's what Stephen's\n1410\t2792600\t2797600\talluding to. And and my my response is,\n1411\t2795440\t2799560\twell, remember for first off, the most\n1412\t2797600\t2802280\tnatural assumption is that it does go\n1413\t2799560\t2804080\tback. Uh yes, a\n1414\t2802280\t2805680\tquantum theory of gravity could rub out\n1415\t2804080\t2807760\tthat prediction, but you shouldn't you\n1416\t2805680\t2809560\tshouldn't expect that. And second, as\n1417\t2807760\t2811160\tthe video pointed out, we have three\n1418\t2809560\t2813680\tactually four different ways of getting\n1419\t2811160\t2815440\tto a beginning uh three ways from the\n1420\t2813680\t2817320\tphysics alone to get to a beginning, no\n1421\t2815440\t2818920\tmatter what you're doing there. And\n1422\t2817320\t2821120\tfourth, we have these incredible\n1423\t2818920\t2823320\tphilosophical arguments that there has\n1424\t2821120\t2825000\tto be a beginning anyways. Go ahead.\n1425\t2823320\t2827480\tThere's there's plenty of arguments that\n1426\t2825000\t2829440\tshow that the universe existed forever,\n1427\t2827480\t2831360\tand there's some that are supported with\n1428\t2829440\t2832920\tphysics. So, we have many different\n1429\t2831360\t2835320\ttheories, and there's not just one that\n1430\t2832920\t2836840\tthe universe began. You have an enormous\n1431\t2835320\t2838520\tamount. People like to think that it's\n1432\t2836840\t2840240\tjust the Abrahamic religions that\n1433\t2838520\t2842600\tsuggested a a beginning, but it's just\n1434\t2840240\t2845880\tnot true. 3,500 years ago, you have the\n1435\t2842600\t2848560\tcosmic egg egg concept with Hinduism and\n1436\t2845880\t2851600\tspecific interpretations of that with um\n1437\t2848560\t2852920\tviable scriptural uh authority make the\n1438\t2851600\t2856360\targument that the universe began to\n1439\t2852920\t2857640\texist far before Christianity,\n1440\t2856360\t2859320\twhich is something that is worth\n1441\t2857640\t2861840\tpointing out. But, when it comes to the\n1442\t2859320\t2863640\taccumulation of evidence that we have,\n1443\t2861840\t2865800\tsuch as the redshifting of celestial\n1444\t2863640\t2867680\tbodies, cosmic microwave background,\n1445\t2865800\t2869680\tthere's no doubt that everything we\n1446\t2867680\t2871160\tunderstand at the moment or I should say\n1447\t2869680\t2872720\tthere's little doubt. There's a decent\n1448\t2871160\t2874640\tamount of evidence, enough to say that\n1449\t2872720\t2877240\tthere was a point where everything\n1450\t2874640\t2880360\tseemed to to into a small dense state.\n1451\t2877240\t2882080\tBut the the specific evidence we have\n1452\t2880360\t2884240\tfor the universe having a beginning is\n1453\t2882080\t2885680\tbased on primarily Einstein's general\n1454\t2884240\t2888440\trelativity. And I have a quote that I\n1455\t2885680\t2890480\twant to share from um uh Professor Sean\n1456\t2888440\t2892560\tCarroll, no surprise.\n1457\t2890480\t2893920\tBut he said that the understanding that\n1458\t2892560\t2895440\tthere's a beginning is based on general\n1459\t2893920\t2897400\trelativity. And we know that general\n1460\t2895440\t2898800\trelativity is not right. The reason we\n1461\t2897400\t2900520\tknow it's not right is because for one\n1462\t2898800\t2901880\tit predicts a singularity. It predicts\n1463\t2900520\t2903680\tthat things are infinite and we don't\n1464\t2901880\t2905240\tthink that's true. Also, general\n1465\t2903680\t2906880\trelativity is not compatible with\n1466\t2905240\t2908720\tquantum mechanics, which we do think is\n1467\t2906880\t2911080\tright. So we have a prediction that the\n1468\t2908720\t2913560\tuniverse began based on a theory that we\n1469\t2911080\t2916920\thave no right to trust. This is all to\n1470\t2913560\t2919400\tjust say that we don't know enough about\n1471\t2916920\t2922120\twhat's happened at the beginning to make\n1472\t2919400\t2923720\tthese these sweeping assumptions. The\n1473\t2922120\t2925600\tthe real problem, the real conflict I\n1474\t2923720\t2927240\tsee between science and religion is the\n1475\t2925600\t2930640\tway in which they go around trying to\n1476\t2927240\t2932120\tfigure out answers. Science at its best,\n1477\t2930640\t2935160\tcuz of course it's flawed because it's\n1478\t2932120\t2936560\thumans that do it, it starts with what\n1479\t2935160\t2937960\tdoes the evidence say? And let's see\n1480\t2936560\t2939560\twhere it indicates. And let's not say\n1481\t2937960\t2941040\twe're certain on anything because there\n1482\t2939560\t2943080\tcould be information that comes out. And\n1483\t2941040\t2945560\twe've learned our lessons with Newton's\n1484\t2943080\t2947240\tlaw of uh gra- laws of gravity and how\n1485\t2945560\t2949080\tthat got superseded by Einstein's\n1486\t2947240\t2950880\tgeneral relativity. But the religious,\n1487\t2949080\t2952880\tyou can see in the way in which they do\n1488\t2950880\t2954600\ttheir reasoning, they start with the\n1489\t2952880\t2956640\tconclusion and then they look for\n1490\t2954600\t2958200\tevidence to verify that. And we know\n1491\t2956640\t2959840\tthat there's confirmation bias. We know\n1492\t2958200\t2961120\tthat there's problems. I think you're\n1493\t2959840\t2962680\tdoing the same with the Big Bang. You\n1494\t2961120\t2964800\tdon't have sufficient reason to say that\n1495\t2962680\t2966600\twe have a beginning.\n1496\t2964800\t2967760\tGo ahead to um feel free to respond\n1497\t2966600\t2969160\tthere, Blake. And then we'll probably go\n1498\t2967760\t2971760\tto a break and I would like to talk\n1499\t2969160\t2973320\tabout the the God hypothesis at the end\n1500\t2971760\t2974960\tof this argument as well before we\n1501\t2973320\t2977520\tconclude our conversation. But yeah, a\n1502\t2974960\t2978840\tresponse from you first.\n1503\t2977520\t2981400\tYeah, I mean, he he said there are\n1504\t2978840\t2982840\targuments for eternity and I'm I'm uh\n1505\t2981400\t2984720\tvery skeptical that there are any good\n1506\t2982840\t2987880\targuments. So maybe if we could ever get\n1507\t2984720\t2990320\tto those, I'd love to hear that. Um but\n1508\t2987880\t2992680\the uh asks also how does a beginning get\n1509\t2990320\t2994560\tyou God? And in this context, kind of\n1510\t2992680\t2996240\tlike I said before, we're we're thinking\n1511\t2994560\t2998240\tevidentially. And you can have a\n1512\t2996240\t3001120\tbeginning, for instance, be evidence for\n1513\t2998240\t3003120\ttwo different theistic hypotheses or\n1514\t3001120\t3005360\teven some other hypothesis. The point is\n1515\t3003120\t3007280\tis that it is evidence for the whole\n1516\t3005360\t3009640\tpool of hypotheses that make better\n1517\t3007280\t3011200\tsense of that, and atheism does not\n1518\t3009640\t3013520\tbelong in that pool. So, this is a\n1519\t3011200\t3015840\tfulfilled prediction that theism, and\n1520\t3013520\t3018960\tyou can point out some other ideas, uh\n1521\t3015840\t3021600\tgot um that atheism didn't. And that's\n1522\t3018960\t3023440\tenough on Bayesian confirmation theory\n1523\t3021600\t3024880\tto say this is evidence. What? Sorry,\n1524\t3023440\t3026720\tdid you I was just going to leap in\n1525\t3024880\t3027960\tthere. Obviously, you at some level\n1526\t3026720\t3030720\tyou're you're holding out the two\n1527\t3027960\t3032760\thypotheses um here, the you know, the\n1528\t3030720\t3034600\tkind of naturalistic view um that that\n1529\t3032760\t3037400\tyou equate with atheism there, Blake,\n1530\t3034600\t3039400\tand the the theistic view, and saying\n1531\t3037400\t3042080\ttheism accords better with what we now\n1532\t3039400\t3045000\tknow of the universe than than atheism\n1533\t3042080\t3046600\tdoes. I mean, aside from that, there's\n1534\t3045000\t3047720\tsomething else I did want to get to.\n1535\t3046600\t3049920\tDon't not sure we got time for it in\n1536\t3047720\t3052640\tthis section realistically, but that\n1537\t3049920\t3054160\tit's not just the science that that many\n1538\t3052640\t3056000\tpeople point to when it comes to talking\n1539\t3054160\t3057520\tabout a beginning. Um\n1540\t3056000\t3059840\tthe Kalam cosmological argument was\n1541\t3057520\t3061360\tfirst formulated, as I say, in medieval\n1542\t3059840\t3062960\ttimes before anyone knew about, you\n1543\t3061360\t3065200\tknow, Big Bang cosmology. And it was\n1544\t3062960\t3067400\tbased on the on the fact that certain\n1545\t3065200\t3069200\tphilosophical arguments also argue that\n1546\t3067400\t3071200\tyou cannot have um\n1547\t3069200\t3072440\tan infinite past essentially, or\n1548\t3071200\t3074680\teffectively we'd never get to the\n1549\t3072440\t3076800\tpresent, you know. Um that's putting it\n1550\t3074680\t3078480\tvery simply. Uh\n1551\t3076800\t3080520\tdo you think then that that science in\n1552\t3078480\t3082280\tsome sense is validating the\n1553\t3080520\t3084360\tphilosophical argument that there also\n1554\t3082280\t3086000\thas to be a beginning of time, a\n1555\t3084360\t3088080\tbeginning of the universe, Blake? And\n1556\t3086000\t3090000\tthen we'll we'll come back to Steven.\n1557\t3088080\t3091440\tYeah, absolutely. Um I mean, just in\n1558\t3090000\t3094000\tterms of what the philosophical\n1559\t3091440\t3096520\targuments are, in a in one sentence,\n1560\t3094000\t3099120\tit's one that an actual infinity can't\n1561\t3096520\t3102640\texist in reality. Um and if that's true,\n1562\t3099120\t3104800\tthen you can't have a past series that's\n1563\t3102640\t3106400\tinfinite in number.\n1564\t3104800\t3108160\tUh the The one is that heck, even if you\n1565\t3106400\t3110640\tcould get an actual infinity\n1566\t3108160\t3113240\tinstantiated in reality,\n1567\t3110640\t3115400\tum it cannot be formed by adding, right?\n1568\t3113240\t3117440\tBecause any infinite or any finite\n1569\t3115400\t3119000\tquantity plus another finite quantity is\n1570\t3117440\t3121560\talways going to be a finite quantity.\n1571\t3119000\t3123320\tSo, those are the two uh categories of\n1572\t3121560\t3126320\tphilosophical argument. And and in that\n1573\t3123320\t3128480\tsense it the yes, that second um well,\n1574\t3126320\t3130000\tthe first premise in that sense um\n1575\t3128480\t3131480\tis is uh\n1576\t3130000\t3132720\twell, second or no, it's the second\n1577\t3131480\t3134560\tpremise really that applies to it\n1578\t3132720\t3135680\tsuggests that both from a philosophical\n1579\t3134560\t3137320\tand scientific point of view you're\n1580\t3135680\t3139200\tsaying there's that we're looking at a\n1581\t3137320\t3141480\tbeginning of of time and space and so\n1582\t3139200\t3142440\ton. Um Right. And Justin, real real\n1583\t3141480\t3144480\tquick,\n1584\t3142440\t3146360\tregarding Steven's last statement, I\n1585\t3144480\t3149720\twould go back to what I said just before\n1586\t3146360\t3151960\tthat because I noted how even given the\n1587\t3149720\t3154360\tuh things that we're familiar with in\n1588\t3151960\t3157240\tregarding uh the quantum gravity state,\n1589\t3154360\t3159560\twe still have uh scientific, not proofs,\n1590\t3157240\t3161720\tbut really strong evidences that uh\n1591\t3159560\t3162800\tthere's a beginning from those as well.\n1592\t3161720\t3164920\tSo, it doesn't depend on general\n1593\t3162800\t3166320\trelativity at all. Just just 1 minute to\n1594\t3164920\t3168160\trespond and then we'll go to our our\n1595\t3166320\t3168800\tfinal break, Steven.\n1596\t3168160\t3171400\tUh\n1597\t3168800\t3172360\tI'm not entirely sure what exactly I\n1598\t3171400\t3172840\tshould respond to.\n1599\t3172360\t3173440\tOkay.\n1600\t3172840\t3175120\ta specific reference?\n1601\t3173440\t3176760\tWell, um only only whether you think\n1602\t3175120\t3177800\tthat there is any I I wondered if you\n1603\t3176760\t3180000\thad a response really to that\n1604\t3177800\t3181240\tphilosophical argument that that we've\n1605\t3180000\t3183000\tthat was was outlined there.\n1606\t3181240\t3184560\tYou were saying that this the the Kalam\n1607\t3183000\t3186760\tcosmological argument as well as many\n1608\t3184560\t3189040\targuments for gods and non-gods cuz in\n1609\t3186760\t3190200\tthe West we kind of ignore all what's\n1610\t3189040\t3191640\thappening in the East and what's\n1611\t3190200\t3193800\thappening in\n1612\t3191640\t3195840\tAsia. You know, Hinduism has existed for\n1613\t3193800\t3197760\tages, absolutely ages, and it's very\n1614\t3195840\t3199920\tsophisticated with its arguments. It In\n1615\t3197760\t3201120\tmany cases, the arguments themselves are\n1616\t3199920\t3202960\tpretty much the same as what we have\n1617\t3201120\t3204560\tover here, but they don't necessarily\n1618\t3202960\t3206440\ttie it to a deity with the case of\n1619\t3204560\t3209600\tBuddhism. So, that's an example of of a\n1620\t3206440\t3211680\tsomething that's religious um or a offer\n1621\t3209600\t3213680\treligion that is not one that believes\n1622\t3211680\t3215560\tin uh theism. It's also something that\n1623\t3213680\t3217840\thas that believes in a beginning of some\n1624\t3215560\t3219680\tsort, at least some interpretations.\n1625\t3217840\t3222160\tBut, what I will say is that\n1626\t3219680\t3224600\tscience a couple of centuries ago was\n1627\t3222160\t3226800\tcalled natural philosophy. Philosophy's\n1628\t3224600\t3228480\twhere pretty much you can trace back all\n1629\t3226800\t3230120\tof our branches of science and knowledge\n1630\t3228480\t3232160\tbecause what happens is we look around\n1631\t3230120\t3234040\tand we make inferences based on our\n1632\t3232160\t3236760\tevolved state in the way in which we\n1633\t3234040\t3238600\tlook around. So, we notice very quickly\n1634\t3236760\t3240360\tthat there's cause and effect. Some\n1635\t3238600\t3242080\tpeople some reason don't want to apply\n1636\t3240360\t3244800\tthat to their own personality, such as\n1637\t3242080\t3246200\tthe case with free will. But, be just\n1638\t3244800\t3247880\tfrom that inference, you can start\n1639\t3246200\t3249000\tbuilding a philosophical philosophical\n1640\t3247880\t3251160\tcase for there must have been a\n1641\t3249000\t3253200\tbeginning. you can see why these\n1642\t3251160\t3255520\tstarted. They are intuitive. They I\n1643\t3253200\t3257840\tmean, the problem is as I've said before\n1644\t3255520\t3259720\tand I can only echo again is that our\n1645\t3257840\t3260840\tintuition, if it's taught us anything,\n1646\t3259720\t3262960\tif science has taught us anything is\n1647\t3260840\t3265040\tthat it's that our intuition is nearly\n1648\t3262960\t3267160\tuseless. It's even a detriment when\n1649\t3265040\t3269320\twe're talking about the ultra small and\n1650\t3267160\t3271440\tthe ultra big. Okay, we'll go to a break\n1651\t3269320\t3273120\tand we'll return with my two guests on\n1652\t3271440\t3275240\tUnbelievable today. They are Stephen\n1653\t3273120\t3277840\tWoodford and Blake Giunta talking about\n1654\t3275240\t3280600\tthe Kalam Cosmological Argument. Let's\n1655\t3277840\t3282520\tkeep Kalam and carry on as my friend\n1656\t3280600\t3284200\tAndy Bannister, who is terrible at puns,\n1657\t3282520\t3286520\twould say. That's what we're aiming to\n1658\t3284200\t3288320\tdo on the program today and we'll be\n1659\t3286520\t3290680\tback in a moment. So, we're into the\n1660\t3288320\t3292400\tfinal segment of today's conversation\n1661\t3290680\t3294080\tdebating the Kalam Cosmological\n1662\t3292400\t3296240\tArgument, very popular argument in\n1663\t3294080\t3297800\tapologetics today, very much championed,\n1664\t3296240\t3299600\tof course, by William Lane Craig, who\n1665\t3297800\t3302000\tuses it in a number of his debates. In\n1666\t3299600\t3304080\tfact, getting on for seven years ago, I\n1667\t3302000\t3306680\tI hosted probably his most his biggest\n1668\t3304080\t3308920\tdebate in the UK in recent years with\n1669\t3306680\t3310360\tStephen Law at Methodist Central Hall\n1670\t3308920\t3311760\tand\n1671\t3310360\t3313680\ttrue to form he pulled out this as one\n1672\t3311760\t3315640\tof his sort of cumulative arguments for\n1673\t3313680\t3317720\tthe existence of God. This idea that\n1674\t3315640\t3318880\teverything begins to exist\n1675\t3317720\t3320280\twell, everything that begins to exist\n1676\t3318880\t3321960\thas a cause. The universe began to\n1677\t3320280\t3324520\texist. The universe has a cause. That\n1678\t3321960\t3325960\tcause is God. And we've we've gone\n1679\t3324520\t3327560\taround the houses with Stephen Woodford\n1680\t3325960\t3330120\tand Blake Giunta, my guests today,\n1681\t3327560\t3331800\tdebating the nature of the universe. Did\n1682\t3330120\t3333960\tit really begin to exist? Can we speak\n1683\t3331800\t3335720\tof causes and so on? What I do want to\n1684\t3333960\t3338120\tget to, gentlemen, is is\n1685\t3335720\t3340520\tthe final part of the argument, which is\n1686\t3338120\t3342760\tlet's say we grant these aspects, you\n1687\t3340520\t3345200\tknow, just for the sake of argument,\n1688\t3342760\t3346560\twould that give us God? And and and\n1689\t3345200\t3348280\tthat's where you really began with the\n1690\t3346560\t3349640\tall of this, Stephen. Just just a\n1691\t3348280\t3350960\treminder though that if you if you were\n1692\t3349640\t3353480\tlooking out for these guys, Stephen\n1693\t3350960\t3354680\tWoodford is on YouTube at Rationality\n1694\t3353480\t3356280\tRules.\n1695\t3354680\t3358520\tWell worth checking out his stuff and\n1696\t3356280\t3360040\tequally Blake Giunta at Belief Map. Look\n1697\t3358520\t3362760\tfor the website and there are links from\n1698\t3360040\t3364200\ttoday's show to both of them.\n1699\t3362760\t3365960\treal quick, can I can I give a thought\n1700\t3364200\t3368120\ton what he what he closed with before we\n1701\t3365960\t3369280\twent to break? Yes, sure. Go go ahead\n1702\t3368120\t3370320\tand and then we'll we'll get into the\n1703\t3369280\t3372720\tGod question. Like go\n1704\t3370320\t3374680\tI'll keep it incredibly brief. Regarding\n1705\t3372720\t3375920\tthose two philosophical arguments, it's\n1706\t3374680\t3378120\tnot I don't think it's true that\n1707\t3375920\t3379800\tintuition is useless. One of those\n1708\t3378120\t3382080\tintuitions is just going to be the law\n1709\t3379800\t3383600\tof non-contradiction. And the challenge\n1710\t3382080\t3385600\tis is if you want to accept that actual\n1711\t3383600\t3387200\tinfinities are possible, then you're\n1712\t3385600\t3389360\tgoing to have to say that you can\n1713\t3387200\t3391960\tsubtract equal quantities from equal\n1714\t3389360\t3394640\tquantities and get at contradictory\n1715\t3391960\t3396040\tanswers. And so this is one reason that\n1716\t3394640\t3398160\tyou know, William Lane Craig and others\n1717\t3396040\t3400440\tsay quite frankly, you can't have a past\n1718\t3398160\t3401960\tinfinity of events. So I just wanted to\n1719\t3400440\t3403280\tget that out.\n1720\t3401960\t3403640\tDid you want to do a quick response on\n1721\t3403280\t3405040\tthat?\n1722\t3403640\t3407120\tVery briefly, I just want to say that I\n1723\t3405040\t3408560\tdid I did not say\n1724\t3407120\t3409640\twhat he accused me of saying. Intuition\n1725\t3408560\t3411120\tis useless. You did not say that.\n1726\t3409640\t3413000\tIntuition's very useful, it's just not a\n1727\t3411120\t3414680\tgreat tool in science, especially when\n1728\t3413000\t3416200\tit's applied to things where you can\n1729\t3414680\t3417840\ttell that our intuition isn't working so\n1730\t3416200\t3420400\tgreat. The whole thing for me is that\n1731\t3417840\t3422480\tthat whether or not this argument runs,\n1732\t3420400\t3425320\tI just find it mind-boggling, the idea\n1733\t3422480\t3426800\tof a Big Bang, because you know, what\n1734\t3425320\t3428920\tthe way Blake put it, you're going back\n1735\t3426800\t3431360\tto a point where you take a proton, the\n1736\t3428920\t3433600\tsmallest sort of physical thing we know\n1737\t3431360\t3435680\tof in the universe. And if you then went\n1738\t3433600\t3436920\tinside that proton, treating it as a\n1739\t3435680\t3439360\tsize of universe and went down to\n1740\t3436920\t3440760\tanother proton, you're still not there\n1741\t3439360\t3443240\tat the kind of\n1742\t3440760\t3445040\tthe tininess of this first moment. And\n1743\t3443240\t3446040\tyet it's produced all of this. Yeah.\n1744\t3445040\t3447400\tUs here in the studio.\n1745\t3446040\t3448160\tweirder because it didn't explode, it\n1746\t3447400\t3450280\texpanded.\n1747\t3448160\t3452400\tYeah, and and what's it expanding into\n1748\t3450280\t3455040\tcuz the very concept of space and time\n1749\t3452400\t3457160\tis is itself being burst in that moment.\n1750\t3455040\t3458960\tAnd and for me,\n1751\t3457160\t3460640\tsay what you like about this, but if we\n1752\t3458960\t3462440\tcan believe that, believing in God is\n1753\t3460640\t3463640\tnot that difficult, frankly. I'm I'm\n1754\t3462440\t3466160\tkind of one of those people who's like,\n1755\t3463640\t3467600\t\"It that's so weird. Uh where are you\n1756\t3466160\t3469520\tlike, is it that hard to believe in\n1757\t3467600\t3470440\tGod?\" If if you could believe that. Do\n1758\t3469520\t3472640\tyou know what I mean? I'm just saying\n1759\t3470440\t3474040\tthese things kind of boggle the brain.\n1760\t3472640\t3475400\tis is that when you see the conclusion,\n1761\t3474040\t3477520\tlike take for example evolution by\n1762\t3475400\t3478880\tnatural selection, when you just hear\n1763\t3477520\t3480160\tabout it and you don't know any of the\n1764\t3478880\t3482600\tevidence, you haven't looked at what's\n1765\t3480160\t3484240\tbeen said, it's mind-boggling to the\n1766\t3482600\t3486200\tlargest extent. You think, \"Oh, that's\n1767\t3484240\t3487240\tjust a fairy tale.\" The problem is is\n1768\t3486200\t3489560\tthat when you look at the evidence\n1769\t3487240\t3491280\tthat's verifiable by anyone in the\n1770\t3489560\t3492800\tworld, um\n1771\t3491280\t3494600\tyou have an accumulation of evidence,\n1772\t3492800\t3496320\tthe very epistemology that we rely on to\n1773\t3494600\t3497880\tget any kind of inference. That's when\n1774\t3496320\t3499560\tyou realize that, \"Oh, wow, this this\n1775\t3497880\t3501040\tseems to be It is one of those things\n1776\t3499560\t3503080\twhere where the truth is stranger than\n1777\t3501040\t3505600\tfiction in in the sense that when you\n1778\t3503080\t3506720\tyou know, it is it is so so strange, um\n1779\t3505600\t3508120\tsuch such a\n1780\t3506720\t3509680\tIt's almost like it's designed so that\n1781\t3508120\t3512160\twe don't understand it.\n1782\t3509680\t3513320\tOh. Um anyway,\n1783\t3512160\t3514440\tI've gone off on a bit of a tangent\n1784\t3513320\t3515760\tthere, but but\n1785\t3514440\t3517640\twhat I wanted to come back to in this\n1786\t3515760\t3519880\tfinal segment is really to talk about\n1787\t3517640\t3521280\tthe the conclusion that God exists if we\n1788\t3519880\t3523280\tif we were to grant, you know,\n1789\t3521280\t3524840\teverything begins to exist has a cause,\n1790\t3523280\t3526800\tthe universe has a cause.\n1791\t3524840\t3528360\tCan we then assume that this cause of\n1792\t3526800\t3529920\tthe universe is God? Now, perhaps you\n1793\t3528360\t3531840\twanted to start us off on this Blake\n1794\t3529920\t3533880\tbecause you're you're the one as it were\n1795\t3531840\t3536280\tmaking the claim that\n1796\t3533880\t3539720\tif we if this argument does run, it does\n1797\t3536280\t3540800\tleave us with a cause that is God. Um\n1798\t3539720\t3542800\tAnd the way that William Lane Craig on\n1799\t3540800\t3545560\tputs that is that the cause must be\n1800\t3542800\t3547120\ttimeless, immaterial, um\n1801\t3545560\t3549080\tuncaused, uh\n1802\t3547120\t3551400\timmensely powerful, and so on.\n1803\t3549080\t3553600\tDo you effectively simply go the same\n1804\t3551400\t3555120\troute? You say, \"Yes, absolutely, um\n1805\t3553600\t3556800\twhatever this cause is, it has to have\n1806\t3555120\t3558760\tthese particular properties, and\n1807\t3556800\t3560480\ttherefore we're entitled to call that\n1808\t3558760\t3563280\tcause God.\"\n1809\t3560480\t3565160\tNo, I I wouldn't say that. I do agree\n1810\t3563280\t3567600\tthat it has to have those properties.\n1811\t3565160\t3569360\tYou're not entitled to call it God. When\n1812\t3567600\t3572600\tyou look at the deductive form of the\n1813\t3569360\t3574320\targument, uh I think that deductive form\n1814\t3572600\t3576840\tyou should be able to translate that\n1815\t3574320\t3578840\tinto an inductive form uh because here\n1816\t3576840\t3582040\there's the thing. Um there's this uh\n1817\t3578840\t3584000\tsaying in philosophy that says one man's\n1818\t3582040\t3585600\tmodus ponens is another man's modus\n1819\t3584000\t3588000\ttollens. What does that mean?\n1820\t3585600\t3589640\tYeah, do do explain.\n1821\t3588000\t3592000\tWell, basically, if you have a deductive\n1822\t3589640\t3593560\targument that says if X is the case,\n1823\t3592000\t3595320\tthen Y is the case, and then you use\n1824\t3593560\t3597000\tanother premise X is the case to say\n1825\t3595320\t3598800\tthat Y is the case,\n1826\t3597000\t3600200\tum then someone can turn around and say,\n1827\t3598800\t3603200\t\"Well, that just shows me that X isn't\n1828\t3600200\t3604480\tthe case cuz I reject Y.\" I think I\n1829\t3603200\t3606800\tfollowed that, but yeah, carry on.\n1830\t3604480\t3609200\tor the X isn't substantial either.\n1831\t3606800\t3611720\tBut basically, any deductive argument uh\n1832\t3609200\t3613520\tyou can reject it by um rejecting one of\n1833\t3611720\t3614920\tthe premises because\n1834\t3613520\t3616520\tuh you don't like the conclusion. That's\n1835\t3614920\t3618520\tessentially what it amounts to. And and\n1836\t3616520\t3620400\tI would recommend uh in those\n1837\t3618520\t3622160\tsituations, take it instead as an\n1838\t3620400\t3623640\tinductive argument. And what he we're\n1839\t3622160\t3625960\tdoing here is we're looking at the fact\n1840\t3623640\t3628880\tthat the universe began to exist, and\n1841\t3625960\t3630760\twe're noting how this fits much better.\n1842\t3628880\t3633480\tIt's far more expected on the theistic\n1843\t3630760\t3635040\thypothesis uh than competitors. If you\n1844\t3633480\t3637000\twant to say that there are other people\n1845\t3635040\t3638560\tin the pool that make the same\n1846\t3637000\t3640840\tprediction, which I would question, like\n1847\t3638560\t3642320\tdo they actually predict a beginning or\n1848\t3640840\t3644640\tyeah, the beginning of space-time and\n1849\t3642320\t3646840\tmatter as a whole, um then great. Then\n1850\t3644640\t3648920\tthat pool gets evidence. But you need to\n1851\t3646840\t3650600\tacknowledge that they got the evidence.\n1852\t3648920\t3652360\tThey got the prediction right, and they\n1853\t3650600\t3654600\tget a leg up in a way that, for\n1854\t3652360\t3656920\tinstance, naturalism did not get a leg\n1855\t3654600\t3659120\tup. That's the way I think about it. I'm\n1856\t3656920\t3661240\tI'm going to skip a lot of what what I\n1857\t3659120\t3663320\tcould say cuz I do want to get on to\n1858\t3661240\t3664200\twhat you're pushing towards Justin, but\n1859\t3663320\t3665760\tI've noticed throughout this\n1860\t3664200\t3667640\tconversation Blake, you're conflating\n1861\t3665760\t3670960\tatheism with naturalism. I've seen you\n1862\t3667640\t3672560\tdo it with nihilism as well. They're not\n1863\t3670960\t3675160\tOnce someone becomes an atheist with the\n1864\t3672560\t3677200\tprefix A meaning not and theist meaning,\n1865\t3675160\t3678400\tyou know, someone that believes in God,\n1866\t3677200\t3680320\tand you may argue that that's different\n1867\t3678400\t3682160\tin academia, but I'm just treating it as\n1868\t3680320\t3683960\tas as the raw proposition that someone\n1869\t3682160\t3685160\tdoesn't believe that a god exist. It\n1870\t3683960\t3686880\tdoesn't follow that they therefore\n1871\t3685160\t3688000\tbelieve everything that is natural. It\n1872\t3686880\t3689560\tdoesn't follow that they think there's\n1873\t3688000\t3690960\tno purpose or that that that they might\n1874\t3689560\t3693560\tbe a brat in a\n1875\t3690960\t3696160\ta brain a brat in a brain in a vat.\n1876\t3693560\t3698440\tYeah, yeah. Get the order right.\n1877\t3696160\t3700960\tIt bothers me that you seem to be\n1878\t3698440\t3703040\tattributing to me and atheists things\n1879\t3700960\t3704320\tthat I don't necessarily believe. And if\n1880\t3703040\t3706240\tI get there, it's not because of\n1881\t3704320\t3706920\tatheism. It's because of\n1882\t3706240\t3709200\tum\n1883\t3706920\t3710480\tother things that I have values for. I\n1884\t3709200\t3711480\tdon't want the discussion quite to go\n1885\t3710480\t3713120\tdown there, but I do think that was\n1886\t3711480\t3714320\tnecessary to bring up.\n1887\t3713120\t3716120\tDo you want to make a quick response to\n1888\t3714320\t3719000\tthat before we try and just round things\n1889\t3716120\t3720840\tout? Like Yeah, as he alluded to,\n1890\t3719000\t3724280\tyou know, it's very easy to show that\n1891\t3720840\t3726600\tatheism is defined academically. Like\n1892\t3724280\t3728360\twhat the right answer in your on your\n1893\t3726600\t3730560\tquizzes and in your textbooks is that\n1894\t3728360\t3732160\tatheism is a positive belief. You don't\n1895\t3730560\t3736200\thold it with certainty, but a positive\n1896\t3732160\t3737920\tbelief that there is no god. Um And now\n1897\t3736200\t3739280\tatheism and naturalism typically go\n1898\t3737920\t3741960\ttogether, but you can get rid of\n1899\t3739280\t3743800\tnaturalism and just say atheism and what\n1900\t3741960\t3745720\tI said before gets reintroduced.\n1901\t3743800\t3747920\tBasically, this is a piece of data which\n1902\t3745720\t3749520\tfits better on theism than it does on\n1903\t3747920\t3751480\tatheism. I just want to say that if you\n1904\t3749520\t3753040\tdefine atheism in such a way, I'm not an\n1905\t3751480\t3754880\tatheist.\n1906\t3753040\t3756520\tBut you have to hold in your head the\n1907\t3754880\t3759240\ttwo possibilities. So, whenever you want\n1908\t3756520\t3761320\tto evaluate the truth, you want you need\n1909\t3759240\t3762960\tto ask yourself two questions. What's\n1910\t3761320\t3765160\tthe evidence for and what's the evidence\n1911\t3762960\t3767040\tagainst? And that means there's a That\n1912\t3765160\t3768880\timplies that you need to know all of the\n1913\t3767040\t3770600\tthings to be able to say what it's for\n1914\t3768880\t3772280\tand what it's not for.\n1915\t3770600\t3774080\tThe default position is that things\n1916\t3772280\t3775400\tdon't exist.\n1917\t3774080\t3777840\tSorry, can you say\n1918\t3775400\t3779920\tthe first part of that again? Um\n1919\t3777840\t3781160\tCan you remember what I said?\n1920\t3779920\t3782000\tYeah.\n1921\t3781160\t3783640\tWell,\n1922\t3782000\t3785480\tI I think you're you're you're simply\n1923\t3783640\t3787120\tmaking the point that as far as you're\n1924\t3785480\t3789280\tconcerned, there's\n1925\t3787120\t3792120\tyou when you say atheist, you don't mean\n1926\t3789280\t3794200\ta positive belief that no god exists.\n1927\t3792120\t3795800\tThe point I'm saying is that you can say\n1928\t3794200\t3797320\tthat it's defined that way in academia\n1929\t3795800\t3798880\tand as Matt said to you recently,\n1930\t3797320\t3799880\tredefine it because if you ask an\n1931\t3798880\t3801720\tatheist, they're not going to tell you\n1932\t3799880\t3804120\tthey know there's no gods because some\n1933\t3801720\t3806080\tgods fall necessarily into areas where\n1934\t3804120\t3807560\twe can't verify them. What they will say\n1935\t3806080\t3809600\tis that they don't believe in a god in\n1936\t3807560\t3811560\tthe same way that they don't believe um\n1937\t3809600\t3813480\tthat Vishnu exists, although that's\n1938\t3811560\t3816000\talready a god, but they don't believe\n1939\t3813480\t3817320\tthat the Loch Ness Monster is real. All\n1940\t3816000\t3819040\tthis is to say is that they're just not\n1941\t3817320\t3821120\tconvinced by the proposition. It doesn't\n1942\t3819040\t3823360\tfollow that they're a naturalist or that\n1943\t3821120\t3823880\tthey believe that there is no Loch Ness\n1944\t3823360\t3824960\tMonster.\n1945\t3823880\t3827080\tWe are going to have to wrap up, I'm\n1946\t3824960\t3829720\tafraid. Um we're running out of time,\n1947\t3827080\t3831960\tgentlemen. Um final thought from you, um\n1948\t3829720\t3833360\tif you would, Blake. Um maybe it's a\n1949\t3831960\t3834760\tchance to kind of\n1950\t3833360\t3837160\tbring this together as to why you think\n1951\t3834760\t3839120\tultimately the Kalam the God, if you\n1952\t3837160\t3840440\tlike, uh specifically the the well,\n1953\t3839120\t3842360\tmaybe not specifically the Christian\n1954\t3840440\t3846080\tGod, but at least God in a in a broad\n1955\t3842360\t3848080\tsense is a valid um induction, if if not\n1956\t3846080\t3850520\tdeduction, from the Kalam cosmological\n1957\t3848080\t3852080\targument. Sure. I I guess one thing I\n1958\t3850520\t3853640\twant to say real quick is because of the\n1959\t3852080\t3855440\tnature of the radio show, we Stephen and\n1960\t3853640\t3856320\tI and I have had to move really fast,\n1961\t3855440\t3858600\tand so\n1962\t3856320\t3859920\tum I'm I'm a lot more cordial in my in\n1963\t3858600\t3861480\tmy conversations. We just have We're\n1964\t3859920\t3862640\tlike both dying to squeeze out\n1965\t3861480\t3864720\tinformation,\n1966\t3862640\t3866560\tI fully accept that. No problem. Yeah,\n1967\t3864720\t3868240\tyeah. Go ahead though. We We do need to\n1968\t3866560\t3870800\twrap things up. Go ahead.\n1969\t3868240\t3872600\tYeah, um and uh at the end of the day,\n1970\t3870800\t3874600\tyou know, I I visit Belief Map and see\n1971\t3872600\t3876840\thow I I frame it\n1972\t3874600\t3878360\tjust like I said before, I think the way\n1973\t3876840\t3880440\tyou evaluate the truth of the question\n1974\t3878360\t3882520\tof whether God exists is you\n1975\t3880440\t3884600\task yourself, \"What's the reasons to say\n1976\t3882520\t3886560\tyes, and what's the reasons to say no?\"\n1977\t3884600\t3889600\tAnd I see that the universe began to\n1978\t3886560\t3892720\texist as a reason to say yes because uh\n1979\t3889600\t3894920\tit's more probable on theism than not\n1980\t3892720\t3898320\ttheism, and that's all you need.\n1981\t3894920\t3900760\tUh and and I I would leave it there.\n1982\t3898320\t3901840\tFinal thought from you, Stephen? Yes. Do\n1983\t3900760\t3902640\tI have a minute? Is that okay?\n1984\t3901840\t3904640\tYou can have a minute.\n1985\t3902640\t3906400\tThank you very much. Very kind of you.\n1986\t3904640\t3907920\tSo, even if the conclusion was true,\n1987\t3906400\t3909480\twhich I hope I've shown a case to at\n1988\t3907920\t3911400\tleast doubt it, that being that\n1989\t3909480\t3913920\ttherefore the universe had a cause, it\n1990\t3911400\t3915680\tis very important to stress that all it\n1991\t3913920\t3917640\twould prove is that the universe had a\n1992\t3915680\t3919440\tcause and that's it. It wouldn't prove\n1993\t3917640\t3921200\tthat the universe was caused by a single\n1994\t3919440\t3923360\tthing. It wouldn't prove that the cause\n1995\t3921200\t3924920\tor causes were themselves uncaused. It\n1996\t3923360\t3926880\twouldn't prove that the cause must be a\n1997\t3924920\t3928280\tbeing or beings. And given this, it\n1998\t3926880\t3930120\tcertainly wouldn't prove that the being\n1999\t3928280\t3931920\tor beings were omnipotent, omnipresent,\n2000\t3930120\t3933440\tor omnibenevolent, or that they cared\n2001\t3931920\t3934880\tabout human affairs, or that they\n2002\t3933440\t3937040\tauthored or co-authored a book that\n2003\t3934880\t3938880\tsaturated with scientific errors, or\n2004\t3937040\t3941120\teven that they are good beings as as\n2005\t3938880\t3944360\topposed to indifferent or evil. This is\n2006\t3941120\t3946160\tall to say, an echo of my hero\n2007\t3944360\t3947480\tChristopher Hitchens, that\n2008\t3946160\t3949240\tum\n2009\t3947480\t3951840\tthe best way to put it is that even if\n2010\t3949240\t3953560\tit was true, you still have all of your\n2011\t3951840\t3954200\tall you still have everything ahead of\n2012\t3953560\t3955440\tyou to get to.\n2013\t3954200\t3956960\tis still ahead of you. Yeah, and the\n2014\t3955440\t3958240\tlast thing I would say just in reference\n2015\t3956960\t3959840\tto\n2016\t3958240\t3962480\tthe Big Bang being evidence for\n2017\t3959840\t3964360\tChristianity, even if it was the case,\n2018\t3962480\t3966520\tit's evidence for Christianity in the\n2019\t3964360\t3969400\tsame way that a headache is evidence for\n2020\t3966520\t3971200\tcancer. It could also be evidence for\n2021\t3969400\t3972840\tsleep deprivation. It could be evidence\n2022\t3971200\t3975520\tfor many, many other things, you know,\n2023\t3972840\t3978080\tthe common cold, smallpox. So,\n2024\t3975520\t3980320\tevidence for everything is evidence for\n2025\t3978080\t3981920\tnothing. We going to leave it there. I\n2026\t3980320\t3983920\tappreciate we could have many more\n2027\t3981920\t3986480\tresponses back and forth, but our time\n2028\t3983920\t3987760\tis limited on Unbelievable, sadly. Uh we\n2029\t3986480\t3990160\tmay have to take this into YouTube\n2030\t3987760\t3991840\tinstead in the future. For the moment,\n2031\t3990160\t3993360\tthank you so much, Stephen and Blake,\n2032\t3991840\t3994520\tfor being with me. Uh thank you very\n2033\t3993360\t3996080\tmuch for your time. Thank you, Blake,\n2034\t3994520\t3998920\tand thank you to all the listeners.\n2035\t3996080\t3998920\tThank you for taking your time.\n"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/source/assessment-source-notes.md",
+      "format": "text",
+      "value": "# Recording guide\n\nComplete English automatic captions with original event numbers. The controller checked the recording for the guests' accents, all substantive exchanges, their prompts and the close. Caption windows overlap. No guest receives credit or penalty for the words of a presenter, the quality of captions, an interruption, a joke, a misheard name, or lack of time. Do not infer an absent reply when the conversation moved on. Use only the relevant guest’s audible clauses. The listed lead is an anchor. Never infer that a voice continues through an overlap. Keep the unaltered caption text for every excerpt. Use no uncertain wording as quotation.\n\nBrierley introduces Woodford by name and Woodford thanks Justin around 2:02. Giunta answers the question addressed to Blake about Belief Map around 7:11. Woodford speaks with an English accent distinct from the host, Giunta with an American accent. Events 0–264 are introductions. Giunta previews the connection to a godlike cause at 265–272. The site demonstration, wider discussion of apologetics and host announcements carry no further case on this question. At 379–390 Justin announces the question and introduces a prerecorded example from Reasonable Faith. The two longer timing gaps bracket that separate presentation, 391–483. The guests can respond to the recording but neither owns its arguments. The terminal caption tail overlaps the end of the file after the arguments have finished.\n\n484–584. Justin asks for Blake's own framing. Blake accepts beginning with a deduction, then adds the skeptical mental-state example and a separate comparison. Do not rely on the spelling at 559. From 585 Stephen restates the argument. Justin interjects at 605–609. Stephen raises additions at 610, Justin turns to Blake within 620. At 630 Blake distinguishes the host’s fourth step from the basic conclusion. Stephen resumes at 662 and permits further argument for personality. Justin takes over within 682. Stephen returns within 691. Agreement to examine premises is not a concession.\n\n706–820. Stephen asks what beginning means, Blake answers from 714. Ignore overlapping requests at 720–723. Stephen requests ordinary language, then asks about creation from nothing after Blake restates the definition. Blake's baby example is followed by Justin's constituent-parts gloss. Stephen starts within 775 with the point he is driving at, credits Millican, then mentions conservation. Justin restates the issue 795–811. Stephen's own probabilistic formulation ends at “feel” in 820. Host break and recap follow.\n\n875–1065. Justin restates the material question. Blake speaks through “simple” in 905, Stephen challenges circularity. A brief acknowledgment and overlapping negation do not settle that dispute. Blake's characterization of material causes is followed in 920 by Stephen redirecting to beginnings. Keep Stephen's explicit refusal to assert eternity. Blake distinguishes direct evidence and an unshared premise. Disregard overlap 966–969 and garbling around 976–978. Blake owns the soul example and Stephen presses the evidence from observed recombination. At 1001 Blake responds. Stephen separates necessity from Kalam, is interrupted in 1026, and later introduces the composition objection.\n\n1066–1265. Time and physical laws are Justin's prompts. Stephen gives the wall and flock, Blake answers composition with deduction. Stephen mentions some quantum interpretations and expressly withholds certainty. Blake asks about virtual particles, Stephen replies conditionally, Blake distinguishes two questions. Stephen declines a definitive answer within 1139. Barrow's words are cited by Blake before his own vacuum inference. Keep indeterminacy distinct. Justin asks whether causality needs time at 1193 and confirms Blake's restatement at 1217. The chandelier is Blake's. Justin solicits Stephen's response at 1236. Stephen requests a change of topic given the time.\n\n1266–1523. Stephen credits Greene and accepts early density. Justin supplies the stronger ignorance charge at 1302. Stephen distinguishes some uses of the argument and explicitly exempts Blake so far. Blake answers Justin's question about reliance on experts. At 1362–1366 Stephen denies saying that something comes from nothing while Blake speaks over him. Exclude this overlap from the case and quotes. The two model readings and Planck-scale qualification are Blake’s. Ignore the interruption around 1386–1390. Stephen mentions alternatives including certain Hindu readings and corrects “no doubt” to “little doubt”. His Carroll quotation is distinct from his subsequent remarks on method. Blake responds to claims of eternity and speaks of evidence shared among hypotheses, before Justin interjects in 1523.\n\n1524–1730. Justin offers the naturalism paraphrase and traversal illustration. Blake states two philosophical arguments. The host resumes in 1572. Blake comes back in 1582 and qualifies evidence as distinct from proof. Justin limits Stephen's response and specifies the question. Stephen discusses Buddhist interpretations and limits his doubts about intuition to extreme scales. Justin takes over at 1650. After the break Blake returns to that issue, then Stephen denies dismissing all intuition. Justin begins his own reflection in 1730.\n\n1730–1981. Brierley owns the surprising-universe comparison to belief. Woodford distinguishes expansion from explosion and later invokes evolution in response to Justin. Ignore the joking aside 1780–1781. From 1785 Justin presents the properties and naming suggestion. Blake's answer at 1809 separates accepting properties from entitlement to the name. Disregard mixed 1828–1830 and the false start around 1874–1876. Stephen changes the focus to definitions at 1855 after Blake finishes. Blake responds in 1889. Stephen declines the positive label within 1903, Blake asks for reasons both ways, Stephen interrupts during 1911, makes the default claim, then clarifies his position after Justin's paraphrase. At 1945 Justin asks for a final comment about God broadly. Blake mentions time pressure and gives his own closing comparison. Avoid the unclear site reference at 1970.\n\n1982–2035. Justin allows Stephen one minute. His conditional cause concession, questions about further attributes and final analogy are distinct. Avoid the stumbled paraphrase and Justin's completion near 2010–2013. Woodford applies the headache comparison specifically to Christianity. He ends at “nothing” within 2025. Justin closes without giving Blake a further turn.\n"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/source/source-lock.json",
+      "format": "json",
+      "value": {
+        "schemaVersion": "1.0-standalone-source-lock",
+        "protocolId": "assessment-production-standalone-debate-v1",
+        "status": "complete-and-hash-locked",
+        "identity": {
+          "debateNumber": "338",
+          "debateId": "giunta-woodford-kalam-cosmological-argument-2018",
+          "videoId": "-gg54zKeKjw",
+          "title": "Blake Giunta vs Stephen Woodford — Does the Kalam cosmological argument provide evidence for God? (2018)",
+          "label": "The Kalam argument",
+          "motion": "Does the Kalam cosmological argument provide evidence for God?",
+          "pro": {
+            "speaker": "Blake Giunta",
+            "position": "The Kalam argument gives evidence for God"
+          },
+          "con": {
+            "speaker": "Stephen Woodford",
+            "position": "The Kalam argument does not establish that a divine cause is more likely"
+          },
+          "eventYear": 2018,
+          "yearBasis": "Rationality Rules published this Unbelievable discussion on August 18, 2018. Brierley identifies the guests and subject in the opening.",
+          "canonicalUrl": "https://www.youtube.com/watch?v=-gg54zKeKjw",
+          "sourceTitle": "Blake Giunta VS Stephen Woodford on The Kalam Cosmological Argument (The Unbelievable Show)",
+          "topicCategory": "cosmological-arguments",
+          "dyadic": true,
+          "originalRecordingDyadic": false
+        },
+        "acquisition": {
+          "method": "YouTube public Innertube Android player captions; srv3 XML normalized locally",
+          "language": "en",
+          "trackName": "English (auto-generated)",
+          "captionKind": "asr",
+          "retrievedAt": "2026-12-24T03:05:48.798Z",
+          "availableLanguageMatchingTracks": [
+            {
+              "languageCode": "en",
+              "name": "English (auto-generated)",
+              "kind": "asr",
+              "isTranslatable": true
+            }
+          ],
+          "alternateEnglishCheck": {
+            "manual": [],
+            "automaticLabels": [
+              "en-orig",
+              "en"
+            ]
+          },
+          "paidTranscriptionUsedForCanonicalText": false,
+          "paidAuxiliarySourceVerification": false
+        },
+        "content": {
+          "eventCount": 2036,
+          "firstStartMs": 800,
+          "maxEndMs": 3998920,
+          "lastStartMs": 3996080,
+          "sourceDurationMs": 3998000,
+          "maxCaptionStartSpacingMs": 17160,
+          "maxAdjacentGapMs": 13000,
+          "gapsAbove10000Ms": [
+            {
+              "afterEvent": 390,
+              "durationMs": 13000
+            }
+          ],
+          "gapsOverTwoSecondsIncludingTail": [
+            {
+              "afterEvent": 390,
+              "durationMs": 13000
+            },
+            {
+              "afterEvent": 480,
+              "durationMs": 2160
+            },
+            {
+              "afterEvent": 483,
+              "durationMs": 5240
+            }
+          ],
+          "wordCount": 15134,
+          "captionWordCountWithoutTimestamps": 13098,
+          "eventsChronological": true,
+          "eventsNonempty": true,
+          "timestampCoverageComplete": true,
+          "retainedSubstantiveWindowComplete": true,
+          "coverageNote": "Full transcript through farewell. Both gaps beyond four seconds bound the separately introduced clip. The final caption tail runs past the file by about one second. All retained debate speech ends before that point."
+        },
+        "participants": {
+          "pro": "Blake Giunta",
+          "con": "Stephen Woodford",
+          "moderators": [
+            "Justin Brierley"
+          ],
+          "guestQuestioners": [],
+          "otherContext": [
+            "Reasonable Faith video narrator"
+          ],
+          "substantiveAdvocatesInAssessedScope": 2,
+          "moderatorsAdvancedIndependentArgument": true,
+          "guestAdvancedIndependentArgument": false,
+          "dyadicGatePassed": true,
+          "originalRecordingStrictlyDyadic": false,
+          "controllerReadAllRetainedDebateEvents": true,
+          "assessedDebateWindowMs": {
+            "start": 484800,
+            "end": 3981920
+          },
+          "editorApprovedScope": {
+            "protocolId": "editor-standing-principal-replies-v1",
+            "explicitDebateSpecificApproval": false,
+            "standingInstructionDate": "2026-12-18",
+            "twoPrincipalDebatersConfirmed": true,
+            "videoId": "-gg54zKeKjw",
+            "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+            "originalRecordingIsStrictlyDyadic": false,
+            "automaticPrimarySpeakerExceptionClaimed": false,
+            "contextOnlyParticipants": [
+              "Justin Brierley",
+              "Reasonable Faith video narrator"
+            ],
+            "primaryRepliesRemainEligible": true,
+            "moderatorArgumentsAssignableToPrimarySpeakers": false,
+            "moderatorScored": false,
+            "readerDisclosureRequired": true,
+            "assessedWindow": {
+              "startMs": 484800,
+              "endMs": 3981920,
+              "durationMs": 3497120
+            },
+            "requiredReaderDisclosure": "We score only Blake Giunta and Stephen Woodford, including their replies to the host. Justin Brierley’s comments and the prerecorded Reasonable Faith presentation provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither guest loses credit for a reply he had no chance to give.",
+            "scopeInterpretation": "Giunta argues that a beginning and its cause favor theism over alternatives. Woodford challenges the support for the premises and the inference to God. His burden does not require him to establish an eternal universe or deny God. The question concerns evidence for God broadly, not a proof of Christianity."
+          }
+        },
+        "duplicateAudit": {
+          "identityDuplicateFound": false,
+          "videoIdFoundInProduction": false,
+          "priorDebates": 337,
+          "intake": "Maintained intake, pairing and topic, registry, existing ledgers, branches, checkouts and local checkpoints checked."
+        },
+        "files": {
+          "events": {
+            "path": ".assessment-cache/captions/-gg54zKeKjw/events.json",
+            "bytes": 215677,
+            "sha256": "48ba430c0f15aee3494da20e3e190b9500bf41e424bc64f51ca288b510c25224"
+          },
+          "rawCaptions": {
+            "path": ".assessment-cache/captions/-gg54zKeKjw/captions.srv3.xml",
+            "bytes": 412565,
+            "sha256": "c462883d80aa81f63f9fa005d87df9fa72c604e08a35cd7999307a25086ef5bd"
+          },
+          "transcript": {
+            "path": ".assessment-cache/captions/-gg54zKeKjw/transcript.txt",
+            "bytes": 88344,
+            "sha256": "b1c9801e141f4049b6f879167dc39855843816b0ac19f186509096b5c762f4c3"
+          },
+          "captionManifest": {
+            "path": ".assessment-cache/captions/-gg54zKeKjw/manifest.json",
+            "bytes": 1022,
+            "sha256": "429638017df65a3cd43b542ff6ee2cc1f0be334488522a4e302f15eb4ced87cf"
+          }
+        },
+        "sourceRestrictions": {
+          "noQuoteEvents": [
+            559,
+            604,
+            620,
+            641,
+            662,
+            682,
+            691,
+            706,
+            718,
+            720,
+            721,
+            722,
+            738,
+            748,
+            762,
+            768,
+            775,
+            795,
+            820,
+            905,
+            907,
+            920,
+            966,
+            967,
+            968,
+            969,
+            976,
+            977,
+            978,
+            993,
+            1026,
+            1029,
+            1035,
+            1041,
+            1056,
+            1064,
+            1124,
+            1139,
+            1260,
+            1300,
+            1301,
+            1362,
+            1363,
+            1364,
+            1365,
+            1366,
+            1385,
+            1386,
+            1387,
+            1390,
+            1391,
+            1450,
+            1523,
+            1572,
+            1582,
+            1593,
+            1650,
+            1701,
+            1704,
+            1724,
+            1725,
+            1730,
+            1745,
+            1760,
+            1775,
+            1780,
+            1781,
+            1828,
+            1829,
+            1830,
+            1855,
+            1874,
+            1875,
+            1876,
+            1889,
+            1903,
+            1911,
+            1912,
+            1957,
+            1966,
+            1967,
+            1970,
+            1982,
+            2010,
+            2011,
+            2012,
+            2013,
+            2025
+          ],
+          "terms": [
+            "Lead is a voice anchor only. Within mixed captions assign only clear principal clauses. Exclude all host and clip reasoning and every unclear fragment. Preserve corrected qualifications and opportunities in the accompanying source notes.",
+            "Never quote a correction or a disputed name. Treat cited speakers as attributed by a guest, not independently verified testimony. No penalty, credit or silence inference from excluded material or time limits."
+          ]
+        },
+        "retainedIntervals": [
+          {
+            "startEvent": 265,
+            "endEvent": 272,
+            "startMs": 484800,
+            "endMs": 502160,
+            "durationMs": 17360,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 505,
+            "endEvent": 512,
+            "startMs": 1022560,
+            "endMs": 1040800,
+            "durationMs": 18240,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 523,
+            "endEvent": 577,
+            "startMs": 1059000,
+            "endMs": 1178080,
+            "durationMs": 119080,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 585,
+            "endEvent": 604,
+            "startMs": 1188720,
+            "endMs": 1225120,
+            "durationMs": 36400,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 610,
+            "endEvent": 620,
+            "startMs": 1234480,
+            "endMs": 1257600,
+            "durationMs": 23120,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 630,
+            "endEvent": 660,
+            "startMs": 1273240,
+            "endMs": 1337240,
+            "durationMs": 64000,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 662,
+            "endEvent": 682,
+            "startMs": 1337240,
+            "endMs": 1383600,
+            "durationMs": 46360,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 691,
+            "endEvent": 700,
+            "startMs": 1395800,
+            "endMs": 1415720,
+            "durationMs": 19920,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 706,
+            "endEvent": 713,
+            "startMs": 1422360,
+            "endMs": 1446040,
+            "durationMs": 23680,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 714,
+            "endEvent": 719,
+            "startMs": 1443600,
+            "endMs": 1460920,
+            "durationMs": 17320,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 720,
+            "endEvent": 722,
+            "startMs": 1458280,
+            "endMs": 1466480,
+            "durationMs": 8200,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 729,
+            "endEvent": 738,
+            "startMs": 1473200,
+            "endMs": 1493400,
+            "durationMs": 20200,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 743,
+            "endEvent": 749,
+            "startMs": 1499320,
+            "endMs": 1516760,
+            "durationMs": 17440,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 750,
+            "endEvent": 756,
+            "startMs": 1514840,
+            "endMs": 1530960,
+            "durationMs": 16120,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 757,
+            "endEvent": 769,
+            "startMs": 1528200,
+            "endMs": 1554880,
+            "durationMs": 26680,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 775,
+            "endEvent": 794,
+            "startMs": 1562160,
+            "endMs": 1603560,
+            "durationMs": 41400,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 812,
+            "endEvent": 820,
+            "startMs": 1629440,
+            "endMs": 1648720,
+            "durationMs": 19280,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 897,
+            "endEvent": 905,
+            "startMs": 1793560,
+            "endMs": 1815880,
+            "durationMs": 22320,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 906,
+            "endEvent": 913,
+            "startMs": 1813520,
+            "endMs": 1828040,
+            "durationMs": 14520,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 914,
+            "endEvent": 919,
+            "startMs": 1825640,
+            "endMs": 1841720,
+            "durationMs": 16080,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 920,
+            "endEvent": 939,
+            "startMs": 1838560,
+            "endMs": 1879120,
+            "durationMs": 40560,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 940,
+            "endEvent": 965,
+            "startMs": 1880240,
+            "endMs": 1929240,
+            "durationMs": 49000,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 966,
+            "endEvent": 966,
+            "startMs": 1927680,
+            "endMs": 1930720,
+            "durationMs": 3040,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 969,
+            "endEvent": 976,
+            "startMs": 1931800,
+            "endMs": 1951440,
+            "durationMs": 19640,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 977,
+            "endEvent": 1000,
+            "startMs": 1949680,
+            "endMs": 2004040,
+            "durationMs": 54360,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1001,
+            "endEvent": 1017,
+            "startMs": 2001400,
+            "endMs": 2034200,
+            "durationMs": 32800,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1018,
+            "endEvent": 1026,
+            "startMs": 2032720,
+            "endMs": 2052800,
+            "durationMs": 20080,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1032,
+            "endEvent": 1035,
+            "startMs": 2057679,
+            "endMs": 2064600,
+            "durationMs": 6921,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1038,
+            "endEvent": 1065,
+            "startMs": 2064720,
+            "endMs": 2115200,
+            "durationMs": 50480,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1095,
+            "endEvent": 1106,
+            "startMs": 2168280,
+            "endMs": 2195240,
+            "durationMs": 26960,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1107,
+            "endEvent": 1119,
+            "startMs": 2192520,
+            "endMs": 2218800,
+            "durationMs": 26280,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1120,
+            "endEvent": 1124,
+            "startMs": 2217080,
+            "endMs": 2227680,
+            "durationMs": 10600,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1125,
+            "endEvent": 1128,
+            "startMs": 2226080,
+            "endMs": 2234560,
+            "durationMs": 8480,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1129,
+            "endEvent": 1138,
+            "startMs": 2233040,
+            "endMs": 2254000,
+            "durationMs": 20960,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1139,
+            "endEvent": 1149,
+            "startMs": 2251760,
+            "endMs": 2276720,
+            "durationMs": 24960,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1150,
+            "endEvent": 1192,
+            "startMs": 2274400,
+            "endMs": 2369280,
+            "durationMs": 94880,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1203,
+            "endEvent": 1216,
+            "startMs": 2388360,
+            "endMs": 2417800,
+            "durationMs": 29440,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1218,
+            "endEvent": 1235,
+            "startMs": 2417800,
+            "endMs": 2468160,
+            "durationMs": 50360,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1246,
+            "endEvent": 1260,
+            "startMs": 2483720,
+            "endMs": 2512480,
+            "durationMs": 28760,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1266,
+            "endEvent": 1301,
+            "startMs": 2520120,
+            "endMs": 2588640,
+            "durationMs": 68520,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1310,
+            "endEvent": 1324,
+            "startMs": 2601960,
+            "endMs": 2631960,
+            "durationMs": 30000,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1333,
+            "endEvent": 1341,
+            "startMs": 2645600,
+            "endMs": 2661200,
+            "durationMs": 15600,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1348,
+            "endEvent": 1361,
+            "startMs": 2671120,
+            "endMs": 2695800,
+            "durationMs": 24680,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1362,
+            "endEvent": 1364,
+            "startMs": 2694480,
+            "endMs": 2699640,
+            "durationMs": 5160,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1366,
+            "endEvent": 1385,
+            "startMs": 2699640,
+            "endMs": 2745160,
+            "durationMs": 45520,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1386,
+            "endEvent": 1386,
+            "startMs": 2743280,
+            "endMs": 2746520,
+            "durationMs": 3240,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1391,
+            "endEvent": 1424,
+            "startMs": 2750160,
+            "endMs": 2825000,
+            "durationMs": 74840,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1425,
+            "endEvent": 1495,
+            "startMs": 2823320,
+            "endMs": 2966600,
+            "durationMs": 143280,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1503,
+            "endEvent": 1523,
+            "startMs": 2977520,
+            "endMs": 3024880,
+            "durationMs": 47360,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1557,
+            "endEvent": 1572,
+            "startMs": 3088080,
+            "endMs": 3126320,
+            "durationMs": 38240,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1582,
+            "endEvent": 1593,
+            "startMs": 3139200,
+            "endMs": 3166320,
+            "durationMs": 27120,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1596,
+            "endEvent": 1598,
+            "startMs": 3168160,
+            "endMs": 3172840,
+            "durationMs": 4680,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1600,
+            "endEvent": 1600,
+            "startMs": 3172840,
+            "endMs": 3175120,
+            "durationMs": 2280,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1606,
+            "endEvent": 1650,
+            "startMs": 3181240,
+            "endMs": 3271440,
+            "durationMs": 90200,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1699,
+            "endEvent": 1700,
+            "startMs": 3362760,
+            "endMs": 3368120,
+            "durationMs": 5360,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1704,
+            "endEvent": 1719,
+            "startMs": 3370320,
+            "endMs": 3403280,
+            "durationMs": 32960,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1722,
+            "endEvent": 1730,
+            "startMs": 3403640,
+            "endMs": 3420400,
+            "durationMs": 16760,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1745,
+            "endEvent": 1746,
+            "startMs": 3446040,
+            "endMs": 3450280,
+            "durationMs": 4240,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1760,
+            "endEvent": 1775,
+            "startMs": 3472640,
+            "endMs": 3501040,
+            "durationMs": 28400,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1780,
+            "endEvent": 1781,
+            "startMs": 3506720,
+            "endMs": 3512160,
+            "durationMs": 5440,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1809,
+            "endEvent": 1828,
+            "startMs": 3560480,
+            "endMs": 3604480,
+            "durationMs": 44000,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1830,
+            "endEvent": 1830,
+            "startMs": 3604480,
+            "endMs": 3609200,
+            "durationMs": 4720,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1831,
+            "endEvent": 1855,
+            "startMs": 3606800,
+            "endMs": 3659120,
+            "durationMs": 52320,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1856,
+            "endEvent": 1886,
+            "startMs": 3656920,
+            "endMs": 3714320,
+            "durationMs": 57400,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1889,
+            "endEvent": 1903,
+            "startMs": 3716120,
+            "endMs": 3751480,
+            "durationMs": 35360,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1904,
+            "endEvent": 1905,
+            "startMs": 3749520,
+            "endMs": 3754880,
+            "durationMs": 5360,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1906,
+            "endEvent": 1911,
+            "startMs": 3753040,
+            "endMs": 3767040,
+            "durationMs": 14000,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1912,
+            "endEvent": 1916,
+            "startMs": 3765160,
+            "endMs": 3775400,
+            "durationMs": 10240,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1917,
+            "endEvent": 1918,
+            "startMs": 3774080,
+            "endMs": 3779920,
+            "durationMs": 5840,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1919,
+            "endEvent": 1919,
+            "startMs": 3777840,
+            "endMs": 3781160,
+            "durationMs": 3320,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1927,
+            "endEvent": 1944,
+            "startMs": 3792120,
+            "endMs": 3824960,
+            "durationMs": 32840,
+            "lead": "Stephen Woodford"
+          },
+          {
+            "startEvent": 1957,
+            "endEvent": 1965,
+            "startMs": 3848080,
+            "endMs": 3864720,
+            "durationMs": 16640,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1969,
+            "endEvent": 1981,
+            "startMs": 3868240,
+            "endMs": 3900760,
+            "durationMs": 32520,
+            "lead": "Blake Giunta"
+          },
+          {
+            "startEvent": 1985,
+            "endEvent": 2025,
+            "startMs": 3902640,
+            "endMs": 3981920,
+            "durationMs": 79280,
+            "lead": "Stephen Woodford"
+          }
+        ],
+        "excludedIntervals": [
+          {
+            "startEvent": 0,
+            "endEvent": 264,
+            "startMs": 800,
+            "endMs": 487240,
+            "durationMs": 486440,
+            "reason": "Introductions, biographies and general approach to belief before the motion."
+          },
+          {
+            "startEvent": 273,
+            "endEvent": 390,
+            "startMs": 500360,
+            "endMs": 732960,
+            "durationMs": 232600,
+            "reason": "Website tour, role of apologetics, notices and host introduction."
+          },
+          {
+            "startEvent": 391,
+            "endEvent": 483,
+            "startMs": 745960,
+            "endMs": 974720,
+            "durationMs": 228760,
+            "reason": "Separate Reasonable Faith illustration, context only."
+          },
+          {
+            "startEvent": 821,
+            "endEvent": 874,
+            "startMs": 1646800,
+            "endMs": 1749200,
+            "durationMs": 102400,
+            "reason": "Radio break and recap."
+          },
+          {
+            "startEvent": 1651,
+            "endEvent": 1698,
+            "startMs": 3269320,
+            "endMs": 3364200,
+            "durationMs": 94880,
+            "reason": "Host recap, announcements and transition."
+          },
+          {
+            "startEvent": 2026,
+            "endEvent": 2035,
+            "startMs": 3980320,
+            "endMs": 3998920,
+            "durationMs": 18600,
+            "reason": "Sign-off."
+          }
+        ]
+      }
+    }
+  ],
+  "shared": {}
+}

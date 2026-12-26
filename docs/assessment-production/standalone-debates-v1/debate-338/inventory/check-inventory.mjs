@@ -1,0 +1,493 @@
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import {fileURLToPath} from 'node:url'
+import path from 'node:path'
+import {validateStandaloneInventory,sha256} from '../../../../../scripts/lib/assessment-production-standalone-debate-v1.mjs'
+import {validateEditorScopedSource} from '../../../../../scripts/lib/assessment-editor-scoped-source.mjs'
+// Inline this pure function in a new phase checker before its hash is frozen.
+// Return review prompts only. Never rewrite text or infer an assessment.
+export function draftReviewHints(phase, candidate, {inventory, lock, events, disputes} = {}) {
+  const hints = [];
+  const rows = phase === 'primary' ? candidate.judgments :
+    phase === 'adjudication' ? candidate.resolutions :
+    phase === 'rhetorical' ? candidate.candidateReviews :
+    phase === 'rhetorical-adjudication' ? candidate.decisions : candidate.moves;
+  const byId = new Map(inventory?.moves.map(m => [m.moveId,m]));
+  const prompts = new Map(inventory?.moderatorContextAudit?.moves.map(m => [m.moveId,m.moderatorPrompt]));
+  const add = (field, why, indices, source = rows) => {
+    if (!indices.length) return;
+    const moveIds = indices.map(i => source[i]?.moveId).filter(Boolean);
+    hints.push({field, why, count: indices.length, firstRows: indices.slice(0, 5).map(i => i + 1),
+      ...(moveIds.length ? {moveIds} : {}),
+      ...(field === 'coverageAudit' ? {intervals: indices.map(i => [source[i].startEvent, source[i].endEvent])} : {})});
+  };
+  const matches = test => rows.flatMap((row, i) => test(row, i) ? [i] : []);
+  const words = text => text.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+  // Long shared passages catch templates even when names and labels differ.
+  // Thresholds only control what is highlighted for inspection.
+  function repeated(field, texts, minimum = Math.max(3, Math.ceil(rows.length / 4))) {
+    const size = phase === 'inventory' ? 7 : 10;
+    const groups = new Map();
+    for (const [i, text] of texts.entries()) {
+      const w = words(text ?? '').map(s => /^\d+$/.test(s) ? '#' : s);
+      for (let j = 0; j + size <= w.length; j++) {
+        const phrase = w.slice(j, j + size).join(' ');
+        if (!groups.has(phrase)) groups.set(phrase, new Set());
+        groups.get(phrase).add(i);
+      }
+    }
+    const affected = new Set();
+    for (const group of groups.values()) {
+      if (group.size >= minimum) {
+        for (const i of group) affected.add(i);
+      }
+    }
+    add(field, 'Repeated explanation. Check whether the evidence is specific to each argument.', [...affected]);
+  }
+  // Search by actual source order, even in a reordered publication packet.
+  if (inventory && phase!=='inventory') {
+    const terms = text => new Set(words(text ?? '').filter(w=>w.length>=5)
+      .map(w=>w.replace(/(?<!s)s$/u,'')));
+    const timeline = [];
+    const order = [...byId.values()].filter(m=>Number.isInteger(m.sourceSpan?.startEvent))
+      .sort((a,b)=>a.sourceSpan.startEvent-b.sourceSpan.startEvent);
+    const firstUse = new Map(), local = new Map();
+    for (const m of order) {
+      const basis = [m.claim,m.inference,m.warrant].join(' ');
+      const anchors = terms(basis);
+      local.set(m.moveId,terms([m.sourceSpan.excerpt,basis,prompts.get(m.moveId)?.summary,m.speaker].join(' ')));
+      for (const w of terms(m.sourceSpan.excerpt))
+        if (!firstUse.has(w)) firstUse.set(w,anchors.has(w)?m:null);
+    }
+    function checkTime(moveId, field, text) {
+      const m = byId.get(moveId);
+      if (!text || !Number.isInteger(m?.sourceSpan?.endEvent)) return;
+      const linked = [moveId,...(m.respondsToIds ?? [])];
+      const later = new Map();
+      const reply = /\b(?:later|subsequent|anticipat\w*|unanswered|not yet|fails? to (?:answer|engage|address)|ignores?|never (?:addresses|answers)|does not (?:answer|address|engage|reply))\b/iu.test(text);
+      const opening = field==='responsiveness' && !m.respondsToIds?.length &&
+        /\b(?:objection|rebuttal|challenge|counterexample|criticism)\b/iu.test(text);
+      if (!reply && !opening && field!=='words') return;
+      for (const w of terms(text)) {
+        const next = firstUse.get(w);
+        if (!next || next.sourceSpan.startEvent<=m.sourceSpan.endEvent || next.speaker===m.speaker ||
+            linked.some(id=>local.get(id)?.has(w))) continue;
+        if (!later.has(next)) later.set(next,[]);
+        later.get(next).push(w);
+      }
+      for (const [next,clues] of later) {
+        if (clues.length<2 && !(reply && next.respondsToIds?.includes(moveId))) later.delete(next);
+      }
+      if (opening && reply && !later.size) {
+        const next = order.find(n=>n.sourceSpan.startEvent>m.sourceSpan.endEvent && n.respondsToIds?.includes(moveId));
+        if (next) later.set(next,[]);
+      }
+      for (const [next,clues] of later)
+        timeline.push({moveId,field,ends:m.sourceSpan.endEvent,compareWith:next.moveId,
+          starts:next.sourceSpan.startEvent,terms:clues});
+    }
+    if (phase==='primary') for (const m of rows) {
+      for (const [k,d] of Object.entries(m.dimensions)) checkTime(m.moveId,k,d.rationale);
+    } else if (phase==='publication') for (const m of rows) {
+      checkTime(m.moveId,'words',m.words);
+      checkTime(m.moveId,'critique',m.critique);
+    } else if (phase==='adjudication') {
+      const ids = new Map((disputes ?? []).map(x=>[x.disputeId,x.moveId]));
+      for (const d of rows) checkTime(ids.get(d.disputeId),d.disputeId,d.rationale);
+    } else {
+      for (const d of [...(candidate.moveReviews??[]),...rows])
+        checkTime(d.moveId,d.label??'moveReview',d.rationale);
+    }
+    if (timeline.length) hints.push({field:'chronology',
+      why:'Check later replies or terms against actual speaking order and opportunity to answer. A later clarification may be legitimate.',timeline});
+  }
+  if (phase === 'inventory') {
+    // These are navigation aids. A lead never identifies every clause in a caption.
+    if (inventory && lock && events) {
+      const spans = [], quotes = [];
+      for (const row of rows) {
+        const {moveId,speaker} = row;
+        const {startEvent:a,endEvent:b,excerpt} = byId.get(moveId).sourceSpan;
+        const inside = lock.retainedIntervals.filter(t => t.startEvent<=b && t.endEvent>=a && t.lead!==speaker)
+          .map(t => [Math.max(a,t.startEvent),Math.min(b,t.endEvent),t.lead]);
+        const prior = events[a-1]?.text ?? '';
+        const tail = events[b]?.text ?? '';
+        const risks = {};
+        if (inside.length) risks.otherLeads = inside;
+        if (excerpt.length>2200) risks.characters = excerpt.length;
+        if (/\b(?:no|not|never|unless|only if|if|[a-z]+n['’]t)\b(?:\s+\S+){0,3}\s*[.?!,]*$/iu.test(prior.trim()))
+          risks.checkPrior = [a-1,prior.slice(-70)];
+        const nextLead = lock.retainedIntervals.some(t=>t.startEvent===b+1 && t.lead!==speaker);
+        const sharedTail = nextLead && /^(?:\S+\s+){1,4}(?:yes|no|well|right|okay|i['’]m)\b/iu.test(events[b+1]?.text ?? '');
+        if (events[b+1] && (sharedTail || /\b(?:an?|the|to|if|and|but|because|that|would|of|for|with|is|was|in|on|this|their|his|her|my|our)\s*$/iu.test(tail)))
+          risks.checkContinuation = [b,tail.slice(-45),events[b+1].text.slice(0,55)];
+        if (Object.keys(risks).length) spans.push({moveId,events:[a,b],...risks});
+        for (const quote of row.quoteEligibleExactSpans) {
+          const context = events.slice(Math.max(0,a-1),b+2).map(e=>e.text).join(' ').replace(/\s+/gu,' ');
+          const index = context.indexOf(quote);
+          const item = {moveId,quote};
+          if (index<0 || context.indexOf(quote,index+1)>=0) item.checkExactLocation=true;
+          else {
+            item.before=context.slice(0,index).trim().split(' ').slice(-7).join(' ');
+            item.after=context.slice(index+quote.length).trim().split(' ').slice(0,7).join(' ');
+          }
+          quotes.push(item);
+        }
+      }
+      if (spans.length) hints.push({field:'sourceSpan',why:'Check each voice change, omitted qualifier, cutoff or long passage against the clause notes.',spans});
+      if (quotes.length) hints.push({field:'quoteEligibleExactSpans',why:'Check complete thoughts and ownership. Neighbouring captions may change speaker.',quotes});
+    }
+    repeated('attributionRationale', rows.map(row => row.attributionRationale));
+    const ownership = new Map((candidate.moderatorContextAudit?.moves ?? [])
+      .map(m => [m.moveId, m.scoredClaimOwnership]));
+    for (const [field, get] of [
+      ['scoredClaimOwnership', m => ownership.get(m.moveId)],
+      ['sourceSpanSelectionRationale', m => m.sourceSpanSelectionRationale],
+      ['importanceRationale', m => m.importanceRationale],
+      ['burdenContact.rationale', m => m.burdenContact?.rationale],
+      ['responseComponents', m => m.responseComponents?.map(r =>
+        r.targetMoveId ? r.description?.replaceAll(r.targetMoveId, 'target') : r.description).join(' ')]
+    ]) repeated(field, rows.map(get), 3);
+    const spans = new Map(rows.map(m => [m.moveId, m.sourceSpan ?? m]));
+    const coverage = Array.isArray(candidate.coverageAudit) ? candidate.coverageAudit : [];
+    // Account for the whole recording, including intervals where a single selected
+    // passage could conceal several different arguments. Gaps are questions only.
+    if (events?.length && lock?.retainedIntervals?.length) {
+      const gaps = [], boundary = [], stale = [];
+      const used = new Set();
+      for (const [id,s] of spans) {
+        if (!Number.isInteger(s.startEvent) || !Number.isInteger(s.endEvent)) continue;
+        for (let i=Math.max(0,s.startEvent); i<=Math.min(events.length-1,s.endEvent); i++) used.add(i);
+        const first = events[s.startEvent]?.text ?? '';
+        const last = events[s.endEvent]?.text ?? '';
+        if (/\b(?:yes|no|well|right|okay|wait|sorry|let me|i mean|you said|i said)\b/iu.test(first+' '+last))
+          boundary.push({id,first:first.slice(0,80),last:last.slice(-80)});
+      }
+      for (const {startEvent:a,endEvent:b,lead} of lock.retainedIntervals) {
+        let start=null;
+        for (let i=a; i<=b+1; i++) {
+          if (i<=b && !used.has(i)) {start??=i;continue;}
+          if (start!==null) {
+            gaps.push([start,i-1,lead,coverage.flatMap((c,j)=>c.startEvent<i&&c.endEvent>=start?[j+1]:[])]);
+            start=null;
+          }
+        }
+      }
+      for (const [i,c] of coverage.entries()) {
+        const local=rows.filter(m=>{
+          const s=spans.get(m.moveId);
+          return s.startEvent<=c.endEvent && s.endEvent>=c.startEvent;
+        }).map(m=>m.moveId);
+        const missing=local.filter(id=>!c.selectedMoveIds?.includes(id));
+        const absent=(c.selectedMoveIds??[]).filter(id=>!spans.has(id));
+        if (missing.length || absent.length) stale.push({interval:i+1,missing,absent});
+      }
+      if (gaps.length) hints.push({field:'unselected',why:'Check every remaining range for distinct reasons, objections and replies. Entries give first and last event, interval lead and coverage rows. A lead is not clause ownership. Keep supported exclusions.',gaps});
+      if (boundary.length) hints.push({field:'clauseBoundary',why:'Check who spoke the first and last words, including changes within a caption.',boundary});
+      if (stale.length) hints.push({field:'coverageLinks',why:'Reconcile coverage rows with the current spans.',stale});
+    }
+    const boiler = new Map();
+    for (const [i,c] of coverage.entries()) {
+      const tokens=words(c.rationale??'').map(w=>/^\d+$/u.test(w)?'#':w);
+      for(let j=0;j+7<=tokens.length;j++) {
+        const part=tokens.slice(j,j+7).join(' ');
+        if (!boiler.has(part)) boiler.set(part,new Set());
+        boiler.get(part).add(i);
+      }
+    }
+    add('coverageTemplates','Explain each local selection, repetition or exclusion on its own evidence.',
+      [...new Set([...boiler.values()].filter(g=>g.size>=3).flatMap(g=>[...g]))],coverage);
+    add('replyTargets','Check what each distinct earlier argument elicited.',
+      matches(m=>{const replies=(m.responseComponents??[]).map(r=>words(r.description??'').join(' ')).filter(Boolean);
+        return new Set(replies).size!==replies.length;}));
+    add('distinctReasons','Check whether the speaker gave more than one independent reason or reply here.',
+      matches(m=>{
+        const passage=byId.get(m.moveId)?.sourceSpan?.excerpt??'';
+        return (passage.match(/\b(?:second(?:ly)?|third(?:ly)?|another|furthermore|in addition|a separate|one more|also|next point)\b/giu)??[]).length>=2;
+      }));
+    add('coverageAudit', 'Only other intervals are cited. Check the local argument, prompt and answer. Explain genuine repetition or exclusion without adding a move to satisfy this hint.',
+      coverage.flatMap((r, i) => Array.isArray(r.selectedMoveIds) && r.selectedMoveIds.length &&
+        Number.isInteger(r.startEvent) && Number.isInteger(r.endEvent) &&
+        !r.selectedMoveIds.some(id => {
+          const span = spans.get(id);
+          return span && span.startEvent <= r.endEvent && span.endEvent >= r.startEvent;
+        }) ? [i] : []), coverage);
+    add('attributionRationale', 'Check quoted wording against the speaker’s actual words.',
+      matches(row => row.claim && (row.attributionRationale.includes('“' + row.claim + '”') ||
+                                    row.attributionRationale.includes('"' + row.claim + '"'))));
+    const overlaps = [], fragments = [], echoes = [], bounds = [];
+    for (const [i,m] of rows.entries()) {
+      const span = m.sourceSpan ?? m;
+      if (m.speaker && Number.isInteger(span.startEvent)) {
+        for (const prior of rows.slice(0,i)) {
+          const p = prior.sourceSpan ?? prior;
+          const a=Math.max(span.startEvent,p.startEvent), b=Math.min(span.endEvent,p.endEvent);
+          if (a<=b) overlaps.push({moveId:m.moveId,other:prior.moveId,events:[a,b],sameSpeaker:m.speaker===prior.speaker});
+        }
+      }
+      const range = /\b(?:selected )?(?:events?|captions?)\s+(\d+)\s*(?:[–—-]|to|through)\s*(\d+)/giu;
+      for (const hit of (m.sourceSpanSelectionRationale??'').matchAll(range)) {
+        const a=Number(hit[1]), b=Number(hit[2]);
+        if ((a!==span.startEvent || b!==span.endEvent) && a<=span.endEvent && b>=span.startEvent)
+          bounds.push({moveId:m.moveId,selected:[span.startEvent,span.endEvent],mentioned:[a,b]});
+      }
+      // Find mechanical pastes, including a sliced claim embedded inside punctuation.
+      const claim = words(m.claim??'');
+      const fields = {voice:m.attributionRationale,span:m.sourceSpanSelectionRationale,
+        ownership:ownership.get(m.moveId),importance:m.importanceRationale,bridge:m.burdenContact?.rationale};
+      const copied = [];
+      for (const [k,v] of Object.entries(fields)) {
+        if (!v) continue;
+        if (claim.length>=8 && (' '+words(v).join(' ')+' ').includes(' '+claim.slice(0,8).join(' ')+' ')) copied.push(k);
+        if (/\b(?:the|a|an|to|and|but|that|because|which|with|from|of|if|or|his|her|their|into|as|about|by|for|does|not|would|could|should|must|when|whether)[\s'’”".,;:–—-]*$/iu.test(v))
+          fragments.push({moveId:m.moveId,field:k,tail:v.trim().slice(-55)});
+      }
+      if (copied.length) echoes.push({moveId:m.moveId,fields:copied});
+    }
+    if (bounds.length) hints.push({field:'rangeReference',why:'Check the stated bounds after a span edit. References to a specific subpassage may be deliberate.',bounds});
+    if (overlaps.length) hints.push({field:'overlap',why:'Check duplicated evidence, split speakers and independent contributions. Keep genuine distinctions.',overlaps});
+    if (fragments.length) hints.push({field:'cutoff',why:'Check incomplete explanations after a boundary edit.',fragments});
+    if (echoes.length) hints.push({field:'claimReuse',why:'Claim wording reused as a reason. Verify the actual voice cue, endpoint or distinct contribution.',echoes});
+    add('quoteReference','Verify whether the reason describes a quotation that was removed.',
+      matches(m=>m.quoteEligibleExactSpans?.length===0 && /\b(?:chosen|selected|eligible|featured|retained|exact) quot(?:e|ation)\b/iu.test([m.attributionRationale,m.sourceSpanSelectionRationale,ownership.get(m.moveId)].join(' '))));
+  } else if (phase === 'primary' || phase === 'adjudication') {
+    // Restrict the search to reasons, never the transcript or the other pass.
+    const risks = [];
+    const reason = (id,field,value) => {
+      if (typeof value !== 'string') return;
+      const source = value.match(/\b(?:overlap(?:ping)?|talk(?:ing|ed) over|interrupt(?:ed|ions?)|(?:host|moderator|audience)(?:[’']s)? (?:insult|tone|civility)|brevity|time (?:limit|constraint)s?|brief (?:answer|reply|response)|short (?:answer|reply|response)|cut (?:off|short)|(?:no|little) (?:opportunity|time) to (?:reply|respond)|(?:unclear|missing|garbled|uncertain|corrected) (?:words?|audio|names?|summary|phrasing|language|wording)|garbled|captions?|transcripts?|transcription|restarts?|(?:phone |device )?(?:alerts?|chatter)|cross[- ]?talk|inaudible|excluded|excluding|mapped out|speaker (?:mapping|assignment))\b/iu);
+      if (source) risks.push({id,field,match:source[0]});
+    };
+    if (phase==='primary') {
+      for (const key of Object.keys(rows[0]?.dimensions || {})) {
+        repeated(key, rows.map(row => row.dimensions[key].rationale));
+      }
+      for (const row of rows) {
+        for (const [key,d] of Object.entries(row.dimensions)) reason(row.moveId,key,d.rationale);
+        reason(row.moveId,'confidence',row.confidenceRationale);
+      }
+      for (const [side,adjustment] of Object.entries(candidate.burdenCompletionAdjustment ?? {}))
+        reason(side,'burden',adjustment.rationale);
+    } else {
+      for (const row of rows) reason(row.disputeId,'resolution',row.rationale);
+    }
+    if (risks.length) hints.push({field:phase==='primary'?'dimensions':'resolutions',
+      why:'Recheck the decision itself, confidence, burden and reply opportunity. Source cleanup and interruptions carry no credit or penalty.',
+      ...(phase==='primary'?{moveIds:[...new Set(risks.filter(r=>r.field!=='burden').map(r=>r.id))]}:{}),risks});
+  } else if (phase === 'publication') {
+    if (inventory) {
+      // Look up provenance by ID, even when neighbouring cards are from different rounds.
+      const normalize = w => w.length>5 ? w.replace(/(?<!s)s$/,'') : w;
+      const terms = text => new Set(words(text).filter(w=>w.length>=5).map(normalize));
+      const owners = new Map(), local = new Map(), named = new Set();
+      for (const m of byId.values()) {
+        const basis = [m.claim,m.warrant,m.inference].join(' ');
+        const excerpt = m.sourceSpan.excerpt.toLowerCase();
+        const joined = excerpt.replace(/\s+/gu,'');
+        local.set(m.moveId,terms([basis,excerpt,prompts.get(m.moveId)?.summary].join(' ')));
+        for (const name of basis.matchAll(/\s(\p{Lu}\p{Ll}{4,})\b/gu)) named.add(normalize(name[1].toLowerCase()));
+        for (const term of terms(basis)) {
+          if (!joined.includes(term)) continue;
+          if (!owners.has(term)) owners.set(term,new Set());
+          owners.get(term).add(m.moveId);
+        }
+      }
+      const descriptions = rows.map(m=>terms(m.words+' '+m.critique.split('Main limitation:')[0]));
+      const examples = [];
+      for (const [i,row] of rows.entries()) {
+        const m = byId.get(row.moveId);
+        const linked = [m.moveId,...m.respondsToIds];
+        const related = new Map();
+        for (const term of descriptions[i]) {
+          if (owners.get(term)?.size!==1 || linked.some(id=>local.get(id).has(term)) ||
+              descriptions.filter(s=>s.has(term)).length>2) continue;
+          const [other] = owners.get(term);
+          if (!related.has(other)) related.set(other,[]);
+          related.get(other).push(term);
+        }
+        for (const [other,terms] of related) {
+          if (terms.length>=2 || terms.some(t=>named.has(t)))
+            examples.push({moveId:m.moveId,terms,compareWith:other});
+        }
+      }
+      if (examples.length) hints.push({field:'examples',why:'Another passage contains these terms. Verify the example here before attributing it.',examples});
+      add('moderatorPrompt','Trace the outside premise separately from the reply. Check who asked the question.',
+        matches(m=>prompts.get(m.moveId) && /\b(?:answers?|responds?|response|asked|objection|challenge|replies|reply|comparison|premise)\b/iu.test(m.words+' '+m.critique.split('Main limitation:')[0])
+          && !/\b(?:audience|viewer|questioner|host|moderator|caller|listener)\b/iu.test(m.words+' '+m.critique)));
+      add('ownership','Check the owner of each demand or objection and whether a cited concession came before the reply.',
+        matches(m=>/\b(?:had (?:already |independently )?(?:allowed|granted|conceded|acknowledged|admitted|accepted)|\p{Lu}[\p{L}-]+['’]s (?:demand|requirement|objection|test|challenge) (?:for|to|that|of|about))\b/u.test(m.words+' '+m.critique)));
+    }
+    // Compare sentence openings separately. Inspect adjacent runs as well as global repetition.
+    const openings=new Map();
+    for(const [i,row] of rows.entries()) {
+      const parts=row.critique.split(/(?:Main strength|Main limitation|What remains to be shown|Why this score):/u);
+      for (let k=1;k<parts.length;k++) {
+        let text=parts[k].trim().replace(/^\d+(?:\.\d+)?\s*\/\s*100\b/u,'SCORE');
+        const name=byId.get(row.moveId)?.speaker?.split(/\s+/u).at(-1);
+        if(name && text.startsWith(name+' ')) text='SPEAKER '+text.slice(name.length+1);
+        const first=words(text).slice(0,2);
+        if (first.length!==2) continue;
+        const key=k+' '+first.join(' ');
+        if (!openings.has(key)) openings.set(key,[]);
+        openings.get(key).push(i);
+      }
+    }
+    for (const [key,list] of openings) {
+      if (list.length>=Math.max(4,Math.ceil(rows.length/4)) || list.some((x,i)=>i>=3 && x===list[i-3]+3))
+        add('critiqueOpening','Review repeated opening '+key+' against the specific inference. Keep useful parallelism.',list);
+    }
+    add('editedSentence','Check the subject and verb, stacked modifiers, repeated headings and substituted clauses.',
+      matches(m=>/\b\w{4,}ly[ ,]+\w{4,}ly\b|\b(?:\w+[-–]\w+[ ,]+){2,}|Main limitation:\s*(?:The |Its )?limitation\b|\b\d+\/100\s+(?:preserves?|knows?|argues?|explains?|believes?|claims?)\b/iu.test(m.critique)));
+    // Rotating stock clauses can pass whole-critique frequency and length checks.
+    // Compare distinct moves, including the end of each sentence before the next heading.
+    const tails = new Map();
+    for (const [i, m] of rows.entries()) {
+      const parts = m.critique.split(/(?:Main strength|Main limitation|What remains to be shown|Why this score):/u);
+      for (const part of parts) {
+        const w = words(part.replace(/\b\d{1,3}\/100\b/g, ''));
+        if (w.length < 7) continue;
+        const tail = w.slice(-7).join(' ');
+        if (!tails.has(tail)) tails.set(tail, new Set());
+        tails.get(tail).add(i);
+      }
+    }
+    const boilerplate = new Set();
+    for (const group of tails.values()) if (group.size >= 3) for (const i of group) boilerplate.add(i);
+    add('critique', 'A sentence closing recurs on at least three cards. Check for rotated filler, unsupported burdens and automatic lengthening.', [...boilerplate].sort((a,b) => a-b));
+    repeated('critique', rows.map(m => m.critique), 3);
+    const endings = matches(row => /\b(?:earn(?:s|ing)?|merit(?:s|ing)?|warrant(?:s|ing)?|justif(?:ies|ying)|support(?:s|ing)?|receiv(?:es|ing))\s+(?:an?\s+)?\d{1,3}\/100[.!?]?\s*$/iu.test(row.critique));
+    if (endings.length >= Math.max(3, Math.ceil(rows.length / 3))) {
+      add('critique', 'Similar score endings. Explain what the evidence establishes and why the limitation matters.', endings);
+    }
+    add('words or critique', 'Check a repeated word in context.',
+      matches(row => [row.words, row.critique].some(t => /\b([a-z]+)\s+\1\b/iu.test(t))));
+    add('words or critique', 'Check punctuation, articles and possible instructions left in the prose.',
+      matches(row => [row.words,row.critique].some(t=>/;|\ba [aeio][a-z]{3,}\b|\b(?:rewrite|rephrase|insert here|replace this|edit this)\b/iu.test(t))));
+    if (inventory) {
+      // Only explicit attributions of concrete examples in a summary.
+      const unlocated=[];
+      for (const row of rows) {
+        const m=byId.get(row.moveId);
+        const basis=[m.sourceSpan.excerpt,m.claim,m.warrant,m.inference,prompts.get(m.moveId)?.summary].join(' ').toLowerCase();
+        for (const match of row.words.matchAll(/\b(?:compar(?:es?|ing|ed)\b[^.!?;]{1,85}?\b(?:with|to)|liken(?:s|ing|ed)?\b[^.!?;]{1,85}?\bto|gives? the example of|cites? the case of|uses? the example of)\s+([^,.!?;]{4,100})/giu)) {
+          const phrase=match[1].split(/\s+(?:and|while|as|because|but|to|for|when|that|which)\s+/iu)[0];
+          const terms=words(phrase).filter(w=>w.length>=5 && !/^(?:those|these|their|other|about|between)$/u.test(w));
+          if (terms.filter(w=>!basis.includes(w.slice(0,5))).length>=2)
+            unlocated.push({moveId:m.moveId,phrase});
+        }
+      }
+      if (unlocated.length) hints.push({field:'comparison',why:'Locate this illustration in the actual exchange. Check whether it was offered as a hypothetical.',unlocated});
+    }
+    // Look for shared descriptions even between just two adjacent cards.
+    const prefixes = new Map();
+    for (const [i,row] of rows.entries()) {
+      const w = words(row.words);
+      if (w.length<8) continue;
+      const key = w.slice(0,8).join(' ');
+      if (!prefixes.has(key)) prefixes.set(key,[]);
+      prefixes.get(key).push(i);
+    }
+    add('sharedDescription','Two descriptions start alike. Check each speaker’s own reason and inference.',
+      [...prefixes.values()].filter(group=>group.length>1).flat().sort((a,b)=>a-b));
+    const bySpeaker = new Map();
+    for (const [i,row] of rows.entries()) {
+      const name = byId.get(row.moveId)?.speaker;
+      if (!name) continue;
+      if (!bySpeaker.has(name)) bySpeaker.set(name,[[],[]]);
+      const text = row.words+' '+row.critique;
+      for (const [n,rx] of [/\b(?:he|his|him|himself)\b/iu,/\b(?:she|her|hers|herself)\b/iu].entries())
+        if (rx.test(text)) bySpeaker.get(name)[n].push(i);
+    }
+    for (const [speaker,[a,b]] of bySpeaker) if (a.length && b.length) {
+      add('pronouns','Check the referents on '+speaker+'’s cards against the source, including quoted people. No gender is inferred.',
+        a.length===b.length ? [...new Set([...a,...b])] : a.length<b.length?a:b);
+    }
+    add('test','Check for a second demand grafted onto the first. Keep independent tests only when the argument requires them.',
+      matches(m=>/\b(?:must|should|needs? to|would need|has to)\b.+\band (?:he|she|they|[\p{Lu}][\p{L}’'-]*) (?:must|should|needs? to|would need|has to)\b/iu.test(
+        m.critique.split('What remains to be shown:')[1]?.split('Why this score:')[0]??'')));
+    add('scoreExplanation','Check that the score explanation identifies the decisive evidence and limitation, beyond general praise.',
+      matches(m=>/\b(?:after (?:careful|full|thorough) (?:assessment|review|consideration)|(?:thoroughly|fully|well) (?:deserved|earned)|well-deserved|(?:strong|excellent|solid|good|careful|clear|impressive) (?:move|argument|opening|reply|response|performance))\b/iu.test(
+        m.critique.split('Why this score:')[1]??'')));
+    add('editorial','Check internal event numbers, editing directions and non-heading punctuation in reader text.',
+      matches(m=>/(?:\b(?:events?|at)\s+\d+\s*[–-]\s*\d+\b|\b(?:he|she) actually (?:names|proposes)|\b(?:without (?:inventing|importing|relying on the later)|preserving (?:his|her|their) (?:conditional )?wording)\b|[;:] )/iu.test(
+        (m.words+' '+m.critique).replace(/(?:Main strength|Main limitation|What remains to be shown|Why this score):/gu,''))));
+  } else if (phase==='rhetorical' || phase==='rhetorical-adjudication') {
+    add('proofread','Read the edited explanation for duplicated words or a missing possessive.',
+      matches(m=>[m.context,m.rationale].some(t=>t&&/\b(\w+)\s+\1\b|\b[A-Z][a-z]+ (?:actual|narrower|substantive|immediate|hypothetical) \w+/u.test(t))));
+    // Only revisit labels the reviewer already proposed. The frozen catalogue governs.
+    if (phase==='rhetorical' && candidate.moveReviews?.length) {
+      const explanations=candidate.moveReviews;
+      const seen=new Map();
+      for (const [i,m] of explanations.entries()) {
+        const phrase=words(m.rationale).slice(-9);
+        if (phrase.length<9) continue;
+        const key=phrase.join(' ');
+        if (!seen.has(key)) seen.set(key,[]);
+        seen.get(key).push(i);
+      }
+      add('moveReviews','Check the actual inference on each move, including no-tag decisions.',
+        [...seen.values()].filter(group=>group.length>=3).flat(),explanations);
+    }
+    const tests = new Map([
+      ['Appeal to authority','What work does status do beyond reporting an expert’s evidence, view or counterexample?'],
+      ['Special pleading','Where are comparable cases held to different standards without a relevant reason?'],
+      ['Begging the question','Which premise already assumes the conclusion, even if another premise is missing?'],
+      ['Argument from ignorance','What conclusion is drawn from lack of proof, and would evidence be expected?'],
+      ['Red herring','What substitutes for the contested point and diverts the argument?'],
+      ['Ambiguity effect','Is the choice driven by uncertainty itself? Compare how the alternatives are treated.'],
+      ['Subjective validation','How does personal significance become a reason to accept the claim?']
+    ]);
+    const accepted = rows.filter(r=>r.decision==='accepted');
+    const groups = new Map();
+    for (const d of accepted) {
+      if (!groups.has(d.moveId)) groups.set(d.moveId,[]);
+      groups.get(d.moveId).push([d.type,d.label]);
+    }
+    for (const [label,why] of tests) {
+      const moveIds = accepted.filter(d=>d.label===label).map(d=>d.moveId);
+      if (moveIds.length) hints.push({field:'definition',label,why,moveIds});
+    }
+    for (const [moveId,labels] of groups) if (labels.length>1)
+      hints.push({field:'multipleLabels',moveId,labels,why:'Locate the distinct inference or evidence satisfying each definition.'});
+  } else {
+    throw new Error('Unknown review phase.');
+  }
+  return hints;
+}
+
+const load=f=>JSON.parse(fs.readFileSync(f,'utf8'))
+const number=process.argv[process.argv.indexOf('--debate')+1]
+const entry=load('docs/assessment-production/standalone-debates-v1/registry.json').debates.find(e=>e.debateNumber===number)
+const base=entry.root
+assert.equal(path.dirname(fileURLToPath(import.meta.url)),path.resolve(base,'inventory'))
+const auth=load(base+'/authorization.json'),id=auth.identity,lock=load(base+'/source/source-lock.json'),man=load(base+'/manifest.json')
+for(const k of ['debateId','videoId','debateNumber'])assert.equal(id[k],entry[k])
+const file=man.sourceLocks.events
+const bytes=fs.readFileSync(file.path);assert.equal(sha256(bytes),file.sha256)
+const events=JSON.parse(bytes),p=load(0)
+assert.deepEqual(Object.keys(p).sort(),['motion','routes','sections','moves','coverageAudit','speakerAttributionReview','selectionBalanceAudit','publicationCapacityAudit','moderatorContextAudit'].sort())
+assert.equal(p.motion,id.motion)
+const moves=p.moves.map(({startEvent:a,endEvent:b,...m})=>{
+ assert(Number.isInteger(a)&&Number.isInteger(b)&&events[a]&&events[b]&&a<=b,m.moveId)
+ const sourceSpan={startEvent:a,endEvent:b,startMs:events[a].startMs,endMs:events[b].startMs+events[b].durationMs,excerpt:events.slice(a,b+1).map(x=>x.text).join(' ').replace(/\s+/g,' ').trim()}
+ assert.equal(id[m.side].speaker,m.speaker)
+ assert(m.sourceSpanSelectionRationale?.length>=(sourceSpan.excerpt.length>2200?100:40),m.moveId)
+ const owned=lock.retainedIntervals.filter(t=>t.lead===m.speaker&&t.startEvent<=b&&t.endEvent>=a)
+ assert(owned.some(t=>t.startEvent<=a)&&owned.some(t=>t.endEvent>=b),'Check both endpoints '+m.moveId)
+ assert(!lock.excludedIntervals.some(t=>t.startEvent<=b&&t.endEvent>=a),'Excluded passage '+m.moveId)
+ const restricted=new Set(lock.sourceRestrictions.noQuoteEvents)
+ assert(m.quoteEligibleExactSpans.length<=2)
+ for(const q of m.quoteEligibleExactSpans)assert(owned.some(t=>{
+   const start=Math.max(t.startEvent,a)
+   return events.slice(start,Math.min(t.endEvent,b)+1).map((x,j)=>restricted.has(j+start)?'\u0000':x.text).join(' ').replace(/\s+/g,' ').includes(q)
+ }),'Quote crosses a restricted boundary '+m.moveId)
+ const bridge=p.routes.find(r=>r.side===m.side).bridges.find(z=>z.bridgeId===m.burdenContact.bridgeId)
+ assert(bridge&&bridge.tier===m.burdenContact.tier,'Burden '+m.moveId)
+ assert.deepEqual([...new Set(m.responseComponents.map(x=>x.targetMoveId))].sort(),[...m.respondsToIds].sort())
+ return {...m,sourceSpan}
+})
+const inventory={schemaVersion:man.inventoryControls.schemaVersion,protocolId:auth.protocolId,status:'complete-and-frozen',debateNumber:number,debateId:entry.debateId,assessmentModel:auth.execution.recordedDisplayModel,reasoningEffort:auth.execution.reasoningEffort,assessedDebateWindowMs:lock.participants.assessedDebateWindowMs,editorApprovedScope:id.editorApprovedScope,...p,moves,audit:{calculatedTotalsAbsent:true,completeTranscriptReviewed:true,allSpansSourceExact:true}}
+for(const s of ['pro','con'])assert(moves.some(m=>m.side===s&&m.quoteEligibleExactSpans.length))
+validateEditorScopedSource({authorization:auth,sourceLock:lock,inventory})
+const result=validateStandaloneInventory(inventory,events)
+console.log(JSON.stringify({status:'passed-unsaved-inventory-mechanics',result,reviewHints:draftReviewHints('inventory',p,{inventory,lock,events}),audioTriggers:moves.filter(m=>m.attributionConfidence!=='high').map(m=>({moveId:m.moveId,reason:m.audioVerificationReason}))},null,2))

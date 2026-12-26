@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "338",
+  "debateId": "giunta-woodford-kalam-cosmological-argument-2018",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/inventory/inventory.json",
+      "sha256": "d7aa9e015db11e3becb55d880fffd657c6d86efd1b488703c9f04a4b4a632cc4",
+      "bytes": 169394
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/score-pass/output.json",
+      "sha256": "12ed3cfc90d31db1e59c46ca6ec33b610e989a17ff0f81fe3eafaf2f82e10da5",
+      "bytes": 23603
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/publication/skeleton.json",
+      "sha256": "74729c968dd85b7b0db85f5de3be3f6d131d2a0908ef683a9b6dbe838e74650c",
+      "bytes": 16655
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-338/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

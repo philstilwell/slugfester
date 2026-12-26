@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-26T03:26:16.852847+00:00",
+  "debateNumber": "338",
+  "debateId": "giunta-woodford-kalam-cosmological-argument-2018",
+  "videoId": "-gg54zKeKjw",
+  "status": "passed",
+  "post": [
+    {
+      "script": "npm run assessment:campaign:closure:repository:check",
+      "command": "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:calibration-promotion:repository:check",
+      "command": "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:repository:check",
+      "command": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:content-parity:check",
+      "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:rhetorical-tags:check",
+      "command": "node scripts/audit-assessment-production-standalone-rhetorical-tags.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:primary-speaker-scope:check",
+      "command": "node scripts/test-assessment-production-primary-speaker-scope-exception.mjs"
+    },
+    {
+      "script": "npm run assessment:multi-speaker:v1:check",
+      "command": "node scripts/build-assessment-production-multi-speaker-approximation-v1.mjs && node scripts/test-assessment-production-multi-speaker-approximation-v1.mjs"
+    }
+  ],
+  "compatibility": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-338/validation/compatibility-1/run.json",
+    "bytes": 3835,
+    "sha256": "2ee940fe506daf6a8254e6156505262e4254465a4a5dbde5ffb874cb95306326"
+  },
+  "verification": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-338/validation/verification-1/run.json",
+    "bytes": 106382,
+    "sha256": "0efc526cde47774ea9b7fa8f58f0e351fc75db68031f0b9cdbdaa0dcfbe55833"
+  },
+  "log": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-338/validation/verification-1/01.log",
+    "bytes": 95833,
+    "sha256": "0b91a5987e04f0697d37346366080b1af53b92b9b2942b88ecfb39145c09ce49"
+  },
+  "notes": "All compatibility commands were present in the complete repository checks. The initial baseline and the publication checks have separate saved results. The final precommit check and the staged and committed exports use separate receipts."
+}
