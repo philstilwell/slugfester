@@ -16289,5 +16289,58 @@ export const debateSummaries = [
         "title": "Comparing theism, atheism, and nonbelief"
       }
     ]
+  },
+  {
+    "id": "scrivener-ehrman-christianity-equality-compassion-consent-2022",
+    "number": "339",
+    "title": "Glen Scrivener vs Bart Ehrman — Did Christianity give the West its modern beliefs in equality, compassion, and consent?",
+    "year": 2022,
+    "label": "Equality, compassion, and consent",
+    "date": "2026-12-26",
+    "duration": "59 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=y9PQQNiirhI",
+    "motion": "Did Christianity give the West its modern beliefs in equality, compassion, and consent?",
+    "summary": "Scrivener built a strong case for Christian influence, but Ehrman won narrowly by showing that transmission and moral power do not establish exclusive origin, equal practice, or doctrine.",
+    "topicCategory": "religion-society-public-reason",
+    "sides": {
+      "pro": {
+        "name": "Christian teaching gave the West its modern understanding of all three values",
+        "speaker": "Glen Scrivener",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Christianity spread some of these values, but their origins and development are more varied",
+        "speaker": "Bart Ehrman",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 83,
+      "con": 87,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Growth, conversion, and transmission"
+      },
+      {
+        "title": "Human equality and scriptural foundations"
+      },
+      {
+        "title": "Compassion, service, and care"
+      },
+      {
+        "title": "Marriage, family obligation, and women's options"
+      },
+      {
+        "title": "Consent and sexual authority"
+      },
+      {
+        "title": "Enlightenment and scientific causation"
+      },
+      {
+        "title": "Moral influence and religious truth"
+      }
+    ]
   }
 ];

@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-27T03:27:16.731430+00:00",
+  "debateNumber": "339",
+  "debateId": "scrivener-ehrman-christianity-equality-compassion-consent-2022",
+  "videoId": "y9PQQNiirhI",
+  "status": "passed",
+  "post": [
+    {
+      "script": "npm run assessment:campaign:closure:repository:check",
+      "command": "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:calibration-promotion:repository:check",
+      "command": "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:repository:check",
+      "command": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:content-parity:check",
+      "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:rhetorical-tags:check",
+      "command": "node scripts/audit-assessment-production-standalone-rhetorical-tags.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:primary-speaker-scope:check",
+      "command": "node scripts/test-assessment-production-primary-speaker-scope-exception.mjs"
+    },
+    {
+      "script": "npm run assessment:multi-speaker:v1:check",
+      "command": "node scripts/build-assessment-production-multi-speaker-approximation-v1.mjs && node scripts/test-assessment-production-multi-speaker-approximation-v1.mjs"
+    }
+  ],
+  "checks": [
+    {
+      "group": "evidence-1",
+      "revision": "12e7005dcf295e026032d18bccc78365d22bd922",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--debate",
+        "339",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-27T03:24:17.459Z",
+      "finishedAt": "2026-12-27T03:24:17.625Z",
+      "elapsedSeconds": 0.166,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-339/validation/evidence-1/01.log",
+        "bytes": 235,
+        "sha256": "2048875e3918e7283d8ea92fd1c39b54fb3686e03dfa8ffa3b3bc49475f5e732"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "12e7005dcf295e026032d18bccc78365d22bd922",
+      "command": [
+        "npm",
+        "run",
+        "check"
+      ],
+      "startedAt": "2026-12-27T03:24:21.673Z",
+      "finishedAt": "2026-12-27T03:25:15.037Z",
+      "elapsedSeconds": 53.364,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-339/validation/verification-1/01.log",
+        "bytes": 96309,
+        "sha256": "28b6305e6c58039f44f250ec9aad006215cfaf3b11f465cca2596da4de71cc02"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "12e7005dcf295e026032d18bccc78365d22bd922",
+      "command": [
+        "npm",
+        "run",
+        "site:preflight"
+      ],
+      "startedAt": "2026-12-27T03:24:21.675Z",
+      "finishedAt": "2026-12-27T03:25:10.840Z",
+      "elapsedSeconds": 49.165,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-339/validation/verification-1/02.log",
+        "bytes": 5001,
+        "sha256": "dcc840f4b59df8eea455011ebcd1ca1286d304f1402fed4fb2879ef0f9c3cda1"
+      }
+    }
+  ],
+  "matchedIntakeCommands": 5,
+  "basis": "All five compatibility commands ran again in the completed repository check, along with both scope and multi-speaker checks. The target audit and full verification used the same files. The immediate precommit website test and clean exports have separate private receipts."
+}

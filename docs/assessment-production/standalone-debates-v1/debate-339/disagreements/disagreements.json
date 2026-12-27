@@ -1,0 +1,481 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "339",
+  "debateId": "scrivener-ehrman-christianity-equality-compassion-consent-2022",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "con-household-incentives:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-household-incentives",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-networks-motive:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "pro-networks-motive",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 16,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "It fairly accepts network diffusion, but leaves Bart's already stated heaven and divine-power incentives mostly untested while reopening motivation."
+        },
+        "option-b": {
+          "value": 88,
+          "rationale": "It fairly concedes Ehrman’s diffusion account and preserves the motivational question, though Ehrman had already offered salvation before this reply."
+        }
+      }
+    },
+    {
+      "disputeId": "con-creation-order-test:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "con-creation-order-test",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 2,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 73,
+          "rationale": "The order test is useful against Glen's sequence inference, but its force remains conditional on the disputed animal chronology."
+        },
+        "option-b": {
+          "value": 82,
+          "rationale": "The objection weakens one anthropology warrant but does not by itself establish biblical subordination or defeat the broader equality case."
+        }
+      }
+    },
+    {
+      "disputeId": "con-animals-made-to-help:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-animals-made-to-help",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "con-prior-monogamy:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "con-prior-monogamy",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 21,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 72,
+          "rationale": "It directly corrects Justin's novelty wording, but Glen's actual case emphasized restraint, obligation, and spread from Israel rather than inventing monogamy."
+        },
+        "option-b": {
+          "value": 93,
+          "rationale": "He directly corrects the host’s stronger “new idea of monogamy” wording and does not fully answer Glen’s narrower male-restraint comparison."
+        }
+      }
+    },
+    {
+      "disputeId": "con-corinth-context:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "con-corinth-context",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 2,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 88,
+          "rationale": "A local abstinence dispute coherently narrows the social meaning inferred from the passage."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "A local dispute over abstinence can explain Paul’s instruction without making it a general equality doctrine, though context does not erase symmetry."
+        }
+      }
+    },
+    {
+      "disputeId": "con-corinth-context:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "con-corinth-context",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "The Corinthian setting is specific and explanatory, though asserted without further textual detail."
+        },
+        "option-b": {
+          "value": 77,
+          "rationale": "Bart supplies the imminent-end and bodily-pleasure setting, but presents it without textual detail beyond his explanation."
+        }
+      }
+    },
+    {
+      "disputeId": "con-corinth-context:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "con-corinth-context",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 22,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 92,
+          "rationale": "It directly contextualizes Glen's strongest reciprocity text."
+        },
+        "option-b": {
+          "value": 70,
+          "rationale": "Bart gives a relevant Corinthian context that narrows the verse, but he does not directly supply the comparable first-century author Glen requested."
+        }
+      }
+    },
+    {
+      "disputeId": "con-corinth-context:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "con-corinth-context",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 1,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 87,
+          "rationale": "Bart narrows the verse's function without denying that its symmetry is radical."
+        },
+        "option-b": {
+          "value": 88,
+          "rationale": "Bart says Paul is “simply” addressing abstinence, which may understate the reciprocal wording he had just called radical."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-lust-prohibition:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "pro-lust-prohibition",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 12,
+        "moveScoreDelta": 1,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 78,
+          "rationale": "The instruction is specific textual evidence, but its social interpretation is not developed."
+        },
+        "option-b": {
+          "value": 66,
+          "rationale": "Scrivener names a specific male-directed prohibition, but does not quote it or substantiate his “count up the verses” comparison."
+        }
+      }
+    },
+    {
+      "disputeId": "pro-lust-prohibition:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "pro-lust-prohibition",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 13,
+        "moveScoreDelta": 1,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 73,
+          "rationale": "It supplies a relevant male-directed counterexample, but Bart had cited women and First Peter without clearly claiming that only women receive any instruction."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "It answers Ehrman’s immediately preceding First Peter example; it cannot be faulted for not anticipating the later property-law reply."
+        }
+      }
+    },
+    {
+      "disputeId": "con-enlightenment-nondevotional:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "con-enlightenment-nondevotional",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 17,
+        "moveScoreDelta": 4,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "Bart avoids the broader unsupported claim that the philosophers had no Christian identity at all."
+        },
+        "option-b": {
+          "value": 69,
+          "rationale": "Bart avoids the stronger unsupported claim that none were Christian, but the contrast remains too thin to carry much causal weight."
+        }
+      }
+    },
+    {
+      "disputeId": "con-enlightenment-nondevotional:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-enlightenment-nondevotional",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "con-enlightenment-bracketing:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "con-enlightenment-bracketing",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "pro-compassion-as-supernatural-close:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "pro-compassion-as-supernatural-close",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "high",
+        "option-b": "medium"
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No distinct debate-wide pro consequence remains outside the scored moves: Christian transmission, service, equality development, and sexual restraint are already evaluated in their linked judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-origin",
+              "pro-anthropology",
+              "pro-service",
+              "pro-sexual-restraint",
+              "pro-transmission",
+              "pro-lived-practice"
+            ],
+            "completionCriterion": "Complete the affirmative routes by showing distinctive Christian origin, transmission, and practice.",
+            "relatedMoveIds": [
+              "pro-genesis-incarnation-equality",
+              "pro-cross-shaped-compassion",
+              "pro-marriage-restrains-men",
+              "pro-strong-marriage-and-singleness",
+              "pro-christian-universities"
+            ],
+            "distinctConsequence": "The apparent cross-section continuity is the aggregate effect of already scored move-level warrants and replies.",
+            "alreadyCapturedBy": [
+              "logicalCoherence",
+              "evidenceWarrant",
+              "responsiveness",
+              "relevanceBurden",
+              "precisionClarity",
+              "calibrationCharity"
+            ],
+            "counterfactual": "Without those already scored moves, the affirmative would not establish its developmental or institutional bridges."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate pro adjustment is warranted. Glen’s own stronger necessity claim is evaluated in the relevant equality and development moves; the motion itself requires influential causal contribution, not proof that no alternative path was possible. Remaining origin-to-modern-form gaps are already reflected in move ratings.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-origin",
+              "pro-anthropology",
+              "pro-service",
+              "pro-sexual-restraint",
+              "pro-transmission",
+              "pro-lived-practice"
+            ],
+            "completionCriterion": "Show a substantial Christian causal contribution to Western equality, compassion, and consent while keeping origin, spread, practice, and modern form distinct.",
+            "relatedMoveIds": [
+              "pro-genesis-incarnation-equality",
+              "pro-countercultural-women",
+              "pro-cross-shaped-compassion",
+              "pro-marriage-restrains-men",
+              "pro-strong-marriage-and-singleness"
+            ],
+            "distinctConsequence": "The unresolved causal links are the same limits already assessed in the affirmative moves, not an additional debate-wide consequence.",
+            "alreadyCapturedBy": [
+              "pro equality warrant ratings",
+              "pro development relevance ratings",
+              "pro consent responsiveness ratings"
+            ],
+            "counterfactual": "If the scored causal links were stronger, pro would complete more of its route; adding an adjustment would count those same links twice."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "No distinct debate-wide con consequence remains outside the scored moves: mixed origins, hierarchy, practice, Enlightenment method, and limited credit are already evaluated in their linked judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-varied-origin",
+              "con-textual-hierarchy",
+              "con-historical-practice",
+              "con-jewish-source",
+              "con-enlightenment",
+              "con-limited-credit"
+            ],
+            "completionCriterion": "Complete the critical routes by establishing mixed origins, hierarchy, and bounded Christian credit.",
+            "relatedMoveIds": [
+              "con-biblical-subordination",
+              "con-jewish-source",
+              "con-abuse-no-exit",
+              "con-hierarchy-reciprocity",
+              "con-enlightenment-bracketing",
+              "con-service-true-not-doctrine"
+            ],
+            "distinctConsequence": "The debate-wide limiting pattern is fully composed of already scored textual, historical, and causal distinctions.",
+            "alreadyCapturedBy": [
+              "logicalCoherence",
+              "evidenceWarrant",
+              "responsiveness",
+              "relevanceBurden",
+              "precisionClarity",
+              "calibrationCharity"
+            ],
+            "counterfactual": "Without those already scored objections and concessions, the con side would not complete its varied-origin or limited-credit routes."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "No separate con adjustment is warranted. The mixed-origin, hierarchy, practice, Jewish-source, Enlightenment-method, and limited-credit arguments are each captured in their move ratings. Con’s critical burden did not require proving a single non-Christian origin for all three values.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": true,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-varied-origin",
+              "con-textual-hierarchy",
+              "con-historical-practice",
+              "con-jewish-source",
+              "con-enlightenment",
+              "con-limited-credit"
+            ],
+            "completionCriterion": "Show that Christian transmission and influence do not by themselves establish uniquely Christian origin, uniform practice, or doctrinal truth.",
+            "relatedMoveIds": [
+              "con-mixed-antecedents",
+              "con-biblical-subordination",
+              "con-jewish-source",
+              "con-hierarchy-reciprocity",
+              "con-service-true-not-doctrine"
+            ],
+            "distinctConsequence": "The debate-wide qualification is fully composed of distinctions already rewarded in the linked con moves, leaving no independent consequence.",
+            "alreadyCapturedBy": [
+              "con mixed-origin relevance ratings",
+              "con hierarchy responsiveness ratings",
+              "con limited-credit calibration ratings"
+            ],
+            "counterfactual": "Removing the scored distinctions would weaken con’s critical case, but adding an adjustment would duplicate that already measured performance."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 48,
+    "disputesExtracted": 17,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-339/inventory/inventory.json",
+      "sha256": "fa7128b6bd204e1f0f145ae41afdb1cf357d7d83f261c7f28001cef174833a52"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-339/judgments/pass-a/output.json",
+      "sha256": "70f547a3c49c1f3848099e42587cb4d5938fbc64918fa5be9552e0a18940106a"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-339/judgments/pass-b/output.json",
+      "sha256": "b7ddcc0ab7a916edea3527d16f1dcabf64e4344909d2e4a7c35d18a2e507a5d3"
+    }
+  }
+}

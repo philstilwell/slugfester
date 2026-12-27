@@ -158237,6 +158237,710 @@ export const debates = [
         ]
       }
     }
+  },
+  {
+    "number": "339",
+    "id": "scrivener-ehrman-christianity-equality-compassion-consent-2022",
+    "date": "2026-12-26",
+    "title": "Glen Scrivener vs Bart Ehrman — Did Christianity give the West its modern beliefs in equality, compassion, and consent? (2022)",
+    "label": "Equality, compassion, and consent",
+    "topicCategory": "religion-society-public-reason",
+    "youtubeUrl": "https://www.youtube.com/watch?v=y9PQQNiirhI",
+    "duration": "59 min",
+    "motion": "Did Christianity give the West its modern beliefs in equality, compassion, and consent?",
+    "assessmentModel": "5.6 Sol",
+    "assessmentRubric": "Slugfester Reassessment Rubric v2",
+    "sourceNote": "We score only Glen Scrivener and Bart Ehrman, including their replies to host Justin Brierley. Brierley’s questions and arguments provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither guest loses credit for a reply he had no opportunity to give. The discussion on Unbelievable runs from about 6:31 to 1:19:14, including breaks. We listened to the selected passages, the questions and the surrounding exchanges to check who said what. We left out the opening montage, introductions, promotions and closing notices. Neither guest gains or loses points for excluded material. The two quotations preserve the speakers’ words. The argument descriptions are summaries.",
+    "scoringNote": "Scores are AI-generated estimates of argumentative performance, rather than judgments about worldview truth; the separate AI Contribution does not affect these scores.",
+    "sides": {
+      "pro": {
+        "name": "Christian teaching gave the West its modern understanding of all three values",
+        "speaker": "Glen Scrivener",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Christianity spread some of these values, but their origins and development are more varied",
+        "speaker": "Bart Ehrman",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 83,
+      "con": 87,
+      "winner": "con"
+    },
+    "summary": "Scrivener built a strong case for Christian influence, but Ehrman won narrowly by showing that transmission and moral power do not establish exclusive origin, equal practice, or doctrine.",
+    "quotes": {
+      "pro": {
+        "text": "no one is lord except Christ",
+        "context": "Scrivener uses this description of Christian community to connect shared standing before Christ with the slow development of modern equality."
+      },
+      "con": {
+        "text": "Jesus didn't invent monogamy.",
+        "context": "Justin Brierley introduces the novelty claim about monogamy. Ehrman answers that Jewish men were already monogamous and distinguishes that background from Jesus’s teaching on divorce."
+      }
+    },
+    "sections": [
+      {
+        "sectionId": "growth-and-transmission",
+        "title": "Growth, conversion, and transmission",
+        "timebox": "9:47–23:08",
+        "score": {
+          "pro": 83,
+          "con": 87
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-pagan-miracle-challenge",
+              "time": "13:37",
+              "score": 81,
+              "role": "Reply",
+              "words": "Scrivener asks why comparable pagan miracle reports did not reverse Christianity’s growth, testing whether reported supernatural power adequately distinguishes the competing movements.",
+              "critique": "Main strength: Scrivener asks the right comparison question, since Ehrman’s appeal to miracle reports becomes considerably less historically discriminating if pagan movements offered similar reports without producing the same religious shift. Main limitation: The question does not establish that the rival reports were alike in frequency, credibility, social setting, or connection to exclusive worship, so the comparison remains suggestive rather than controlled. What remains to be shown: The challenge succeeds to the extent that it forces Ehrman to explain why apparently similar miracle claims had substantially different conversion effects, without requiring Scrivener to supply a complete replacement theory. Why this score: A focused question that exposes a missing comparison deserves substantial credit, while the lack of evidence establishing relevant similarity keeps it at 81/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-conversion-mechanism",
+              "time": "9:47",
+              "score": 85,
+              "role": "Argument for this side",
+              "words": "Ehrman separates Christian charity from documented conversion motives, arguing that reported miracles, divine power, and exclusive allegiance better explain the movement’s cumulative growth.",
+              "critique": "Main strength: Ehrman distinguishes evidence that Christians practiced charity from evidence about why people converted, then offers reported divine power and the demand to abandon other gods as a clear alternative explanation. Main limitation: Written records can preserve the reasons emphasized by Christian authors while missing the mixed motives of laborers, women, dependents, and other converts who left no account of their own decisions. What remains to be shown: The surviving testimony must be connected to the population, with room for social care to influence people even when nobody recorded it as the decisive cause. Why this score: The difference between admired conduct and demonstrated conversion is historically important, and exclusivity provides a credible mechanism, but the sources described cannot represent every convert’s experience, so this argument receives 85/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-julian-care-evidence",
+              "time": "13:48",
+              "score": 81,
+              "role": "Reply",
+              "words": "Scrivener cites Julian’s complaint about Christian care for strangers and the dead as evidence that compassion contributed to Christianity’s competitive success.",
+              "critique": "Main strength: Scrivener answers Ehrman with a specifically identified hostile witness whose reported complaint links Christian assistance to pagan decline, giving the care hypothesis more historical substance than a retrospective moral intuition. Main limitation: Julian speaks from the fourth century, when Christianity’s social position and scale differed greatly from the earlier conversion environment Ehrman sought to explain, and competitive imitation does not establish what originally persuaded individual converts. What remains to be shown: Scrivener needs evidence that the same care mechanism operated during earlier growth and that Julian’s diagnosis tracked actual recruitment rather than institutional rivalry, public reputation, or an emperor’s reform agenda. Why this score: The example is pertinent and evidentially valuable, yet its late date and ambiguous causal reach limit the challenge to 81/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-exclusive-growth-reply",
+              "time": "15:34",
+              "score": 90,
+              "role": "Reply",
+              "words": "Ehrman explains that equally persuasive pagan and Christian miracle workers yield unequal religious change because Christian conversion requires abandoning rival worship while pagan persuasion does not.",
+              "critique": "Main strength: Ehrman directly answers the pagan-miracle challenge with a lucid counterfactual comparison showing how equal persuasive success can produce asymmetric movement, because a Christian convert exits paganism while a convert to Apollo remains within the pagan field. Main limitation: The illustrative equal split is explicitly hypothetical, and exclusivity explains retention and net direction more securely than it explains why listeners initially accept costly Christian claims. What remains to be shown: Ehrman still bears the burden of connecting the structural asymmetry to realistic uptake rates and motives, including whether miracle reports, salvation, households, or social networks supplied the needed recruitment pressure. Why this score: The reply decisively resolves Scrivener’s narrow symmetry objection while candidly allowing lower conversion, and its remaining motivational gap justifies 90/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-recruitment-cost",
+              "time": "19:07",
+              "score": 85,
+              "role": "Reply",
+              "words": "Scrivener’s streaming-service analogy concedes exclusivity’s later growth advantage but argues that requiring converts to abandon every rival practice also makes initial recruitment harder.",
+              "critique": "Main strength: Scrivener’s subscription example reveals that exclusivity has opposite effects before and after conversion, because canceling every rival religion may improve retention while making the first decision to join more costly. Main limitation: The analogy identifies a burden but offers no ancient evidence about what listeners believed they would lose, how strongly those losses mattered, or whether demanding commitment also made Christianity more attractive. What remains to be shown: Scrivener needs evidence that abandoning pagan practices actually reduced entry enough to test Ehrman’s growth mechanism, rather than simply making conversion serious and selective. Why this score: Separating recruitment from retention corrects an important weakness in a numeric story, but the modern analogy cannot reliably measure ancient religious costs or their net effect, which supports 85/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-julian-date",
+              "time": "18:00",
+              "score": 89,
+              "role": "Reply",
+              "words": "Ehrman dates Julian’s complaint to Christianity’s near-triumph and argues that evidence from the 360s cannot establish what drove conversions around 150.",
+              "critique": "Main strength: Ehrman answers the cited evidence on its own historical terms by separating a late imperial observer’s competitive concern from the earlier period in which the disputed conversion mechanism must operate. Main limitation: Dating weakens Julian as direct evidence of early recruitment, but it does not eliminate the possibility that durable care practices contributed throughout the intervening expansion or became more visible as Christian capacity increased. What remains to be shown: Ehrman should indicate whether earlier sources support or contradict charity-driven conversion and explain how much causal continuity can reasonably be inferred across the changing institutional setting. Why this score: The chronological rebuttal sharply limits Scrivener’s example without overstating that it disproves every care effect, and this strong but incomplete answer earns 89/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-networks-motive",
+              "time": "21:34",
+              "score": 83,
+              "role": "Reply",
+              "words": "Scrivener accepts workplace and household diffusion yet insists that network transmission leaves the motive for choosing Christianity unexplained, while treating slow growth as compatible with Jesus’s imagery.",
+              "critique": "Main strength: Scrivener accepts Ehrman’s account of messages spreading through workplaces and households, then correctly separates contact with Christianity from a reason for choosing it, while noting that slow growth fits Jesus’s mustard seed image. Main limitation: Ehrman had already named perceived divine power and salvation as motives, yet this reply does not test those explanations or show that Christian care attracted converts more effectively. What remains to be shown: Scrivener’s preferred account needs evidence showing that compassion, equality, or another feature changed decisions within the networks Bart describes. Why this score: The distinction between transmission and choice sharpens the causal question, and the mustard seed shows theological compatibility with historically gradual expansion, but neither point answers the motives Bart supplied, so the argument receives 83/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-household-incentives",
+              "time": "19:56",
+              "score": 83,
+              "role": "Reply",
+              "words": "Ehrman says salvation could attract a male household head whose authority obliged relatives to join. Belief might follow after years of participation, allowing modest gains to compound.",
+              "critique": "Main strength: Ehrman adds two concrete routes from a small number of converts to a larger movement, namely promised salvation and a household head’s power to require family participation, with belief possibly developing after years of attendance. Main limitation: Required participation is not the same as conviction, and the claim that dependents may later believe remains plausible but unverified, just as the stated growth rate is an illustration rather than established history. What remains to be shown: Evidence is needed for how often household obligation produced lasting personally held religious conviction and whether the roughly thirty-five-percent-per-decade example describes actual growth rather than merely a possible projection. Why this score: The model is responsive and socially concrete, but uncertain belief formation and an unproven rate hold it to 83/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "human-equality",
+        "title": "Human equality and scriptural foundations",
+        "timebox": "23:58–39:45",
+        "score": {
+          "pro": 79,
+          "con": 88
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-genesis-incarnation-equality",
+              "time": "23:58",
+              "score": 84,
+              "role": "Argument for this side",
+              "words": "Scrivener connects shared dominion, incarnation, unity in Christ, and Christian siblinghood to a developing Western conviction that human beings possess equal dignity.",
+              "critique": "Main strength: Scrivener presents a coherent theological sequence from humanity sharing God’s image, through God becoming human, to a community where inherited status differences do not determine standing before Christ, and he acknowledges prolonged historical development. Main limitation: The sequence establishes resources for equality more readily than it establishes either social equality within early churches or exclusive causal responsibility for modern rights, especially because the cited unity formula can coexist with hierarchy. What remains to be shown: Scrivener must trace how these doctrines constrained contrary practices and generated institutional change more effectively than alternative Jewish, Stoic, political, or philosophical sources. Why this score: The argument offers substantial conceptual foundations and an intelligible developmental mechanism, but the bridge from theological status to modern civic equality remains incomplete, warranting 84/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-biblical-subordination",
+              "time": "29:21",
+              "score": 90,
+              "role": "Reply",
+              "words": "Ehrman contrasts equality in salvation with biblical and historical subordination, arguing that Christian texts repeatedly restricted women’s authority despite unity in Christ.",
+              "critique": "Main strength: Ehrman answers the equality case from both Genesis and later restrictions on women, distinguishing equal salvation in Christ from unequal authority in church and marriage, then connecting those readings to Christian history. Main limitation: The argument shows that hierarchy is a major biblical strand, but it does not measure how egalitarian and subordinating passages competed or changed in importance across socially and institutionally different communities and centuries. What remains to be shown: Ehrman’s case needs enough historical detail to establish that restrictive readings usually governed social authority, not proof that Christian ideas could never contribute to later reform. Why this score: Specific texts, a clear salvation-versus-authority distinction, and long practice make this a powerful answer, while the unmeasured conflict between strands leaves it at 90/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-countercultural-women",
+              "time": "32:59",
+              "score": 81,
+              "role": "Reply",
+              "words": "Scrivener reads woman as creation’s culmination, invokes divine help language, and argues that Christian sexual restraint imposed on men fostered later liberation.",
+              "critique": "Main strength: Scrivener offers an integrated reply rather than ignoring the difficult text, reinterpreting sequence and helper language while shifting attention to countercultural expectations that limited male sexual privilege. Main limitation: Calling later creation greater is vulnerable to Ehrman’s animal-order test, and the sexual-restraint argument shows potentially protective effects without resolving explicit structures of female submission or demonstrating equal authority. What remains to be shown: Scrivener must provide a principled textual reason for his ordering rule and historical evidence that restrictions on men materially empowered women rather than merely stabilizing patriarchal households. Why this score: The response identifies genuine egalitarian pressures and a plausible social mechanism, but its reading of creation and its liberation claim both require stronger support, meriting 81/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-mixed-antecedents",
+              "time": "36:53",
+              "score": 87,
+              "role": "Reply",
+              "words": "Ehrman credits some Christian roots but points to Judaism and other antecedents, then says Enlightenment equality emerged from mixed sources rather than Christianity alone.",
+              "critique": "Main strength: Ehrman grants that Christianity contributed to modern equality while placing it within an overlapping history that includes Judaism and other streams of thought reaching the Enlightenment, which directly challenges exclusive ownership. Main limitation: Naming several sources shows that ideas can overlap, but it does not reveal which source supplied a particular principle, widened its audience, or helped turn it into a durable institution. What remains to be shown: A fuller account would follow identifiable concepts through people and reforms, explaining where Christian transmission ends and where another tradition adds or changes the argument. Why this score: The concession makes Ehrman’s answer balanced and historically credible, while the mixed ancestry fits his examples, but the missing path from early sources to later equality limits the argument to 87/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-christian-moral-lens",
+              "time": "36:16",
+              "score": 70,
+              "role": "Reply",
+              "words": "Scrivener argues that modern readers search ancient cultures for equality because a Christian moral inheritance has already taught them which features deserve admiration.",
+              "critique": "Main strength: Scrivener identifies an important problem of historical interpretation, since contemporary observers may unknowingly select ancient evidence through inherited moral priorities and then mistake that selection for neutral observation. Main limitation: His argument moves from the intelligible claim that Christian culture influenced Western attention to equality toward the considerably stronger conclusion that the evaluative lens is irreducibly Christian, without excluding independent moral discovery, Jewish inheritance, or overlapping philosophical traditions. What remains to be shown: Scrivener must demonstrate that the specific criteria used to recognize equality depend uniquely on Christian premises, rather than merely having been transmitted or reinforced through Christian institutions. Why this score: The challenge is philosophically perceptive and directly relevant, but its exclusivity claim remains substantially underargued, so 70/100 appropriately recognizes insight without granting the asserted genealogy.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-creation-order-test",
+              "time": "37:31",
+              "score": 88,
+              "role": "Reply",
+              "words": "Ehrman tests Scrivener’s rule that later creation means higher status by arguing, on Bart’s disputed Genesis 2 chronology, that a spider would then outrank Adam.",
+              "critique": "Main strength: Ehrman applies his Genesis 2 chronology, where animals are created after Adam, to Scrivener’s claim that being created last indicates higher status, producing an implausible consequence that a spider would outrank Adam. Main limitation: The counterexample depends on Bart’s chronology, which Glen challenges by reading the animal making as earlier, and success would undermine only Glen’s inference from order rather than establish an alternative hierarchical arrangement. What remains to be shown: Bart requires justification for the sequence assumed by this test, not proof that woman or animals occupy an opposite rank. Why this score: The spider example makes the logical problem immediate and memorable, but its persuasiveness remains conditional on a contested interpretation of when the animals were created, so 88/100 recognizes an incisive but bounded objection.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-animals-reading",
+              "time": "39:36",
+              "score": 78,
+              "role": "Reply",
+              "words": "Scrivener cites the New International Version’s past-perfect wording to distinguish animals already made from their later presentation to Adam, preserving woman’s place at the sequence’s culmination.",
+              "critique": "Main strength: Scrivener cites the New International Version’s past perfect wording, arguing that God had already made the animals before bringing them to Adam, thereby preserving woman’s chronological culmination within the creation sequence he describes. Main limitation: A published translation gives his reading substantial textual support, but it does not settle Bart’s disagreement about the Hebrew or show that being made last means elevated human significance. What remains to be shown: Glen needs to defend the past perfect in context and explain why woman’s final creation should be understood as the culmination rather than mere narrative sequence. Why this score: The translation specifically answers Bart’s assumed chronology, yet both the grammar and the move from order to status remain substantially contested, leaving this carefully grounded textual defense at 78/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-animals-made-to-help",
+              "time": "38:16",
+              "score": 82,
+              "role": "Reply",
+              "words": "Ehrman distinguishes the two Genesis creation accounts and argues conditionally that, in Genesis 2’s sequence as he reads it, animals and then woman are made to help Adam.",
+              "critique": "Main strength: Ehrman distinguishes Genesis 1 from Genesis 2 and argues that, on his reading of the second account, God creates animals as prospective helpers before making woman to meet Adam’s need. Main limitation: Glen answers that the passage can mean God brought animals that had already been created, and woman’s unique suitability substantially differentiates her from the animals that cannot provide the human companionship Adam needs. What remains to be shown: Bart’s sequence requires grammatical and contextual justification before the purpose of assisting Adam can carry substantial significance against Glen’s equality claim. Why this score: Separating the two creation accounts and reading the complete sequence strengthens Ehrman’s objection, but the disagreement over making versus bringing and the animals’ failure before a suitable human companion keep it at 82/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "compassion-and-service",
+        "title": "Compassion, service, and care",
+        "timebox": "40:51–50:01",
+        "score": {
+          "pro": 88,
+          "con": 92
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-cross-shaped-compassion",
+              "time": "40:51",
+              "score": 88,
+              "role": "Argument for this side",
+              "words": "Scrivener contrasts natural competition with Christ’s self-sacrifice, arguing that a culture contemplating the cross learns to identify greatness with serving the weakest.",
+              "critique": "Main strength: Scrivener gives compassion a distinctive conceptual mechanism, not merely a chronological origin claim, by explaining how the highest voluntarily becoming lowest can reverse ordinary status ideals and make sacrificial service admirable. Main limitation: His contrast with nature is rhetorically broad and does not by itself establish uniqueness, since kindness and costly protection may appear outside Christianity, as he appropriately concedes. What remains to be shown: Scrivener should demonstrate that sustained exposure to the cross caused measurable changes in moral evaluation beyond preexisting care, and distinguish Christian intensification from exclusive invention. Why this score: The argument is philosophically rich, historically plausible, and partly confirmed by Ehrman’s concession about Jesus’s service paradigm, while its uniqueness claim remains qualified, earning 88/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-service-status-practice",
+              "time": "45:17",
+              "score": 91,
+              "role": "Reply",
+              "words": "Ehrman grants that Jesus reversed a dominance culture by preaching service to the poor, while distinguishing the preached paradigm from Christians’ inconsistent compliance.",
+              "critique": "Main strength: Ehrman explains that wealthy Greeks and Romans sought honor through gifts to social equals, funding public buildings, or paying for gladiatorial shows, then credits Jesus with directing service toward poor people unable to repay it. Main limitation: The comparison is sweeping, and preaching a duty to help impoverished people does not show how often Christians redirected resources away from honor producing projects. What remains to be shown: Historical examples must connect Jesus’s teaching to visible changed conduct while preserving Ehrman’s own distinction between what Christian preachers urged and what believers actually did. Why this score: The concrete contrast between honor seeking contributions and help for people without influence strongly supports a change in moral teaching, but uncertain compliance prevents a complete social argument, resulting in 91/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-care-institutions",
+              "time": "43:30",
+              "score": 86,
+              "role": "Argument for this side",
+              "words": "Scrivener cites hospitals for poor patients and care for exposed infants as institutional expressions of Christian resistance to utility-based treatment of vulnerable people.",
+              "critique": "Main strength: Scrivener moves from moral symbolism to observable practices, contrasting care directed toward people without economic or military usefulness with institutions serving slaves or soldiers for productive reasons. Main limitation: The examples show Christian participation and perhaps expansion, but the debate supplies limited evidence about their scale, novelty, continuity, and causal dependence on specifically Christian doctrine. What remains to be shown: Scrivener should compare these institutions with relevant predecessors and demonstrate that cross-shaped commitments, rather than changing state capacity, patronage, or medical organization, explain the distinctive beneficiaries. Why this score: The institutional evidence gives his compassion thesis concrete historical traction and matches the professed ethic, yet its comparative and causal foundations remain insufficiently developed, supporting 86/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-jewish-source",
+              "time": "47:38",
+              "score": 92,
+              "role": "Reply",
+              "words": "Ehrman locates Jesus’s service ethic in Jewish prophetic tradition while crediting Christianity with making that inherited concern culturally dominant across the West.",
+              "critique": "Main strength: Ehrman gives a concrete source for Jesus’s service ethic in the Jewish prophets and the command to love one’s neighbor, while still crediting Christianity with spreading that inherited concern across Western culture. Main limitation: The source claim does not specify which features Jesus retained, widened, or emphasized, so it cannot by itself divide every part of the later service ethic between Jewish origin and Christian development. What remains to be shown: A more complete account would compare the historically earlier prophetic commands with Jesus’s formulation and then trace how the Christian movement carried them into new settings. Why this score: The distinction between receiving a teaching and spreading it directly answers Scrivener’s origin claim, and its fair allowance for Christian transmission makes 92/100 fitting despite unresolved developmental details.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-enemy-love-extension",
+              "time": "48:30",
+              "score": 89,
+              "role": "Reply",
+              "words": "Scrivener says Jesus restores Israel’s neighbor-love, explicitly extends it toward enemies, and his movement carries that widened demand beyond Israel to the nations.",
+              "critique": "Main strength: Scrivener responds to the Jewish-source objection without denying it, distinguishing faithful inheritance from a widened application that explicitly includes enemies and thereby offering a specific Christian development rather than wholesale invention. Main limitation: He acknowledges that enemy-love also appears in the Old Testament, which weakens any claim of conceptual novelty and shifts the issue toward emphasis, interpretation, and historical reach. What remains to be shown: Scrivener must establish that Jesus’s formulation produced a durable expansion in whom communities treated as neighbors, and that Christianity’s transmission preserved this demanding extension rather than merely repeating familiar language. Why this score: The reply is nuanced, textually responsive, and compatible with mixed ancestry, while its historical effect remains more asserted than traced, warranting 89/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "marriage-and-family",
+        "title": "Marriage, family obligation, and women's options",
+        "timebox": "50:29–1:02:35",
+        "score": {
+          "pro": 84,
+          "con": 85
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-marriage-restrains-men",
+              "time": "50:29",
+              "score": 83,
+              "role": "Argument for this side",
+              "words": "Scrivener argues that lifelong monogamy and family obligation constrained male sexual freedom, tying men to women and children in socially protective bonds.",
+              "critique": "Main strength: Scrivener identifies a concrete asymmetry in the ancient sexual order and explains how imposing durable obligations on comparatively privileged men could protect partners and children from abandonment. Main limitation: The protective mechanism assumes that enforced marital permanence generally benefits vulnerable spouses, yet it does not initially account for hierarchy, abuse, or cases where the same permanence prevents escape. What remains to be shown: Scrivener must compare reduced male abandonment with increased exposure to coercive marriages and demonstrate whose welfare improved under actual Christian institutions, not merely under ideal covenantal duties. Why this score: The argument presents a plausible and important social mechanism but treats obligation as liberation too quickly before later qualifications, so 83/100 reflects substantial insight with unresolved distributional costs.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-prior-monogamy",
+              "time": "56:44",
+              "score": 84,
+              "role": "Reply",
+              "words": "Ehrman argues that Jewish men were already monogamous and Matthew 19 addresses divorce, so Jesus cannot be credited with inventing monogamy.",
+              "critique": "Main strength: Ehrman answers Justin Brierley’s newly introduced claim that Christianity brought monogamy, observing that Jewish men in Jesus’s setting were already monogamous and that Matthew 19 concerns divorce. Main limitation: Correcting the invention claim does not answer Glen’s actual case that stricter divorce rules and duties binding men to women and children may have produced lasting changes in family life when Christianity spread beyond Israel. What remains to be shown: The debate needs a comparison between existing Jewish practice and the Christian program Glen describes, including what changed in permanence, enforcement, audience, and material support for dependents. Why this score: Ehrman correctly denies that Jesus originated monogamy, but Glen’s narrower argument about stronger obligations and wider transmission survives that correction, so the evidence supports 84/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-pagan-double-standard",
+              "time": "53:10",
+              "score": 85,
+              "role": "Argument for this side",
+              "words": "Scrivener uses many Latin terms for prostitute and the lack of a natural term for an adult male virgin as evidence of accepted male sexual license, then describes stricter divorce teaching spreading beyond Israel.",
+              "critique": "Main strength: Scrivener uses the extensive Latin vocabulary for prostitute and the lack of a natural term for an adult male virgin as evidence that Roman expectations allowed men sexual freedom denied to women. Main limitation: The vocabulary reveals a double standard but cannot show by itself that Christian teaching transformed sexual conduct, while stricter divorce could protect dependents or trap spouses depending on reliably available safeguards. What remains to be shown: Glen needs evidence that the rules spreading beyond Israel actually held men responsible for partners and children, reduced exploitation, and provided protection when marriage became dangerous. Why this score: The language evidence makes accepted male license unusually visible, and the wider teaching offers a plausible answer, but uncertain enforcement and mixed consequences keep the argument at 85/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-hierarchy-ascetic-option",
+              "time": "57:25",
+              "score": 86,
+              "role": "Reply",
+              "words": "Ehrman argues that enduring Christian subordination made unmarried ascetic life unusually liberating for women of means because it removed them from husbands’ control.",
+              "critique": "Main strength: Ehrman turns the claimed liberation thesis inside out with a specific historical mechanism, showing that women’s freedom could arise through avoiding marriage precisely because ordinary Christian marriage preserved male authority. Main limitation: His example concerns religious women with sufficient means, so it cannot establish the typical options or experiences of poorer women, married women, and those without substantial property or dependable institutional support. What remains to be shown: Ehrman should indicate the ascetic pathway’s scale and compare its autonomy with both pagan alternatives and the protections Scrivener attributes to durable families. Why this score: The argument supplies concrete counterevidence to a uniformly liberating marriage narrative while responsibly limiting the beneficiary class, and its remaining representativeness question supports 86/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-strong-marriage-and-singleness",
+              "time": "1:00:52",
+              "score": 84,
+              "role": "Reply",
+              "words": "Scrivener combines duties against abandonment with honored singleness, arguing that Christian teaching protects dependents without making biological reproduction the only meaningful future.",
+              "critique": "Main strength: Scrivener improves his earlier position by distinguishing strong marital obligations from compulsory marriage and by accepting that kingdom singleness offers an honored alternative to household hierarchy. Main limitation: The response affirms escape from abuse in the prior exchange but does not integrate that exception into a workable account of permanence, support, and authority for women facing harmful marriages. What remains to be shown: Scrivener should specify how nonabandonment duties survive separation, who enforces material support, and whether historical Christian communities made the celebrated single option realistically available beyond privileged ascetics. Why this score: The combined model is more balanced than a simple defense of indissolubility and directly answers several objections, yet its institutional protections remain underdescribed, warranting 84/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-abuse-no-exit",
+              "time": "58:40",
+              "score": 91,
+              "role": "Reply",
+              "words": "Ehrman argues that indissoluble marriage can trap abused women, so permanence cannot simply be described as liberating without considering access to escape.",
+              "critique": "Main strength: Ehrman identifies the clearest adverse case for Scrivener’s protective-family mechanism, because a rule preventing abandonment can simultaneously prevent a vulnerable spouse from leaving domination, sexual abuse, or physical violence. Main limitation: The argument demonstrates a serious cost but does not establish how often strict permanence caused entrapment relative to how often enforceable duties prevented desertion and material insecurity. What remains to be shown: Scrivener bears the burden of explaining a principled escape provision and its historical availability, while Ehrman’s narrower task is to show that the no-exit problem materially qualifies aggregate claims of liberation. Why this score: The counterexample directly exposes an omitted human consequence and forces essential qualification, making 91/100 appropriate despite unanswered questions about prevalence and comparative outcomes.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "con-disciples-left-families",
+              "time": "59:13",
+              "score": 80,
+              "role": "Reply",
+              "words": "Ehrman invokes disciples leaving wives and households to follow Jesus, arguing that celebrated religious departure could impose severe economic costs on abandoned women.",
+              "critique": "Main strength: Ehrman tests modern family-values language against Jesus’s call to male disciples who left wives, children, homes, and ordinary work, focusing attention on the economic burden religious departure might place on dependents. Main limitation: The exchange does not establish what support arrangements existed, whether absence was permanent, or what actually happened to the wives, so the feared material consequences remain a serious question rather than a demonstrated outcome. What remains to be shown: Evidence about household support, community provision, and the disciples’ continuing responsibilities would determine whether this episode contradicts Glen’s appeal to nonabandonment. Why this score: The objection exposes an important cost borne by people outside the celebrated calling, but continuing uncertainty about arrangements and consequences limits it to 80/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "consent-and-sexual-authority",
+        "title": "Consent and sexual authority",
+        "timebox": "1:04:10–1:09:08",
+        "score": {
+          "pro": 82,
+          "con": 86
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-mutual-bodily-rights",
+              "time": "1:04:10",
+              "score": 88,
+              "role": "Argument for this side",
+              "words": "Scrivener highlights Paul’s reciprocal bodily language, arguing that a husband’s body belongs to his wife just as her body belongs to him.",
+              "critique": "Main strength: Scrivener identifies a striking first-century symmetry that places the husband’s body under a wife’s corresponding claim, directly challenging a sexual order in which authority and entitlement ordinarily ran only toward men. Main limitation: Reciprocal entitlement is not identical to consent, because two people can possess formally equal claims while either person’s present refusal remains unprotected, and wider Pauline hierarchy complicates the equality inference. What remains to be shown: Scrivener must explain how the passage governs particular encounters, including unwillingness, and demonstrate that reciprocity constrains rather than authorizes coerced access. Why this score: The textual evidence is specific, radical within the argued context, and highly relevant to mutuality, while its relationship to affirmative consent remains unresolved, earning 88/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-hierarchy-reciprocity",
+              "time": "1:04:24",
+              "score": 92,
+              "role": "Reply",
+              "words": "Ehrman concedes the verse’s radical reciprocity but argues that entitlement within an explicit hierarchy neither establishes equal authority nor requires consent.",
+              "critique": "Main strength: Ehrman grants the strongest feature of Scrivener’s text and then draws two exact distinctions, separating reciprocal sexual claims from social equality and separating entitlement from a requirement that each encounter be voluntary. Main limitation: His categorical statement that Christianity never supported marital sexual equality risks overlooking internal contestation and the possibility that reciprocal language supplied resources later used against hierarchy. What remains to be shown: Ehrman should trace how the passage was interpreted in practice and demonstrate whether hierarchical readings consistently neutralized its symmetrical force, while Scrivener retains the burden on consent. Why this score: The reply is exceptionally responsive and conceptually precise, preserving the concession while exposing the argument’s overreach, with only the sweeping historical generalization limiting 92/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-explicit-consent",
+              "time": "1:05:49",
+              "score": 76,
+              "role": "Reply",
+              "words": "Scrivener inserts the condition that sex occurs only if the woman wants it, using willingness to interpret Paul’s mutual bodily claims as consent-protecting.",
+              "critique": "Main strength: Scrivener directly recognizes the missing moral condition and refuses to treat bodily reciprocity as automatic access, making explicit the consent requirement necessary for his broader claim. Main limitation: The condition is his interpretive addition rather than wording established from the cited passage, and he offers no argument showing why mutual belonging entails an individual veto instead of reciprocal entitlement. What remains to be shown: Scrivener must derive willingness from the textual logic, surrounding instruction, or demonstrated practice, then explain how refusal remains authoritative within the hierarchy Ehrman emphasizes. Why this score: The clarification improves the ethical position and answers the immediate objection in substance, but because its scriptural and historical basis remains materially unsupported in this exchange, it earns 76/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-corinth-context",
+              "time": "1:05:18",
+              "score": 81,
+              "role": "Reply",
+              "words": "Ehrman reads Paul’s reciprocal instruction as a response to Corinthian abstinence prompted by expectation of Jesus’s imminent return, limiting its use as a general consent doctrine.",
+              "critique": "Main strength: Ehrman places Paul’s instruction within a dispute about married believers abstaining because they expected Jesus’s imminent return, which explains why permission for marital sex appears in explicitly reciprocal language. Main limitation: That setting narrows the immediate purpose but does not settle every implication of saying that each spouse has a claim concerning the other’s body, and Glen’s request for a comparable ancient author goes unanswered. What remains to be shown: The contextual reading should establish how far the specific Corinthian controversy limits the wording’s wider normative and interpersonal force, without having to prove that no consent-related implication can ever be drawn. Why this score: The setting offers a credible alternative to Glen’s broad reading, but unresolved reciprocity and the unanswered comparison leave it at 81/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-restraint-targets-male-license",
+              "time": "1:07:25",
+              "score": 87,
+              "role": "Reply",
+              "words": "Scrivener argues that Christianity addressed the principal inequality by restricting male sexual license in a culture that demanded chastity mainly from women.",
+              "critique": "Main strength: Scrivener identifies the relevant direction of reform, explaining why a teaching aimed especially at men can advance equality when men possess the tolerated freedom and women already bear the restrictive norm. Main limitation: Equal restraint addresses conduct but not necessarily authority, ownership, economic dependence, or a woman’s power to refuse, so its contribution to consent remains narrower than its contribution to sexual symmetry. What remains to be shown: Scrivener should connect prohibitions on male promiscuity to enforceable protections for women and demonstrate that discipline changed behavior rather than merely multiplying moral demands. Why this score: The argument correctly distinguishes asymmetric remedy from unequal concern and persuasively targets male privilege, while leaving broader liberation mechanisms incomplete, therefore earning 87/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-male-addressees",
+              "time": "1:06:31",
+              "score": 80,
+              "role": "Reply",
+              "words": "Ehrman notes that Jesus’s eunuch saying addresses men and does not expressly offer women the same invitation, limiting what that passage alone establishes about female ascetic freedom.",
+              "critique": "Main strength: Ehrman tests the inclusiveness of Scrivener’s singleness argument by attending to who is actually addressed, rather than assuming that a male-directed saying automatically created genuinely symmetrical and publicly recognized social options. Main limitation: Absence of an explicit female addressee in this saying does not prove women were excluded from ascetic practice, especially after Ehrman himself described women using that route to autonomy. What remains to be shown: Ehrman should distinguish textual address from historical availability and explain whether the later female ascetic movement developed despite, beyond, or through Jesus’s teaching. Why this score: The objection usefully limits an overgeneralized textual claim but sits uneasily with the acknowledged history of women’s singleness, so 80/100 reflects relevance without decisive interpretive or historical force.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-lust-prohibition",
+              "time": "1:08:09",
+              "score": 77,
+              "role": "Argument for this side",
+              "words": "Scrivener points to the prohibition on men looking lustfully at women as evidence that Christian teaching disciplined male desire rather than only policing women.",
+              "critique": "Main strength: Scrivener answers First Peter by citing a command aimed at men, the prohibition on looking at a woman lustfully, showing that Christian sexual teaching placed responsibility on male desire alongside female submission. Main limitation: A prohibition against lust concerns men’s sexuality, not women’s modesty, and it cannot establish Scrivener’s numerical comparison between verses disciplining men and women or establish equal authority between the sexes. What remains to be shown: Comparing those passages could establish whether men and women receive comparable restraints, but verse numbers alone could not determine consent, social power, or how believers acted. Why this score: The example gives substantive evidence of responsibility directed toward men, yet its subject and real-world consequences are too circumscribed to support the equality claim, resulting in 77/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-property-logic",
+              "time": "1:08:16",
+              "score": 86,
+              "role": "Reply",
+              "words": "Ehrman interprets adultery and coveting through property relations, arguing that prohibitions can protect a husband’s possession rather than recognize a wife’s equal agency.",
+              "critique": "Main strength: Ehrman offers a historically plausible alternative explanation for sexual restriction, noting that the command against coveting lists a neighbor’s wife alongside his house and donkey, so the rule can protect the husband’s claim rather than the wife’s choice. Main limitation: The list supports a socially consequential property-like reading but does not explain every relevant teaching about adultery or every morally significant relationship recognized in the New Testament. What remains to be shown: The argument needs only to establish that some restrictions can preserve male ownership and hierarchy, which is enough to weaken Glen’s move from restraint to equality. Why this score: The coveting comparison establishes restriction compatible with women’s unequal standing, but it cannot describe every Christian sexual rule, so 86/100 captures both its force and its boundary.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "enlightenment-causation",
+        "title": "Enlightenment and scientific causation",
+        "timebox": "1:09:28–1:12:24",
+        "score": {
+          "pro": 81,
+          "con": 81
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-equality-basis",
+              "time": "1:09:55",
+              "score": 85,
+              "role": "Reply",
+              "words": "Scrivener presses Ehrman to explain the positive basis for modern human equality, arguing that rejection of hierarchy alone cannot generate a universal moral status.",
+              "critique": "Main strength: Scrivener asks where the conception of equal human worth comes from, focusing on the ideal that motivates resistance to women’s submission and supplies a benchmark for criticizing Christian hierarchy. Main limitation: The question establishes that Bart’s account needs an explanation of equality, but it provides no evidence that the standard came from Christianity rather than overlapping traditions or subsequent political transformation. What remains to be shown: Glen still needs to trace the distinctive content and historical transmission of his Christian standard, while Bart must identify the sources that support his mixed account. Why this score: Scrivener exposes a substantial explanatory shortcoming if criticism of Christianity is offered without any history of the competing ideal, but the question leaves its preferred answer open, which supports 85/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-feminism-rebellion",
+              "time": "1:09:28",
+              "score": 80,
+              "role": "Argument for this side",
+              "words": "Ehrman argues that modern feminism arose partly as rebellion against Christian moral traditions that required women’s submission, not as their straightforward fulfillment.",
+              "critique": "Main strength: Ehrman identifies a historical pathway in which reform emerges through resistance to inherited Christian authority, thereby challenging any genealogy that treats later equality as the uncomplicated maturation of church teaching. Main limitation: Rebellion against Christian institutions does not establish that the rebels’ normative standards lacked Christian ancestry, because a tradition can supply both an oppressive rule and moral resources used to criticize it. What remains to be shown: Ehrman needs to trace the feminists’ decisive premises and show which came from independent sources, while distinguishing opposition to Christian practice from rejection of every Christian moral inheritance. Why this score: The argument introduces essential conflict into the developmental story but does not yet resolve the ancestry of the critical ideals, meriting 80/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-gradual-equality-development",
+              "time": "1:10:12",
+              "score": 83,
+              "role": "Reply",
+              "words": "Scrivener rejects a sudden Enlightenment origin and proposes an evolutionary development in which Christian premises gradually became modern commitments to equality.",
+              "critique": "Main strength: Scrivener rejects the picture of equality suddenly appearing at the Enlightenment and proposes a long-running, institutionally uneven development in which older Christian ideas were revised and made more explicit. Main limitation: Bart already allows earlier roots, so the real disagreement concerns which roots mattered and how they led to reform, not whether modern equality appeared from nowhere. What remains to be shown: Glen’s account needs intermediate people, disputes, institutions, and changes connecting Christian teaching to later equality, especially where church practice pointed in the opposite direction. Why this score: A gradual history is more believable than sudden creation and fits Glen’s wider case, but without the missing historical and intellectual links it remains a broad developmental outline rather than a demonstrated chain, deserving 83/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-enlightenment-nondevotional",
+              "time": "1:10:03",
+              "score": 70,
+              "role": "Reply",
+              "words": "Ehrman notes that leading Enlightenment thinkers were not evangelical Christians in a recognizable sense, challenging a straightforward equation between their equality claims and evangelical teaching.",
+              "critique": "Main strength: Ehrman notes that leading Enlightenment thinkers were not evangelical Christians, challenging any simple answer that treats their modern equality claims as direct expressions of evangelical belief. Main limitation: A thinker can reject a church or doctrine while continuing to use ideas inherited through Christian culture, so an individual thinker’s personal belief does not settle the ancestry of equality. What remains to be shown: Bart needs evidence about the sources and reasoning that produced the Enlightenment claims, while Glen needs to show that Christian inheritance did more than provide part of their setting. Why this score: The observation usefully separates a thinker’s religion from an idea’s possible history, but biography alone cannot decide whether the concept was inherited, revised, or independently reached, so this limited objection receives 70/100.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Red herring",
+                  "url": "https://logfall.com/fallacies/red-herring/",
+                  "context": "The reply substitutes the philosophers’ non-evangelical identity for an explanation of where their commitment to human equality came from."
+                }
+              ]
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-christian-scientific-development",
+              "time": "1:11:19",
+              "score": 76,
+              "role": "Reply",
+              "words": "Scrivener claims that the scientific revolution evolved from medieval and Christian presuppositions, making Enlightenment change continuous with rather than detached from Christianity.",
+              "critique": "Main strength: Scrivener links his Middle Ages and science chapters, offering a continuous history in which the scientific revolution develops from earlier Christian intellectual traditions. Main limitation: Referring listeners to chapters tells them where the case appears but provides insufficient argumentative detail, because in the spoken exchange Scrivener does not connect a Christian assumption to a particular scientific practice or achievement. What remains to be shown: A reader would need to find a belief about nature, reason, or creation that demonstrably shaped a method and helped produce a major scientific advance that Bart’s bracketing account misses. Why this score: The proposed continuity directly answers the claim of separation and may be well developed in the book, but the spoken argument leaves the indispensable causal connection unexplained, which supports 76/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-enlightenment-bracketing",
+              "time": "1:10:49",
+              "score": 82,
+              "role": "Reply",
+              "words": "Ehrman argues that scientific and ethical revolutions advanced when thinkers bracketed revelation and relied on empirical observation and rational inquiry instead.",
+              "critique": "Main strength: Ehrman proposes a clear method for change, saying that investigators advanced by setting Christianity aside when making observations and then extending reasoned inquiry into history and ethics. Main limitation: Observing the world can correct factual claims, but empirical observation alone cannot establish that every person has equal worth, and the exchange moves too quickly from scientific practice to that moral conclusion. What remains to be shown: Bart needs to explain the reasoning that connects independent inquiry with equality, while distinguishing the institutions that supported investigation from the standards used to defend its results. Why this score: Bracketing revelation plausibly explains a break in how scientific questions were answered, but the missing step from description to equal human value remains central, so the argument receives 82/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-christian-universities",
+              "time": "1:12:13",
+              "score": 79,
+              "role": "Reply",
+              "words": "Scrivener points to Christianity’s universities, civilization, and scientists’ stated presuppositions as evidence that the scientific revolution had more than accidental religious surroundings.",
+              "critique": "Main strength: Scrivener locates the scientific revolution among Christian thinkers and universities, where beliefs about an ordered creation could shape research questions and expectations. Main limitation: Bart distinguishes Newton’s devotion from his scientific method, and religious institutional identity does not show that its Christianity caused a discovery rather than simply providing teaching, colleagues, and research time. What remains to be shown: Glen needs a specific and historically grounded example where a Christian belief or university practice changed the method used, the question pursued, or the result reached, followed by evidence that the change mattered. Why this score: Institutional setting is a possible source of indirect effect beyond a scientist’s private faith, but without one traced example its contribution remains possible rather than shown, resulting in 79/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-method-not-personal-faith",
+              "time": "1:11:52",
+              "score": 91,
+              "role": "Reply",
+              "words": "Ehrman grants Newton’s extensive biblical study but distinguishes personal devotion from scientific method, arguing that the Principia brackets religious and philosophical assumptions.",
+              "critique": "Main strength: Ehrman grants that Newton studied the Bible extensively but asks what actually grounded the results in the Principia, distinguishing a scientist’s personal interests from the reasons offered for gravity and other conclusions. Main limitation: Showing that Bible study does not appear in the scientific argument does not rule out religious beliefs shaping Newton’s choice of problems, confidence in natural order, or institutional opportunities. What remains to be shown: Bart’s narrower case needs to identify how Newton reasoned to his results, while leaving separate room to assess indirect background influence without confusing it with evidence for the result. Why this score: Bart decisively blocks the inference from Newton’s Bible study to the grounds for his scientific results while leaving indirect institutional influence open, so that focused success deserves 91/100.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "moral-truth-closes",
+        "title": "Moral influence and religious truth",
+        "timebox": "1:13:57–1:19:13",
+        "score": {
+          "pro": 82,
+          "con": 91
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "pro-service-points-to-faith",
+              "time": "1:15:35",
+              "score": 85,
+              "role": "Reply",
+              "words": "Scrivener presents Macrina gathering abandoned children, joins her service to Matthew 25’s identification with the least, and invites Bart to see such self-giving as near Christian faith.",
+              "critique": "Main strength: Scrivener makes his invitation concrete through Macrina gathering abandoned children from rubbish dumps and Matthew 25’s claim that serving the least is serving Christ, connecting compassionate action with a Christian picture of God. Main limitation: The example shows how Christian belief can motivate and interpret extraordinarily costly care, but people can admire or perform the same work without accepting that they encounter Christ in those they serve. What remains to be shown: Glen’s invitation needs a reason why Macrina’s service points especially toward the Christian God rather than displaying a demanding moral ideal available within different beliefs. Why this score: The vivid historical example and scriptural connection make faith understandable from inside the practice, while the specifically Christian interpretation remains optional, resulting in 85/100.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "con-service-true-not-doctrine",
+              "time": "1:13:57",
+              "score": 92,
+              "role": "Argument for this side",
+              "words": "Ehrman contrasts domination with Jesus’s service to people in need, traces that ethic to Judaism and Christian transmission, and separates ethical truth from the religion’s doctrinal truth.",
+              "critique": "Main strength: Ehrman contrasts domination in families, politics, and international affairs with Jesus’s demanding call to serve the needy, credits the ethic’s Jewish source and Christian transmission, and calls it a true way to live. Main limitation: His ethical agreement does not decide whether the teaching reveals anything about divinity, but that is a further question beyond his cultural claim. What remains to be shown: Anyone moving from the goodness of service to Christian doctrine must provide independent and religiously specific evidence, while Bart has explained why influence alone does not establish belief. Why this score: Ehrman gives Christianity considerable historical recognition for spreading a humane ethic while refusing to treat moral success as proof of doctrine, and that careful logical distinction between supported and unsupported conclusions earns 92/100.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "pro-compassion-as-supernatural-close",
+              "time": "1:18:13",
+              "score": 78,
+              "role": "Argument for this side",
+              "words": "Scrivener invites listeners to let the strong help the weak rather than dominate them, and to follow that lived compassion as a path where Jesus may meet them.",
+              "critique": "Main strength: Scrivener translates supernatural language into an intelligible moral reversal, contrasting domination with voluntary sacrifice and giving his historical thesis a clear existential conclusion grounded in the debate’s strongest area of agreement. Main limitation: Calling sacrificial compassion unnatural understates cooperative and protective behavior outside Christianity, while a powerful moral feeling cannot identify Jesus as its unique source without further argument. What remains to be shown: Scrivener should distinguish the theological meaning of grace from empirical claims about nature and explain why following compassion rationally favors Christian faith over alternative moral worldviews. Why this score: The close is coherent, memorable, and responsive to shared admiration, but its invitation exceeds the discriminating evidence presented, resulting in 78/100.",
+              "tags": [
+                {
+                  "type": "bias",
+                  "label": "Subjective validation",
+                  "url": "https://cogbias.site/biases/subjective-validation/",
+                  "context": "A visceral feeling that compassion is ultimate is treated as personally meaningful guidance toward Jesus."
+                }
+              ]
+            },
+            "con": {
+              "ledgerMoveId": "con-powerful-story-not-history",
+              "time": "1:17:26",
+              "score": 89,
+              "role": "Reply",
+              "words": "Ehrman explicitly denies that Christ’s atoning death and resurrection happened historically, yet personally calls the story uniquely powerful and says he knows nobody who fully follows Jesus.",
+              "critique": "Main strength: Ehrman explicitly denies that Christ’s atoning death and resurrection happened historically while calling the story the most powerful he has encountered, clearly separating admiration from belief. Main limitation: He adds that he knows nobody who actually does what Jesus teaches, but personal experience cannot establish how faithfully all Christians imitate the story or how often costly service occurs. What remains to be shown: The story’s moral influence can be assessed through conduct, while the historical claims require separate evidence, and neither question is settled by Ehrman’s admiration or limited personal acquaintance. Why this score: His answer keeps personal response, practical imitation, and historical belief distinct with unusual candor, though the anecdote about knowing no complete imitator is too broad to carry much evidence, resulting in 89/100.",
+              "tags": []
+            }
+          }
+        ]
+      }
+    ],
+    "overall": {
+      "pro": {
+        "score": 83,
+        "strengths": [
+          "Scrivener repeatedly identified concrete Christian mechanisms, especially equal standing before Christ, cross-shaped service, male sexual restraint, and durable obligations toward women and children.",
+          "He conceded Jewish continuity, imperfect practice, and gradual development, which made his strongest claims about transmission and moral transformation more credible than a simple invention narrative.",
+          "His distinction between recruitment and later exponential growth exposed a genuine gap in Ehrman’s exclusivity model, while his institutional examples connected Christian ideals with observable care."
+        ],
+        "blunders": [
+          {
+            "text": "He sometimes moved from Christian influence to Christian necessity without tracing the intermediate causal steps or excluding independent and mixed antecedents.",
+            "links": []
+          },
+          {
+            "text": "His arguments from creation order and marital permanence underplayed strong counterexamples involving animals in Genesis, hierarchy, abuse, and the need for an enforceable exit.",
+            "links": []
+          }
+        ]
+      },
+      "con": {
+        "score": 87,
+        "strengths": [
+          "Ehrman consistently separated origin, transmission, practice, and doctrinal truth, allowing substantial Christian credit while resisting conclusions that did not follow from that credit.",
+          "His strongest replies distinguished reciprocal sexual claims from consent and equal authority, then separately distinguished Christianity’s ethical power from the historical truth of its doctrines.",
+          "He supplied targeted counterevidence from biblical hierarchy, women’s ascetic options, abusive marriage, Jewish monogamy, and scientific method rather than merely denying Scrivener’s genealogy."
+        ],
+        "blunders": [
+          {
+            "text": "Several historical claims were broader than the evidence presented, including categorical statements about Christian sexual equality and sweeping descriptions of ancient aid to the poor.",
+            "links": []
+          },
+          {
+            "text": "His Enlightenment account compressed the transition from empirical bracketing in science to universal moral equality and did not fully measure Christianity’s indirect institutional contribution.",
+            "links": []
+          }
+        ]
+      }
+    },
+    "logicalExtension": {
+      "pro": {
+        "finalArgument": {
+          "thesis": "Christianity most plausibly gave the West a lasting set of ideas about equal worth, sacrificial care, and duties that can grow into protection for refusal.",
+          "premises": [
+            "A culture can inherit normative categories from a religion even when later reformers reject that religion’s authority or expose its institutions’ failures.",
+            "Christian claims about shared divine image, incarnation, and common standing before Christ give hierarchy an internal limit that status-based societies lack.",
+            "The cross presents greatness as voluntary descent toward the weak, and Christian care institutions translated that reversal into socially visible practices.",
+            "Christian sexual teaching subjected male privilege to reciprocal duties, while its tensions with hierarchy created standards by which incomplete practice could be criticized.",
+            "Jewish ancestry does not erase Christian causal contribution when Christianity universalized, institutionalized, and repeatedly reinterpreted the inherited moral materials."
+          ],
+          "conclusion": "Christianity did not invent every element, but it joined, spread, and repeatedly deepened them in ways that helped Western societies criticize hierarchy and move from reciprocal duties toward protected refusal."
+        },
+        "newArguments": [
+          {
+            "title": "Internal criticism test",
+            "text": "A tradition’s causal depth is revealed when its dissenters can condemn its institutions by intensifying principles the tradition already treats as authoritative. Christian reformers could oppose domination by appealing to divine image, service, and reciprocal obligation, even when churches defended hierarchy. That pattern differs from merely borrowing a useful slogan from a defeated worldview. It suggests that Christianity provided a continuing language of correction whose force survived institutional betrayal, so failures of practice can sometimes confirm a norm’s embedded authority rather than disprove its ancestry."
+          },
+          {
+            "title": "Universalization threshold",
+            "text": "Moral origin should be assigned partly by the transition from a bounded practice to a norm addressed to everyone. Jewish neighbor-love and existing monogamy are indispensable antecedents, yet Christianity joined inherited commands to a missionary community that crossed ethnicity and eventually built durable institutions. If a teaching becomes socially transformative only after its range, audience, and enforcement change together, the universalizing movement performs creative causal work. Christianity may therefore deserve developmental authorship without claiming that every component began with Jesus."
+          }
+        ]
+      },
+      "con": {
+        "finalArgument": {
+          "thesis": "Western equality, compassion, and consent have plural genealogies, and Christian transmission cannot establish uniquely Christian origin or consistent liberation.",
+          "premises": [
+            "Religious texts contain both egalitarian resources and explicit hierarchies, so later reform cannot be attributed to one strand without comparing their historical influence.",
+            "Jesus’s service ethic continues Jewish moral teaching, while monogamy already characterized his Jewish setting and his disputed teaching concerned divorce.",
+            "Reciprocal bodily claims can remain entitlements inside hierarchy unless each person’s authority to refuse is independently protected.",
+            "Christian institutions spread care and service, but their achievements coexist with long histories of women’s submission and restricted escape from abusive marriage.",
+            "Enlightenment methods and critics transformed inherited materials by questioning revelation, authority, and practice, rather than merely making latent doctrine explicit."
+          ],
+          "conclusion": "Christianity deserves major credit for transmitting and institutionalizing compassion, but the broader Western values arose through conflict, revision, and sources that prevent exclusive Christian ownership."
+        },
+        "newArguments": [
+          {
+            "title": "Counterfactual reformers",
+            "text": "Imagine two societies inheriting identical Christian texts but differing in education, legal protections, public debate, and who may challenge authority. If equality advances further in one, the texts alone may be insufficient to explain the result, although the comparison cannot identify any single necessary institution because several conditions changed together. The thought experiment does not erase Christian influence. It shows why a responsible genealogy should also examine the social arrangements that let neglected principles confront entrenched hierarchical readings."
+          },
+          {
+            "title": "Exit defines consent",
+            "text": "Consent becomes socially meaningful only when refusal does not destroy a person’s livelihood, legal standing, or physical safety. Reciprocal marital language may sound equal while dependence makes one partner’s supposed choice prohibitively costly. The history of consent should therefore be traced through enforceable exit, property control, support after separation, and authority to report abuse, not only through symmetrical moral wording. This criterion explains why a tradition can restrain male promiscuity yet still fall short of producing modern consent."
+          }
+        ]
+      }
+    }
   }
 ];
 
