@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "339",
+  "debateId": "scrivener-ehrman-christianity-equality-compassion-consent-2022",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-339/inventory/inventory.json",
+      "sha256": "fa7128b6bd204e1f0f145ae41afdb1cf357d7d83f261c7f28001cef174833a52",
+      "bytes": 191955
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-339/score-pass/output.json",
+      "sha256": "465cfa3f46729b613ca65df94dd562faf3bf04b621ac7b3c66be2e24cf53991a",
+      "bytes": 23615
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-339/publication/skeleton.json",
+      "sha256": "e39c79d4b5c76eb650eebd55856bebca5ad2bf7ca10a4dc7f8bafedc143f7256",
+      "bytes": 16845
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-339/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

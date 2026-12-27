@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-27T01:57:15.533066+00:00",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=y9PQQNiirhI under the standing single-link publication instruction. Preserve concurrent work.",
+  "repositoryBaseline": {
+    "head": "12e7005dcf295e026032d18bccc78365d22bd922",
+    "originMain": "12e7005dcf295e026032d18bccc78365d22bd922",
+    "initialHead": "12e7005dcf295e026032d18bccc78365d22bd922",
+    "branch": "codex/debate-y9PQQNiirhI",
+    "workingCopyRoot": "/private/tmp/slugfester-y9PQQNiirhI.JwAQxF9t",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean checkout at verified origin/main."
+  },
+  "identity": {
+    "debateNumber": "339",
+    "debateId": "scrivener-ehrman-christianity-equality-compassion-consent-2022",
+    "videoId": "y9PQQNiirhI",
+    "title": "Glen Scrivener vs Bart Ehrman — Did Christianity give the West its modern beliefs in equality, compassion, and consent? (2022)",
+    "label": "Equality, compassion, and consent",
+    "motion": "Did Christianity give the West its modern beliefs in equality, compassion, and consent?",
+    "pro": {
+      "speaker": "Glen Scrivener",
+      "position": "Christian teaching gave the West its modern understanding of all three values"
+    },
+    "con": {
+      "speaker": "Bart Ehrman",
+      "position": "Christianity spread some of these values, but their origins and development are more varied"
+    },
+    "eventYear": 2022,
+    "yearBasis": "Premier Unbelievable? published the discussion on April 1, 2022. The introduction identifies the guests and the upcoming April event.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=y9PQQNiirhI",
+    "sourceTitle": "Bart Ehrman v Glen Scrivener: Did Christianity give us our belief in equality, compassion & consent?",
+    "topicCategory": "religion-society-public-reason",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "y9PQQNiirhI",
+      "contextOnlyParticipants": [
+        "Justin Brierley"
+      ],
+      "assessedWindow": {
+        "startMs": 391040,
+        "endMs": 4753800,
+        "durationMs": 4362760
+      },
+      "requiredReaderDisclosure": "We score only Glen Scrivener and Bart Ehrman, including their replies to host Justin Brierley. Brierley’s questions and arguments provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither guest loses credit for a reply he had no opportunity to give.",
+      "scopeInterpretation": "Scrivener traces modern Western commitments to Christian foundations, including continuity with Israel. Ehrman questions their origin and the implications for women while crediting Christianity with spreading concern for the poor. He need not deny Christian influence. Distinguish the origin of a teaching, its transmission, actual practice and the truth of the religion."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-339",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/scrivener-ehrman-christianity-equality-compassion-consent-2022.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/scrivener-ehrman-christianity-equality-compassion-consent-2022.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}
