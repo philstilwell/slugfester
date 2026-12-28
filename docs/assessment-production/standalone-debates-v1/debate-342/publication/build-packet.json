@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "342",
+  "debateId": "slick-jump-reasons-to-believe-in-god-2019",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-342/inventory/inventory.json",
+      "sha256": "91f3feace3e445fa3bf09b5d3cc96460686d0def3a79f5201114f607773cca4e",
+      "bytes": 169164
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-342/score-pass/output.json",
+      "sha256": "4c138dd58617545716680839af2cc25ea8d48cd7b1c30cbbd37d5d7f34e920d4",
+      "bytes": 23670
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-342/publication/skeleton.json",
+      "sha256": "b667b6b20b490e5134eacb9a136b2940d0abd35578c431f78975c5a340821a91",
+      "bytes": 16820
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-342/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

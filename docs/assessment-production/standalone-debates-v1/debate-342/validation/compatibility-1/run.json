@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "pid": 16618,
+  "startedAt": "2026-12-28T07:06:28.224Z",
+  "inputs": {
+    "head": "66bd8c16248adb51e1bdfec7c8d4e8b83fce4ad2",
+    "trackedDiffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked": []
+  },
+  "concurrency": 2,
+  "results": [
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T07:06:28.226Z",
+      "finishedAt": "2026-12-28T07:06:55.114Z",
+      "elapsedSeconds": 26.887,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/compatibility-1/01.log",
+        "bytes": 34607,
+        "sha256": "b84ca7d45047916d1e19699560f978e0ebec7134fd2c6c55294535a7613d390f"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-calibration-promotion-v1.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T07:06:28.229Z",
+      "finishedAt": "2026-12-28T07:06:28.422Z",
+      "elapsedSeconds": 0.194,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/compatibility-1/02.log",
+        "bytes": 266,
+        "sha256": "cd1dc356d00c06d5fe1354a1d7a7ee7759069b156be99ab5ed98177241e0780f"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-campaign-closure.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T07:06:28.422Z",
+      "finishedAt": "2026-12-28T07:06:29.856Z",
+      "elapsedSeconds": 1.434,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/compatibility-1/03.log",
+        "bytes": 259,
+        "sha256": "f33a24c6fa603cab61e264f9d2ef9eea4af73c2e0ad442adbcd40984f1125605"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:content-parity:check"
+      ],
+      "startedAt": "2026-12-28T07:06:29.857Z",
+      "finishedAt": "2026-12-28T07:06:34.290Z",
+      "elapsedSeconds": 4.433,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/compatibility-1/04.log",
+        "bytes": 18105,
+        "sha256": "ad6ad10b40fa32474ec6b8429e95aba915d67dab8a14ce4b8183a4d74bebff4a"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:rhetorical-tags:check"
+      ],
+      "startedAt": "2026-12-28T07:06:34.290Z",
+      "finishedAt": "2026-12-28T07:06:35.279Z",
+      "elapsedSeconds": 0.989,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/compatibility-1/05.log",
+        "bytes": 18112,
+        "sha256": "edcd4d5c80049e7bf1410aa6c87fa9d6c6cecabebb073605d0ff7f99a7b95fcd"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-28T07:06:55.114Z",
+  "elapsedSeconds": 26.89,
+  "commandsSkipped": 0,
+  "receiptNote": "The command and log bytes are unchanged. Log paths are relative to the repository after promotion from the private intake folder."
+}
