@@ -1,0 +1,41 @@
+{
+  "reviewedAt": "2026-12-28T08:53:04.059915+00:00",
+  "issue": "The page builder requires millisecond boundaries. The immutable speaker map identifies all retained turns by caption index only. The first display preparation stopped before writing either file.",
+  "method": "In a separate display-only directory, use each unchanged pair of zero-based indices to read the start of the first caption and the end of the last in the authenticated events. Add startMs, endMs and their difference only in that view. Count overlapping time once. Check the union independently by partitioning on all distinct endpoints. The unmodified preparation tool returned identical check-only and written skeletons. All source and tool fingerprints matched before and after. No judgment, opportunity, eligibility, interval, quotation, or score changed.",
+  "sourceLock": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-342/source/source-lock.json",
+    "bytes": 57453,
+    "sha256": "3d61a4d39cee078917cd0c57d99c1b024b6d26f79dff6cb1517c636f52358a92"
+  },
+  "events": {
+    "path": ".assessment-cache/captions/DlnSuKuv7XE/events.json",
+    "bytes": 316340,
+    "sha256": "fd71ca648816253cacc77ea0af55c2fcf0afa79c6deb3866e6b59d4f6951fb72"
+  },
+  "projectionSha256": "a8d770a0793867e93de4be5d15ce8a18eedc3e7d45a10147f6e3cfc22053581b",
+  "turns": 415,
+  "window": {
+    "start": 334259,
+    "end": 6348719
+  },
+  "retainedUnionMs": 5821875,
+  "display": "1 hr 37 min",
+  "command": [
+    "node",
+    "scripts/standalone-workflow.mjs",
+    "mechanical",
+    "--step",
+    "publication-skeleton",
+    "--debate",
+    "342",
+    "--date",
+    "2026-12-28",
+    "--source-note-file",
+    "docs/assessment-production/standalone-debates-v1/debate-342/publication/source-note.txt"
+  ],
+  "output": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-342/publication/skeleton.json",
+    "bytes": 16820,
+    "sha256": "b667b6b20b490e5134eacb9a136b2940d0abd35578c431f78975c5a340821a91"
+  }
+}

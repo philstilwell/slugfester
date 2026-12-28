@@ -1,0 +1,135 @@
+{
+  "debateNumber": "342",
+  "debateId": "slick-jump-reasons-to-believe-in-god-2019",
+  "videoId": "DlnSuKuv7XE",
+  "at": "2026-12-28T09:55:35.317685+00:00",
+  "status": "passed",
+  "post": [
+    {
+      "script": "npm run assessment:campaign:closure:repository:check",
+      "command": "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:calibration-promotion:repository:check",
+      "command": "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:repository:check",
+      "command": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:content-parity:check",
+      "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:rhetorical-tags:check",
+      "command": "node scripts/audit-assessment-production-standalone-rhetorical-tags.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:primary-speaker-scope:check",
+      "command": "node scripts/test-assessment-production-primary-speaker-scope-exception.mjs"
+    },
+    {
+      "script": "npm run assessment:multi-speaker:v1:check",
+      "command": "node scripts/build-assessment-production-multi-speaker-approximation-v1.mjs && node scripts/test-assessment-production-multi-speaker-approximation-v1.mjs"
+    }
+  ],
+  "entries": [
+    {
+      "group": "evidence-1",
+      "revision": "66bd8c16248adb51e1bdfec7c8d4e8b83fce4ad2",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--debate",
+        "342",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T09:54:05.825Z",
+      "finishedAt": "2026-12-28T09:54:06.010Z",
+      "elapsedSeconds": 0.184,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/evidence-1/01.log",
+        "bytes": 234,
+        "sha256": "5b2ab0d527e97182b81e1dba8904277b3efc26342a227f579dace27700322802"
+      }
+    },
+    {
+      "group": "evidence-1",
+      "revision": "66bd8c16248adb51e1bdfec7c8d4e8b83fce4ad2",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T09:54:05.829Z",
+      "finishedAt": "2026-12-28T09:54:31.888Z",
+      "elapsedSeconds": 26.059,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/evidence-1/02.log",
+        "bytes": 34841,
+        "sha256": "0bcc912510c866a108d560801dbf49f9093c386c5d1f4c506f85ee6d55a916e2"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "66bd8c16248adb51e1bdfec7c8d4e8b83fce4ad2",
+      "command": [
+        "npm",
+        "run",
+        "check"
+      ],
+      "startedAt": "2026-12-28T09:54:36.496Z",
+      "finishedAt": "2026-12-28T09:55:32.497Z",
+      "elapsedSeconds": 56.001,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/verification-1/01.log",
+        "bytes": 97757,
+        "sha256": "1152798b393d52cf1d04d7b2271e3872a49ad6d4854daeebe4a49ddcc493a396"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "66bd8c16248adb51e1bdfec7c8d4e8b83fce4ad2",
+      "command": [
+        "npm",
+        "run",
+        "site:preflight"
+      ],
+      "startedAt": "2026-12-28T09:54:36.498Z",
+      "finishedAt": "2026-12-28T09:55:27.675Z",
+      "elapsedSeconds": 51.177,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/verification-1/02.log",
+        "bytes": 5002,
+        "sha256": "846b2e8431cd1a7a1c098492b8bc968fbea8ab106c0449d9138b74025c418749"
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/evidence-1/run.json",
+      "bytes": 112108,
+      "sha256": "0f735f9c9fdaa36cee60c74e6feeca41274bcde49a2a666e91d0f46034f1f178"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-342/validation/verification-1/run.json",
+      "bytes": 112294,
+      "sha256": "94034122e0ae3ff4c372e012c2e33f90d2d3071809e3f17c94fcc75132e01371"
+    }
+  ],
+  "matchedIntakeCommands": [
+    "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only",
+    "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only",
+    "node scripts/audit-assessment-production-standalone-content-parity.mjs",
+    "node scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+    "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only"
+  ],
+  "basis": "The final repository check ran the five compatibility commands again against the completed catalogue, plus the principal-speaker exception and multi-speaker checks. The two independent evidence audits and the earlier site preflight passed. The staged, immediate precommit, committed and public checks remain separate."
+}

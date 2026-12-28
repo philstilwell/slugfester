@@ -16448,5 +16448,58 @@ export const debateSummaries = [
         "title": "Grounding and closing visions"
       }
     ]
+  },
+  {
+    "id": "slick-jump-reasons-to-believe-in-god-2019",
+    "number": "342",
+    "title": "Matt Slick vs Tom Jump — Is there any reason to believe in God?",
+    "year": 2019,
+    "label": "Reasons to believe in God (2019)",
+    "date": "2026-12-28",
+    "duration": "1 hr 37 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=DlnSuKuv7XE",
+    "motion": "Is there any reason to believe in God?",
+    "summary": "The debate asks whether creation, resurrection, prophecy, logic, probability, or practical stakes support belief in God. Jump better separates reasons to investigate from evidence of existence and wins 82–73.",
+    "topicCategory": "theism-naturalism-ultimate-reality",
+    "sides": {
+      "pro": {
+        "name": "There are reasons to believe in the Christian God",
+        "speaker": "Matt Slick",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The proposed reasons fail to show that God exists",
+        "speaker": "Tom Jump",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 73,
+      "con": 82,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Burden, meaning, and argument standards"
+      },
+      {
+        "title": "Creation, morality, design, and explanatory parity"
+      },
+      {
+        "title": "Stakes, pills, desire, and inquiry"
+      },
+      {
+        "title": "Prediction, resurrection, and scientific testing"
+      },
+      {
+        "title": "Psalm, Daniel, interpretation, and records"
+      },
+      {
+        "title": "Logic, inference, truthfulness, and circularity"
+      },
+      {
+        "title": "Probability, information, consistency, and observation"
+      }
+    ]
   }
 ];
