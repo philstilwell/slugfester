@@ -1,0 +1,420 @@
+{
+  "debateNumber": "340",
+  "debateId": "donahue-halper-cosmology-fine-tuning-suffering-theism-2026",
+  "videoId": "sFdFW4X1NII",
+  "at": "2026-12-28T06:06:32.438815+00:00",
+  "entries": [
+    {
+      "group": "compatibility-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T03:54:53.354Z",
+      "finishedAt": "2026-12-28T03:55:22.691Z",
+      "elapsedSeconds": 29.335,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/compatibility-1/01.log",
+        "bytes": 34138,
+        "sha256": "fbee5a26f9bf65b443216632e595537217f6b67809b182b62511cf35f29036d1"
+      }
+    },
+    {
+      "group": "compatibility-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-calibration-promotion-v1.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T03:54:53.360Z",
+      "finishedAt": "2026-12-28T03:54:53.746Z",
+      "elapsedSeconds": 0.386,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/compatibility-1/02.log",
+        "bytes": 266,
+        "sha256": "cb3bf813ec4751c8a2d07b77e5fbcccd7718e5536ec8741a267d5a51a93e013f"
+      }
+    },
+    {
+      "group": "compatibility-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-campaign-closure.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T03:54:53.746Z",
+      "finishedAt": "2026-12-28T03:54:55.807Z",
+      "elapsedSeconds": 2.06,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/compatibility-1/03.log",
+        "bytes": 259,
+        "sha256": "f33a24c6fa603cab61e264f9d2ef9eea4af73c2e0ad442adbcd40984f1125605"
+      }
+    },
+    {
+      "group": "compatibility-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:content-parity:check"
+      ],
+      "startedAt": "2026-12-28T03:54:55.807Z",
+      "finishedAt": "2026-12-28T03:55:00.495Z",
+      "elapsedSeconds": 4.688,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/compatibility-1/04.log",
+        "bytes": 17859,
+        "sha256": "24d740bd4d24d6b1c894faef40d27eb2d1f33c163a0c8f0d545d1c886b89a80d"
+      }
+    },
+    {
+      "group": "compatibility-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:rhetorical-tags:check"
+      ],
+      "startedAt": "2026-12-28T03:55:00.495Z",
+      "finishedAt": "2026-12-28T03:55:01.841Z",
+      "elapsedSeconds": 1.346,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/compatibility-1/05.log",
+        "bytes": 17867,
+        "sha256": "15c3e486eeb56a38633586b4457ec0c1bc0b25e27d3b96f2705da991d31bd4d3"
+      }
+    },
+    {
+      "group": "apply-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "mechanical",
+        "--step",
+        "tags",
+        "--debate",
+        "340"
+      ],
+      "startedAt": "2026-12-28T06:00:26.446695+00:00",
+      "finishedAt": "2026-12-28T06:00:26.907335+00:00",
+      "elapsedSeconds": 0.46,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/apply-1/01.log",
+        "bytes": 197,
+        "sha256": "db97fb7443811c6dbb116b03c0a381332be1b233e8c31cac029a2a4d840810f0"
+      }
+    },
+    {
+      "group": "tags-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "mechanical",
+        "--step",
+        "tags",
+        "--debate",
+        "340",
+        "--check-only"
+      ],
+      "startedAt": "2026-12-28T06:00:34.346094+00:00",
+      "finishedAt": "2026-12-28T06:00:34.801577+00:00",
+      "elapsedSeconds": 0.455,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/tags-1/01.log",
+        "bytes": 210,
+        "sha256": "eaf915e68bd2d680007e94123830975cdb2986e3d112ffcad677d466c186a9e9"
+      }
+    },
+    {
+      "group": "measure-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-content-parity.mjs",
+        "--debate",
+        "340",
+        "--candidate",
+        "docs/assessment-production/standalone-debates-v1/debate-340/publication/output.json",
+        "--print"
+      ],
+      "startedAt": "2026-12-28T06:00:34.862204+00:00",
+      "finishedAt": "2026-12-28T06:00:35.043403+00:00",
+      "elapsedSeconds": 0.181,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/measure-1/01.log",
+        "bytes": 5086,
+        "sha256": "928d5d71e1f8b8b3b725b8af2156f08117fd802eaf0a7d86a53a310ade2be48e"
+      }
+    },
+    {
+      "group": "parity-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-content-parity.mjs",
+        "--debate",
+        "340",
+        "--candidate",
+        "docs/assessment-production/standalone-debates-v1/debate-340/publication/output.json"
+      ],
+      "startedAt": "2026-12-28T06:00:55.868741+00:00",
+      "finishedAt": "2026-12-28T06:00:56.063913+00:00",
+      "elapsedSeconds": 0.195,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/parity-1/01.log",
+        "bytes": 123,
+        "sha256": "807d073d1424d53b174b4f4fc124eb67ec47cd7bcb7d30f96a4d3105bb9135b8"
+      }
+    },
+    {
+      "group": "integrate-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "mechanical",
+        "--step",
+        "integrate",
+        "--debate",
+        "340"
+      ],
+      "startedAt": "2026-12-28T06:01:00.225569+00:00",
+      "finishedAt": "2026-12-28T06:01:00.786219+00:00",
+      "elapsedSeconds": 0.56,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/integrate-1/01.log",
+        "bytes": 372,
+        "sha256": "cd370b8053b5d48ec572f33080dfc639ea07042a4fc29133755f5eb449c014fd"
+      }
+    },
+    {
+      "group": "integrated-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "mechanical",
+        "--step",
+        "integrate",
+        "--debate",
+        "340",
+        "--check-only"
+      ],
+      "startedAt": "2026-12-28T06:01:02.951654+00:00",
+      "finishedAt": "2026-12-28T06:01:03.242697+00:00",
+      "elapsedSeconds": 0.291,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/integrated-1/01.log",
+        "bytes": 178,
+        "sha256": "28a021ce959649dda90208628627e378b613bb82e99baf68785fdcb7c49e0fd8"
+      }
+    },
+    {
+      "group": "adapter-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "stage",
+        "--stage",
+        "build-adapter",
+        "--debate",
+        "340"
+      ],
+      "startedAt": "2026-12-28T06:01:23.896800+00:00",
+      "finishedAt": "2026-12-28T06:01:24.209269+00:00",
+      "elapsedSeconds": 0.312,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/adapter-1/01.log",
+        "bytes": 514,
+        "sha256": "35c12d6f344ee4086ea7c040848ee370c737faeb8ccce7b7410b0574ca9dfad4"
+      }
+    },
+    {
+      "group": "integrated-2",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "mechanical",
+        "--step",
+        "integrate",
+        "--debate",
+        "340",
+        "--check-only"
+      ],
+      "startedAt": "2026-12-28T06:01:27.993939+00:00",
+      "finishedAt": "2026-12-28T06:01:28.284751+00:00",
+      "elapsedSeconds": 0.291,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/integrated-2/01.log",
+        "bytes": 178,
+        "sha256": "28a021ce959649dda90208628627e378b613bb82e99baf68785fdcb7c49e0fd8"
+      }
+    },
+    {
+      "group": "integrated-2",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/validate-debates.mjs"
+      ],
+      "startedAt": "2026-12-28T06:01:27.994151+00:00",
+      "finishedAt": "2026-12-28T06:01:30.002325+00:00",
+      "elapsedSeconds": 2.008,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/integrated-2/02.log",
+        "bytes": 23,
+        "sha256": "7bff98007c4ef91d01a725f195cd04b1846581821a955e810f137bc309b8e80f"
+      }
+    },
+    {
+      "group": "transcripts-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/validate-corpus-transcripts.mjs"
+      ],
+      "startedAt": "2026-12-28T06:01:37.347371+00:00",
+      "finishedAt": "2026-12-28T06:01:37.529521+00:00",
+      "elapsedSeconds": 0.182,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/transcripts-1/01.log",
+        "bytes": 151,
+        "sha256": "1914e8f841d5f93c8f7bd164aa4b4e2062b65cfb24241c2a3ec2d06ec00d9662"
+      }
+    },
+    {
+      "group": "generate-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "npm",
+        "run",
+        "seo"
+      ],
+      "startedAt": "2026-12-28T06:01:37.347489+00:00",
+      "finishedAt": "2026-12-28T06:01:39.184858+00:00",
+      "elapsedSeconds": 1.837,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/generate-1/01.log",
+        "bytes": 88,
+        "sha256": "508d77224216a89f024c7fe66e233890df14b24e71628e5dea3cb059534da19a"
+      }
+    },
+    {
+      "group": "web-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/generate-seo-pages.mjs",
+        "--check"
+      ],
+      "startedAt": "2026-12-28T06:01:43.208414+00:00",
+      "finishedAt": "2026-12-28T06:01:44.635083+00:00",
+      "elapsedSeconds": 1.427,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/web-1/01.log",
+        "bytes": 25,
+        "sha256": "964cb34291dd941f445068754c050bb6afe9e80b7332351e5e1b0d6789af541b"
+      }
+    },
+    {
+      "group": "web-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/standalone-workflow.mjs",
+        "graph",
+        "--debate",
+        "340"
+      ],
+      "startedAt": "2026-12-28T06:01:43.208641+00:00",
+      "finishedAt": "2026-12-28T06:01:43.390563+00:00",
+      "elapsedSeconds": 0.182,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/web-1/02.log",
+        "bytes": 1761,
+        "sha256": "c9d01f0e3fe3be389aaf3267ca0aa13f8547dcbd757bdf38da2f657c05a73c45"
+      }
+    },
+    {
+      "group": "browser-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "npm",
+        "run",
+        "site:standalone:check"
+      ],
+      "startedAt": "2026-12-28T06:02:02.322830+00:00",
+      "finishedAt": "2026-12-28T06:02:37.795005+00:00",
+      "elapsedSeconds": 35.472,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/browser-1/01.log",
+        "bytes": 858,
+        "sha256": "f0b54e15eda1fd7c0e29b6b50b1adfd32254e1ed0fdd8ba02aabb7e2aeac00b3"
+      }
+    },
+    {
+      "group": "hosting-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "--test",
+        "tests/build-cloudflare-pages.test.mjs"
+      ],
+      "startedAt": "2026-12-28T06:04:58.116Z",
+      "finishedAt": "2026-12-28T06:04:58.301Z",
+      "elapsedSeconds": 0.184,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/hosting-1/01.log",
+        "bytes": 777,
+        "sha256": "f4d16acd78dadf0cab242d9ce27b6969dd2e7ead5fc286cb782946fa641f1173"
+      }
+    },
+    {
+      "group": "hosting-1",
+      "revision": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+      "command": [
+        "node",
+        "scripts/build-cloudflare-pages.mjs"
+      ],
+      "startedAt": "2026-12-28T06:04:58.301Z",
+      "finishedAt": "2026-12-28T06:04:58.995Z",
+      "elapsedSeconds": 0.694,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-340/validation/hosting-1/02.log",
+        "bytes": 98,
+        "sha256": "cac0a1b287addfd86e7ed38fc28b7f8126eec5f65954a375f2eeb88244dee31a"
+      }
+    }
+  ]
+}

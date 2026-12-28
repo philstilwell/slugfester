@@ -1,0 +1,1014 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "340",
+  "debateId": "donahue-halper-cosmology-fine-tuning-suffering-theism-2026",
+  "videoId": "sFdFW4X1NII",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/manifest.json",
+      "sha256": "cb4a5c342b1e1b28840305ff944ebb4bb4aa2112c848e3772029bd1595ebc02c",
+      "bytes": 11321
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/authorization.json",
+      "sha256": "2b50412b0297bbfe2069574bf60035dbad09cf75daee6e0ba613b7a5a11edc71",
+      "bytes": 5902
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/source/source-lock.json",
+      "sha256": "1b15cefeed3de757f310e8aaecd8bb3cb4c256a4f2e490d5069c7ea308dc6e21",
+      "bytes": 30190
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-sFdFW4X1NII/full-indexed-transcript.txt",
+      "bytes": 225569,
+      "sha256": "1ab340345f5fad31cebf2a102c17e2f72e607fcb26706f72409b883f17c6e24d"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/source/assessment-source-notes.md",
+      "bytes": 19125,
+      "sha256": "2da800efb2dd98e8106ce0861ea70e1c910f5b1a1a53e61aea956e6cd7b70561"
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/inventory/inventory.json",
+      "sha256": "47bff5067413885eeb767394526b6c739fc7325f7f4f871a3364a753971dd715",
+      "bytes": 255463
+    }
+  },
+  "review": {
+    "coverageAndGaps": "The complete timed track runs from 140 ms to 8,823,006 ms. The only gaps above two seconds occur after signoff in music and tail. I read all 4,451 events including the edited preview and checked the closing opportunities through 4425. No missing argument, lost response or obligation inferred from absent material.",
+    "speakerAnchors": "Nelson introduces and calls on each guest. Halper thanks John, addresses Miles, discusses his own book and later his survey. Donahue answers in a distinct American voice about his theism, defends his own limited inductive case and later his papers. Named prompts, first-person commitments and continuing replies distinguish Nelson even where the captions combine two voices.",
+    "audioMethod": "After reading the transcript I checked the original English audio continuously from 00:35.260 to 2:27:05.181. The listening journal records the initial interrupted delivery and recovery in two smaller windows. I cross-checked the final argument, reply, handoff and quotation ranges against those verified passages. See listening-evidence.json, listening-coverage.json and move-playback.json. The retained clock uses the original overlapping caption times, not reconstructed speaking times.",
+    "issues": [
+      {
+        "location": "0–80, Preview and introductions",
+        "finding": "The preview cuts speakers off and repeats material from the full conversation.",
+        "basis": "Use only the full arguments after Nelson introduces the guests. No reliance on titles or applause.",
+        "action": "excluded",
+        "instruction": "Exclude teaser.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "81–196, Halper and Donahue",
+        "finding": "Automatic Mars and overlapping assent obscure direct address. Religion in general is distinguished from particular claims.",
+        "basis": "The thanks to John, direct address to Miles and Nelson’s named handoff into the first-person scientific assessment identify both voices.",
+        "action": "excluded",
+        "instruction": "Halper thanks John, names Miles (caption Mars), says religion is broad and claims conflict only with certain types of claim.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "197–396, Nelson and Donahue",
+        "finding": "Nelson frames Craig and probable beginning. Names, scope of theorems and a borrowed probability judgment could falsely strengthen the guest’s premise.",
+        "basis": "Donahue gives his own two-stage version, a fingerprint example and a weaker restatement. The quotation and conditions are audible around the pronunciation aside.",
+        "action": "narrowed",
+        "instruction": "Donahue qualifies average expansion, quotes Vilenkin’s probable verdict rather than adopting it, adds Wall and Bousso. He says Penrose-Wall (355 caption Hawking), semiclassical validity and infinite extent, eternal (372 caption internal).",
+        "affectedMoveIds": [
+          "inductive-beginning-update",
+          "theorems-narrow-eternal-models",
+          "theorem-assumptions-and-quantum-regime",
+          "semiclassical-extensions-remain-uncertain",
+          "applicability-still-evidential",
+          "model-elimination-redistributes-probability",
+          "counterpressure-from-beginning-model-problems",
+          "conceded-conditions-not-zero-weight",
+          "opposing-updates-cannot-be-totaled"
+        ]
+      },
+      {
+        "location": "397–579, Halper, Nelson and Donahue",
+        "finding": "The ex materia and dating exchange interrupts a response on what cosmology establishes.",
+        "basis": "The host introduces ex materia. The later-date interjection is Halper’s. Donahue expressly distinguishes current usage from broader claims by others.",
+        "action": "narrowed",
+        "instruction": "Halper explicitly distinguishes Donahue from apologists claiming strong Big Bang evidence.",
+        "affectedMoveIds": [
+          "hot-big-bang-leaves-origin-open"
+        ]
+      },
+      {
+        "location": "580–776, Halper and Nelson",
+        "finding": "Interjections and summaries interrupt the discussion of inflation. Reported proposals might be mistaken for an endorsement.",
+        "basis": "Halper distinguishes a boundary from the start of everything. His description of alternative models and his uncertainty survive both interruptions.",
+        "action": "narrowed",
+        "instruction": "Contrasts an inflation boundary with Vilenkin tunneling and Guth’s low entropy reasoning, without adopting either.",
+        "affectedMoveIds": [
+          "theorem-assumptions-and-quantum-regime",
+          "semiclassical-extensions-remain-uncertain",
+          "applicability-still-evidential",
+          "model-elimination-redistributes-probability",
+          "counterpressure-from-beginning-model-problems",
+          "conceded-conditions-not-zero-weight",
+          "opposing-updates-cannot-be-totaled"
+        ]
+      },
+      {
+        "location": "777–890, Donahue",
+        "finding": "The caption names a different theorem and obscures the conditional exclusion of beginning models.",
+        "basis": "The original voice explicitly refers to Bousso in this later example and the proviso precedes it. This restriction also applies to replies about the scope of the result.",
+        "action": "corrected",
+        "instruction": "Ten models reduced to five illustrates renormalization if the same evidence does not also rule out beginning models (861 audibly “rule out”). Crucially at 869 he says Bousso singularity theorem, not the garbled BGV caption.",
+        "affectedMoveIds": [
+          "applicability-still-evidential",
+          "model-elimination-redistributes-probability",
+          "counterpressure-from-beginning-model-problems",
+          "conceded-conditions-not-zero-weight",
+          "opposing-updates-cannot-be-totaled"
+        ]
+      },
+      {
+        "location": "891–1243, Halper, Nelson and Donahue",
+        "finding": "Wall’s comment, the BGV correction and the survey can be read more strongly than either speaker warrants. Halper’s directional concession comes after Donahue clarifies.",
+        "basis": "The guests expressly resolve the retraction issue and distinguish a change in confidence from the net effect. Skip the name error at 983 and Nelson’s own book anecdote.",
+        "action": "corrected",
+        "instruction": "Halper explicitly denies alleging retraction at 1057. Donahue accepts extra BGV assumptions 1064, still retains evidential force. Approximate 5 and 1 percent figures are not credences.",
+        "affectedMoveIds": [
+          "counterpressure-from-beginning-model-problems",
+          "conceded-conditions-not-zero-weight",
+          "opposing-updates-cannot-be-totaled"
+        ]
+      },
+      {
+        "location": "1244–1418, Donahue and Halper",
+        "finding": "A broken denial precedes a conditional example, and an appeal to internal time softens during Halper’s turn.",
+        "basis": "The uninterrupted accounts introduce a provisional model and alternative mechanisms attributed to other people. Read the qualifications with the examples.",
+        "action": "narrowed",
+        "instruction": "Halper assumes beginning for argument, softens “can’t” into difficult to appeal to a prior cause because time is internal.",
+        "affectedMoveIds": [
+          "prior-time-and-timeless-physical-origins"
+        ]
+      },
+      {
+        "location": "1419–1628, Nelson, Donahue and Halper",
+        "finding": "The host supplies Craig’s attributes. A comparison at 1499 and a clipped word at 1543 invite a reversed or overstated inference.",
+        "basis": "Donahue gives his own comparison and later a stronger principle. Halper’s rule is recoverable from the unambiguous later clauses. Do not infer silence after the host changes topics.",
+        "action": "corrected",
+        "instruction": "Do not quote unclear 1543 “prime”. From 1553–1556 and restatement 1612 it concerns a prior moment.",
+        "affectedMoveIds": [
+          "begun-universe-defaults-to-cause",
+          "beginning-comparatively-favors-theism",
+          "causality-may-begin-with-time",
+          "stronger-causal-principle-needs-reason"
+        ]
+      },
+      {
+        "location": "1629–1795, Nelson and Halper",
+        "finding": "Distinct reasons about the history of pain, mechanisms, texts and foresight could be conflated with a later host prompt.",
+        "basis": "Nelson asks for the case. Halper introduces it before the later summary and separates rapid death from painful consequences. Keep uncertain biological and historical reports attributed.",
+        "action": "narrowed",
+        "instruction": "Halper finishes extinction, distinguishes divine commands/actions, pigs and Augustine, extends to foreseeable influence even without belief in stories before Nelson ever raises it.",
+        "affectedMoveIds": [
+          "deep-evolutionary-animal-suffering",
+          "foreseeable-religious-and-human-harm",
+          "strong-evidence-but-not-decisive",
+          "mere-theism-limits-scriptural-prongs",
+          "foreseeable-text-influence-remains",
+          "counterfactual-impact-is-uncertain",
+          "religious-narratives-can-change-harm",
+          "diminishing-evidential-returns",
+          "suffering-scales-even-if-diminishing",
+          "first-animal-universalism-mitigation",
+          "survivorship-and-compensation-objection",
+          "compensation-does-not-explain-permission",
+          "animal-universalism-mitigates-not-justifies",
+          "restricted-historical-skepticism",
+          "targeted-analgesia-undercuts-complexity",
+          "physiology-change-and-identical-exterior-reply"
+        ]
+      },
+      {
+        "location": "1796–1985, Donahue, Nelson and Halper",
+        "finding": "An angel example, an intervention about free will and a restatement of foresight interrupt the guests.",
+        "basis": "The resumes after the prompt and assent identify the rejected proposals, restricted scope of the challenge and Halper’s own elaboration. Skip mixed responses in 1863–1866 and 1915–1916.",
+        "action": "narrowed",
+        "instruction": "Donahue distinguishes logical defense from evidential plausibility, rejects angel story and retrospective humanization, not all afterlives.",
+        "affectedMoveIds": [
+          "strong-evidence-but-not-decisive",
+          "mere-theism-limits-scriptural-prongs",
+          "foreseeable-text-influence-remains",
+          "counterfactual-impact-is-uncertain",
+          "religious-narratives-can-change-harm"
+        ]
+      },
+      {
+        "location": "1986–2153, Donahue and Halper",
+        "finding": "A retired position and two different uses of additional evidence appear near the counterfactual dispute.",
+        "basis": "Donahue doubts large effects, Halper invokes a preventable instance, and Donahue reports a view he no longer holds before explaining his present response.",
+        "action": "corrected",
+        "instruction": "His initial objection to Schmid’s proposed outweighing strategy at 2094–2101 is explicitly disavowed at 2102.",
+        "affectedMoveIds": [
+          "counterfactual-impact-is-uncertain",
+          "religious-narratives-can-change-harm",
+          "diminishing-evidential-returns",
+          "suffering-scales-even-if-diminishing",
+          "first-animal-universalism-mitigation",
+          "survivorship-and-compensation-objection",
+          "compensation-does-not-explain-permission",
+          "animal-universalism-mitigates-not-justifies",
+          "restricted-historical-skepticism",
+          "targeted-analgesia-undercuts-complexity",
+          "physiology-change-and-identical-exterior-reply"
+        ]
+      },
+      {
+        "location": "2154–2296, Halper and Donahue",
+        "finding": "Short alternating turns obscure the distinction between no relief anywhere and more instances of pain. Mixed assent leaves no safe concession on the mortality question.",
+        "basis": "The majority variant and witness comparison clarify increasing force with diminishing increments. Avoid the completion at 2184 and assent at 2295–2296.",
+        "action": "narrowed",
+        "instruction": "Halper accepts possible diminishing rate but stresses increase, Donahue agrees and only defends possibility of outweighing.",
+        "affectedMoveIds": [
+          "suffering-scales-even-if-diminishing",
+          "first-animal-universalism-mitigation",
+          "survivorship-and-compensation-objection",
+          "compensation-does-not-explain-permission",
+          "animal-universalism-mitigates-not-justifies",
+          "restricted-historical-skepticism",
+          "targeted-analgesia-undercuts-complexity",
+          "physiology-change-and-identical-exterior-reply"
+        ]
+      },
+      {
+        "location": "2297–2502, Halper, Nelson and Donahue",
+        "finding": "The words rendered as diet in hell and mites are unreliable. The host’s reparative framing is not a guest admission that suffering is justified.",
+        "basis": "Use the earlier clear question about avoiding suffering and the explicit distinction in Donahue’s reply. The mortality example remains tentative. Exclude the garbled ending.",
+        "action": "narrowed",
+        "instruction": "Donahue at 2430 disputes total-life assessment, without animal universalism now considers suffering decisive, explicitly qualifies confidence and grants compensation does not explain permission.",
+        "affectedMoveIds": [
+          "survivorship-and-compensation-objection",
+          "compensation-does-not-explain-permission",
+          "animal-universalism-mitigates-not-justifies",
+          "restricted-historical-skepticism",
+          "targeted-analgesia-undercuts-complexity",
+          "physiology-change-and-identical-exterior-reply"
+        ]
+      },
+      {
+        "location": "2503–2818, Nelson, Donahue and Halper",
+        "finding": "The host introduces the request for justification and the degree of skepticism. Hypothetical histories and possible changes to pain perception are not categorical denials.",
+        "basis": "Use the guests’ own limits on historical knowledge, their two distinct physiological cases and the stated limits of the reply before the change of subject.",
+        "action": "narrowed",
+        "instruction": "Souls are hypothetical, not denial that animals suffer.",
+        "affectedMoveIds": [
+          "restricted-historical-skepticism",
+          "targeted-analgesia-undercuts-complexity",
+          "physiology-change-and-identical-exterior-reply"
+        ]
+      },
+      {
+        "location": "2819–3070, Nelson, Donahue and Halper",
+        "finding": "A reference scale, a revised likelihood, verbal comparisons and personal reasons could be mistaken for a single posterior probability.",
+        "basis": "Halper interrupts the survey setup to ask about the balance. Both voices distinguish the estimates and the scope of belief.",
+        "action": "narrowed",
+        "instruction": "Donahue says empirical evidence alone at best agnostic, possibly 50/50, adds subtle experience and pragmatic hope as reasons for belief, expressly not increasing truth.",
+        "affectedMoveIds": [
+          "life-permitting-range-favors-theism",
+          "experience-and-pragmatics-not-empirical-proof",
+          "fine-tuning-mystery-and-moving-range",
+          "relative-denominator-not-local-change",
+          "causal-set-prediction-points-to-physics",
+          "testable-progress-beyond-retrodiction",
+          "residual-free-parameter-preserves-tuning",
+          "parameter-diversity-limits-future-fix",
+          "naturalistic-progress-and-multiverse",
+          "methodological-naturalism-not-metaphysical-exhaustion",
+          "divine-options-undercut-design-prediction"
+        ]
+      },
+      {
+        "location": "3071–3267, Nelson, Halper and Donahue",
+        "finding": "Mixed pragmatic aside, uncertain survey counts and an example of a possible respondent can be mistaken for established survey results.",
+        "basis": "Skip the transitions. Halper separates compatibility from implication and Donahue responds to that specific correction.",
+        "action": "excluded",
+        "instruction": "Hossenfelder illustrative prediction, not identified respondent.",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "3268–3458, Halper and Donahue",
+        "finding": "False starts and an illustrative decimal change do not give a final probability or a claim that life needs exactly the observed value.",
+        "basis": "Halper describes sensitivity and changes to multiple constants. Donahue explicitly confirms the distinction and corrects his own wording.",
+        "action": "corrected",
+        "instruction": "Donahue confirms 2019 Adams, admits misleading wording, corrects own millions slip, uses dartboard for relative target.",
+        "affectedMoveIds": [
+          "fine-tuning-mystery-and-moving-range",
+          "relative-denominator-not-local-change"
+        ]
+      },
+      {
+        "location": "3459–3815, Nelson, Halper and Donahue",
+        "finding": "Nelson asks about variation and then terminology. A qualified forecast and a remaining free parameter occur in separate turns.",
+        "basis": "The guests distinguish a working research proposal from an explanation of all tuning. Respect the distinction between fluctuation size and the assumed mean.",
+        "action": "narrowed",
+        "instruction": "Donahue explicitly grants predictive success then distinguishes fluctuation scale from mean set to zero by hand, residual tuning his inference, reports/paraphrases proponents.",
+        "affectedMoveIds": [
+          "causal-set-prediction-points-to-physics",
+          "testable-progress-beyond-retrodiction",
+          "residual-free-parameter-preserves-tuning",
+          "parameter-diversity-limits-future-fix",
+          "naturalistic-progress-and-multiverse",
+          "methodological-naturalism-not-metaphysical-exhaustion"
+        ]
+      },
+      {
+        "location": "3816–3881, Nelson and Donahue",
+        "finding": "The host introduces evil design as a challenge, not Halper.",
+        "basis": "Named question and change of voice separate the challenge from Donahue’s concession and his added rationality premise. No transfer even if the guest answers.",
+        "action": "narrowed",
+        "instruction": "Nelson alone proposes evil designer.",
+        "affectedMoveIds": [
+          "evil-designer-less-coherent"
+        ]
+      },
+      {
+        "location": "3882–4197, Halper and Donahue",
+        "finding": "An analogy at a naive probability, later analogy to prior success and admitted uncertainties must be distinguished from established physical claims.",
+        "basis": "The brief responses at 3978 and 4134 provide no basis for a concession. Use the guests’ developed claims and preserve Donahue’s Newton qualification and caution on the dice objection.",
+        "action": "narrowed",
+        "instruction": "Donahue challenges reach of evolution analogy, grants Newton error, explicitly rejects standard bare number argument ignoring future physics.",
+        "affectedMoveIds": [
+          "naturalistic-progress-and-multiverse",
+          "multiverse-has-prediction-and-independent-basis",
+          "methodological-naturalism-not-metaphysical-exhaustion",
+          "frank-dice-multiverse-selection-problem",
+          "lottery-and-independent-inflation-answer",
+          "closing-limits-of-naturalism-induction",
+          "closing-independent-multiverse-still-compared"
+        ]
+      },
+      {
+        "location": "4198–4450, Nelson, Halper and Donahue",
+        "finding": "Nelson’s final invitation runs through 4203. The closing dial phrase is garbled. Only Donahue has the final reply before signoff.",
+        "basis": "The lottery and independent inflation inference precede the designer preferences challenge. Donahue addresses independent inflation and invokes a higher proportion, referring detail elsewhere. Disregard the outro.",
+        "action": "corrected",
+        "instruction": "Audible “life-permitting” in dial example.",
+        "affectedMoveIds": [
+          "lottery-and-independent-inflation-answer",
+          "divine-options-undercut-design-prediction",
+          "closing-limits-of-naturalism-induction",
+          "closing-independent-multiverse-still-compared"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "inductive-beginning-update",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 220,
+        "endEvent": 288,
+        "startMs": 432175,
+        "endMs": 566797,
+        "respondsToIds": [],
+        "audioAndContext": "Nelson introduces Craig. Donahue takes up a weaker two-step inference in his own voice. His successive Smith identifications illustrate a gain that can leave the named suspect improbable.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "theorems-narrow-eternal-models",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 316,
+        "endEvent": 346,
+        "startMs": 608137,
+        "endMs": 674818,
+        "respondsToIds": [],
+        "audioAndContext": "Donahue resumes after the pronunciation interruption, specifying average expansion. The stronger verdict is Vilenkin’s quoted opinion. Donahue adds Wall’s conditional entropy result before the separate name correction.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "hot-big-bang-leaves-origin-open",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 397,
+        "endEvent": 471,
+        "startMs": 773319,
+        "endMs": 926061,
+        "respondsToIds": [],
+        "audioAndContext": "In response to Nelson’s stronger formulation Halper contrasts the observations with what he asked in his surveys. He later expressly exempts Donahue from the strong hot-state claim.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "theorem-assumptions-and-quantum-regime",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 590,
+        "endEvent": 692,
+        "startMs": 1162503,
+        "endMs": 1387706,
+        "respondsToIds": [
+          "inductive-beginning-update",
+          "theorems-narrow-eternal-models"
+        ],
+        "audioAndContext": "Halper returns from the biblical digression to address Miles. His illustrations about Newtonian travel and the neglected quantum regime challenge the reach of an otherwise accepted theorem.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "semiclassical-extensions-remain-uncertain",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 720,
+        "endEvent": 772,
+        "startMs": 1438006,
+        "endMs": 1547727,
+        "respondsToIds": [
+          "inductive-beginning-update",
+          "theorems-narrow-eternal-models"
+        ],
+        "audioAndContext": "After Nelson summarizes, Halper resumes with extensions and their limits. Wall’s caution and the reported praise of the physics do not amount to a retraction.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "applicability-still-evidential",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 777,
+        "endEvent": 836,
+        "startMs": 1551536,
+        "endMs": 1664469,
+        "respondsToIds": [
+          "theorem-assumptions-and-quantum-regime",
+          "semiclassical-extensions-remain-uncertain"
+        ],
+        "audioAndContext": "Donahue answers the applicability challenge by distinguishing the field equations and by appealing to generalized entropy. Read the expansion condition with his explicit later correction at 1064.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "model-elimination-redistributes-probability",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 837,
+        "endEvent": 890,
+        "startMs": 1662789,
+        "endMs": 1777110,
+        "respondsToIds": [
+          "theorem-assumptions-and-quantum-regime"
+        ],
+        "audioAndContext": "The same American voice counts down the ten possibilities. The audible proviso at 861 matters for any transfer of probability to beginnings. At 869 the theorem is Bousso’s.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "counterpressure-from-beginning-model-problems",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 893,
+        "endEvent": 994,
+        "startMs": 1777590,
+        "endMs": 1988453,
+        "respondsToIds": [
+          "applicability-still-evidential",
+          "model-elimination-redistributes-probability"
+        ],
+        "audioAndContext": "Halper picks up the loss of models, turns the problem round and supplies difficulties with a beginning. Ignore the uncertain name at 983 and Nelson’s subsequent anecdote.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "conceded-conditions-not-zero-weight",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 1064,
+        "endEvent": 1117,
+        "startMs": 2108914,
+        "endMs": 2210676,
+        "respondsToIds": [
+          "counterpressure-from-beginning-model-problems"
+        ],
+        "audioAndContext": "Halper disavows an allegation of retraction. Donahue then acknowledges extra conditions but defends a residual change of confidence. The illustrative percentages are not his credences.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "opposing-updates-cannot-be-totaled",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1212,
+        "endEvent": 1241,
+        "startMs": 2382417,
+        "endMs": 2440917,
+        "respondsToIds": [
+          "model-elimination-redistributes-probability"
+        ],
+        "audioAndContext": "After the host seeks agreement and Donahue specifies the modest claim, Halper accepts an increase taken separately while questioning the combined effect of the quantum alternatives.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "prior-time-and-timeless-physical-origins",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1292,
+        "endEvent": 1418,
+        "startMs": 2530778,
+        "endMs": 2789641,
+        "respondsToIds": [],
+        "audioAndContext": "Halper takes up the invitation to suppose a beginning, softens impossibility to difficulty and reports several suggested mechanisms. The cartoon vacuum example and the timeless reading are conditional.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "begun-universe-defaults-to-cause",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 1429,
+        "endEvent": 1464,
+        "startMs": 2807721,
+        "endMs": 2879523,
+        "respondsToIds": [],
+        "audioAndContext": "Donahue gives his own causal default after Nelson lists attributes. His ordinary causal inquiry and initial conditions precede the separate chaos comparison.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "beginning-comparatively-favors-theism",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 1465,
+        "endEvent": 1502,
+        "startMs": 2875922,
+        "endMs": 2950684,
+        "respondsToIds": [],
+        "audioAndContext": "After treating chaos as plausible but limited, the continuing voice of Donahue contrasts the need for something outside nature with theism’s allowance of either history. At 1499 he says “than under naturalism”.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "causality-may-begin-with-time",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1517,
+        "endEvent": 1578,
+        "startMs": 2973924,
+        "endMs": 3089425,
+        "respondsToIds": [
+          "begun-universe-defaults-to-cause",
+          "beginning-comparatively-favors-theism"
+        ],
+        "audioAndContext": "Halper’s tiger scenario challenges extending the default to the absence of earlier time. His later clear statement of the prior-moment condition governs the broken word at 1543.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "stronger-causal-principle-needs-reason",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 1582,
+        "endEvent": 1628,
+        "startMs": 3091985,
+        "endMs": 3189967,
+        "respondsToIds": [
+          "causality-may-begin-with-time"
+        ],
+        "audioAndContext": "Nelson gives Miles the last reply. Donahue allows emergence as an option, restates the proposed restriction and defends a stronger principle. The subject changes without a further reply from Halper.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "deep-evolutionary-animal-suffering",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1640,
+        "endEvent": 1748,
+        "startMs": 3207647,
+        "endMs": 3447649,
+        "respondsToIds": [],
+        "audioAndContext": "Nelson asks about Phil’s work. Halper draws on shared pain biology before turning from elapsed history to creation by violent means, distinguishing immediate from prolonged deaths.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "foreseeable-religious-and-human-harm",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1749,
+        "endEvent": 1795,
+        "startMs": 3446249,
+        "endMs": 3552129,
+        "respondsToIds": [],
+        "audioAndContext": "Halper continues into the religious examples and foreseeable effects before the host ever restates that concern. The reports about texts and treatment of animals are his examples.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "strong-evidence-but-not-decisive",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 1803,
+        "endEvent": 1853,
+        "startMs": 3563291,
+        "endMs": 3666651,
+        "respondsToIds": [
+          "deep-evolutionary-animal-suffering"
+        ],
+        "audioAndContext": "Nelson asks how a theist should respond. Donahue acknowledges the force of suffering and explains why human development leaves the earlier cases untouched. The proposed angels are someone else’s account.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "mere-theism-limits-scriptural-prongs",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 1917,
+        "endEvent": 1927,
+        "startMs": 3791012,
+        "endMs": 3810714,
+        "respondsToIds": [
+          "foreseeable-religious-and-human-harm"
+        ],
+        "audioAndContext": "Following Nelson’s restatement of foresight and brief assent, Donahue resumes with his distinction between commitments to specific stories and mere theism. The two denials are clear. Ignore the final interrupted start before Halper returns.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "foreseeable-text-influence-remains",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 1928,
+        "endEvent": 1985,
+        "startMs": 3809746,
+        "endMs": 3914573,
+        "respondsToIds": [
+          "mere-theism-limits-scriptural-prongs"
+        ],
+        "audioAndContext": "Following Nelson’s recap and Donahue’s qualification, Halper extends his own earlier objection through a possible change to Exodus and softens the description of the view’s prevalence.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "counterfactual-impact-is-uncertain",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 1986,
+        "endEvent": 2033,
+        "startMs": 3913133,
+        "endMs": 4014095,
+        "respondsToIds": [
+          "foreseeable-text-influence-remains"
+        ],
+        "audioAndContext": "Donahue accepts relevance before questioning the difference such a text would make. His appeal to deeply rooted violence is a separate reason for expecting a small effect.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "religious-narratives-can-change-harm",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 2034,
+        "endEvent": 2077,
+        "startMs": 4010455,
+        "endMs": 4106456,
+        "respondsToIds": [
+          "counterfactual-impact-is-uncertain"
+        ],
+        "audioAndContext": "Halper answers the suggestion of little practical effect with an individual case and contrasting religious practices. He allows uncertainty about how much changes.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "diminishing-evidential-returns",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 2080,
+        "endEvent": 2153,
+        "startMs": 4107376,
+        "endMs": 4244758,
+        "respondsToIds": [
+          "deep-evolutionary-animal-suffering"
+        ],
+        "audioAndContext": "Donahue marks his earlier objection as abandoned at 2102 before arguing for smaller increments conditional on earlier suffering. The witnesses come in a subsequent exchange only.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "suffering-scales-even-if-diminishing",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 2154,
+        "endEvent": 2169,
+        "startMs": 4243117,
+        "endMs": 4267458,
+        "respondsToIds": [
+          "diminishing-evidential-returns"
+        ],
+        "audioAndContext": "Halper interrupts the diminishing-returns discussion to test a world with nothing but suffering. Donahue’s subsequent response and the later majority scenario are distinct.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "first-animal-universalism-mitigation",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 2185,
+        "endEvent": 2242,
+        "startMs": 4289479,
+        "endMs": 4415860,
+        "respondsToIds": [
+          "suffering-scales-even-if-diminishing"
+        ],
+        "audioAndContext": "After the short overlapping turns Donahue distinguishes absence of happiness from sheer count. His stated probability of a good afterlife is conditional on theism. The gift analogy concerns mitigation.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "survivorship-and-compensation-objection",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 2286,
+        "endEvent": 2351,
+        "startMs": 4483100,
+        "endMs": 4628462,
+        "respondsToIds": [
+          "diminishing-evidential-returns",
+          "first-animal-universalism-mitigation"
+        ],
+        "audioAndContext": "Halper’s juvenile mortality and turtle examples support a tentative possibility about short lives. Omit the assent around 2295–2296 and infer no concession from it.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "compensation-does-not-explain-permission",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 2352,
+        "endEvent": 2413,
+        "startMs": 4626342,
+        "endMs": 4766403,
+        "respondsToIds": [
+          "first-animal-universalism-mitigation"
+        ],
+        "audioAndContext": "Halper asks why the painful stage is needed given unlimited resources and questions the prior basis of an afterlife. The clear earlier question suffices without the damaged ending.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "animal-universalism-mitigates-not-justifies",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 2430,
+        "endEvent": 2502,
+        "startMs": 4792784,
+        "endMs": 4939906,
+        "respondsToIds": [
+          "survivorship-and-compensation-objection",
+          "compensation-does-not-explain-permission"
+        ],
+        "audioAndContext": "Nelson introduces his own compensation framing. Donahue’s answer ranges over the entire life and concedes both the force of suffering without universalism and the remaining problem of permission.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "restricted-historical-skepticism",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 2595,
+        "endEvent": 2626,
+        "startMs": 5121787,
+        "endMs": 5187749,
+        "respondsToIds": [
+          "compensation-does-not-explain-permission"
+        ],
+        "audioAndContext": "After the Churchill and deer illustrations, Nelson asks how far the skepticism extends. Donahue narrows it to historical judgments and retains other expectations under theism.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "targeted-analgesia-undercuts-complexity",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 2627,
+        "endEvent": 2740,
+        "startMs": 5184709,
+        "endMs": 5426911,
+        "respondsToIds": [
+          "restricted-historical-skepticism"
+        ],
+        "audioAndContext": "Halper responds to uncertainty with the dying patient, advances to animal physiology and seeks even a modest improvement. His last intervention is deliberately fanciful.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "physiology-change-and-identical-exterior-reply",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 2741,
+        "endEvent": 2818,
+        "startMs": 5425791,
+        "endMs": 5586432,
+        "respondsToIds": [
+          "targeted-analgesia-undercuts-complexity"
+        ],
+        "audioAndContext": "Donahue answers altered physiology separately from the identical-outward-history case. Souls are hypothetical. Nelson then moves to fine-tuning without a rejoinder from Halper.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "life-permitting-range-favors-theism",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 2833,
+        "endEvent": 2973,
+        "startMs": 5608712,
+        "endMs": 5882397,
+        "respondsToIds": [],
+        "audioAndContext": "Donahue takes Nelson’s new question and distinguishes the narrow region from its explanation. He revises the standard figure for future physics. One in ten thousand is conditional on naturalism.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "experience-and-pragmatics-not-empirical-proof",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 3011,
+        "endEvent": 3067,
+        "startMs": 5942237,
+        "endMs": 6058758,
+        "respondsToIds": [],
+        "audioAndContext": "Halper, rather than the host, asks how the evidence adds up. Donahue in the full exchange separates possible empirical balance from personal experience and the practical attraction of hope.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "fine-tuning-mystery-and-moving-range",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 3268,
+        "endEvent": 3397,
+        "startMs": 6446662,
+        "endMs": 6701085,
+        "respondsToIds": [
+          "life-permitting-range-favors-theism"
+        ],
+        "audioAndContext": "Halper calls this a strong challenge for his side before considering how jointly varied constants change the width of the allowed range. His request for correction is genuine.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "relative-denominator-not-local-change",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 3400,
+        "endEvent": 3458,
+        "startMs": 6702045,
+        "endMs": 6811886,
+        "respondsToIds": [
+          "fine-tuning-mystery-and-moving-range"
+        ],
+        "audioAndContext": "Donahue acknowledges the example and misleading phrasing, corrects a numerical slip, then distinguishes a larger target from the total dartboard.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "causal-set-prediction-points-to-physics",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 3463,
+        "endEvent": 3540,
+        "startMs": 6815366,
+        "endMs": 6982688,
+        "respondsToIds": [
+          "life-permitting-range-favors-theism"
+        ],
+        "audioAndContext": "Answering Nelson’s question about the change, Halper explains his uncertainty and offers a heuristic prediction. He repeatedly cautions that the research remains unfinished.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "testable-progress-beyond-retrodiction",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 3545,
+        "endEvent": 3644,
+        "startMs": 6987529,
+        "endMs": 7192330,
+        "respondsToIds": [
+          "life-permitting-range-favors-theism"
+        ],
+        "audioAndContext": "After the host’s terminology question, Halper points to quantization and a possible test based on variation. He explicitly describes the observational evidence as tentative.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "residual-free-parameter-preserves-tuning",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 3647,
+        "endEvent": 3722,
+        "startMs": 7192570,
+        "endMs": 7337212,
+        "respondsToIds": [
+          "causal-set-prediction-points-to-physics"
+        ],
+        "audioAndContext": "Nelson calls on Miles about causal sets. Donahue grants prediction of fluctuation size and separates the inserted mean. His conclusion about remaining tuning is his own.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "parameter-diversity-limits-future-fix",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 3750,
+        "endEvent": 3815,
+        "startMs": 7396353,
+        "endMs": 7531914,
+        "respondsToIds": [
+          "causal-set-prediction-points-to-physics",
+          "testable-progress-beyond-retrodiction"
+        ],
+        "audioAndContext": "Halper has just renewed the demand for a testable program. Donahue answers with adjustable inputs and diverse parameters, expressly avoiding simple multiplication and acknowledging dispute about inflation.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "evil-designer-less-coherent",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 3834,
+        "endEvent": 3878,
+        "startMs": 7570354,
+        "endMs": 7666635,
+        "respondsToIds": [],
+        "audioAndContext": "Nelson alone proposes evil design. Donahue grants a shared fit and introduces perfect rationality, moral knowledge and a comparative claim about coherence. No part of the challenge belongs to Halper.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "naturalistic-progress-and-multiverse",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 3882,
+        "endEvent": 3938,
+        "startMs": 7668635,
+        "endMs": 7794757,
+        "respondsToIds": [
+          "residual-free-parameter-preserves-tuning"
+        ],
+        "audioAndContext": "Invited back by Nelson, Halper uses evolution and the origin of life to challenge the demand for a finished account. The random genome calculation illustrates a naive model.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "multiverse-has-prediction-and-independent-basis",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 3939,
+        "endEvent": 4062,
+        "startMs": 7792597,
+        "endMs": 8059680,
+        "respondsToIds": [],
+        "audioAndContext": "Halper continues into the second requested case, separating independent inflationary motivation from prediction. His spoken admission of uncertainty at 4012–4013 concerns which explanation is correct.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "methodological-naturalism-not-metaphysical-exhaustion",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 4071,
+        "endEvent": 4133,
+        "startMs": 8069640,
+        "endMs": 8195302,
+        "respondsToIds": [
+          "testable-progress-beyond-retrodiction",
+          "naturalistic-progress-and-multiverse",
+          "multiverse-has-prediction-and-independent-basis"
+        ],
+        "audioAndContext": "Nelson asks about a research program. Donahue explicitly accepts methodological naturalism and challenges the transfer from terrestrial biology. His book example belongs to his later closing.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "frank-dice-multiverse-selection-problem",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 4160,
+        "endEvent": 4197,
+        "startMs": 8244663,
+        "endMs": 8315623,
+        "respondsToIds": [
+          "multiverse-has-prediction-and-independent-basis"
+        ],
+        "audioAndContext": "In Donahue’s dice example the audible name Frank singles out one roller. The statement at 4186–4189 contrasts this universe with some universe. Keep his caution and later independent-evidence qualification.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "lottery-and-independent-inflation-answer",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 4204,
+        "endEvent": 4287,
+        "startMs": 8325663,
+        "endMs": 8490466,
+        "respondsToIds": [
+          "frank-dice-multiverse-selection-problem"
+        ],
+        "audioAndContext": "Nelson gives Phil a last turn. Halper treats the scientific track record as defeasible and distinguishes a particular lucky winner from evidence of many tickets, invoking inflation independently.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "divine-options-undercut-design-prediction",
+        "speaker": "Phil Halper",
+        "side": "con",
+        "startEvent": 4288,
+        "endEvent": 4341,
+        "startMs": 8488786,
+        "endMs": 8596287,
+        "respondsToIds": [
+          "life-permitting-range-favors-theism"
+        ],
+        "audioAndContext": "Halper turns to possible divine choices, including disembodied minds. The dial example audibly concerns life-permitting settings. Both the physical distribution and the preferences are questioned.",
+        "disposition": "corrected"
+      },
+      {
+        "moveId": "closing-limits-of-naturalism-induction",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 4343,
+        "endEvent": 4384,
+        "startMs": 8596287,
+        "endMs": 8683627,
+        "respondsToIds": [
+          "lottery-and-independent-inflation-answer"
+        ],
+        "audioAndContext": "Nelson reserves the final word for Miles. Donahue grants some inductive force and uses a book’s grammar to limit the reach of Halper’s track record argument.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "closing-independent-multiverse-still-compared",
+        "speaker": "Miles K. Donahue",
+        "side": "pro",
+        "startEvent": 4385,
+        "endEvent": 4425,
+        "startMs": 8681907,
+        "endMs": 8770308,
+        "respondsToIds": [
+          "lottery-and-independent-inflation-answer"
+        ],
+        "audioAndContext": "Donahue returns to the lottery, allows independent evidence and claims a higher proportion under a theistic multiverse. The detailed defense is referred elsewhere. Nelson signs off with no opportunity for Halper to answer.",
+        "disposition": "verified"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}

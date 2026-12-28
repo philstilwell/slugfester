@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "340",
+  "debateId": "donahue-halper-cosmology-fine-tuning-suffering-theism-2026",
+  "model": {
+    "model": "gpt-5.6-sol",
+    "displayLabel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/inventory/inventory.json",
+      "sha256": "47bff5067413885eeb767394526b6c739fc7325f7f4f871a3364a753971dd715",
+      "bytes": 255463
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/score-pass/output.json",
+      "sha256": "178544380d3a4865432964d0c6fbacaf10a88627db76dde1cfd08b5441334a6b",
+      "bytes": 24310
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/publication/skeleton.json",
+      "sha256": "ce4238179017244d68a97e54cd8ad17c22358f36beda1221b696c7c20c120851",
+      "bytes": 17538
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-340/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
