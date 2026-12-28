@@ -1,0 +1,110 @@
+{
+  "debateNumber": "341",
+  "debateId": "scrivener-ehrman-incarnation-and-compassion-2026",
+  "videoId": "Or_RQ0kGSZ4",
+  "at": "2026-12-28T06:21:57.650961+00:00",
+  "status": "passed",
+  "post": [
+    {
+      "script": "npm run assessment:campaign:closure:repository:check",
+      "command": "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:calibration-promotion:repository:check",
+      "command": "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:repository:check",
+      "command": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:content-parity:check",
+      "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:rhetorical-tags:check",
+      "command": "node scripts/audit-assessment-production-standalone-rhetorical-tags.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:primary-speaker-scope:check",
+      "command": "node scripts/test-assessment-production-primary-speaker-scope-exception.mjs"
+    },
+    {
+      "script": "npm run assessment:multi-speaker:v1:check",
+      "command": "node scripts/build-assessment-production-multi-speaker-approximation-v1.mjs && node scripts/test-assessment-production-multi-speaker-approximation-v1.mjs"
+    }
+  ],
+  "entries": [
+    {
+      "group": "evidence-1",
+      "revision": "4de77a2b2d4110b67011202ec0aac9f6a8e2e16c",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--debate",
+        "341",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-28T06:20:38.610Z",
+      "finishedAt": "2026-12-28T06:20:38.797Z",
+      "elapsedSeconds": 0.186,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-341/validation/evidence-1/01.log",
+        "bytes": 235,
+        "sha256": "f711d378ba43733db3903b18a646db071caed9ef2a9c7ca3f25425d996c2b119"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "4de77a2b2d4110b67011202ec0aac9f6a8e2e16c",
+      "command": [
+        "npm",
+        "run",
+        "check"
+      ],
+      "startedAt": "2026-12-28T06:20:43.130Z",
+      "finishedAt": "2026-12-28T06:21:39.632Z",
+      "elapsedSeconds": 56.502,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-341/validation/verification-1/01.log",
+        "bytes": 97262,
+        "sha256": "02e4aa6ce7a47eaaca684cf316f5af1037587d7dc63edc787e17a74f8428a98d"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "4de77a2b2d4110b67011202ec0aac9f6a8e2e16c",
+      "command": [
+        "npm",
+        "run",
+        "site:preflight"
+      ],
+      "startedAt": "2026-12-28T06:20:43.131Z",
+      "finishedAt": "2026-12-28T06:21:33.582Z",
+      "elapsedSeconds": 50.45,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-341/validation/verification-1/02.log",
+        "bytes": 4999,
+        "sha256": "4d853776debf5192df86d851e3740ddcb3d48d4250cceef7777a5c0cf8b888a7"
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-341/validation/evidence-1/run.json",
+      "bytes": 126195,
+      "sha256": "e54089ae17238384847489489f27529f90fa6c86df5a537b23fdb4f5d4a7d7af"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-341/validation/verification-1/run.json",
+      "bytes": 126706,
+      "sha256": "697466b7229a45bcd75a463e6c00b23726ad19de10b7714a9c3657ee135f5676"
+    }
+  ],
+  "matchedIntakeCommands": 5,
+  "basis": "The successful repository suite includes all five intake audit commands as well as scope and multi-speaker checks. The separate target audit and the verification suite used identical file inputs. Clean exports and the immediate precommit check retain independent receipts."
+}

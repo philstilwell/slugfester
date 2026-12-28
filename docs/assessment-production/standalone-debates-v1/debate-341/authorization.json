@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-28T04:29:34.400743+00:00",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=Or_RQ0kGSZ4 under the standing single-link publication instruction and assigned debate 341 while a separate job handles the preceding number.",
+  "repositoryBaseline": {
+    "head": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+    "originMain": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+    "initialHead": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+    "branch": "codex/debate-Or_RQ0kGSZ4",
+    "workingCopyRoot": "/Users/philstilwell/Library/Application Support/Slugfester/Or_RQ0kGSZ4",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean checkout at verified origin/main."
+  },
+  "identity": {
+    "debateNumber": "341",
+    "debateId": "scrivener-ehrman-incarnation-and-compassion-2026",
+    "videoId": "Or_RQ0kGSZ4",
+    "title": "Glen Scrivener vs Bart Ehrman — Is Jesus’ identity as God incarnate central to the lasting force of his ethic of compassion? (2026)",
+    "label": "The incarnation and compassion",
+    "motion": "Is Jesus’ identity as God incarnate central to the lasting force of his ethic of compassion?",
+    "pro": {
+      "speaker": "Glen Scrivener",
+      "position": "Seeing God give himself in Jesus explains and renews the call to compassion"
+    },
+    "con": {
+      "speaker": "Bart Ehrman",
+      "position": "Jesus’ teaching and example can inspire compassion without belief in his divinity"
+    },
+    "eventYear": 2026,
+    "yearBasis": "Premier Unbelievable? published this Christmas special on December 23, 2026. The guests discuss the contemporary setting and the release at Christmas.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=Or_RQ0kGSZ4",
+    "sourceTitle": "Did Jesus Change the World? Bart Ehrman vs Glen Scrivener | Christmas Special",
+    "topicCategory": "religion-society-public-reason",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "Or_RQ0kGSZ4",
+      "contextOnlyParticipants": [
+        "John Nelson"
+      ],
+      "assessedWindow": {
+        "startMs": 156972,
+        "endMs": 4535782,
+        "durationMs": 4378810
+      },
+      "requiredReaderDisclosure": "We score only Glen Scrivener and Bart Ehrman, including their replies to host John Nelson. His questions and arguments provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither guest loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Both guests credit Jesus with changing Western practice. Scrivener argues that the story of divine self-giving explains the distinctive force of the ethic and can renew it. He need not prove divinity from influence or deny compassion among nonbelievers. Ehrman distinguishes historical teaching and perceived example from theological truth, accepts that beliefs shaped reception and argues for ethical commitment without faith. He need not guarantee indefinite survival. Consider the dispute over forgiveness as a test of continuity between Jesus and later belief."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-341",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/scrivener-ehrman-incarnation-and-compassion-2026.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/scrivener-ehrman-incarnation-and-compassion-2026.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}

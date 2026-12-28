@@ -16395,5 +16395,58 @@ export const debateSummaries = [
         "title": "Predictive physics, multiverse, and the closing comparison"
       }
     ]
+  },
+  {
+    "id": "scrivener-ehrman-incarnation-and-compassion-2026",
+    "number": "341",
+    "title": "Glen Scrivener vs Bart Ehrman — Is Jesus’ identity as God incarnate central to the lasting force of his ethic of compassion?",
+    "year": 2026,
+    "label": "The incarnation and compassion",
+    "date": "2026-12-28",
+    "duration": "1 hr 5 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Or_RQ0kGSZ4",
+    "motion": "Is Jesus’ identity as God incarnate central to the lasting force of his ethic of compassion?",
+    "summary": "Scrivener and Ehrman agree that Jesus shaped Western compassion but dispute whether its lasting force depends centrally on his identity as God incarnate.",
+    "topicCategory": "religion-society-public-reason",
+    "sides": {
+      "pro": {
+        "name": "Seeing God give himself in Jesus explains and renews the call to compassion",
+        "speaker": "Glen Scrivener",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Jesus’ teaching and example can inspire compassion without belief in his divinity",
+        "speaker": "Bart Ehrman",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 87,
+      "con": 87,
+      "winner": "tie"
+    },
+    "sections": [
+      {
+        "title": "Origins and scope of the ethic"
+      },
+      {
+        "title": "Identity and historical method"
+      },
+      {
+        "title": "Transmission and reception of Jesus"
+      },
+      {
+        "title": "Forgiveness and the cost of release"
+      },
+      {
+        "title": "Scriptural tests of continuity"
+      },
+      {
+        "title": "Institutions, inheritance, and renewal"
+      },
+      {
+        "title": "Grounding and closing visions"
+      }
+    ]
   }
 ];
