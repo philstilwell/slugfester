@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-5.6-sol",
+    "recordedDisplayModel": "5.6 Sol",
+    "reasoningEffort": "low",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-28T04:40:12.902517+00:00",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=sFdFW4X1NII with the question “Do cosmology, fine-tuning and suffering favor theism?” under the standing single-link publication instruction. Preserve other runs.",
+  "repositoryBaseline": {
+    "head": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+    "originMain": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+    "initialHead": "b601b405e4ca935dc5ecfe8bb241eb820b551fdc",
+    "branch": "codex/debate-sFdFW4X1NII",
+    "workingCopyRoot": "/private/tmp/slugfester-sFdFW4X1NII.l2m71afb",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean checkout at verified origin/main."
+  },
+  "identity": {
+    "debateNumber": "340",
+    "debateId": "donahue-halper-cosmology-fine-tuning-suffering-theism-2026",
+    "videoId": "sFdFW4X1NII",
+    "title": "Miles K. Donahue vs Phil Halper — Do cosmology, fine-tuning and suffering favor theism? (2026)",
+    "label": "Cosmology, fine-tuning and suffering",
+    "motion": "Do cosmology, fine-tuning and suffering favor theism?",
+    "pro": {
+      "speaker": "Miles K. Donahue",
+      "position": "Cosmology and fine-tuning give some support to theism despite animal suffering"
+    },
+    "con": {
+      "speaker": "Phil Halper",
+      "position": "Animal suffering weighs against theism and the case from physics is uncertain"
+    },
+    "eventYear": 2026,
+    "yearBasis": "Premier Unbelievable? published this extended studio discussion on November 18, 2026. The date refers to release, as the recording day is unspecified.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=sFdFW4X1NII",
+    "sourceTitle": "MEGA God Debate: Atheist vs Oxford Philosopher: The Evidence That Shook Them Both",
+    "topicCategory": "cosmological-arguments",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "sFdFW4X1NII",
+      "contextOnlyParticipants": [
+        "John Nelson"
+      ],
+      "assessedWindow": {
+        "startMs": 150932,
+        "endMs": 8770308,
+        "durationMs": 8619376
+      },
+      "requiredReaderDisclosure": "We score only Miles K. Donahue and Phil Halper, including their replies to host John Nelson. Nelson’s questions and arguments, including his suggestion of an evil designer, provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither guest loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Donahue argues that science lends modest support to theism. He grants strong contrary evidence from suffering and allows that the empirical case overall could be even. Halper challenges the balance of evidence and favors natural explanations without claiming to know which is right. A shift in likelihood need not make a conclusion probable. Neither guest must prove or disprove God."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-340",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/donahue-halper-cosmology-fine-tuning-suffering-theism-2026.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/donahue-halper-cosmology-fine-tuning-suffering-theism-2026.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}

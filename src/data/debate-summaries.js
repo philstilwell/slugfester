@@ -16342,5 +16342,58 @@ export const debateSummaries = [
         "title": "Moral influence and religious truth"
       }
     ]
+  },
+  {
+    "id": "donahue-halper-cosmology-fine-tuning-suffering-theism-2026",
+    "number": "340",
+    "title": "Miles K. Donahue vs Phil Halper — Do cosmology, fine-tuning and suffering favor theism?",
+    "year": 2026,
+    "label": "Cosmology, fine-tuning and suffering",
+    "date": "2026-12-28",
+    "duration": "2 hr 16 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=sFdFW4X1NII",
+    "motion": "Do cosmology, fine-tuning and suffering favor theism?",
+    "summary": "Donahue’s modest cosmology and fine-tuning case survives, but Halper’s physical alternatives and animal-suffering objections earn the stronger overall assessment.",
+    "topicCategory": "cosmological-arguments",
+    "sides": {
+      "pro": {
+        "name": "Cosmology and fine-tuning give some support to theism despite animal suffering",
+        "speaker": "Miles K. Donahue",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Animal suffering weighs against theism and the case from physics is uncertain",
+        "speaker": "Phil Halper",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 84,
+      "con": 88,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Scope, empirical balance, and rival God hypotheses"
+      },
+      {
+        "title": "Does cosmology raise the chance of a beginning?"
+      },
+      {
+        "title": "Alternatives, a first cause, and timeless origins"
+      },
+      {
+        "title": "The content and scale of animal suffering"
+      },
+      {
+        "title": "Afterlife, skeptical limits, and targeted relief"
+      },
+      {
+        "title": "Fine-tuning foundations, stepwise explanation, and method"
+      },
+      {
+        "title": "Predictive physics, multiverse, and the closing comparison"
+      }
+    ]
   }
 ];
