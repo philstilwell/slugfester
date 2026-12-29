@@ -1,0 +1,134 @@
+{
+  "status": "passed",
+  "pid": 66028,
+  "startedAt": "2026-12-29T01:37:33.833Z",
+  "inputs": {
+    "head": "d048fa5af8267c78a22a253066104d17edb96581",
+    "trackedDiffSha256": "c0bba36b4bd6f600a64d71d6b97a4a6f95f3f2ba8b5edb7eceb2bb72b98378e1",
+    "untracked": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/control-snapshots/4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5/assessment-production-workflow.md",
+        "sha256": "4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5"
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/control-snapshots/7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7/standalone-workflow.mjs",
+        "sha256": "7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7"
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/control-snapshots/e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a/assessment-production-standalone-debate-v1.mjs",
+        "sha256": "e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a"
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/control-snapshots/e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456/audit-assessment-production-standalone-v1.mjs",
+        "sha256": "e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456"
+      }
+    ]
+  },
+  "concurrency": 2,
+  "results": [
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-29T01:37:33.834Z",
+      "finishedAt": "2026-12-29T01:38:01.235Z",
+      "elapsedSeconds": 27.401,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r/.assessment-cache/baseline-compatibility/01.log",
+        "bytes": 34841,
+        "sha256": "0bcc912510c866a108d560801dbf49f9093c386c5d1f4c506f85ee6d55a916e2"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-calibration-promotion-v1.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-29T01:37:33.836Z",
+      "finishedAt": "2026-12-29T01:37:34.031Z",
+      "elapsedSeconds": 0.195,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r/.assessment-cache/baseline-compatibility/02.log",
+        "bytes": 266,
+        "sha256": "0328fe86f25b7f9db01d4b4517082baad2f95e17a341138411b2ebcc32280270"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-campaign-closure.mjs",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-29T01:37:34.031Z",
+      "finishedAt": "2026-12-29T01:37:35.657Z",
+      "elapsedSeconds": 1.626,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r/.assessment-cache/baseline-compatibility/03.log",
+        "bytes": 259,
+        "sha256": "f33a24c6fa603cab61e264f9d2ef9eea4af73c2e0ad442adbcd40984f1125605"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:content-parity:check"
+      ],
+      "startedAt": "2026-12-29T01:37:35.658Z",
+      "finishedAt": "2026-12-29T01:37:40.113Z",
+      "elapsedSeconds": 4.455,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r/.assessment-cache/baseline-compatibility/04.log",
+        "bytes": 18228,
+        "sha256": "a008f6a8b2eadba1f3c9baa3ef4da52d2aebadb069b0ebd3a92f67f6799d5825"
+      }
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "assessment:standalone:rhetorical-tags:check"
+      ],
+      "startedAt": "2026-12-29T01:37:40.113Z",
+      "finishedAt": "2026-12-29T01:37:41.351Z",
+      "elapsedSeconds": 1.238,
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "killedBy": null,
+      "log": {
+        "path": "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r/.assessment-cache/baseline-compatibility/05.log",
+        "bytes": 18235,
+        "sha256": "c17c3c0e5ac544a78669ab71cc0d13f2a12e3a803d937798efd6475499dfd78b"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-29T01:38:01.236Z",
+  "elapsedSeconds": 27.403,
+  "commandsSkipped": 0
+}

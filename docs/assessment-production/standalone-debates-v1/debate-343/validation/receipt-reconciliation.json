@@ -1,0 +1,175 @@
+{
+  "debateNumber": "343",
+  "debateId": "malpass-knechtle-christianity-false-2023",
+  "videoId": "1XxzxFJYeh4",
+  "at": "2026-12-29T04:32:48.554808+00:00",
+  "status": "passed",
+  "post": [
+    {
+      "script": "npm run assessment:campaign:closure:repository:check",
+      "command": "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:calibration-promotion:repository:check",
+      "command": "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:repository:check",
+      "command": "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only"
+    },
+    {
+      "script": "npm run assessment:standalone:content-parity:check",
+      "command": "node scripts/audit-assessment-production-standalone-content-parity.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:rhetorical-tags:check",
+      "command": "node scripts/audit-assessment-production-standalone-rhetorical-tags.mjs"
+    },
+    {
+      "script": "npm run assessment:standalone:primary-speaker-scope:check",
+      "command": "node scripts/test-assessment-production-primary-speaker-scope-exception.mjs"
+    },
+    {
+      "script": "npm run assessment:multi-speaker:v1:check",
+      "command": "node scripts/build-assessment-production-multi-speaker-approximation-v1.mjs && node scripts/test-assessment-production-multi-speaker-approximation-v1.mjs"
+    }
+  ],
+  "checks": [
+    {
+      "group": "evidence-1",
+      "revision": "d048fa5af8267c78a22a253066104d17edb96581",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--debate",
+        "343",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-29T04:30:55.487Z",
+      "finishedAt": "2026-12-29T04:30:55.667Z",
+      "elapsedSeconds": 0.178,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/evidence-1/01.log",
+        "bytes": 232,
+        "sha256": "7dfb91efe1ee25c5edd72b08129485263a9ba72cc1ade785f0b3f11c962e52a2"
+      }
+    },
+    {
+      "group": "evidence-1",
+      "revision": "d048fa5af8267c78a22a253066104d17edb96581",
+      "command": [
+        "node",
+        "scripts/audit-assessment-production-standalone-v1.mjs",
+        "--audit",
+        "--repository-only"
+      ],
+      "startedAt": "2026-12-29T04:30:55.489Z",
+      "finishedAt": "2026-12-29T04:31:23.473Z",
+      "elapsedSeconds": 27.984,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/evidence-1/02.log",
+        "bytes": 35073,
+        "sha256": "edbc53197eaded394b7945c790b2294652d32aa666e9869611ddc7c689d784fa"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "d048fa5af8267c78a22a253066104d17edb96581",
+      "command": [
+        "npm",
+        "run",
+        "check"
+      ],
+      "startedAt": "2026-12-29T04:31:32.811Z",
+      "finishedAt": "2026-12-29T04:32:31.000Z",
+      "elapsedSeconds": 58.188,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/verification-1/01.log",
+        "bytes": 98337,
+        "sha256": "1af2862c04d52823af092b00f71a5b75d51ef30c9753d16b83925f6cbb1e545d"
+      }
+    },
+    {
+      "group": "verification-1",
+      "revision": "d048fa5af8267c78a22a253066104d17edb96581",
+      "command": [
+        "npm",
+        "run",
+        "site:preflight"
+      ],
+      "startedAt": "2026-12-29T04:31:32.813Z",
+      "finishedAt": "2026-12-29T04:32:24.045Z",
+      "elapsedSeconds": 51.232,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/verification-1/02.log",
+        "bytes": 5002,
+        "sha256": "ffa639432f69b826865db6ce0e3c72b0a367156f303596376b68cc391ab1c236"
+      }
+    },
+    {
+      "group": "hosting-1",
+      "revision": "d048fa5af8267c78a22a253066104d17edb96581",
+      "command": [
+        "node",
+        "--test",
+        "tests/build-cloudflare-pages.test.mjs"
+      ],
+      "startedAt": "2026-12-29T04:32:35.755Z",
+      "finishedAt": "2026-12-29T04:32:35.930Z",
+      "elapsedSeconds": 0.173,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/hosting-1/01.log",
+        "bytes": 776,
+        "sha256": "f7618ecec060c9e05353396f98b9c72127a30b10dae5f0b1f4f8279e58d17109"
+      }
+    },
+    {
+      "group": "hosting-1",
+      "revision": "d048fa5af8267c78a22a253066104d17edb96581",
+      "command": [
+        "node",
+        "scripts/build-cloudflare-pages.mjs"
+      ],
+      "startedAt": "2026-12-29T04:32:35.930Z",
+      "finishedAt": "2026-12-29T04:32:36.534Z",
+      "elapsedSeconds": 0.604,
+      "exitCode": 0,
+      "log": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/hosting-1/02.log",
+        "bytes": 98,
+        "sha256": "e863581f268c1b6bcd3f704e5a9440d807ace7114fa7920a6a1ac843d8d33cab"
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/evidence-1/run.json",
+      "bytes": 75930,
+      "sha256": "e4c46faadc58aca3acb907be714f44e5a34f2009329ad5a8b96c487d248c0a7b"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/verification-1/run.json",
+      "bytes": 75962,
+      "sha256": "c69d501b658a3d43f64f48359549aefa17c2aaca046ea196bf8ba5c4674ef309"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/validation/hosting-1/run.json",
+      "bytes": 76202,
+      "sha256": "e0a88bdcf363c9d9244c419dedde4abb0dd28ee56ac2bfd35b0fe5d6b9fde5a4"
+    }
+  ],
+  "matchedIntakeCommands": [
+    "node scripts/audit-assessment-production-calibration-promotion-v1.mjs --repository-only",
+    "node scripts/audit-assessment-production-campaign-closure.mjs --repository-only",
+    "node scripts/audit-assessment-production-standalone-content-parity.mjs",
+    "node scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+    "node scripts/audit-assessment-production-standalone-v1.mjs --audit --repository-only"
+  ],
+  "basis": "The completed catalogue passed all five compatibility checks through postcheck along with the principal scope and multi-speaker audits. I also checked the individual evidence audit, complete registry replay, early website checks, and Cloudflare build and tests. The staged export, immediate precommit, committed export and remote checks have separate boundaries."
+}

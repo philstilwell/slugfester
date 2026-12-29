@@ -13,6 +13,7 @@ import { standingReplyProtocol, validateEditorScopedSource } from "./lib/assessm
 import { reviewedFeaturedQuoteCandidate } from "./lib/featured-quote-correction.mjs";
 import { reviewedSourceNoteCandidate } from "./lib/source-note-correction.mjs";
 import {
+  reviewerFor,
   STANDALONE_PROTOCOL_ID,
   STANDALONE_ROOT,
   STANDALONE_SCORE_PROTOCOL_ID,
@@ -66,6 +67,7 @@ if (requestedDebateNumber && selectedRegistryRecord.validationProfile === "team-
 }
 const DEBATE_NUMBER = selectedRegistryRecord.debateNumber;
 const DEBATE_ROOT = selectedRegistryRecord.root;
+const reviewer = reviewerFor(selectedRegistryRecord);
 const VIDEO_ID = selectedRegistryRecord.videoId;
 const paths = {
   registry: `${STANDALONE_ROOT}/registry.json`,
@@ -137,6 +139,10 @@ const absolute = (relative) => path.join(ROOT, relative);
 const bytes = (relative) => readFileSync(absolute(relative));
 const json = (relative) => JSON.parse(readFileSync(absolute(relative), "utf8"));
 const VERSIONED_CONTROL_SNAPSHOTS = new Map([
+  ["scripts/lib/assessment-production-standalone-debate-v1.mjs\u0000e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a", "docs/assessment-production/standalone-debates-v1/control-snapshots/e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a/assessment-production-standalone-debate-v1.mjs"],
+  ["scripts/audit-assessment-production-standalone-v1.mjs\u0000e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456", "docs/assessment-production/standalone-debates-v1/control-snapshots/e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456/audit-assessment-production-standalone-v1.mjs"],
+  ["scripts/lib/standalone-workflow.mjs\u00007b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7", "docs/assessment-production/standalone-debates-v1/control-snapshots/7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7/standalone-workflow.mjs"],
+  ["docs/assessment-production-workflow.md\u00004ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5", "docs/assessment-production/standalone-debates-v1/control-snapshots/4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5/assessment-production-workflow.md"],
   ["scripts/audit-assessment-production-standalone-v1.mjs\u000097659a18b55eeff1e25f080c9ca332f679a4b97086105ae952d3813c76277321", "docs/assessment-production/standalone-debates-v1/control-snapshots/97659a18b55eeff1e25f080c9ca332f679a4b97086105ae952d3813c76277321/audit-assessment-production-standalone-v1.mjs"],
   ["scripts/lib/assessment-editor-scoped-source.mjs\u0000a97ee74f7afc04da1a943494d53a2aadb958618d0ab6296584603fdc5d4f7395", "docs/assessment-production/standalone-debates-v1/control-snapshots/a97ee74f7afc04da1a943494d53a2aadb958618d0ab6296584603fdc5d4f7395/assessment-editor-scoped-source.mjs"],
   ["scripts/lib/standalone-workflow.mjs\u0000dca7765eb5156244436e51a849cc7d724e8c1f2fcf442702e6330127705b0da9", "docs/assessment-production/standalone-debates-v1/control-snapshots/dca7765eb5156244436e51a849cc7d724e8c1f2fcf442702e6330127705b0da9/standalone-workflow.mjs"],
@@ -621,6 +627,17 @@ function validateFrozenInputBoundary({
   assert.equal(authorization.identity.debateNumber, DEBATE_NUMBER);
   assert.equal(authorization.identity.debateId, selectedRegistryRecord.debateId);
   assert.equal(authorization.identity.videoId, VIDEO_ID);
+  assert.deepEqual(manifest.modelSettings, reviewer);
+  assert.equal(authorization.execution.assessmentModel, reviewer.model);
+  assert.equal(authorization.execution.recordedDisplayModel, reviewer.displayLabel);
+  assert.equal(authorization.execution.reasoningEffort, reviewer.reasoningEffort);
+  assert.equal(authorization.execution.authentication, reviewer.authentication);
+  if (selectedRegistryRecord.reviewerProfile && selectedRegistryRecord.rhetoricalTagReview) {
+    const tags = selectedRegistryRecord.rhetoricalTagReview;
+    assert.equal(tags.modelLabel, reviewer.displayLabel);
+    assert.equal(tags.modelSlug, reviewer.model);
+    assert.equal(tags.reasoningEffort, reviewer.reasoningEffort);
+  }
   assert.equal(authorization.execution.primaryJudgments, 2);
   assert.equal(authorization.execution.oneDeterministicScorePass, true);
   assert.equal(authorization.historicalBoundary.campaignBatch, null);
@@ -651,6 +668,7 @@ function validateFrozenInputBoundary({
     inventory.motion,
     "authorization and inventory motions differ"
   );
+  assert.equal(inventory.assessmentModel, reviewer.displayLabel);
   assert.equal(inventory.debateNumber, DEBATE_NUMBER);
   assert.equal(inventory.debateId, selectedRegistryRecord.debateId);
   assert.equal(
@@ -719,9 +737,9 @@ function validateFrozenInputBoundary({
   assert.equal(execution.status, "complete-and-schema-valid");
   assert.equal(execution.debateNumber, Number(DEBATE_NUMBER));
   assert.equal(execution.debateId, selectedRegistryRecord.debateId);
-  assert.equal(execution.execution.model, "gpt-5.6-sol");
-  assert.equal(execution.execution.displayModel, "5.6 Sol");
-  assert.equal(execution.execution.reasoningEffort, "low");
+  assert.equal(execution.execution.model, reviewer.model);
+  assert.equal(execution.execution.displayModel, reviewer.displayLabel);
+  assert.equal(execution.execution.reasoningEffort, reviewer.reasoningEffort);
   if (
     execution.execution.recoveryMode ===
     "built-in-section-and-burden-field-disjoint-shards"
@@ -779,8 +797,8 @@ function writeJudgmentPacket() {
     frozenAt: new Date().toISOString(),
     debateNumber: inventory.debateNumber,
     debateId: inventory.debateId,
-    assessmentModel: "5.6 Sol",
-    reasoningEffort: "low",
+    assessmentModel: reviewer.displayLabel,
+    reasoningEffort: reviewer.reasoningEffort,
     authentication: "ChatGPT subscription",
     motion: inventory.motion,
     sides: {
@@ -858,8 +876,8 @@ function writeJudgmentPacket() {
       protocolId: STANDALONE_PROTOCOL_ID,
       status: "complete-and-schema-valid",
       reviewerRole: "isolated-score-blind-primary-judge",
-      assessmentModel: "5.6 Sol",
-      reasoningEffort: "low",
+      assessmentModel: reviewer.displayLabel,
+      reasoningEffort: reviewer.reasoningEffort,
       inventorySha256: fileRecord(paths.inventory, ROOT).sha256,
       judgmentFields: {
         moveId: "exact locked move ID in inventory order",
@@ -916,8 +934,8 @@ function writeDisagreements() {
     status: "frozen-anonymous-dispute-only-packet",
     debateNumber: inventory.debateNumber,
     debateId: inventory.debateId,
-    assessmentModel: "5.6 Sol",
-    reasoningEffort: "low",
+    assessmentModel: reviewer.displayLabel,
+    reasoningEffort: reviewer.reasoningEffort,
     evidenceBoundary: {
       passIdentitiesUnavailable: true,
       calculatedTotalsUnavailable: true,
@@ -949,6 +967,7 @@ function assembleFinalLedger() {
   const disagreements = json(paths.disagreements);
   const audio = json(paths.audio);
   const adjudication = json(paths.adjudication);
+  assert.equal(adjudication.assessmentModel, reviewer.displayLabel);
   validateStandaloneAdjudication(adjudication, disagreements);
   assert.equal(audio.protocolId, STANDALONE_PROTOCOL_ID);
   assert.equal(audio.status, "complete");
@@ -1015,6 +1034,7 @@ function runSingleScorePass() {
     "dimension calculator changed after preregistration"
   );
   const finalLedger = json(paths.finalLedger);
+  assert.equal(finalLedger.model, reviewer.displayLabel);
   const scores = deriveStandaloneScores(finalLedger);
   const stability = validateStandaloneScoreStability({
     inventory,
@@ -1052,9 +1072,11 @@ function runSingleScorePass() {
 
 function buildProductionAdapter() {
   const finalLedger = json(paths.finalLedger);
+  assert.equal(finalLedger.model, reviewer.displayLabel);
   const scoreOutput = json(paths.scoreOutput);
   const attestation = json(paths.scoreAttestation);
   const publication = json(paths.publication);
+  assert.equal(publication.candidate.assessmentModel, reviewer.displayLabel);
   const authorization = json(paths.authorization);
   assert.equal(
     publication.candidate.motion,
@@ -1158,7 +1180,7 @@ function buildProductionAdapter() {
     campaignBatch: null,
     debateNumber: scoreOutput.debateNumber,
     debateId: scoreOutput.debateId,
-    model: "5.6 Sol",
+    model: reviewer.displayLabel,
     rubric: "Slugfester Reassessment Rubric v2",
     scoreProtocolId: STANDALONE_SCORE_PROTOCOL_ID,
     sourceLocks: json(paths.manifest).sourceLocks,
@@ -1189,6 +1211,7 @@ function audit({ repositoryOnly = false } = {}) {
   const authorization = json(paths.authorization);
   const disagreements = json(paths.disagreements);
   const adjudication = json(paths.adjudication);
+  assert.equal(adjudication.assessmentModel, reviewer.displayLabel);
   validateStandaloneAdjudication(adjudication, disagreements);
   const audio = json(paths.audio);
   assert.equal(audio.status, "complete");
@@ -1219,6 +1242,7 @@ function audit({ repositoryOnly = false } = {}) {
   assert.equal(attestation.input.sha256, sha256(bytes(paths.scoreInput)));
   assert.equal(attestation.output.sha256, sha256(bytes(paths.scoreOutput)));
   const finalLedger = json(paths.finalLedger);
+  assert.equal(finalLedger.model, reviewer.displayLabel);
   assert.equal(scoreInput.scorePassMaximum, 1);
   assert.equal(scoreInput.modelAuthoredTotalsPermitted, false);
   assert.equal(scoreInput.manualScoreOverridesPermitted, false);
@@ -1236,6 +1260,7 @@ function audit({ repositoryOnly = false } = {}) {
     finalScores: scores
   });
   const publication = json(paths.publication);
+  assert.equal(publication.candidate.assessmentModel, reviewer.displayLabel);
   if (existsSync(absolute(paths.publicationMotionCorrection))) {
     assert.equal(
       json(paths.publicationMotionCorrection).status,

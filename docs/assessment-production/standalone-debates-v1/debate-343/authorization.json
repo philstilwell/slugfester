@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-6-sol",
+    "recordedDisplayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-29T02:29:39.346241+00:00",
+  "userAuthorization": "Phil submitted https://www.youtube.com/watch?v=1XxzxFJYeh4 for verified publication and expressly selected 6 Sol at medium effort for this debate and as the standing default for new debates.",
+  "repositoryBaseline": {
+    "head": "d048fa5af8267c78a22a253066104d17edb96581",
+    "originMain": "d048fa5af8267c78a22a253066104d17edb96581",
+    "initialHead": "d048fa5af8267c78a22a253066104d17edb96581",
+    "branch": "codex/debate-1XxzxFJYeh4",
+    "workingCopyRoot": "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Authorized model change in a separate working copy. Earlier controls preserved at their exact hashes."
+  },
+  "identity": {
+    "debateNumber": "343",
+    "debateId": "malpass-knechtle-christianity-false-2023",
+    "videoId": "1XxzxFJYeh4",
+    "title": "Alex Malpass vs Stuart Knechtle — Is Christianity false? (2023)",
+    "label": "Christianity and divine justice",
+    "motion": "Is Christianity false?",
+    "pro": {
+      "speaker": "Alex Malpass",
+      "position": "A perfect God could not judge people as these Christian doctrines require"
+    },
+    "con": {
+      "speaker": "Stuart Knechtle",
+      "position": "God can uphold justice through sacrifice, grace and repentance"
+    },
+    "eventYear": 2023,
+    "yearBasis": "Modern-Day Debate livestream released September 9, 2023. The host announces the motion and both debaters at the outset.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=1XxzxFJYeh4",
+    "sourceTitle": "DEBATE Dr. Alex Malpass Vs Stuart Knechtle | Is Christianity False? | Podcast",
+    "topicCategory": "morality-ethics",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "1XxzxFJYeh4",
+      "contextOnlyParticipants": [
+        "Justin",
+        "Audience questioners"
+      ],
+      "assessedWindow": {
+        "startMs": 168959,
+        "endMs": 8987399,
+        "durationMs": 8818440
+      },
+      "requiredReaderDisclosure": "We assess only Alex Malpass and Stuart Knechtle, including their replies to questions. Moderator Justin and the audience provide context only. We checked the recording, including a gap in the captions. Knechtle left before the last questions. Neither speaker loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Malpass accepts the burden of arguing that Christianity is false. His examples concern specific interpretations of original sin, atonement and salvation. Knechtle disputes the alleged injustice and defends a Christian account. Keep their qualifications, including the difference between objecting to this argument and proving Christianity true."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-343",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/malpass-knechtle-christianity-false-2023.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/malpass-knechtle-christianity-false-2023.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition",
+    "docs/assessment-production-workflow.md",
+    "scripts/audit-assessment-production-standalone-v1.mjs",
+    "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+    "scripts/lib/standalone-workflow.mjs",
+    "tests/standalone-workflow.test.mjs",
+    "docs/assessment-production/standalone-debates-v1/control-snapshots/4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5/assessment-production-workflow.md",
+    "docs/assessment-production/standalone-debates-v1/control-snapshots/7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7/standalone-workflow.mjs",
+    "docs/assessment-production/standalone-debates-v1/control-snapshots/e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a/assessment-production-standalone-debate-v1.mjs",
+    "docs/assessment-production/standalone-debates-v1/control-snapshots/e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456/audit-assessment-production-standalone-v1.mjs"
+  ]
+}

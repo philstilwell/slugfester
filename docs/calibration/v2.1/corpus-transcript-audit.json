@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
   "workflowVersion": "Slugfester Reassessment Workflow v2.1",
-  "auditAsOf": "2026-12-28",
-  "corpusDebates": 342,
-  "locallySavedTranscripts": 342,
+  "auditAsOf": "2026-12-29",
+  "corpusDebates": 343,
+  "locallySavedTranscripts": 343,
   "unavailableTranscripts": 0,
-  "acquisitionRate": 1,
+  "acquisitionRate": 1.0,
   "storagePolicy": "Full transcripts and timestamped events remain in ignored local cache. This committed audit retains paths, metadata, and hashes but no full transcript text.",
   "paidFallbackPolicy": "If public captions are absent or materially inadequate, estimate paid transcription cost and obtain approval before invoking an API.",
   "entries": [
@@ -7662,6 +7662,29 @@
       "audioSourceUrl": null,
       "model": null,
       "scope": "We assess only Matt Slick and Tom Jump, including their own replies to host Marlon Wilson. Wilson’s remarks and closing appeal provide context only. We checked the automatic captions against the recording and excluded unclear speech. Neither speaker loses credit for a reply he had no chance to give."
+    },
+    {
+      "videoId": "1XxzxFJYeh4",
+      "track": {
+        "languageCode": "en",
+        "name": "English (auto-generated)",
+        "kind": "asr",
+        "isTranslatable": true
+      },
+      "extractionMethod": "YouTube public Innertube Android player captions; srv3 XML normalized locally",
+      "wordCount": 31412,
+      "eventCount": 4020,
+      "retrievedAt": "2026-12-29T01:24:27.316Z",
+      "transcriptSha256": "eb0ccec042884176b01f703d30ee47b4529626468d9b411b93c6ddca8646c690",
+      "normalizedEventsSha256": "9b742eed2d4e4f2e2527d2c46ff89ff34d2859e3238fd8fb36a302c297733895",
+      "debateNumber": "343",
+      "debateId": "malpass-knechtle-christianity-false-2023",
+      "status": "available",
+      "transcriptStorage": ".assessment-cache/captions/1XxzxFJYeh4/transcript.txt",
+      "eventsStorage": ".assessment-cache/captions/1XxzxFJYeh4/events.json",
+      "audioSourceUrl": null,
+      "model": null,
+      "scope": "We assess only Alex Malpass and Stuart Knechtle, including their replies to questions. Moderator Justin and the audience provide context only. We checked the recording, including a gap in the captions. Knechtle left before the last questions. Neither speaker loses credit for a reply he had no chance to give."
     }
   ]
 }

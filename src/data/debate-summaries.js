@@ -16501,5 +16501,58 @@ export const debateSummaries = [
         "title": "Probability, information, consistency, and observation"
       }
     ]
+  },
+  {
+    "id": "malpass-knechtle-christianity-false-2023",
+    "number": "343",
+    "title": "Alex Malpass vs Stuart Knechtle — Is Christianity false?",
+    "year": 2023,
+    "label": "Christianity and divine justice",
+    "date": "2026-12-29",
+    "duration": "2 hr 14 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=1XxzxFJYeh4",
+    "motion": "Is Christianity false?",
+    "summary": "Alex Malpass challenges Christian accounts of inherited guilt, atonement, and salvation as unjust. Stuart Knechtle defends sacrifice, repentance, and grace. Malpass wins 84–78.",
+    "topicCategory": "morality-ethics",
+    "sides": {
+      "pro": {
+        "name": "A perfect God could not judge people as these Christian doctrines require",
+        "speaker": "Alex Malpass",
+        "color": "teal"
+      },
+      "con": {
+        "name": "God can uphold justice through sacrifice, grace and repentance",
+        "speaker": "Stuart Knechtle",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 84,
+      "con": 78,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "The motion, perfection and inherited fault"
+      },
+      {
+        "title": "Atonement and the meaning of substitution"
+      },
+      {
+        "title": "Justice, sacrifice and reconciliation"
+      },
+      {
+        "title": "Salvation, belief and a changed heart"
+      },
+      {
+        "title": "Moral standards and final judgment"
+      },
+      {
+        "title": "Mystery and the burden of explanation"
+      },
+      {
+        "title": "Audience questions and closing accounts"
+      }
+    ]
   }
 ];

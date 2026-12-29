@@ -13,6 +13,27 @@ export const STANDALONE_SCORE_PROTOCOL_ID =
   "standalone-v1-single-deterministic-score-pass";
 export const PRIMARY_SPEAKER_SCOPE_PROTOCOL_ID =
   "primary-speaker-scope-exception-v1";
+// The registry selects a fixed pair. Earlier two-person entries predate this field.
+const previousReviewer = Object.freeze({
+  model: "gpt-5.6-sol", displayLabel: "5.6 Sol", reasoningEffort: "low",
+  authentication: "ChatGPT subscription"
+});
+export const currentReviewer = Object.freeze({
+  model: "gpt-6-sol", displayLabel: "6 Sol", reasoningEffort: "medium",
+  authentication: "ChatGPT subscription"
+});
+export function reviewerFor(entry) {
+  if (!Object.hasOwn(entry, "reviewerProfile")) return previousReviewer;
+  assertStandalone(entry.reviewerProfile === "sol-6-medium", "Unknown reviewer profile");
+  return currentReviewer;
+}
+
+function reviewerForLabel(label) {
+  if (label === previousReviewer.displayLabel) return previousReviewer;
+  assertStandalone(label === currentReviewer.displayLabel, "Unknown reviewer label");
+  return currentReviewer;
+}
+
 export const DIMENSION_KEYS = Object.freeze([
   "logicalCoherence",
   "evidenceWarrant",
@@ -130,7 +151,8 @@ export function validateStandaloneInventory(
       inventory.status === "complete-and-frozen" &&
       /^\d{2,}$/.test(inventory.debateNumber) &&
       semanticSectionIdPattern.test(inventory.debateId) &&
-      inventory.assessmentModel === "5.6 Sol",
+      (inventory.reasoningEffort === reviewerForLabel(inventory.assessmentModel).reasoningEffort ||
+       (inventory.assessmentModel === previousReviewer.displayLabel && !Object.hasOwn(inventory, "reasoningEffort"))),
     "inventory: identity or status mismatch"
   );
   assertStandalone(
@@ -684,8 +706,8 @@ export function validateStandalonePrimaryJudgment(
       judgment.debateNumber === inventory.debateNumber &&
       judgment.debateId === inventory.debateId &&
       judgment.reviewerRole === "isolated-score-blind-primary-judge" &&
-      judgment.assessmentModel === "5.6 Sol" &&
-      judgment.reasoningEffort === "low" &&
+      judgment.assessmentModel === inventory.assessmentModel &&
+      judgment.reasoningEffort === reviewerForLabel(inventory.assessmentModel).reasoningEffort &&
       judgment.inventorySha256 === expectedInventorySha256,
     `${expectedPass}: judgment identity mismatch`
   );
@@ -875,6 +897,9 @@ export function extractStandaloneDisagreements({ inventory, passA, passB }) {
     status: "complete-and-frozen",
     debateNumber: inventory.debateNumber,
     debateId: inventory.debateId,
+    ...(inventory.assessmentModel === currentReviewer.displayLabel
+      ? { assessmentModel: inventory.assessmentModel, reasoningEffort: inventory.reasoningEffort }
+      : {}),
     deterministic: true,
     thresholds: {
       dimensionDeltaGreaterThan: 8,
@@ -911,8 +936,9 @@ export function validateStandaloneAdjudication(
       adjudication.debateNumber === disagreements.debateNumber &&
       adjudication.debateId === disagreements.debateId &&
       adjudication.reviewerRole === "isolated-dispute-only-adjudicator" &&
-      adjudication.assessmentModel === "5.6 Sol" &&
-      adjudication.reasoningEffort === "low",
+      adjudication.assessmentModel === (disagreements.assessmentModel ?? previousReviewer.displayLabel) &&
+      adjudication.reasoningEffort === reviewerForLabel(adjudication.assessmentModel).reasoningEffort &&
+      adjudication.reasoningEffort === (disagreements.reasoningEffort ?? previousReviewer.reasoningEffort),
     "adjudication: identity mismatch"
   );
   assertStandalone(
@@ -1038,7 +1064,7 @@ export function assembleStandaloneFinalLedger({
     status: "fully-resolved-and-frozen-before-scoring",
     debateNumber: inventory.debateNumber,
     debateId: inventory.debateId,
-    model: "5.6 Sol",
+    model: inventory.assessmentModel,
     rubric: "Slugfester Reassessment Rubric v2",
     sourceManifest:
       `${STANDALONE_ROOT}/debate-${inventory.debateNumber}/source/source-lock.json`,
@@ -1256,7 +1282,7 @@ export function validateStandaloneCandidate(candidate, scores) {
   assertStandalone(
     candidate?.id === scores.debateId &&
       candidate.number === scores.debateNumber &&
-      candidate.assessmentModel === "5.6 Sol" &&
+      candidate.assessmentModel === reviewerForLabel(candidate.assessmentModel).displayLabel &&
       candidate.assessmentRubric === "Slugfester Reassessment Rubric v2",
     "candidate: identity or attribution mismatch"
   );
@@ -1323,7 +1349,7 @@ export function validateStandaloneSiteLedgerAdapter({
       adapter.productionCanary === false &&
       adapter.standalonePostCampaign === true &&
       adapter.campaignBatch === null &&
-      adapter.model === "5.6 Sol" &&
+      adapter.model === candidate.assessmentModel &&
       adapter.rubric === "Slugfester Reassessment Rubric v2" &&
       adapter.scoreProtocolId === STANDALONE_SCORE_PROTOCOL_ID,
     "standalone adapter: identity mismatch"
@@ -1340,6 +1366,7 @@ export function validateStandaloneSiteLedgerAdapter({
   const finalLedger = JSON.parse(
     readFileSync(`${root}/${adapter.evidenceLocks.finalLedger.path}`, "utf8")
   );
+  assertStandalone(finalLedger.model === adapter.model, "standalone adapter: ledger model mismatch");
   const replayed = deriveStandaloneScores(finalLedger);
   const { scoreStability: _storedScoreStability, ...storedCalculated } =
     adapter.calculated;
