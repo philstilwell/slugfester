@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0-rhetorical-tag-application",
+  "status": "applied-once-and-frozen",
+  "debateNumber": "345",
+  "debateId": "albrecht-barker-resurrection-2016",
+  "originalPublicationPath": "docs/assessment-production/standalone-debates-v1/debate-345/publication/output.json",
+  "preservedPriorOutput": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-345/publication/rhetorical-tag-review-1/preserved-prior-output.json",
+    "sha256": "2492976c6d82b5d1fffc13018d630a73ff0fae6c45221e60db064039a9b5cd55",
+    "bytes": 81842
+  },
+  "evidence": {
+    "after": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-345/publication/output.json",
+      "sha256": "75e8027f738a417215affc6451fec9c6773eac8e4d7bccf0f241a163f708d05b",
+      "bytes": 83432
+    },
+    "rhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-345/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "897e5fa35c0130405ff28f612d0f4fa72654613d6af2bad9d525b08895456bf2",
+      "bytes": 27887
+    },
+    "rhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-345/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "c840703c0422b000b79d385c40e697bafe8bc25d2455dcc3ac4f7131346e3b0b",
+      "bytes": 5757
+    }
+  },
+  "writableShards": [
+    {
+      "shard": 1,
+      "fields": [
+        {
+          "path": "candidate.sections.2.exchanges.1.con.tags",
+          "moveId": "soma-with-spiritual-modifier",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Begging the question",
+              "url": "https://logfall.com/fallacies/begging-the-question/",
+              "context": "Barker assumes spiritual means immaterial in Paul's phrase, then uses that assumption to deny that the raised body was physical."
+            }
+          ]
+        },
+        {
+          "path": "candidate.sections.3.exchanges.1.pro.tags",
+          "moveId": "mark-eucharist-answer",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Red herring",
+              "url": "https://logfall.com/fallacies/red-herring/",
+              "context": "Albrecht points to Eucharist teaching in Mark as evidence of resurrection belief but does not explain the later Gospels' added appearance scenes."
+            }
+          ]
+        }
+      ],
+      "writableFieldCount": 2,
+      "attempts": 1,
+      "retries": 0,
+      "method": "Deterministic exact metadata application from authenticated adjudication; no model rewrite."
+    },
+    {
+      "shard": 2,
+      "fields": [
+        {
+          "path": "candidate.sections.3.exchanges.2.con.tags",
+          "moveId": "marks-short-ending",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Argument from ignorance",
+              "url": "https://logfall.com/fallacies/argument-from-ignorance/",
+              "context": "Assuming Mark's shorter ending, Barker takes the lack of a depicted meeting with the risen Jesus as lack of resurrection belief, despite the messenger's report of Jesus' absence."
+            }
+          ]
+        },
+        {
+          "path": "candidate.sections.5.exchanges.1.pro.tags",
+          "moveId": "hostile-witness-wounds",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Begging the question",
+              "url": "https://logfall.com/fallacies/begging-the-question/",
+              "context": "Albrecht assumes many people physically saw the risen Jesus to explain Celsus's trick charge, then cites that charge to support physical sightings."
+            }
+          ]
+        }
+      ],
+      "writableFieldCount": 2,
+      "attempts": 1,
+      "retries": 0,
+      "method": "Deterministic exact metadata application from authenticated adjudication; no model rewrite."
+    }
+  ],
+  "audit": {
+    "judgmentChanges": 0,
+    "scoreChanges": 0,
+    "moveChanges": 0,
+    "critiqueChanges": 0,
+    "descriptionChanges": 0,
+    "tagChanges": 4,
+    "acceptedTagCount": 4,
+    "maximumWritableFieldsPerShard": 2
+  }
+}

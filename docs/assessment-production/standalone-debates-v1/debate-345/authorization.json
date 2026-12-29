@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-6-sol",
+    "recordedDisplayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-29T14:33:56.394587+00:00",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=b6Z_LyH6R5I under the standing instruction for verified publication. The installed procedure requires 6 Sol at medium reasoning effort through the subscription.",
+  "repositoryBaseline": {
+    "head": "498d53c5b23a66b02d6d1433de4f44dfcefbe699",
+    "originMain": "498d53c5b23a66b02d6d1433de4f44dfcefbe699",
+    "initialHead": "498d53c5b23a66b02d6d1433de4f44dfcefbe699",
+    "branch": "codex/debate-b6Z_LyH6R5I",
+    "workingCopyRoot": "/Users/philstilwell/Library/Application Support/Slugfester/b6Z_LyH6R5I",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate checkout. The preceding number is in use by another active addition. Confirm consecutive entries on current main before catalogue integration."
+  },
+  "identity": {
+    "debateNumber": "345",
+    "debateId": "albrecht-barker-resurrection-2016",
+    "videoId": "b6Z_LyH6R5I",
+    "title": "William Albrecht vs Dan Barker — Did Jesus rise from the dead? (2016)",
+    "label": "The resurrection of Jesus",
+    "motion": "Did Jesus rise from the dead?",
+    "pro": {
+      "speaker": "William Albrecht",
+      "position": "Jesus rose bodily in a transformed physical body"
+    },
+    "con": {
+      "speaker": "Dan Barker",
+      "position": "The historical evidence makes a bodily return to life very unlikely"
+    },
+    "eventYear": 2016,
+    "yearBasis": "Inferred broadcast year. Barker calls Jesus Before the Gospels new (events 394–396). The author announced its release in 2016. A December 2016 listener describes this pairing, question and exchange over spiritual body. The May 28, 2018 video upload is later. No precise broadcast date claimed.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=b6Z_LyH6R5I",
+    "sourceTitle": "HXO Debate: Did Jesus Rise From the Dead? Dan Barker vs. Catholic William Albrecht",
+    "topicCategory": "resurrection-miracles",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "b6Z_LyH6R5I",
+      "contextOnlyParticipants": [
+        "Gus Astacio",
+        "Audience callers"
+      ],
+      "assessedWindow": {
+        "startMs": 365349,
+        "endMs": 6930670,
+        "durationMs": 6565321
+      },
+      "requiredReaderDisclosure": "We assess only William Albrecht and Dan Barker, including their own replies to questions. Host Gus Astacio and the callers provide context only. Barker left after his closing statement. Albrecht then closed and took questions alone. Neither speaker loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Albrecht affirms a bodily resurrection. Barker challenges the case and argues a low historical likelihood while allowing the possibility. Distinguish a claim about what someone believed from a claim about what happened. Do not assign Barker a burden to disprove every miracle."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-345",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/albrecht-barker-resurrection-2016.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/albrecht-barker-resurrection-2016.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}

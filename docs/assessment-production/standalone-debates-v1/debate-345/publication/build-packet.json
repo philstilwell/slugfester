@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "345",
+  "debateId": "albrecht-barker-resurrection-2016",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-345/inventory/inventory.json",
+      "sha256": "56ae35354a4405c41537919764e0ee37d1c740a2c07939314bfae7aa1ec14c1e",
+      "bytes": 192005
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-345/score-pass/output.json",
+      "sha256": "5c4a9939dc9c127c5c11022ee08542ab9c7695ec4f401747788a158d509405f3",
+      "bytes": 23343
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-345/publication/skeleton.json",
+      "sha256": "bd9d19131e28514c31ce29ae317dff35d40ee4ec1dacd1f44e9488bfb59f805e",
+      "bytes": 16570
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-345/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
