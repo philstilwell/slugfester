@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "344",
+  "debateId": "ruse-habermas-atheist-naturalism-2016",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-344/inventory/inventory.json",
+      "sha256": "c5d0d95827d36261300bcea9b1d60530a5dd11529f0f88b04ad520188c0a923e",
+      "bytes": 143403
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-344/score-pass/output.json",
+      "sha256": "555db98728a6ba983d8971c3b39d9a370cbe2a8a2087f7b55225f80142f9b964",
+      "bytes": 16753
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-344/publication/skeleton.json",
+      "sha256": "8021a2af9512c9589694bde133cfdf873fe3feb22c8702379e5429945a5c644a",
+      "bytes": 12692
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-344/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

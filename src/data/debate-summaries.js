@@ -16554,5 +16554,58 @@ export const debateSummaries = [
         "title": "Audience questions and closing accounts"
       }
     ]
+  },
+  {
+    "id": "ruse-habermas-atheist-naturalism-2016",
+    "number": "344",
+    "title": "Michael Ruse vs Gary Habermas — Is atheist naturalism coherent?",
+    "year": 2016,
+    "label": "Atheist naturalism",
+    "date": "2026-12-29",
+    "duration": "40 min",
+    "podcast": {
+      "episodeUrl": "https://www.premier.plus/unbelievable/podcasts/episodes/is-atheist-naturalism-coherent-gary-habermas-vs-michael-ruse",
+      "audioUrl": "https://pcr-od.streamguys1.com/the-unbelievable/20230302100419-Is_atheist_naturalism_coherent__Gary.mp3?awCollectionId=Unbelievable&awGenre=Religion+and+Spirituality&awEpisodeId=20230302100419-Is_atheist_naturalism_coherent__Gary"
+    },
+    "motion": "Is atheist naturalism coherent?",
+    "summary": "Ruse defends a qualified naturalism and freedom under causation, while Habermas challenges its grounds and account of consciousness, producing a tied assessment with questions unresolved.",
+    "topicCategory": "theism-naturalism-ultimate-reality",
+    "sides": {
+      "pro": {
+        "name": "Natural explanations can accommodate choice and leave room for unanswered questions",
+        "speaker": "Michael Ruse",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Scientific progress leaves alternatives open and naturalism struggles to explain choice and consciousness",
+        "speaker": "Gary Habermas",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 80,
+      "con": 80,
+      "winner": "tie"
+    },
+    "sections": [
+      {
+        "title": "The view and its burden"
+      },
+      {
+        "title": "Science and what follows"
+      },
+      {
+        "title": "Religions, atheism and uncertainty"
+      },
+      {
+        "title": "Moral and personal commitments"
+      },
+      {
+        "title": "Choice under lawful causation"
+      },
+      {
+        "title": "Consciousness and closing scope"
+      }
+    ]
   }
 ];

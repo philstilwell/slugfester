@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "workflowVersion": "Slugfester Reassessment Workflow v2.1",
   "auditAsOf": "2026-12-29",
-  "corpusDebates": 343,
-  "locallySavedTranscripts": 343,
+  "corpusDebates": 344,
+  "locallySavedTranscripts": 344,
   "unavailableTranscripts": 0,
   "acquisitionRate": 1.0,
   "storagePolicy": "Full transcripts and timestamped events remain in ignored local cache. This committed audit retains paths, metadata, and hashes but no full transcript text.",
@@ -7685,6 +7685,29 @@
       "audioSourceUrl": null,
       "model": null,
       "scope": "We assess only Alex Malpass and Stuart Knechtle, including their replies to questions. Moderator Justin and the audience provide context only. We checked the recording, including a gap in the captions. Knechtle left before the last questions. Neither speaker loses credit for a reply he had no chance to give."
+    },
+    {
+      "videoId": "premier-2139f0dd0d28fee03aa82ef0",
+      "track": {
+        "languageCode": "en",
+        "name": "English (OpenAI diarized transcription)",
+        "kind": "api-diarized",
+        "isTranslatable": false
+      },
+      "extractionMethod": "OpenAI Audio API diarized transcription of locally saved, speech-optimized audio chunks",
+      "wordCount": 17438,
+      "eventCount": 1146,
+      "retrievedAt": "2026-12-29T07:25:46.239Z",
+      "transcriptSha256": "904dba5835a749d0613586c56aa08a486bab83f2cdf7fda397ec595235b1977b",
+      "normalizedEventsSha256": "2b4f5bbeecdb2e75f4f1f3a9fdc1bc206572a4afdeedfc487e35f0433153de43",
+      "audioSourceUrl": "https://pcr-od.streamguys1.com/the-unbelievable/20230302100419-Is_atheist_naturalism_coherent__Gary.mp3?awCollectionId=Unbelievable&awGenre=Religion+and+Spirituality&awEpisodeId=20230302100419-Is_atheist_naturalism_coherent__Gary",
+      "model": "gpt-4o-transcribe-diarize (part 000), whisper-1 (parts 001-020)",
+      "debateNumber": "344",
+      "debateId": "ruse-habermas-atheist-naturalism-2016",
+      "status": "available",
+      "transcriptStorage": ".assessment-cache/captions/premier-2139f0dd0d28fee03aa82ef0/transcript.txt",
+      "eventsStorage": ".assessment-cache/captions/premier-2139f0dd0d28fee03aa82ef0/events.json",
+      "scope": "We assess only Michael Ruse and Gary Habermas, including their answers to host Justin Brierley. We exclude the host’s arguments, promotions and listener comments. We checked the discussion against the audio. Timestamps are approximate and may shift if ads change. Ruse had no turn after Habermas’s final answer."
     }
   ]
 }
