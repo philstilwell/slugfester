@@ -16607,5 +16607,58 @@ export const debateSummaries = [
         "title": "Consciousness and closing scope"
       }
     ]
+  },
+  {
+    "id": "albrecht-barker-resurrection-2016",
+    "number": "345",
+    "title": "William Albrecht vs Dan Barker — Did Jesus rise from the dead?",
+    "year": 2016,
+    "label": "The resurrection of Jesus",
+    "date": "2026-12-29",
+    "duration": "1 hr 25 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=b6Z_LyH6R5I",
+    "motion": "Did Jesus rise from the dead?",
+    "summary": "Albrecht defends Jesus' transformed bodily resurrection from early testimony and scriptural language. Barker challenges the historical inference and narrowly leads on evidence, source dependence, and textual development.",
+    "topicCategory": "resurrection-miracles",
+    "sides": {
+      "pro": {
+        "name": "Jesus rose bodily in a transformed physical body",
+        "speaker": "William Albrecht",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The historical evidence makes a bodily return to life very unlikely",
+        "speaker": "Dan Barker",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 76,
+      "con": 78,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Historical question and burden of evidence"
+      },
+      {
+        "title": "Received report and appearances"
+      },
+      {
+        "title": "What kind of body?"
+      },
+      {
+        "title": "How the Gospel stories developed"
+      },
+      {
+        "title": "Tomb chronology and differing details"
+      },
+      {
+        "title": "Hostile and early Christian testimony"
+      },
+      {
+        "title": "Transformed body and appearances"
+      }
+    ]
   }
 ];
