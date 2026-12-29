@@ -123,6 +123,7 @@ test("applies the generated content security policy without blocking site code",
 
 test("the Backend guide distinguishes current replies from earlier exclusions", async ({ page }) => {
   await openRenderedPage(page, "/backend/");
+  await page.locator("details.backend-process-text > summary").click();
   const scope = page.locator("#speaker-scope");
   await page.getByRole("link", { name: "Whose arguments count?" }).click();
   await expect(scope).toBeVisible();

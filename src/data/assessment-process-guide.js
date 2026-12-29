@@ -10,16 +10,16 @@ export function renderAssessmentProcessGuide() {
     <div class="section-heading">
       <h2 id="assessment-process-heading">From debate to scorecard</h2>
     </div>
-    <p class="backend-process-intro">The panels illustrate the September 2026 process for one-on-one debates. Select a panel to enlarge it.</p>
+    <p class="backend-process-intro">The standard one-on-one process · September 2026. Earlier scorecards may use different controls. Select a panel to enlarge it.</p>
     <p class="backend-process-intro">An AI coordinator starts separate AI reviewers to assess the evidence and resolve disagreements. A reviewer that resolves disagreements is called an <strong>adjudicator</strong>. These roles are performed by AI, not human judges. In the diagrams, <strong>locked</strong> or <strong>frozen</strong> means that a record is finalized and cannot be changed during later steps.</p>
     <div class="backend-process-actions">
       <a href="/assets/assessment-process/slugfester-assessment-process.pdf?v=20261022-ai-reviewers" download>Download PDF (3.6 MB)</a>
-      <a href="#speaker-scope">Whose arguments count?</a>
       <a href="#rubric-quality-check">Skip to examples of the scoring criteria</a>
     </div>
     <details class="backend-objectivity-accordion backend-process-text" id="backend-objectivity-heading">
       <summary><span><strong>Prefer text? Read the complete guide</strong></span><i aria-hidden="true"></i></summary>
       <div class="backend-objectivity-content">
+        <p><a href="#speaker-scope">Whose arguments count?</a> See the December 2026 rule for replies to other speakers and how earlier scorecards differ.</p>
         <p class="backend-objectivity-intro"><strong>Controlled inputs, not perfect objectivity.</strong> Separate reviews by artificial-intelligence (AI) systems, started by the coordinating AI, reduce avoidable influence, but shared model biases and mistaken judgments can remain. Debates are selected individually; they are not a representative sample of all debates.</p>
         <ol class="backend-objectivity-steps">
           <li><h3>Define the debate</h3><p>Check for duplicates and identify the recording, speakers, event year, and a neutral central question. Record what each side must establish: its <strong>burden</strong>. A critic need not prove an alternative unless that burden is adopted. A duplicate recording is not silently reassessed.</p></li>
