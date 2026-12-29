@@ -1,5 +1,5 @@
 // Shared by the interactive Backend page and its no-JavaScript initial HTML.
-// September 26, 2026 explanatory snapshot; not an operational assessment runner.
+// Illustrated process from September 2026, with current and historical speaker rules below.
 export function renderAssessmentProcessGuide() {
   const panels = [
     ["evidence", "Evidence before verdicts", "Define the debate, secure the complete source, finalize the argument map, and resolve differences between two separate AI reviews."],
@@ -10,10 +10,11 @@ export function renderAssessmentProcessGuide() {
     <div class="section-heading">
       <h2 id="assessment-process-heading">From debate to scorecard</h2>
     </div>
-    <p class="backend-process-intro">The standard one-on-one process · September 2026. Earlier scorecards may use different controls. Select a panel to enlarge it.</p>
+    <p class="backend-process-intro">The panels illustrate the September 2026 process for one-on-one debates. Select a panel to enlarge it.</p>
     <p class="backend-process-intro">An AI coordinator starts separate AI reviewers to assess the evidence and resolve disagreements. A reviewer that resolves disagreements is called an <strong>adjudicator</strong>. These roles are performed by AI, not human judges. In the diagrams, <strong>locked</strong> or <strong>frozen</strong> means that a record is finalized and cannot be changed during later steps.</p>
     <div class="backend-process-actions">
       <a href="/assets/assessment-process/slugfester-assessment-process.pdf?v=20261022-ai-reviewers" download>Download PDF (3.6 MB)</a>
+      <a href="#speaker-scope">Whose arguments count?</a>
       <a href="#rubric-quality-check">Skip to examples of the scoring criteria</a>
     </div>
     <details class="backend-objectivity-accordion backend-process-text" id="backend-objectivity-heading">
@@ -45,7 +46,15 @@ export function renderAssessmentProcessGuide() {
           <li><h3>Keep AI contributions separate</h3><p>Clearly label strengthened arguments and genuinely new ideas for both sides as AI contributions. They are not transcript statements, are not attributed to the speakers, and never affect participant scores. Check their source-specific reasoning, added value, and repetitive wording. Biographical research also stays outside the materials given to reviewers and the score calculations.</p></li>
           <li><h3>Verify before publication</h3><p>Check digital fingerprints for changes to source files, the steps in the score calculation, exact quotations, move coverage, label decisions, and the record of decisions and checks. Compare explanation depth and specificity with 25 earlier debates without targeting their scores, argument counts, or rates of fallacy and bias labels. Test desktop and mobile pages, keyboard access, expandable sections, overflow, and links. Preserve rejected outputs and allow only specified repairs that cannot change finalized scoring judgments. Required checks must pass before publication, and the published result is then verified.</p></li>
         </ol>
-        <div class="backend-process-scope"><h3>Team debates and scope limits</h3><p>The usual process assesses one person arguing each side. A limited exception allows a host or other person to argue briefly, but only when the recording centers on two main opponents, those additional contributions occupy at most 5% of the time assessed and add no unique argument essential to a side’s case, and the excluded contributions and replies directly dependent on them are fixed and disclosed before judgment. Neither primary side receives credit or penalty for excluded material.</p><p>Panels and roundtables are not assessed as if they were ordinary two-person debates. Approved debates with two consistent teams use a separate method, identified on the scorecard, that estimates collective team performance. The team is the scoring unit: <strong>no individual score is inferred from a team score</strong>. Moves and labels retain their actual speaker attribution. Team and panel scores are excluded from individual rankings, profile averages, score distributions, and opponent records. Team checks include audio verification and tests of whether the leading side changes when contributions are rebalanced or one teammate is removed.</p></div>
+        <div class="backend-process-scope" id="speaker-scope">
+          <h3>Whose arguments count?</h3>
+          <p><strong>Current rule (December 18, 2026).</strong> When a recording has two clear opponents, Slugfester scores only their own arguments and replies, including their answers to hosts, guests and audience members. Everyone else’s words provide context, regardless of how long they speak.</p>
+          <p>For example, if a host challenges a claim, the debater’s answer counts. Neither side gains or loses points for the host’s argument. If the debater had no opportunity to respond, reviewers do not count that as a concession or a missed reply.</p>
+          <p>When others join the exchange, the scorecard names both debaters and identifies the excluded speakers by name or role before the first score.</p>
+          <p><strong>Earlier scorecards.</strong> Each keeps the rules set for that recording. Some allowed a host or guest to argue a case for at most 5% of the assessed time, provided they introduced no third side and supplied no essential argument missing from either side’s case. Those assessments excluded the outside contributions and any replies that depended directly on them. The 5% limit does not apply to new two-person assessments.</p>
+          <h3>Teams and panels</h3>
+          <p>Panels and roundtables are not assessed as if they were ordinary two-person debates. Approved debates with two consistent teams use a separate method, identified on the scorecard, that estimates collective team performance. The team is the scoring unit: <strong>no individual score is inferred from a team score</strong>. Moves and labels retain their actual speaker attribution. Team and panel scores are excluded from individual rankings, profile averages, score distributions, and opponent records. Team checks include audio verification and tests of whether the leading side changes when contributions are rebalanced or one teammate is removed.</p>
+        </div>
         <p class="backend-objectivity-limit"><strong>What scores mean:</strong> an estimate of argumentative performance in this debate, not the truth of a worldview, a speaker’s overall expertise, or a person’s worth. Fame, applause, accent, and speaking polish earn no automatic bonus. A true claim can be defended badly, and a false claim argued carefully. These safeguards improve consistency and the ability to check how a result was reached, not perfect objectivity.</p>
       </div>
     </details>
