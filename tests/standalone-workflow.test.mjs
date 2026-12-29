@@ -341,3 +341,30 @@ test('zero accepted tags produce an unchanged publication and can be checked wit
   assert.equal(checked.status,'passed-read-only-tag-application-fixture');assert.equal(checked.accepted,0);
   assert.deepEqual(record(f.root,publication),before);
 });
+
+test('new reviewer profile binds each plan to 6 Sol at medium effort and leaves legacy plans separate', t => {
+  const { root, base, put, run } = fixture(t);
+  const entry = { ...run.entry, reviewerProfile: 'sol-6-medium' };
+  const modelSettings = { model: 'gpt-6-sol', reasoningEffort: 'medium',
+    displayLabel: '6 Sol', authentication: 'ChatGPT subscription' };
+  const manifest = { ...run.manifest, protocolId: 'assessment-production-standalone-debate-v1', modelSettings };
+  put(REGISTRY, { debates: [entry] });
+  put(base + '/manifest.json', manifest);
+  const active = openRun(root, entry.debateNumber);
+  for (const file of prepare(active, 'primary').plans) {
+    const plan = loadPlan(active, file.path);
+    assert.deepEqual(plan.model, modelSettings);
+    put(file.path, { ...plan, model: { ...modelSettings, reasoningEffort: 'low' } });
+    assert.throws(() => loadPlan(active, file.path), /reviewer settings differ/);
+  }
+  for (const change of [{ model: 'gpt-5.6-sol' }, { displayLabel: '5.6 Sol' },
+    { reasoningEffort: 'low' }, { authentication: 'API' }]) {
+    put(base + '/manifest.json', { ...manifest, modelSettings: { ...modelSettings, ...change } });
+    assert.throws(() => openRun(root, entry.debateNumber), /reviewer settings differ/);
+  }
+  put(base + '/manifest.json', manifest);
+  put(REGISTRY, { debates: [run.entry] });
+  assert.throws(() => openRun(root, entry.debateNumber), /reviewer settings differ/);
+  put(REGISTRY, { debates: [{ ...entry, reviewerProfile: 'unregistered' }] });
+  assert.throws(() => openRun(root, entry.debateNumber), /Unknown reviewer profile/);
+});

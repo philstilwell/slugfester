@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "343",
+  "debateId": "malpass-knechtle-christianity-false-2023",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/inventory/inventory.json",
+      "sha256": "136962c53bce2621344971e80ab063b237ec8b990567d9faf2b9bf5f831d5e89",
+      "bytes": 225466
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/score-pass/output.json",
+      "sha256": "2f47c4f9d0c09cfc4f656e9e58e53f02202d778ed3b96ec30507bc5e3c6c3c6f",
+      "bytes": 23602
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/skeleton.json",
+      "sha256": "37c4bb11c54f88adf9f4e45d41e6ea8606e1c2763fc52cd04bb4f6f144993c4b",
+      "bytes": 16781
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

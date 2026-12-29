@@ -1,0 +1,593 @@
+{
+  "schemaVersion": "2.0-isolated-worker-execution-plan",
+  "status": "frozen-before-execution",
+  "phase": "rhetorical-adjudication",
+  "debateNumber": "343",
+  "debateId": "malpass-knechtle-christianity-false-2023",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "allowedInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/workflow/rhetorical-adjudication/reader.txt",
+      "sha256": "4ab32193e730d6da29a12618bebe175ce411ced3862de1ca3ffe620851eaf59b",
+      "bytes": 587452
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/contract.md",
+      "sha256": "5ac8ac490e9b09739634a1675d0ddd6f8c63951eb821ce2db347d1ea2f43655c",
+      "bytes": 4956
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "1b47dc6c37986bb4d7b402bbd9eb46dee0ee469e4432af203c6bce8b8be99c7a",
+      "bytes": 15265
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "af33d6af54cd86a8f160d49087a75ed3f916b4091cb80e2f1ab3d827ab55f1f6",
+      "bytes": 234262
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "43d66fba9414e87288aebcb01d196762c815c9cc5e1103f6c64ba6c177dcb3c3",
+      "bytes": 4402
+    },
+    {
+      "path": ".assessment-cache/intake-1XxzxFJYeh4/full-indexed-transcript.txt",
+      "sha256": "47ec8d127c30e86c2f7687d768eda3befc311a62e5c972bdbc7743892d974a11",
+      "bytes": 287547
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/source/assessment-source-notes.md",
+      "sha256": "694f765db9e1f40b73716bdd7d1af777071c458ff4476b1d60b90c8f3d6fe4a9",
+      "bytes": 21158
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/source/source-lock.json",
+      "sha256": "cd635f383283eb30ff97d478cc532a421e688715e104aa0da19835d5d6c8cc39",
+      "bytes": 39712
+    }
+  ],
+  "toolInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/check-review.mjs",
+      "sha256": "b6f9e6d79babec6854e0c4f5de6a1f125dce9dc2aa42a39bcbd72074e23e2103",
+      "bytes": 33713
+    },
+    {
+      "path": "scripts/standalone-workflow.mjs",
+      "bytes": 5880,
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc"
+    },
+    {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "bytes": 21425,
+      "sha256": "7aa340de5d9c496be28dc6d69ee3fd40d449e843e778802f5e7bab0f93ba43cd"
+    },
+    {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "bytes": 6020,
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f"
+    },
+    {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "bytes": 6247,
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e"
+    },
+    {
+      "path": "docs/assessment-production-workflow.md",
+      "bytes": 7400,
+      "sha256": "42ee2eb7084f21d37c50554c6003bb3b979b8f374fdd64c50d6cfaac78d6f2af"
+    },
+    {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "bytes": 6634,
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c"
+    },
+    {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "bytes": 2669,
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315"
+    },
+    {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "bytes": 8857,
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f"
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "bytes": 4896,
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666"
+    },
+    {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "bytes": 51418,
+      "sha256": "85378cf13d5bd96e9662a82ba07459ca6acc6eea48feb18f00ecf3e60dc8d319"
+    },
+    {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "bytes": 44028,
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d"
+    },
+    {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "bytes": 13666,
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "bytes": 90100,
+      "sha256": "8f5161f9839a10995ff31a614c47387f69ad9b716f090114cf8148e84e6f5d21"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "bytes": 13277,
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "bytes": 16005,
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505"
+    },
+    {
+      "path": "scripts/validate-debates.mjs",
+      "bytes": 91601,
+      "sha256": "23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 65592,
+      "sha256": "b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1"
+    },
+    {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "bytes": 1331,
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba"
+    },
+    {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "bytes": 3037,
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1"
+    },
+    {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "bytes": 5778,
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70"
+    },
+    {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "bytes": 8369,
+      "sha256": "eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec"
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "bytes": 3702,
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2"
+    },
+    {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "bytes": 6923,
+      "sha256": "f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8"
+    },
+    {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "bytes": 8154,
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07"
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/adjudication/packet.json",
+      "sha256": "1b47dc6c37986bb4d7b402bbd9eb46dee0ee469e4432af203c6bce8b8be99c7a",
+      "bytes": 15265
+    }
+  ],
+  "packet": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-343/workflow/rhetorical-adjudication/packet.json",
+    "sha256": "37c6287ea1849046c273a9318e9d61660cfe9d445d9cd8fc0be3b972b106ba20",
+    "bytes": 615215
+  },
+  "fullReadRequiredForAllAllowedInputs": true,
+  "toolSourceReadRequired": false,
+  "validationParameters": {
+    "mode": "anonymous-adjudication",
+    "debateNumber": "343",
+    "debateId": "malpass-knechtle-christianity-false-2023",
+    "sourcePacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/source-packet.json",
+      "sha256": "af33d6af54cd86a8f160d49087a75ed3f916b4091cb80e2f1ab3d827ab55f1f6",
+      "bytes": 234262
+    },
+    "catalogSnapshot": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/catalog.json",
+      "sha256": "43d66fba9414e87288aebcb01d196762c815c9cc5e1103f6c64ba6c177dcb3c3",
+      "bytes": 4402
+    },
+    "candidates": [
+      {
+        "moveId": "perfection-definition-challenge",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The moral standard is relevant to whether the charge of injustice succeeds, even though the Wall Street example misses the immediate innocent prisoner.",
+            "context": null
+          },
+          {
+            "decision": "accepted",
+            "rationale": "The Wall Street trader addresses personal relativism, while Malpass's particular objection concerns assigning punishment to someone who did not commit the wrong.",
+            "context": "The self-interested trader example diverts from whether it is just to punish a person for an ancestor's act."
+          }
+        ]
+      },
+      {
+        "moveId": "perfect-being-premise",
+        "type": "fallacy",
+        "label": "Appeal to authority",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Malpass uses named apologetic arguments to describe his targeted mainstream conception, not to make those philosophers' status settle divine perfection.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "representative-fall-and-redemption",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Predicting that descendants would repeat the first choice lacks a culpability bridge, but the prediction does not assume that they already bear ancestral blame.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "The prediction that others would likewise disobey is unproved, yet Knechtle proposes it as representative symbolism rather than covertly presupposing inherited guilt.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "second-adam-redemption",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "A restorative response is relevant to the unfair inherited starting condition that Knechtle describes, even if it would not justify inherited guilt.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "ransom-as-redemption",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Knechtle explicitly shifts to metaphorical buying back after Malpass distinguishes a literal ransom, so he does not conceal a changing definition.",
+            "context": null
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Knechtle retains the force of ransom while redefining the raft sacrifice as buying back lives, despite identifying no recipient of payment in that example.",
+            "context": "The raft volunteer's costly rescue is called a ransom even though no one receives a payment."
+          }
+        ]
+      },
+      {
+        "moveId": "god-as-third-party",
+        "type": "fallacy",
+        "label": "Special pleading",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "In this earlier answer God is named as a third party and a judge volunteering to suffer. That proposed judicial role is a reason for a different case, although it does not explain transferred liability. Knechtle's later creator as injured party argument is separate and cannot supply this move's missing step.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Knechtle names God as an additional affected participant and offers a judge analogy, supplying a stated difference even though its justice remains unexplained.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "creator-and-victim-standing",
+        "type": "fallacy",
+        "label": "Special pleading",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Knechtle gives the creator a particular stake as an injured party, which is a proposed reason for distinct treatment despite its limited force.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "parent-creation-analogy",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Malpass explicitly says parents create in some sense and asks why that relation matters, so he does not conceal the difference from divine creation.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "penal-substitution-account",
+        "type": "fallacy",
+        "label": "Special pleading",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Sinlessness and divine human identity are his stated reasons for Christ's exceptional role, even though they do not establish why transfer is just.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Sinlessness and divine human identity are proposed principled differences from a guilty substitute, though they do not yet prove that reassigned punishment is fair.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "belief-moral-relevance",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "He treats beliefs as morally insignificant by definition, then uses that disputed claim to rule out belief as a fair basis for judgment.",
+            "context": "Malpass assumes beliefs cannot matter morally while arguing that judging people by belief is unjust."
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Malpass gives an independently understandable contrast between doing harm and believing one did harm, even if his universal claim needs more defense.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "victim-and-repentant-offender",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The victim example presumes that repentance and admission to heaven leave the attacker without punishment. Earlier talk of accountability and earthly sanctions does not establish whether a final penalty remains. The premise is disputed, but it is not itself the conclusion that Christian judgment is unjust.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "The unpunished attacker is a hypothetical challenge to Knechtle's promised final justice, and his subsequent answer can dispute the no-penalty premise.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "conscience-not-doctrine",
+        "type": "fallacy",
+        "label": "Equivocation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The later conscience answer conflicts with his earlier belief requirement, but he is revising or qualifying a rule rather than changing a key word's meaning.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "conscience-not-doctrine",
+        "type": "fallacy",
+        "label": "Special pleading",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Available truth and conscience provide a stated reason to treat those lacking doctrines differently, though Knechtle still owes reconciliation with his earlier belief requirement.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "retaliation-counterexample",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The parent retaliation question tests the scope of justice, and Malpass immediately answers with qualified adjudication, so no unresolved diversion replaces the original challenge.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "source-of-justice",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The source of a purportedly objective standard bears on Malpass's moral condemnation and is a related challenge rather than a complete diversion.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Asking what grounds an objective standard bears on the shared moral judgment, and Malpass addresses that question through realism without God.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "personal-ground-of-values",
+        "type": "fallacy",
+        "label": "Begging the question",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "The move infers that personal moral experience fits a personal source, but it does not secretly assume a creator in its stated premise.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "mystery-persuasive-limit",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Malpass says a mystery about the transfer fails to persuade him, not that the Christian account must be false because no explanation was supplied.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "sin-gravity-reply",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "The reply moves from the justice of substituting punishment to the seriousness of sin and Malpass's general knowledge, leaving the exact challenged step unanswered.",
+            "context": "Knechtle stresses the depth of sin while leaving unexplained why Christ may justly receive an offender's punishment."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Knechtle shifts to the seriousness of sin and Malpass's theological knowledge without explaining why Christ may justly take an offender's deserved penalty.",
+            "context": "Calling sin grave and criticizing Malpass's knowledge leaves the transfer of deserved punishment to Christ unexplained."
+          }
+        ]
+      },
+      {
+        "moveId": "mystery-as-humility",
+        "type": "fallacy",
+        "label": "Red herring",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "Knechtle rebuts a broad claim that mystery was his whole defense although Malpass challenged the narrower transfer of responsibility, which remains unanswered here.",
+            "context": "Knechtle defends his wider case against an all mystery charge while the specific transfer of responsibility remains unexplained."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Knechtle defends his many previous arguments against a blanket dismissal, though Malpass asked only about the unexplained transfer of responsibility.",
+            "context": "Defending the rest of his case leaves the specific question of how responsibility transfers unanswered."
+          }
+        ]
+      },
+      {
+        "moveId": "finite-knowledge-and-mystery",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Knechtle argues finite understanding should be expected if God is omniscient, not that the substitution is true because nobody disproved it.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "tentative-gospel-portrayal",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "He admits limited textual familiarity and raises a tentative interpretive possibility, without saying the divine human account is false because it lacks proof.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "autobiographical-justice-objection",
+        "type": "bias",
+        "label": "Subjective validation",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "Malpass labels his experience autobiographical and still locates the dispute in scriptural interpretation and proportional judgment, rather than treating resonance as proof.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "general-prophecy-doubt",
+        "type": "fallacy",
+        "label": "Argument from ignorance",
+        "anonymousReviews": [
+          {
+            "decision": "rejected",
+            "rationale": "He does not infer that the named prophecies are false from his unfamiliarity with them and explicitly allows an impressive example might exist.",
+            "context": null
+          },
+          {
+            "decision": "rejected",
+            "rationale": "Malpass expressly disclaims knowledge of the named texts and leaves open an impressive example, so missing evidence does not become evidence of falsehood.",
+            "context": null
+          }
+        ]
+      },
+      {
+        "moveId": "experiential-worldview-close",
+        "type": "bias",
+        "label": "Subjective validation",
+        "anonymousReviews": [
+          {
+            "decision": "accepted",
+            "rationale": "He makes personally meaningful experiences support Christianity's explanatory superiority without showing they are less intelligible under atheism, exceeding what that experience alone establishes.",
+            "context": "Knechtle treats the personal force of prayer, forgiveness, and hope as evidence that Christianity explains them better."
+          },
+          {
+            "decision": "accepted",
+            "rationale": "Knechtle gives experiential resonance weight in judging Christianity more credible, but provides no comparison establishing that these experiences favor it over alternatives.",
+            "context": "Prayer, forgiveness, beauty, and hope feel more intelligible to Knechtle as a Christian, without a comparison showing Christianity explains them better."
+          }
+        ]
+      }
+    ],
+    "expectedCandidateCount": 24,
+    "outputSchemaBounds": {
+      "decisions": {
+        "minItems": 24,
+        "maxItems": 24
+      }
+    }
+  },
+  "outputPath": "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r/docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "portableOutputPath": "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/adjudication/output.json",
+  "allowedOutputPaths": [
+    "/private/tmp/slugfester-1XxzxFJYeh4.eNqY8q3r/docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/adjudication/output.json"
+  ],
+  "checker": [
+    "/opt/homebrew/Cellar/node/25.9.0_3/bin/node",
+    "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/check-review.mjs",
+    "--debate",
+    "343",
+    "--packet",
+    "docs/assessment-production/standalone-debates-v1/debate-343/publication/rhetorical-tag-review-1/adjudication/packet.json"
+  ],
+  "attempts": 1,
+  "retries": 0,
+  "directIncrementalCostUsd": 0,
+  "instructions": "Read this plan and the entire reader.txt including shared blocks. Never open peer outputs. Run the pinned checker without rereading its implementation. Authenticate reading before authoring. Keep candidates in memory; handoff holds approved candidate bytes in memory until the controller supplies authenticated source/editorial release. Only that release writes the first submission. A saved failure consumes its attempt. No autonomous retry.",
+  "isolation": "Fresh fork-none subscription context; protocol isolation, not an operating-system sandbox.",
+  "packetMetrics": {
+    "originalBytes": 607302,
+    "readerBytes": 587452,
+    "sharedBlocks": 1,
+    "completeDocuments": 7,
+    "losslessRoundTrip": true
+  }
+}

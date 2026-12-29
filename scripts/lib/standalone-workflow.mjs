@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { reviewerFor } from './assessment-production-standalone-debate-v1.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash, randomUUID } from 'node:crypto';
@@ -53,6 +54,9 @@ export function openRun(root, number, { writable = false } = {}) {
   assert.equal(entries.length, 1, 'Ambiguous or missing registry identity');
   const entry = entries[0];
   const manifest = readJson(inside(root, `${entry.root}/manifest.json`));
+  if (entry.validationProfile !== 'team-approximation-v1' && manifest.protocolId === 'assessment-production-standalone-debate-v1') {
+    assert.deepEqual(manifest.modelSettings, reviewerFor(entry), 'Manifest and registry reviewer settings differ');
+  }
   assert.equal(manifest.debateId, entry.debateId);
   assert.equal(String(manifest.debateNumber), String(number));
   if (writable) assert.notEqual(entry.status, 'published-and-frozen', 'Published evidence is immutable');
@@ -176,6 +180,10 @@ export function prepare(run, phase, { dryRun = false } = {}) {
 // The allowlist binds each historical tool to the exact bytes recorded before
 // it changed. Only completed plans can use these copies. Evidence stays live.
 const publishedToolVersions = new Set([
+  'scripts/lib/standalone-workflow.mjs:7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7',
+  'scripts/lib/assessment-production-standalone-debate-v1.mjs:e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a',
+  'scripts/audit-assessment-production-standalone-v1.mjs:e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456',
+  'docs/assessment-production-workflow.md:4ab22a22cd9de3b698f88f9a4ff6a6867593a612055256b89130451f5e0dbdd5',
   'scripts/lib/standalone-workflow.mjs:3851edd5a2ace7a74ba76d8e041907df8dbf2b69b21a066dc6481bb924514415',
   'scripts/audit-assessment-production-standalone-v1.mjs:97659a18b55eeff1e25f080c9ca332f679a4b97086105ae952d3813c76277321',
   'scripts/lib/assessment-editor-scoped-source.mjs:a97ee74f7afc04da1a943494d53a2aadb958618d0ab6296584603fdc5d4f7395',
@@ -187,6 +195,7 @@ export function loadPlan(run, relative) {
   const plan=readJson(inside(run.root,relative));
   assert.equal(plan.schemaVersion,'2.0-isolated-worker-execution-plan');
   assert.equal(plan.debateNumber,run.entry.debateNumber); assert.equal(plan.debateId,run.entry.debateId);
+  assert.deepEqual(plan.model, run.manifest.modelSettings, 'Worker plan reviewer settings differ');
   for(const rec of [...plan.allowedInputs,...plan.sourceInputs,plan.packet]) verify(run.root,rec);
   const published = run.entry.status === 'published-and-frozen';
   for(const rec of plan.toolInputs) {
