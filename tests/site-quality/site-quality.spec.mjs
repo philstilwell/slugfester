@@ -121,6 +121,24 @@ test("applies the generated content security policy without blocking site code",
   expect(securityErrors).toEqual([]);
 });
 
+test("the Backend guide distinguishes current replies from earlier exclusions", async ({ page }) => {
+  await openRenderedPage(page, "/backend/");
+  await page.locator("details.backend-process-text > summary").click();
+  const scope = page.locator("#speaker-scope");
+  await page.getByRole("link", { name: "Whose arguments count?" }).click();
+  await expect(scope).toBeVisible();
+  await expect(scope).toBeInViewport();
+  const current = scope.locator("p").filter({ hasText: "Current rule" });
+  await expect(current).toContainText("answers to hosts, guests and audience members");
+  await expect(current).toContainText("provide context");
+  await expect(current).not.toContainText("5%");
+  await expect(scope).toContainText("before the first score");
+  const earlier = scope.locator("p").filter({ hasText: "Earlier scorecards" });
+  await expect(earlier).toContainText("at most 5% of the assessed time");
+  await expect(earlier).toContainText("replies that depended directly on them");
+  await expect(scope).toContainText("no individual score is inferred from a team score");
+});
+
 test("links the Backend selection disclosure to the working Feedback recommendation form", async ({ page }) => {
   await openRenderedPage(page, "/");
   await page.getByRole("navigation", { name: "Primary", exact: true })
