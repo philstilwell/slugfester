@@ -1,3 +1,4 @@
+import { sourceId } from './debate-source.mjs';
 import { reviewedTopicCategoryCandidate } from './topic-category-correction.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -52,7 +53,7 @@ export async function browserConfig(run,{origin,prefix=`debate-${run.entry.debat
   const frozenCandidate=readJson(inside(run.root,`${run.base}/publication/output.json`)).candidate;
   const candidate=reviewedTopicCategoryCandidate(run.root,run.entry,reviewedSourceNoteCandidate(run.root,run.entry,reviewedFeaturedQuoteCandidate(run.root,run.entry,frozenCandidate)));
   assert.equal(candidate.id,run.entry.debateId);assert.equal(candidate.number,run.entry.debateNumber);
-  assert.equal(new URL(candidate.youtubeUrl).searchParams.get('v'),run.entry.videoId);
+  assert.equal(sourceId(candidate),run.entry.videoId);
   const raw=(await import(pathToFileURL(inside(run.root,'src/data/debates.js')).href)).debates;
   assert.deepEqual(raw.find(d=>d.id===candidate.id),candidate,'Published candidate differs from the frozen submission');
   const cases=await scopeCases(run),scope=cases.find(x=>x.id===candidate.id);

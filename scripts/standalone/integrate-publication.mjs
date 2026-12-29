@@ -1,3 +1,4 @@
+import { sourceId } from '../lib/debate-source.mjs';
 import { reviewedTopicCategoryCandidate } from '../lib/topic-category-correction.mjs';
 import {openRun} from '../lib/standalone-workflow.mjs';
 const runArg=process.argv.indexOf('--debate');
@@ -18,7 +19,8 @@ const candidate=reviewedTopicCategoryCandidate(root,entry,reviewedSourceNoteCand
 assert.equal(candidate.number,entry.debateNumber);assert.equal(candidate.id,entry.debateId);
 const auth=read(`${entry.root}/authorization.json`);
 if(auth.availableRecordingScope)assert(candidate.sourceNote.includes(auth.availableRecordingScope.requiredReaderDisclosure),'Approved source-scope disclosure absent');
-assert.equal(new URL(candidate.youtubeUrl).searchParams.get('v'),entry.videoId);
+assert.equal(sourceId(candidate),entry.videoId);
+assert.deepEqual(candidate.podcast,auth.identity.podcast);
 const target='src/data/debates.js',before=fs.readFileSync(target,'utf8');
 const existing=(await import(pathToFileURL(path.join(root,target)).href)).debates;
 const canonical=x=>JSON.stringify(x), prior=existing.map(canonical);
@@ -27,7 +29,7 @@ if(args.includes('--check-only')){
  assert.deepEqual(existing.find(d=>d.id===entry.debateId),candidate);
  console.log(JSON.stringify({status:'passed-existing-candidate-fixture',debateNumber:entry.debateNumber,debates:existing.length}));process.exit(0);
 }
-assert(!existing.some(d=>d.id===entry.debateId||d.number===entry.debateNumber||new URL(d.youtubeUrl).searchParams.get('v')===entry.videoId),'duplicate identity');
+assert(!existing.some(d=>d.id===entry.debateId||d.number===entry.debateNumber||sourceId(d)===entry.videoId),'duplicate identity');
 const marker='\n];\n\naddMissingAiContributions(debates);';
 assert.equal(before.split(marker).length,2,'array boundary must be unique');
 const prefix=before.split(marker)[0];assert(prefix.endsWith('  }'));

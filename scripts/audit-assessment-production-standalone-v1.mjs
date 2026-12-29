@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { sourceId } from "./lib/debate-source.mjs";
 import { reviewedTopicCategoryCandidate } from './lib/topic-category-correction.mjs';
 
 import assert from "node:assert/strict";
@@ -139,6 +140,11 @@ const absolute = (relative) => path.join(ROOT, relative);
 const bytes = (relative) => readFileSync(absolute(relative));
 const json = (relative) => JSON.parse(readFileSync(absolute(relative), "utf8"));
 const VERSIONED_CONTROL_SNAPSHOTS = new Map([
+  ["package.json\u0000b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1", "docs/assessment-production/standalone-debates-v1/control-snapshots/b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1/package.json"],
+  ["scripts/audit-assessment-production-standalone-v1.mjs\u00008f5161f9839a10995ff31a614c47387f69ad9b716f090114cf8148e84e6f5d21", "docs/assessment-production/standalone-debates-v1/control-snapshots/8f5161f9839a10995ff31a614c47387f69ad9b716f090114cf8148e84e6f5d21/audit-assessment-production-standalone-v1.mjs"],
+  ["scripts/lib/standalone-publication-check.mjs\u0000eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec", "docs/assessment-production/standalone-debates-v1/control-snapshots/eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec/standalone-publication-check.mjs"],
+  ["scripts/standalone/prepare-publication.mjs\u0000f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8", "docs/assessment-production/standalone-debates-v1/control-snapshots/f330b699e2613bad14266b2ba436c449fda23389cb1a6a8209d7bc00a12db2a8/prepare-publication.mjs"],
+  ["scripts/validate-debates.mjs\u000023e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b", "docs/assessment-production/standalone-debates-v1/control-snapshots/23e2810d87ac29e554326a101402e06430dc488aae0b128fdc91ac284a074f1b/validate-debates.mjs"],
   ["scripts/lib/assessment-production-standalone-debate-v1.mjs\u0000e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a", "docs/assessment-production/standalone-debates-v1/control-snapshots/e52fae1630ad0912ab1958705e22ced6af5d711b1cfacc37fd4575b09f27826a/assessment-production-standalone-debate-v1.mjs"],
   ["scripts/audit-assessment-production-standalone-v1.mjs\u0000e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456", "docs/assessment-production/standalone-debates-v1/control-snapshots/e611a525a252a55bab83374e2357d28b38895e9d9b1144e6a9eb91d74db7c456/audit-assessment-production-standalone-v1.mjs"],
   ["scripts/lib/standalone-workflow.mjs\u00007b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7", "docs/assessment-production/standalone-debates-v1/control-snapshots/7b33db6a7a2118b3757ac1332283d813b736c16c80555b0e95584a5813a0bff7/standalone-workflow.mjs"],
@@ -361,6 +367,11 @@ const changedLeafPaths = (before, after, prefix = "candidate.logicalExtension") 
   );
 };
 const validatePublicationIdentity = (candidate, authorization) => {
+  if (authorization.identity.podcast || candidate.podcast || VIDEO_ID.startsWith("premier-")) {
+    assert.equal(sourceId(candidate), VIDEO_ID);
+    assert.deepEqual(candidate.podcast, authorization.identity.podcast);
+    assert.equal(candidate.podcast.episodeUrl, authorization.identity.canonicalUrl);
+  }
   const scope = authorization.identity.editorApprovedScope;
   if (scope?.protocolId === standingReplyProtocol) {
     assert(candidate.sourceNote.includes(scope.requiredReaderDisclosure),

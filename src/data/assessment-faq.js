@@ -21,7 +21,7 @@ export function renderAssessmentFaq(tomJumpScores = []) {
         </div>
         <div>
           <dt>Where can I watch the actual debate?</dt>
-          <dd><p>On a debate scorecard, look for <strong>“Open YouTube source”</strong> in the score summary near the top. It opens the source recording on YouTube. The times beside individual arguments and section headings are also links; select one to open the recording at that point. In the page shown without JavaScript, use <strong>“Watch the original debate”</strong>.</p>
+          <dd><p>In the score summary, select <strong>“Open YouTube source”</strong> or <strong>“Original Podcast”</strong>. Select a time beside an argument or section to jump to that part of the recording. Podcast players vary, and inserted ads can shift the timing. If your player starts at the beginning, use the displayed time to find the exchange. Without JavaScript, follow <strong>“Watch the original debate”</strong> or <strong>“Listen to the original podcast”</strong>.</p>
           <p>The scorecard is a guide to the exchange, not the complete recording. Listen before and after a timestamp to check qualifications and replies, and read the source and assessment-scope notes for any limits on what was assessed. If a source link is broken or difficult to find, <a href="/corrections/#report-scorecard-issue">send feedback</a> with the page address and what happened.</p></dd>
         </div>
         <div>

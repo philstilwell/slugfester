@@ -77,7 +77,7 @@ function topicWords(debate) {
 
 function sourceKey(debate) {
   try {
-    const url = new URL(debate.youtubeUrl);
+    const url = new URL(debate.podcast?.episodeUrl ?? debate.youtubeUrl);
     return url.searchParams.get("v") || url.pathname;
   } catch { return debate.id; }
 }

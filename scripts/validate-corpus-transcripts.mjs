@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { sourceId } from './lib/debate-source.mjs';
 
 import { createHash } from "node:crypto";
 import { access, readFile } from "node:fs/promises";
@@ -44,7 +45,7 @@ const expected = new Map(
     debate.id,
     {
       debateNumber: debate.number,
-      videoId: videoIdFrom(debate.transcriptSourceUrl || debate.youtubeUrl)
+      videoId: debate.podcast ? sourceId(debate) : videoIdFrom(debate.transcriptSourceUrl || debate.youtubeUrl)
     }
   ])
 );

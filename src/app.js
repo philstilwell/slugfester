@@ -1,15 +1,15 @@
-import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=0925b153ff14285b";
-import { pageUpdates } from "./data/page-updates.js?v=0925b153ff14285b";
-import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=0925b153ff14285b";
-import { renderResponseOpportunity } from "./data/response-opportunity.js?v=0925b153ff14285b";
-import { renderAssessmentFaq } from "./data/assessment-faq.js?v=0925b153ff14285b";
-import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=0925b153ff14285b";
-import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=0925b153ff14285b";
-import { topicPreviewText } from "./data/topic-preview.js?v=0925b153ff14285b";
-import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=0925b153ff14285b";
-import { debateSummaries } from "./data/debate-summaries.js?v=0925b153ff14285b";
-import { avatarsForSpeakerText } from "./data/interlocutors.js?v=0925b153ff14285b";
-import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=0925b153ff14285b";
+import { evidenceArticlePath, renderEvidenceArticle } from "./data/evidence-article.js?v=ffd605b436995785";
+import { pageUpdates } from "./data/page-updates.js?v=ffd605b436995785";
+import { renderCritiqueText, readerArgumentRole, readerCritiqueText } from "./data/critique-format.js?v=ffd605b436995785";
+import { renderResponseOpportunity } from "./data/response-opportunity.js?v=ffd605b436995785";
+import { renderAssessmentFaq } from "./data/assessment-faq.js?v=ffd605b436995785";
+import { renderAssessmentProcessGuide } from "./data/assessment-process-guide.js?v=ffd605b436995785";
+import { topicCategoryDefinitions, creatorTheismScopeNote } from "./data/topics.js?v=ffd605b436995785";
+import { topicPreviewText } from "./data/topic-preview.js?v=ffd605b436995785";
+import { assessmentAiRoles, assessmentGuide, renderBiggestGapSummary, debateSectionAnchor, relatedDebates, renderSiteIntroduction } from "./data/reader-guides.js?v=ffd605b436995785";
+import { debateSummaries } from "./data/debate-summaries.js?v=ffd605b436995785";
+import { avatarsForSpeakerText } from "./data/interlocutors.js?v=ffd605b436995785";
+import { getReferenceDefinition, referenceFromUrl } from "./data/references.js?v=ffd605b436995785";
 import {
   DEFAULT_IMAGE_ALT,
   DEFAULT_IMAGE_HEIGHT,
@@ -49,7 +49,7 @@ import {
   topicPath,
   topicSeo,
   withPageUpdate
-} from "./seo.js?v=0925b153ff14285b";
+} from "./seo.js?v=ffd605b436995785";
 
 const app = document.querySelector("#app");
 let debates = debateSummaries;
@@ -109,7 +109,7 @@ const referencePathRoutePattern = /^\/reference\/(fallacy|bias)\/([a-z0-9-]+)\/?
 
 async function loadDebateAnalytics() {
   if (!debateAnalyticsPromise) {
-    debateAnalyticsPromise = import("./data/debate-analytics.js?v=0925b153ff14285b")
+    debateAnalyticsPromise = import("./data/debate-analytics.js?v=ffd605b436995785")
       .then(({ debateAnalytics }) => {
         debates = debateSummaries.map((debate) => ({
           ...debate,
@@ -128,7 +128,7 @@ async function loadDebateAnalytics() {
 
 async function loadSectionScoreExtremes() {
   if (!sectionScoreExtremesPromise) {
-    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=0925b153ff14285b")
+    sectionScoreExtremesPromise = import("./data/section-score-extremes.js?v=ffd605b436995785")
       .then(({ sectionScoreExtremes: loadedSectionScoreExtremes }) => {
         sectionScoreExtremes = loadedSectionScoreExtremes || sectionScoreExtremes;
         return sectionScoreExtremes;
@@ -144,7 +144,7 @@ async function loadSectionScoreExtremes() {
 
 async function loadDebateDetail(id) {
   if (!debateDetailPromises.has(id)) {
-    const promise = import(`./data/debate-details/${id}.js?v=0925b153ff14285b`)
+    const promise = import(`./data/debate-details/${id}.js?v=ffd605b436995785`)
       .then(({ debate }) => debate)
       .catch((error) => {
         debateDetailPromises.delete(id);
@@ -159,7 +159,7 @@ async function loadDebateDetail(id) {
 async function loadReferenceAppearances(type, slug) {
   const key = `${type}/${slug}`;
   if (!referenceAppearancePromises.has(key)) {
-    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=0925b153ff14285b`)
+    const promise = import(`./data/reference-appearances/${type}-${slug}.js?v=ffd605b436995785`)
       .then(({ referenceAppearances }) => {
         referenceAppearanceCache.set(key, referenceAppearances);
         return referenceAppearances;
@@ -726,7 +726,7 @@ function renderDebateCard(debate) {
       </div>
       <div class="card-actions">
         <a class="button primary" href="${escapeHtml(debatePath(debate))}">Open Debate Assessment</a>
-        <a class="button secondary" href="${escapeHtml(debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">YouTube Source</a>
+        <a class="button secondary" href="${escapeHtml(debate.podcast?.episodeUrl ?? debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">${debate.podcast ? "Original Podcast" : "YouTube Source"}</a>
       </div>
     </article>
   `;
@@ -2397,7 +2397,7 @@ function renderSearchResult(debate) {
       </div>
       <div class="card-actions">
         <a class="button primary" href="${escapeHtml(debatePath(debate))}">Open Debate Assessment</a>
-        <a class="button secondary" href="${escapeHtml(debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">YouTube Source</a>
+        <a class="button secondary" href="${escapeHtml(debate.podcast?.episodeUrl ?? debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">${debate.podcast ? "Original Podcast" : "YouTube Source"}</a>
       </div>
     </article>
   `;
@@ -2809,7 +2809,7 @@ function renderDebateObject(
           </div>
           ${renderMiniScore(debate.sides.pro.name, debate.score.pro, "teal")}
           ${renderMiniScore(debate.sides.con.name, debate.score.con, "coral")}
-          <a class="button secondary" href="${escapeHtml(debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">Open YouTube source</a>
+          <a class="button secondary" href="${escapeHtml(debate.podcast?.episodeUrl ?? debate.youtubeUrl)}" target="_blank" rel="noopener noreferrer">${debate.podcast ? "Original Podcast" : "Open YouTube source"}</a>
           ${preview ? "" : `<div class="scorecard-report">
             <a class="button secondary" href="${escapeHtml(correctionReportUrl(debate))}" aria-describedby="correction-question" data-document-navigation>Submit a transcript-based correction</a>
             <span class="correction-question" id="correction-question" role="tooltip">Did the assessors misunderstand the arguments as presented?</span>
@@ -2859,7 +2859,7 @@ function renderAssessmentGuide(debate) {
       <h3>${escapeHtml(side.speaker)}</h3>
       ${side.strongest ? `<p class="eyebrow">A highest-scoring contribution · ${side.strongest.argument.score}/100</p>
       <p>${escapeHtml(side.strongest.argument.words)}</p>
-      <a href="#${debateSectionAnchor(side.strongest.sectionIndex)}">Read the exchange and critique</a> · ${renderTimestampLink(side.strongest.argument.time, debate.youtubeUrl, `Watch ${side.speaker}'s contribution at ${side.strongest.argument.time}`)}` : ""}
+      <a href="#${debateSectionAnchor(side.strongest.sectionIndex)}">Read the exchange and critique</a> · ${renderTimestampLink(side.strongest.argument.time, debate, `Watch ${side.speaker}'s contribution at ${side.strongest.argument.time}`)}` : ""}
       ${side.strength ? `<p><strong>${side.strengthIsMove ? "Why this contribution scored well." : "A strength in the overall assessment."}</strong> ${escapeHtml(readerCritiqueText(side.strength))}</p>` : ""}
       ${side.limitation ? `<p><strong>A key limitation in the overall assessment.</strong> ${escapeHtml(readerCritiqueText(side.limitation))}</p>` : ""}
     </article>`).join("")}</div>
@@ -3101,7 +3101,7 @@ function renderSection(section, debate, index = 0, preview = false) {
     <section class="debate-section" id="${debateSectionAnchor(index)}">
       <div class="section-title-row">
         <div>
-          <p class="eyebrow">${renderTimestampLink(section.timebox, debate.youtubeUrl, `Open YouTube source at ${section.timebox}`)}</p>
+          <p class="eyebrow">${renderTimestampLink(section.timebox, debate, `Open YouTube source at ${section.timebox}`)}</p>
           <h2>${escapeHtml(section.title)}</h2>
         </div>
         <div class="section-score-pair">
@@ -3140,7 +3140,7 @@ function renderArgument(argument, tone, debate, section, sideKey, preview = fals
   return `
     <article class="argument ${tone} side-${sideKey}">
       <div class="argument-meta">
-        <span>${renderTimestampLink(argument.time, debate.youtubeUrl, `Open YouTube source at ${argument.time}`)}</span>
+        <span>${renderTimestampLink(argument.time, debate, `Open YouTube source at ${argument.time}`)}</span>
         <span>${escapeHtml(readerArgumentRole(argument.role))}</span>
         <strong class="${scoreTone(argument.score)}">${argument.score}</strong>
       </div>
@@ -3156,8 +3156,12 @@ function renderArgument(argument, tone, debate, section, sideKey, preview = fals
   `;
 }
 
-function renderTimestampLink(label, youtubeUrl, ariaLabel) {
-  const href = timestampedYouTubeUrl(youtubeUrl, label);
+function renderTimestampLink(label, debate, ariaLabel) {
+  const seconds = timestampToSeconds(timestampStart(label));
+  const href = debate.podcast
+    ? (seconds === null ? debate.podcast.episodeUrl : debate.podcast.audioUrl + "#t=" + seconds)
+    : timestampedYouTubeUrl(debate.youtubeUrl, label);
+  if (debate.podcast) ariaLabel = "Listen to the original podcast at " + label;
 
   return `
     <a class="timestamp-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(ariaLabel)}">
@@ -3504,7 +3508,7 @@ function renderReferenceAppearance(appearance) {
     <article class="reference-context-card" id="${escapeHtml(occurrenceId)}">
       <div class="card-topline">
         <a class="reference-debate-link" href="${escapeHtml(debateHref)}">${escapeHtml(debateNumberLabel(appearance.debate))} · ${escapeHtml(appearance.debate.label)}</a>
-        <span>${renderTimestampLink(appearance.argument.time, appearance.debate.youtubeUrl, `Open YouTube source at ${appearance.argument.time}`)}</span>
+        <span>${renderTimestampLink(appearance.argument.time, appearance.debate, `Open YouTube source at ${appearance.argument.time}`)}</span>
       </div>
       <h3>${escapeHtml(appearance.section.title)}</h3>
       <p class="reference-speaker">${escapeHtml(appearance.side.name)} · <span class="reference-interlocutor">${escapeHtml(appearance.argument.speaker || appearance.side.speaker)}</span> · ${escapeHtml(readerArgumentRole(appearance.argument.role))}</p>
@@ -3606,29 +3610,29 @@ async function route({ focusMain = false } = {}) {
 
   if (backendMatch && !chartSnapshot) {
     chartsPromise ||= Promise.all([
-      import("./data/charts.js?v=0925b153ff14285b"),
-      import("./data/chart-snapshot.js?v=0925b153ff14285b")
+      import("./data/charts.js?v=ffd605b436995785"),
+      import("./data/chart-snapshot.js?v=ffd605b436995785")
     ]).then(([module, data]) => { chartsModule = module; chartSnapshot = data.chartSnapshot; })
       .catch((error) => { chartsPromise = undefined; throw error; });
     loaders.push(chartsPromise);
   }
 
   if (correctionsMatch && !renderDebateRecommendation) {
-    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=0925b153ff14285b")
+    debateRecommendationPromise ||= import("./data/debate-recommendation.js?v=ffd605b436995785")
       .then((module) => { renderDebateRecommendation = module.renderDebateRecommendation; })
       .catch((error) => { debateRecommendationPromise = undefined; throw error; });
     loaders.push(debateRecommendationPromise);
   }
 
   if (interlocutorMatch && !biographies) {
-    biographiesPromise ||= import("./data/interlocutor-bios.js?v=0925b153ff14285b")
+    biographiesPromise ||= import("./data/interlocutor-bios.js?v=ffd605b436995785")
       .then((module) => { biographies = module; })
       .catch((error) => { biographiesPromise = undefined; throw error; });
     loaders.push(biographiesPromise);
   }
 
   if (insightsMatch && window.location.pathname.includes("/data-and-methods") && !insightsMethodsContent) {
-    insightsMethodsPromise ||= import("./data/insights-methods.js?v=0925b153ff14285b")
+    insightsMethodsPromise ||= import("./data/insights-methods.js?v=ffd605b436995785")
       .then((module) => { insightsMethodsContent = module.renderInsightsMethodsContent; })
       .catch((error) => { insightsMethodsPromise = undefined; throw error; });
     loaders.push(insightsMethodsPromise);
@@ -3636,7 +3640,7 @@ async function route({ focusMain = false } = {}) {
 
 
   if (insightsMatch && !insightsContent) {
-    insightsPromise ||= import("./data/insights.js?v=0925b153ff14285b")
+    insightsPromise ||= import("./data/insights.js?v=ffd605b436995785")
       .then((module) => { insightsContent = module.renderInsightsContent; initializeWeightExplorer = module.initializeWeightExplorer; })
       .catch((error) => { insightsPromise = undefined; throw error; });
     loaders.push(insightsPromise);
