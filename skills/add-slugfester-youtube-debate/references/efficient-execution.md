@@ -72,6 +72,15 @@ Apply these steps to new two-person runs. Preserve already frozen plans. Set `SK
 * Group all identified issues from a complete review into one precise response to that same isolated worker where possible. Preserve rejected bytes, recheck the full candidate and review any remaining problems under the original limits. Never share peer feedback, negotiate judgments or authorize extra submissions.
 * Before freezing publication inputs, check the proposed note with the repository's `hasInternalDebateMetadata(note, 'sourceNote')` from `scripts/lib/publication-source-language.mjs`. Use plain, accurate wording for source limitations and preserve the exact required scope disclosure. Resolve any conflict before writing. Keep the production validator intact.
 
+### Catch costly draft errors early
+
+Before freezing a new two-person inventory or writing plan, use the focused warnings in the [draft checker](../scripts/draft-review.mjs). Pass the assembled inventory for that stage and `cautions` as the optional third argument `{inventory, cautions}`, alongside any other required inputs. Cautions are zero-based inclusive event pairs from the role's existing, verified source restrictions. Include narrow ranges where a concrete detail, qualification or speaker is unsafe. Keep quotation-only restrictions distinct. Never supply guessed words, extra evidence, reviewer opinions or a suggested selection. Check the cited bounds before pinning. If that input is unavailable use the existing manual trace. Preserve every normal validation and review.
+
+Before freezing the new contract, use the controller command `node "$SKILL_DIR/scripts/draft-brief.mjs" inventory` or `node "$SKILL_DIR/scripts/draft-brief.mjs" publication`. Review its output against the current contract and include that role’s [draft guidance](../scripts/draft-brief.mjs) once. Replace duplicate reminders. Keep the full source and all original instructions. Never change a frozen contract. These checks belong to the current unsaved attempt.
+
+- In the complete pinned check, inspect `sourceLimits`, `importanceEcho`, `replyOrder` and `compressedWording` first, then all other hints and unflagged material. Correct substantive problems before the first hold. Keep justified wording and links. Mention material exceptions in the ordinary handoff. No warning determines a judgment.
+- Retain the checked object in that same worker’s private memory until release. On a permitted return, change the named fields and affected dependencies there. Preserve unrelated text. Recheck the complete candidate, serialize once, and use those exact checked bytes for the next hold. Keep the complete independent controller review of every version and all preservation and attempt rules. A lost in-memory draft requires normal recovery.
+
 ## Detect concurrent publication early
 
 Run this from the isolated checkout as soon as the score locks, before integrating any shared catalogue files. It can run during independent work on writing. Refresh again before page generation if time has passed. Keep the normal pre-push fetch.

@@ -52,6 +52,8 @@ Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, 
 
 ## Efficient execution and completion
 
+Use the [early draft checks](references/efficient-execution.md#catch-costly-draft-errors-early) for new two-person plans. Carry verified source limits forward by event and move. Keep each worker's candidate in its own memory through review. Never change an existing plan or shorten a source, reading, correction or release check to meet a timing target.
+
 Follow the [parallel schedule](references/efficient-execution.md#run-independent-work-together) from intake through deployment. Prepare draft warnings before freezing each new inventory, primary and writing checker. Give each reviewer only their own reading ranges and release them individually after authentication. Check for upstream changes before editing the shared catalogue and generating pages. Keep those checks outside blind contexts. Report the locked result and verified publication as separate milestones. Aim for an hour without cutting evidence, review, or release checks.
 
 Use lossless role packets: each shared evidence block is present once and fully read, with reversible references where duplicated. Keep executable checker source hash-pinned as tool input; reviewers need its result and contract, not repeated implementation reads. Never compact by summarizing away source evidence or exposing peer judgments.
