@@ -67,7 +67,7 @@ for (const [type, definitions] of Object.entries(referenceDefinitions)) {
     assert.equal(page.mainEntity["@id"], term["@id"]);
     assert.equal(term.mainEntityOfPage["@id"], page["@id"]);
     const html = read(`reference/${type}/${slug}/index.html`);
-    assert.ok(html.includes("Examples from published debates") && html.includes("Watch the original source"), `Missing reference evidence: ${slug}`);
+    assert.ok(html.includes("Examples from published debates") && (html.includes("Watch the original source") || html.includes("Listen to the original podcast")), `Missing reference evidence: ${slug}`);
   }
 }
 const original = { content: "A useful summary", seo: { lastmod: "2026-01-01", jsonLd: [{ dateModified: "2026-01-01" }] }, asset: "/src/app.js?v=1111111111111111" };

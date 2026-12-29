@@ -1,3 +1,4 @@
+import { sourceId } from './lib/debate-source.mjs';
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { publishedDebates } from "../src/data/debates.js";
@@ -13,7 +14,7 @@ for (const record of registry.debates.filter((record) => record.readerScopeDiscl
   const identityMatches = disclosure.debateId === debate.id || (
     disclosure.debateId === undefined && disclosure.debateNumber === debate.number &&
     disclosure.videoId === record.videoId &&
-    disclosure.videoId === new URL(debate.youtubeUrl).searchParams.get("v")
+    disclosure.videoId === sourceId(debate)
   );
   assert(identityMatches, `${debate.id}: reader disclosure identity must match the registered debate`);
   assert.equal(disclosure.debateNumber, debate.number);

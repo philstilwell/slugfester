@@ -1,3 +1,4 @@
+import { sourceId } from './lib/debate-source.mjs';
 import { evidenceArticlePath } from "../src/data/evidence-article.js";
 import { existsSync, readFileSync } from "node:fs";
 import "./validate-reader-features.mjs";
@@ -293,7 +294,9 @@ interlocutorAvatars.forEach((person) => {
 debates.forEach((debate) => {
   const detail = join(root, "src", "data", "debate-details", `${debate.id}.js`);
   if (!existsSync(detail)) fail(`Missing split detail data for Debate ${debate.number}: ${debate.id}`);
-  if (!/^https:\/\/(www\.)?youtube\.com\/watch\?v=/.test(debate.youtubeUrl)) {
+  if (Object.hasOwn(debate, "podcast")) {
+    sourceId(debate);
+  } else if (!/^https:\/\/(www\.)?youtube\.com\/watch\?v=/.test(debate.youtubeUrl)) {
     fail(`Debate ${debate.number} has an unexpected YouTube URL: ${debate.youtubeUrl}`);
   }
 });

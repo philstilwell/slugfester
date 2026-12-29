@@ -1,19 +1,29 @@
 ---
 name: add-slugfester-youtube-debate
-description: Assess and publish one new YouTube debate to SLUGFESTER using locked evidence, isolated judgments, adjudication, deterministic scores, and checked publication. Resume unfinished additions; treat published duplicates as a no-op. Not for rescoring or panels.
+description: Assess and publish one new YouTube debate or Premier Plus podcast episode to SLUGFESTER using locked evidence, isolated judgments, adjudication, deterministic scores, and checked publication. Resume unfinished additions; treat published duplicates as a no-op. Not for rescoring or panels.
 ---
 
-# Add a SLUGFESTER YouTube debate
+# Add a SLUGFESTER debate from YouTube or Premier Plus
 
 Complete one audited addition through verified live publication. Use the repository's current controls and the run's frozen settings. Use the maintained `scripts/standalone-workflow.mjs` runner; do not reconstruct temporary controllers from a previous debate.
 
 The website is hosted by Cloudflare Pages; GitHub remains the source and review system. When entering release, read the target repository's `docs/hosting/cloudflare-pages-publication.md`. Keep these hosting instructions out of the blind assessment packets.
 
+## Reviewer model for new debates
+
+Use **6 Sol** (`gpt-6-sol`) at **medium** reasoning effort through the user's ChatGPT subscription, with API credentials removed. This is the standing choice for each new two-person addition, including the inventory, both independent judgments, dispute resolution, writing, both rhetorical reviews and their adjudication. Use it for the separate availability check as well. Keep teams on their separate procedure.
+
+For a new two-person entry, set `reviewerProfile` to `sol-6-medium` in the standalone registry and check the resulting `modelSettings` in the manifest. Before freezing a new plan, match the authorization, manifest, contracts, checks and public credit to these settings. Verify each fresh local worker’s actual model and effort against the plan and authenticate its reading. If the required model is unavailable or a check disagrees, pause and report the specific problem. Never silently substitute a worker or label. The public byline names `6 Sol`. Older examples of `5.6 Sol` in shared reassessment references apply to the earlier assessments. Keep all existing frozen settings, credits, evidence and attempt limits on resumption.
+
+## Premier Plus
+
+For a link to a Premier Plus podcast episode, follow [Premier podcasts](references/premier-podcasts.md) alongside the standard assessment and publication requirements. Use the official episode and audio links in place of YouTube and its captions. The returned source key replaces the video ID in all commands and cache paths.
+
 ## Start or resume
 
 Read applicable `AGENTS.md`, the installed `reassess-slugfester-debates` skill, and [the runner guide](references/single-debate-runbook.md). Read phase references only when entering that phase; do not load the entire workflow into every reviewer. For new publication contracts and prose, read the repository’s `docs/assessment-writing-guide.md`; freeze it with the writing packet and follow its clearer labels without changing scoring or source restrictions.
 
-1. Run `node scripts/standalone-release.mjs intake --url URL` to canonicalize the video ID and check the catalogue and standalone registry. A published duplicate is a successful no-op. Resume an unfinished run with its existing branch, hashes, costs, exclusions, and consumed attempts; never restart assessment to repair publication.
+1. Run `node scripts/standalone-release.mjs intake --url URL` to canonicalize the source key and check the catalogue and standalone registry. A published duplicate is a successful no-op. Resume an unfinished run with its existing branch, hashes, costs, exclusions, and consumed attempts; never restart assessment to repair publication.
 2. For a new run, create a clean isolated checkout and topic branch based on fetched `origin/main`, and record that starting revision. Preserve unrelated work; do not reset the user's checkout or require moving its local `main`. For a resumed run, authenticate the existing checkout and inspect upstream changes without resetting it.
 3. Follow [efficient execution](references/efficient-execution.md): establish local prerequisites and baseline compatibility before paid work or frozen worker plans. Record the selected workflow and existing approvals once. The local readiness check does not prove model availability; honor any user-specified model condition separately.
 4. Read current production workflow, rubric, publication contract, score policy, schemas, relevant validators, package commands, registry, and newest accepted standalone record. Freeze exact model, effort, source/control hashes, allowed outputs, cost estimate, and attempt limits before assessment.

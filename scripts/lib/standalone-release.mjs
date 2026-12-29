@@ -1,3 +1,4 @@
+import {premierEpisode,sourceId} from './debate-source.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -34,17 +35,18 @@ export function videoId(input) {
 }
 
 export function intake(input, catalogue, registry) {
-  const id = videoId(input);
+  const episode = premierEpisode(input);
+  const id = episode?.videoId ?? videoId(input);
   const entries = registry.debates.filter(row => row.videoId === id);
   assert(entries.length <= 1, 'Duplicate registry identities require inspection');
-  const matches = catalogue.filter(row => [row.youtubeUrl, row.transcriptSourceUrl].filter(Boolean).some(url => {
+  const matches = catalogue.filter(row => row.podcast ? sourceId(row) === id : [row.youtubeUrl, row.transcriptSourceUrl].filter(Boolean).some(url => {
     try { return videoId(url) === id; } catch { return false; }
   }));
   const entry = entries[0];
   // An integrated candidate is not proof of publication while its run is active.
   const status = entry && entry.status !== 'published-and-frozen' ? 'resume-existing-run'
     : matches.length ? 'published-no-op' : entry ? 'registry-catalogue-conflict' : 'new-source-review-needed';
-  return {status, videoId:id, canonicalUrl:`https://www.youtube.com/watch?v=${id}`,
+  return {status, ...(episode ?? {videoId:id, canonicalUrl:`https://www.youtube.com/watch?v=${id}`}),
     debates:matches.map(row => ({number:row.number, id:row.id})),
     ...(entry ? {run:{debateNumber:entry.debateNumber, root:entry.root, status:entry.status,
       workflowProfile:entry.workflowProfile ?? 'standalone-dyadic'}} : {}),

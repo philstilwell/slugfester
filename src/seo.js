@@ -1,5 +1,5 @@
-import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=0925b153ff14285b";
-import { topicCategoryDefinitions } from "./data/topics.js?v=0925b153ff14285b";
+import { evidenceArticlePath, evidenceArticleTitle, evidenceArticleDescription } from "./data/evidence-article.js?v=ffd605b436995785";
+import { topicCategoryDefinitions } from "./data/topics.js?v=ffd605b436995785";
 
 export const SITE_URL = "https://slugfester.com";
 export const SITE_NAME = "Slugfester";
@@ -516,7 +516,7 @@ export function debateSeo(debate, participantsBySide = {}) {
       href: interlocutorPath(person),
       label: `${person.name} debate profile`
     })),
-    { href: debate.youtubeUrl, label: "Original YouTube debate" },
+    debate.podcast ? { href: debate.podcast.episodeUrl, label: "Original podcast" } : { href: debate.youtubeUrl, label: "Original YouTube debate" },
     ...(debate.additionalSources || []).map((source) => ({ href: source.url, label: source.label }))
   ];
 
@@ -573,7 +573,7 @@ export function debateSeo(debate, participantsBySide = {}) {
           "debate scorecard",
           "argument analysis"
         ],
-        citation: debate.youtubeUrl
+        citation: debate.podcast?.episodeUrl ?? debate.youtubeUrl
       },
       breadcrumbJsonLd([
         { name: SITE_NAME, path: "/" },

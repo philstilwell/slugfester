@@ -1,3 +1,4 @@
+import { sourceId } from './lib/debate-source.mjs';
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -46,7 +47,7 @@ for (const debate of debates) {
   assert.deepEqual(related, relatedDebates(debate, [...debates].reverse(), people));
   for (const item of related) {
     assert(ids.has(item.debate.id) && item.debate.id !== debate.id);
-    assert.notEqual(new URL(item.debate.youtubeUrl).searchParams.get("v"), new URL(debate.youtubeUrl).searchParams.get("v"));
+    assert.notEqual(sourceId(item.debate), sourceId(debate));
     const shared = people(item.debate).filter((person) => people(debate).some((other) => other.name === person.name));
     if (item.label === "A different matchup") assert(shared.length && item.reason.includes(shared[0].name));
     else assert.equal(item.debate.topicCategory, debate.topicCategory);

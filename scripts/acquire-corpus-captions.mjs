@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { sourceId } from './lib/debate-source.mjs';
 
 import { spawn } from "node:child_process";
 import { access, mkdir, readFile, writeFile } from "node:fs/promises";
@@ -58,8 +59,8 @@ function acquire(debate) {
 const tasks = publishedDebates.map((debate) => ({
   debateId: debate.id,
   debateNumber: debate.number,
-  youtubeUrl: debate.youtubeUrl,
-  videoId: videoIdFrom(debate.youtubeUrl)
+  ...(debate.podcast ? { podcast: debate.podcast } : { youtubeUrl: debate.youtubeUrl }),
+  videoId: debate.podcast ? sourceId(debate) : videoIdFrom(debate.youtubeUrl)
 }));
 const acquisitionResults = new Map();
 let cursor = 0;
@@ -81,7 +82,9 @@ async function worker() {
       acquisitionResults.set(task.debateId, { ok: true, status: "cached" });
       continue;
     }
-    const result = await acquire(task);
+    const result = task.podcast
+      ? { ok: false, error: "Restore the verified podcast transcript from the private source archive" }
+      : await acquire(task);
     acquisitionResults.set(task.debateId, {
       ...result,
       status: result.ok ? "acquired" : "unavailable"

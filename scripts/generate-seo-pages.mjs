@@ -1,3 +1,4 @@
+import { sourceId } from './lib/debate-source.mjs';
 import { evidenceArticlePath, renderEvidenceArticle } from "../src/data/evidence-article.js";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
@@ -86,7 +87,7 @@ for (const entry of standaloneRegistry.debates) {
   const scopeIdentityMatches = scope.debateId === debate.id || (
     scope.debateId === undefined && scope.debateNumber === debate.number &&
     scope.videoId === entry.videoId &&
-    scope.videoId === new URL(debate.youtubeUrl).searchParams.get("v")
+    scope.videoId === sourceId(debate)
   );
   if (!scopeIdentityMatches || typeof scope.requiredReaderDisclosure !== "string" ||
       !scope.requiredReaderDisclosure.trim() || !debate.sourceNote.includes(scope.requiredReaderDisclosure)) {
@@ -428,7 +429,7 @@ function debateSummary(debate) {
     label: debate.label,
     date: debate.date,
     duration: debate.duration,
-    youtubeUrl: debate.youtubeUrl,
+    ...(debate.podcast ? { podcast: debate.podcast } : { youtubeUrl: debate.youtubeUrl }),
     motion: debate.motion,
     summary: debate.summary,
     topicCategory: debate.topicCategory,
@@ -568,7 +569,7 @@ function referenceAppearance(debate, section, sideKey, argument, tag) {
       title: debate.title,
       year: debate.year,
       label: debate.label,
-      youtubeUrl: debate.youtubeUrl,
+      ...(debate.podcast ? { podcast: debate.podcast } : { youtubeUrl: debate.youtubeUrl }),
       sides: debate.sides
     },
     section: { title: section.title },

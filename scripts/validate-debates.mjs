@@ -1,3 +1,4 @@
+import { sourceId } from './lib/debate-source.mjs';
 import { hasStructuredCritique } from "../src/data/critique-format.js";
 import { hasInternalDebateMetadata } from "./lib/publication-source-language.mjs";
 import { topicCategoryIds } from "../src/data/topics.js";
@@ -1709,7 +1710,7 @@ export function validateStandaloneLedgerAdapterRoute({
     !record ||
     record.status !== "published-and-frozen" ||
     record.debateId !== debate.id ||
-    record.videoId !== new URL(debate.youtubeUrl).searchParams.get("v") ||
+    record.videoId !== sourceId(debate) ||
     record.productionLedger?.path !==
       `docs/assessment-ledgers/${debate.id}.json` ||
     record.productionLedger?.sha256 !== sha256(ledgerText)
@@ -2150,7 +2151,7 @@ function validateReassessmentLedger(debate, path) {
     try {
       const registry = JSON.parse(readFileSync(new URL(`../${STANDALONE_ROOT}/registry.json`, import.meta.url), "utf8"));
       const record = registry.debates.find(item => item.debateNumber === debate.number);
-      if (record?.validationProfile !== "team-approximation-v1" || record.status !== "published-and-frozen" || record.debateId !== debate.id || record.videoId !== new URL(debate.youtubeUrl).searchParams.get("v") || record.productionLedger?.path !== `docs/assessment-ledgers/${debate.id}.json` || record.productionLedger?.sha256 !== sha256(ledgerText)) {
+      if (record?.validationProfile !== "team-approximation-v1" || record.status !== "published-and-frozen" || record.debateId !== debate.id || record.videoId !== sourceId(debate) || record.productionLedger?.path !== `docs/assessment-ledgers/${debate.id}.json` || record.productionLedger?.sha256 !== sha256(ledgerText)) {
         throw new Error("Team ledger does not match its frozen standalone registry route");
       }
       const isTeamV2 = record.workflowProfile === "standalone-team-v2";
@@ -2570,7 +2571,10 @@ function validateDebate(debate, index) {
     patternMessage: "must use YYYY-MM-DD"
   });
   requireString(debate, "duration", path);
-  requireString(debate, "youtubeUrl", path, {
+  if (Object.hasOwn(debate, "podcast")) {
+    try { sourceId(debate); }
+    catch (error) { addError([...path, "podcast"], error.message); }
+  } else requireString(debate, "youtubeUrl", path, {
     pattern: youtubePattern,
     patternMessage: "must be a YouTube watch URL"
   });
