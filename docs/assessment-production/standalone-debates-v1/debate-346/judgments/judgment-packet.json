@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "1.0-standalone-score-blind-judgment-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-identical-evidence-packet",
+  "frozenAt": "2026-12-30T03:48:04.650Z",
+  "debateNumber": "346",
+  "debateId": "rauser-carrier-biblical-violence-2022",
+  "assessmentModel": "6 Sol",
+  "reasoningEffort": "medium",
+  "authentication": "ChatGPT subscription",
+  "motion": "Are biblical accounts of divinely commanded violence compatible with a perfectly moral God?",
+  "sides": {
+    "pro": {
+      "speaker": "Randal Rauser",
+      "position": "A good God can use violent accounts to teach without endorsing the commands they depict"
+    },
+    "con": {
+      "speaker": "Richard Carrier",
+      "position": "The violence these accounts praise makes perfectly good divine authorship unlikely"
+    }
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/inventory/inventory.json",
+      "sha256": "915fd8cb0fc5f4116157632cb01d612259ba52309525b1fb19e11f8dc985afb9",
+      "bytes": 195396
+    },
+    "events": {
+      "path": ".assessment-cache/captions/BJtWOaP3ENk/events.json",
+      "sha256": "e8553d5b24a267b9d0b2a45a6bb9c9f4c0448f6d79aef6cd550ea5190154fe26",
+      "bytes": 306179
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/BJtWOaP3ENk/transcript.txt",
+      "sha256": "1ea62500147c4d3817cf6d04f2a94a9f9fc3726b54e3a6ecb1b99c954cf7b449",
+      "bytes": 125356
+    },
+    "workflow": {
+      "path": "docs/assessment-production-workflow.md",
+      "sha256": "42ee2eb7084f21d37c50554c6003bb3b979b8f374fdd64c50d6cfaac78d6f2af",
+      "bytes": 7400
+    },
+    "rubric": {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+      "bytes": 6634
+    },
+    "validator": {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "sha256": "85378cf13d5bd96e9662a82ba07459ca6acc6eea48feb18f00ecf3e60dc8d319",
+      "bytes": 51418
+    }
+  },
+  "isolationBoundary": {
+    "legacyAssessmentsUnavailable": true,
+    "calculatedTotalsUnavailable": true,
+    "winnerLabelsUnavailable": true,
+    "otherJudgmentUnavailable": true,
+    "publicationProseUnavailable": true,
+    "otherDebatesUnavailable": true,
+    "aggregateRankingsUnavailable": true,
+    "priorScoresUnavailable": true,
+    "aiExtensionsUnavailable": true
+  },
+  "instructions": {
+    "reviewCompleteLockedInventory": true,
+    "judgeEveryMoveExactlyOnce": true,
+    "preserveInventoryStructure": true,
+    "doNotAddDropMergeOrSplitMoves": true,
+    "doNotChangeSourceSpansSpeakersSectionsWeightsImportanceOrBurdenLinks": true,
+    "scoreTranscriptPerformanceNotWorldviewTruth": true,
+    "supplyRatingsAndRationalesOnly": true,
+    "calculatedMoveSectionAndOverallScoresForbidden": true,
+    "winnerForbidden": true,
+    "publicationProseForbidden": true
+  },
+  "dimensionKeys": [
+    "logicalCoherence",
+    "evidenceWarrant",
+    "responsiveness",
+    "relevanceBurden",
+    "precisionClarity",
+    "calibrationCharity"
+  ],
+  "ratingControls": {
+    "minimum": 0,
+    "maximum": 100,
+    "integerOnly": true,
+    "rationaleMinimumCharacters": 40,
+    "bands": {
+      "95-100": "Exceptional and unusually complete",
+      "85-94": "Very strong",
+      "75-84": "Strong or competent",
+      "65-74": "Mixed",
+      "50-64": "Weak",
+      "25-49": "Very weak",
+      "0-24": "Non-performance"
+    }
+  },
+  "burdenAdjustmentControls": {
+    "minimum": -5,
+    "maximum": 5,
+    "integerOnly": true,
+    "nonzeroRequiresDistinctDebateWideConsequence": true,
+    "nonzeroRequiresBurdenCompletionEffect": true,
+    "nonzeroRequiresNotAlreadyScored": true,
+    "duplicateCaptureForcesZero": true
+  },
+  "outputContract": {
+    "schemaVersion": "1.0-standalone-primary-judgment",
+    "protocolId": "assessment-production-standalone-debate-v1",
+    "status": "complete-and-schema-valid",
+    "reviewerRole": "isolated-score-blind-primary-judge",
+    "assessmentModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "inventorySha256": "915fd8cb0fc5f4116157632cb01d612259ba52309525b1fb19e11f8dc985afb9",
+    "judgmentFields": {
+      "moveId": "exact locked move ID in inventory order",
+      "assessmentConfidence": "high, medium, or low",
+      "dimensions": "exactly the six named dimension objects, each with integer value and rationale"
+    },
+    "burdenCompletionAdjustmentFields": {
+      "value": "integer -5 through 5",
+      "rationale": "source-grounded explanation",
+      "eligibility": [
+        "distinctDebateWideConsequence",
+        "affectsBurdenCompletion",
+        "notAlreadyScored",
+        "affectedBurdenIds",
+        "completionCriterion",
+        "relatedMoveIds",
+        "distinctConsequence",
+        "alreadyCapturedBy",
+        "counterfactual"
+      ]
+    },
+    "requiredAuditBooleans": [
+      "completeLockedInventoryReviewed",
+      "allMovesJudgedOnce",
+      "ratingsOnlyNoCalculatedScores",
+      "publicationBlind",
+      "scoreBlind"
+    ]
+  }
+}
