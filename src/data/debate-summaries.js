@@ -16660,5 +16660,55 @@ export const debateSummaries = [
         "title": "Transformed body and appearances"
       }
     ]
+  },
+  {
+    "id": "rauser-carrier-biblical-violence-2022",
+    "number": "346",
+    "title": "Randal Rauser vs Richard Carrier — A Good & Violent God",
+    "year": 2022,
+    "label": "Divine commands and biblical violence",
+    "date": "2026-12-29",
+    "duration": "1 hr 17 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=BJtWOaP3ENk",
+    "motion": "Are biblical accounts of divinely commanded violence compatible with a perfectly moral God?",
+    "summary": "Rauser argues that a good God can use violent biblical accounts without endorsing their commands. Carrier challenges the accounts' moral teaching and divine sponsorship. Their arguments tie at 80.",
+    "topicCategory": "divine-nature-attributes",
+    "sides": {
+      "pro": {
+        "name": "A good God can use violent accounts to teach without endorsing the commands they depict",
+        "speaker": "Randal Rauser",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The violence these accounts praise makes perfectly good divine authorship unlikely",
+        "speaker": "Richard Carrier",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 80,
+      "con": 80,
+      "winner": "tie"
+    },
+    "sections": [
+      {
+        "title": "Civil penalties and moral authority"
+      },
+      {
+        "title": "Conquest, disaster, and historical reading"
+      },
+      {
+        "title": "Accommodation and interpretation"
+      },
+      {
+        "title": "Divine authorship and the Bible's purpose"
+      },
+      {
+        "title": "Evidence and starting frameworks"
+      },
+      {
+        "title": "Moral formation and practical consequences"
+      }
+    ]
   }
 ];

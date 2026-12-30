@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-6-sol",
+    "recordedDisplayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 0,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Caption-only review on subscription. No paid calls or retries."
+  },
+  "authorizedAt": "2026-12-30T03:27:47.819480+00:00",
+  "userAuthorization": "Go ahead with the caption-only assessment and publication. Disclose the limitation and exclude any ambiguous passages.",
+  "repositoryBaseline": {
+    "head": "78861087086248831f1cc3e8aea78db276a79785",
+    "originMain": "78861087086248831f1cc3e8aea78db276a79785",
+    "initialHead": "78861087086248831f1cc3e8aea78db276a79785",
+    "branch": "codex/debate-BJtWOaP3ENk",
+    "workingCopyRoot": "/private/tmp/slugfester-BJtWOaP3ENk.ONL0X26F",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate checkout at verified main. Original project untouched."
+  },
+  "identity": {
+    "debateNumber": "346",
+    "debateId": "rauser-carrier-biblical-violence-2022",
+    "videoId": "BJtWOaP3ENk",
+    "title": "Randal Rauser vs Richard Carrier — A Good & Violent God (2022)",
+    "label": "Divine commands and biblical violence",
+    "motion": "Are biblical accounts of divinely commanded violence compatible with a perfectly moral God?",
+    "pro": {
+      "speaker": "Randal Rauser",
+      "position": "A good God can use violent accounts to teach without endorsing the commands they depict"
+    },
+    "con": {
+      "speaker": "Richard Carrier",
+      "position": "The violence these accounts praise makes perfectly good divine authorship unlikely"
+    },
+    "eventYear": 2022,
+    "yearBasis": "Atheist Edge published this video on September 4, 2022. The discussion of the next US presidential election is consistent with that year. Recording day unknown.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=BJtWOaP3ENk",
+    "sourceTitle": "A Good & Violent God ｜Dr Richard Carrier v Dr Randal Rauser ⇔ OPEN to the PUBLIC",
+    "topicCategory": "divine-nature-attributes",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "BJtWOaP3ENk",
+      "contextOnlyParticipants": [
+        "Kazz",
+        "Jim Hall",
+        "Audience members"
+      ],
+      "assessedWindow": {
+        "startMs": 357880,
+        "endMs": 5619080,
+        "durationMs": 5261200
+      },
+      "requiredReaderDisclosure": "We assess only Randal Rauser and Richard Carrier, including their replies to questions. Host Kazz, Jim Hall and audience members provide context only. We used YouTube’s automatic English captions without audio verification. We excluded passages with unclear wording or speakers and any conclusions that depended on them. Neither speaker gains or loses credit for those gaps.",
+      "scopeInterpretation": "Rauser defends the possibility of divine authorship while denying that God ordered the conquest. Carrier judges the depicted character and human authors, then challenges the likelihood and wisdom of divine sponsorship. He accepts internal consistency while disputing grounds for belief. Neither must settle the existence of God."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-346",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/rauser-carrier-biblical-violence-2022.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/rauser-carrier-biblical-violence-2022.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}

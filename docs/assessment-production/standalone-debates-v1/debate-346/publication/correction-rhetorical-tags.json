@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0-rhetorical-tag-application",
+  "status": "applied-once-and-frozen",
+  "debateNumber": "346",
+  "debateId": "rauser-carrier-biblical-violence-2022",
+  "originalPublicationPath": "docs/assessment-production/standalone-debates-v1/debate-346/publication/output.json",
+  "preservedPriorOutput": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-346/publication/rhetorical-tag-review-1/preserved-prior-output.json",
+    "sha256": "899fde08710dea36fe08d869345cdca72246e79098dc681d03735887df1fd152",
+    "bytes": 80752
+  },
+  "evidence": {
+    "after": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/publication/output.json",
+      "sha256": "90f5bab4118f0450d9c67743028f1cbc9eda1a8c99da7fedb60bd91b7a01fe40",
+      "bytes": 81454
+    },
+    "rhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "2efe65eab1b04749f90b70c509bbce3eb0423c3b8bad3c6d10303ca470fc78ff",
+      "bytes": 34182
+    },
+    "rhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "0191cda9faf7593f8420bc9ef7de7df225e2bcc89415707d6d16e29b8c76d209",
+      "bytes": 5765
+    }
+  },
+  "writableShards": [
+    {
+      "shard": 1,
+      "fields": [
+        {
+          "path": "candidate.sections.4.exchanges.0.pro.tags",
+          "moveId": "situated-inquiry",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Red herring",
+              "url": "https://logfall.com/fallacies/red-herring/",
+              "context": "Rauser answers a request for evidence favoring Christianity by explaining why inquiry begins with inherited commitments."
+            }
+          ]
+        },
+        {
+          "path": "candidate.sections.5.exchanges.0.con.tags",
+          "moveId": "better-moral-books",
+          "before": [],
+          "after": [
+            {
+              "type": "bias",
+              "label": "Scope neglect",
+              "url": "https://cogbias.site/biases/scope-neglect/",
+              "context": "Carrier moves from one clear moral story to replacing an entire biblical collection without weighing its wider range."
+            }
+          ]
+        }
+      ],
+      "writableFieldCount": 2,
+      "attempts": 1,
+      "retries": 0,
+      "method": "Deterministic exact metadata application from authenticated adjudication; no model rewrite."
+    }
+  ],
+  "audit": {
+    "judgmentChanges": 0,
+    "scoreChanges": 0,
+    "moveChanges": 0,
+    "critiqueChanges": 0,
+    "descriptionChanges": 0,
+    "tagChanges": 2,
+    "acceptedTagCount": 2,
+    "maximumWritableFieldsPerShard": 2
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "346",
+  "debateId": "rauser-carrier-biblical-violence-2022",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/inventory/inventory.json",
+      "sha256": "915fd8cb0fc5f4116157632cb01d612259ba52309525b1fb19e11f8dc985afb9",
+      "bytes": 195396
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/score-pass/output.json",
+      "sha256": "c8bde8fcadef9b6499474638734875aa72169b9c07dc5811b41c65276fc68e33",
+      "bytes": 22646
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/publication/skeleton.json",
+      "sha256": "8c1e165f25f0fc471a5beb42fc3b4d3d5841d962ca47d2e127af770f002ab803",
+      "bytes": 16234
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-346/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}
