@@ -1,0 +1,919 @@
+{
+  "version": 1,
+  "phase": "inventory",
+  "debateNumber": "348",
+  "debateId": "craig-qureshi-hurst-god-time-2026",
+  "videoId": "QSDxd9RpBQw",
+  "inputs": {
+    "helperSha256": "96a6bec02cf87e82f0de4bc523b13595010f3bbb29cb92780e0bd0fe17072e9b",
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/manifest.json",
+      "sha256": "5f98b92daa0ae340aeb4ba1e95def067d18b344d20573f2c2ae8574fc05e2d0e",
+      "bytes": 11510
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/authorization.json",
+      "sha256": "19e2de0ed8c161f24411d8d5b77eda35894c12acdec9b9aa166e020abd7cd358",
+      "bytes": 5593
+    },
+    "source": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/source/source-lock.json",
+      "sha256": "969f0d7b86985ad4dedc1b706cfbb7a5d1507f944990596a2bb95232e253063a",
+      "bytes": 64502
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-QSDxd9RpBQw/full-indexed-transcript.txt",
+      "bytes": 136116,
+      "sha256": "789054b7c0089d18b0c5082989cb66f3e49877dcb0ea27c1a28bbbf57276e7d8"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/source/assessment-source-notes.md",
+      "bytes": 8205,
+      "sha256": "da5b2cb721b23c36eee73553bdff51ed1616bf92ac363fed98d50b9528476c4d"
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/inventory/inventory.json",
+      "sha256": "995700d4b719aab60ccfeec68ec4d3f53c4820559b727c54ce7d0a6f2a957e9d",
+      "bytes": 191743
+    }
+  },
+  "review": {
+    "coverageAndGaps": "Read 2942 caption events. Three gaps above three seconds are at preview transition and closing music. Every selected passage, question and antecedent covered. Two missed deliveries carry no credit. No open follow-up.",
+    "speakerAnchors": "Justin names both guests. Emily answers about the baby in her higher British voice. Bill answers on British secularism in an American male voice. Their later direct addresses and first-person corrections establish handoffs.",
+    "audioMethod": "Controller heard the original English recording against zero-based automatic captions. Checked the journal by recording digest, the entire assessed window and surrounding exchanges, following changes of speaker within captions. No paid transcription.",
+    "issues": [
+      {
+        "location": "0–604, 635–758, 2117–53 guests",
+        "finding": "First person during reciprocal summaries",
+        "basis": "Justin assigns roles and each speaker later responds personally.",
+        "instruction": "All host words are context",
+        "action": "excluded",
+        "affectedMoveIds": []
+      },
+      {
+        "location": "759–804, 1084–1155 Emily",
+        "finding": "Host suggests McTaggart settles illusion",
+        "basis": "Her explicit rejection and comparative evidential priority qualify her exposition.",
+        "instruction": "Emily explains regress, then at 1118 resists the host’s stronger conclusion.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "mctaggart-regress",
+          "anticipation-relief",
+          "experience-defeasible",
+          "indexed-description",
+          "cumulative-science"
+        ]
+      },
+      {
+        "location": "862–985 Craig and Emily",
+        "finding": "Attribution and clipped negation",
+        "basis": "His if-right reframing and clear fixed slice account carry the point, not reconstructions.",
+        "instruction": "Avoid clipped negation at 933.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "salvation-no-intrinsic-change",
+          "earlier-later-salvation",
+          "cross-tomb-regeneration",
+          "judgment-personhood",
+          "spatial-parts-analogy",
+          "whole-person-continuity"
+        ]
+      },
+      {
+        "location": "1137–43 Craig to Emily",
+        "finding": "Acknowledgments and interjection",
+        "basis": "Complete question and scientific qualification audible independently.",
+        "instruction": "Skip the isolated interjection at 1141.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "anticipation-relief",
+          "experience-defeasible"
+        ]
+      },
+      {
+        "location": "1216–1269 Craig and Emily",
+        "finding": "Open fist recognition failure and mixed foreknowledge question",
+        "basis": "Use the positive statement about contingents and clear Columbus example only.",
+        "instruction": "Do not rely on wording there.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "changing-divine-knowledge",
+          "libertarian-objection",
+          "timeless-knowing",
+          "modal-fatalism-answer"
+        ]
+      },
+      {
+        "location": "1270–1406 Emily, host and Craig",
+        "finding": "Libertarian setup, fixed plot and uncertain final phrase",
+        "basis": "Breakfast illustration is conditional, book precedes host, Craig gives necessity argument independently.",
+        "instruction": "Timeless book illustration is hers, fixed plot challenge is Justin’s at 1321–38.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "libertarian-objection",
+          "timeless-knowing",
+          "modal-fatalism-answer"
+        ]
+      },
+      {
+        "location": "1513–1655 Justin and guests",
+        "finding": "Orbital example and overlapping request to repeat",
+        "basis": "The physical argument and qualification stand outside the host example and interruption.",
+        "instruction": "Orbital illustration belongs to Justin.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "spacetime-dilation",
+          "minkowski-not-entailment",
+          "cumulative-science"
+        ]
+      },
+      {
+        "location": "1688–1717 Craig and Emily",
+        "finding": "Missing qualifier and shared wrong / No",
+        "basis": "Craig already says per frame, Emily’s parity clear before interruption. Stop before tail, start Craig at No.",
+        "instruction": "Bill after wrong in 1717 replies with relative objectivity",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "minkowski-not-entailment",
+          "cumulative-science",
+          "equal-frames",
+          "frame-objectivity",
+          "neolorentz-preference",
+          "microwave-background-frame"
+        ]
+      },
+      {
+        "location": "1813–1930 guests",
+        "finding": "Host recap, inaccurate clock negative across boundary",
+        "basis": "Body clock concession is complete through accurate. Later reiteration distinguishes experienced succession.",
+        "instruction": "Skip host asides 1820–24.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "gravity-aging",
+          "cosmic-parameter",
+          "experience-not-clock",
+          "biological-clock-reply"
+        ]
+      },
+      {
+        "location": "2005–2051 Emily and Craig",
+        "finding": "Acronym aside, uncertain paper credit",
+        "basis": "Use her own contrast of approximate and required symmetry and preserve open status.",
+        "instruction": "Omit uncertain scholar and attribution 2025–32.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "cosmic-imprecision",
+          "cosmic-clock-precision",
+          "microwave-background-frame"
+        ]
+      },
+      {
+        "location": "2070–2154 Craig and Justin",
+        "finding": "Ether transition, host stops response",
+        "basis": "Separate clock analogy from radiation, no cost for missing reply.",
+        "instruction": "Justin expressly leaves this without another response.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "cosmic-clock-precision",
+          "microwave-background-frame"
+        ]
+      },
+      {
+        "location": "2206–2242 Craig",
+        "finding": "Switch to second reason and mixed past-fact tail",
+        "basis": "Second reason starts at Secondly. Final singularity Craig’s and hypothetical.",
+        "instruction": "Skip Right at 2233 and mixed join 2241.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "sequential-creation",
+          "past-fact-persists",
+          "priority-objection"
+        ]
+      },
+      {
+        "location": "2274–2323 Craig and Emily",
+        "finding": "Countdown potentially taken as actual",
+        "basis": "Emily explicitly contrasts Craig’s stated view and possibility.",
+        "instruction": "Bill’s countdown is hypothetical and he calls it frivolous.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "priority-objection",
+          "mental-sequence",
+          "actual-creation-dependence",
+          "times-parsimony"
+        ]
+      },
+      {
+        "location": "2370–81 Emily",
+        "finding": "For Tuff and truncated universal phrase",
+        "basis": "Use observed variety and lack of a visible standard only. Do not complete the interrupted claim.",
+        "instruction": "Emily starts an inference at 2370, Bill interjects at 2378, Justin redirects.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "cosmic-clock-not-third-time",
+          "no-universal-standard"
+        ]
+      },
+      {
+        "location": "2439–2488 Emily",
+        "finding": "Host assumes absence of before and after",
+        "basis": "Emily corrects this herself, qualifies orthodoxy and loss of past sin.",
+        "instruction": "Stop at universe in 2468.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "earlier-later-salvation",
+          "cross-tomb-regeneration",
+          "judgment-personhood",
+          "scriptural-qualification",
+          "evil-indelible"
+        ]
+      },
+      {
+        "location": "2602–2659 guests",
+        "finding": "Foreign wording and overlapping jokes",
+        "basis": "Own less literal reading and persistent evil precede or follow noise.",
+        "instruction": "Skip French phrase and overlapping agreement 2613–16.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "scriptural-qualification",
+          "evil-indelible"
+        ]
+      },
+      {
+        "location": "2673–2735 guests",
+        "finding": "Shared Christ/Well join, law change and host overlap",
+        "basis": "Emily proposes possibility, Craig raises later stages and additional dimension. No use of clipped closing words.",
+        "instruction": "Skip overlap through 2735.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "whole-block-redemption",
+          "hypertime-cost",
+          "resurrection-bodies"
+        ]
+      },
+      {
+        "location": "2781–2860 guests and Justin",
+        "finding": "Uncertain fossil details and interrupted decay point",
+        "basis": "Ground bodily objection in dispersed atoms and scars. Stop on durability and infer no universal survival.",
+        "instruction": "Avoid precise ages, locations and species.",
+        "action": "narrowed",
+        "affectedMoveIds": [
+          "body-scars-challenge",
+          "bones-resurrection"
+        ]
+      }
+    ],
+    "moves": [
+      {
+        "moveId": "basic-becoming",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 605,
+        "endEvent": 625,
+        "startMs": 1287360,
+        "endMs": 1340240,
+        "respondsToIds": [],
+        "audioAndContext": "Answering how Emily did, Craig affirms the basic belief and then says flow is metaphorical. The exact coming and going clause states his own view.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "salvation-no-intrinsic-change",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 937,
+        "endEvent": 957,
+        "startMs": 2114160,
+        "endMs": 2175520,
+        "respondsToIds": [],
+        "audioAndContext": "After turning Justin’s if-wrong around and reporting her book, Craig concludes in his own voice that fixed slices make justification subjective. The span avoids the earlier clipped negation.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "zeno-experience",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1024,
+        "endEvent": 1056,
+        "startMs": 2318680,
+        "endMs": 2400600,
+        "respondsToIds": [],
+        "audioAndContext": "Craig owns the external motion and inner succession comparison with Zeno. This is his answer to Justin, before Emily explains the regress.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "mctaggart-regress",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1084,
+        "endEvent": 1102,
+        "startMs": 2447400,
+        "endMs": 2485880,
+        "respondsToIds": [
+          "zeno-experience"
+        ],
+        "audioAndContext": "Emily answers the request to spell out McTaggart after Craig weighs the premises. Her account of another series is a serious objection but she resists the host’s stronger conclusion.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "anticipation-relief",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1132,
+        "endEvent": 1139,
+        "startMs": 2539400,
+        "endMs": 2565200,
+        "respondsToIds": [],
+        "audioAndContext": "Craig directly addresses the mother on anticipation and relief, after the host turns toward physics. Mhm is not a premise. His question ends before Emily’s answer.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "experience-defeasible",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1142,
+        "endEvent": 1155,
+        "startMs": 2565560,
+        "endMs": 2593320,
+        "respondsToIds": [
+          "anticipation-relief"
+        ],
+        "audioAndContext": "Emily answers Craig’s childbirth question, acknowledges challenges, and expressly prioritizes scientific evidence as in her earlier explanation. Do not rely on the isolated No.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "indexed-description",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1161,
+        "endEvent": 1182,
+        "startMs": 2601120,
+        "endMs": 2656480,
+        "respondsToIds": [
+          "mctaggart-regress"
+        ],
+        "audioAndContext": "Invited back to the regress, Craig denies a single maximal description and supplies successive time indices. This targets Emily’s further-series problem.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "omniscience-question",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1184,
+        "endEvent": 1197,
+        "startMs": 2656480,
+        "endMs": 2687800,
+        "respondsToIds": [
+          "indexed-description"
+        ],
+        "audioAndContext": "Emily grants indexed accounts also suit the block, then asks Craig about divine description. Her question tests the scope of the preceding answer.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "changing-divine-knowledge",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1198,
+        "endEvent": 1215,
+        "startMs": 2685240,
+        "endMs": 2735240,
+        "respondsToIds": [
+          "omniscience-question"
+        ],
+        "audioAndContext": "Craig’s Columbus example answers Emily by distinguishing will, is and did. His subsequent denial of surprise qualifies what change means.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "libertarian-objection",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1270,
+        "endEvent": 1308,
+        "startMs": 2852320,
+        "endMs": 2937960,
+        "respondsToIds": [
+          "changing-divine-knowledge"
+        ],
+        "audioAndContext": "Emily explicitly explains the problem for viewers after Craig affirms contingent foreknowledge. Cereal and fruit illustrate alternatives, without personal commitment to libertarian freedom.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "timeless-knowing",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1311,
+        "endEvent": 1320,
+        "startMs": 2939880,
+        "endMs": 2962440,
+        "respondsToIds": [
+          "changing-divine-knowledge"
+        ],
+        "audioAndContext": "Emily answers Justin’s B-theory question. She contrasts timeless knowledge of what is done with prior knowledge. Justin’s subsequent fixed plot is separate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "modal-fatalism-answer",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1355,
+        "endEvent": 1394,
+        "startMs": 3026640,
+        "endMs": 3128680,
+        "respondsToIds": [
+          "libertarian-objection"
+        ],
+        "audioAndContext": "Craig responds to the freedom problem Emily explained and to Justin’s invitation. He rejects necessity of the consequent, illustrates counterfactual dependence, and later affirms options.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "ordered-block",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1433,
+        "endEvent": 1486,
+        "startMs": 3209720,
+        "endMs": 3318600,
+        "respondsToIds": [],
+        "audioAndContext": "Emily asks to explain B first and distinguishes ordering from passage and from C. Her own equal-reality clause is intact and unqualified by the host.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "relative-simultaneity",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1487,
+        "endEvent": 1512,
+        "startMs": 3316960,
+        "endMs": 3373640,
+        "respondsToIds": [],
+        "audioAndContext": "Continuing her answer, Emily tests presentism against an event’s differing status across frames before Justin supplies his own orbital illustration.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "spacetime-dilation",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1542,
+        "endEvent": 1606,
+        "startMs": 3427280,
+        "endMs": 3563040,
+        "respondsToIds": [],
+        "audioAndContext": "Emily resumes after Justin’s orbit story. Her Newton paraphrase, variable measurements and shared interval lead to the challenge. She distinguishes the historical formulations.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "minkowski-not-entailment",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1615,
+        "endEvent": 1647,
+        "startMs": 3574800,
+        "endMs": 3669840,
+        "respondsToIds": [
+          "spacetime-dilation"
+        ],
+        "audioAndContext": "Craig addresses Emily by name and replies to her spacetime account. He defends coherence of an original reading with a now per frame, distinct from his preference.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "cumulative-science",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1655,
+        "endEvent": 1684,
+        "startMs": 3680480,
+        "endMs": 3743120,
+        "respondsToIds": [
+          "minkowski-not-entailment"
+        ],
+        "audioAndContext": "Emily explicitly distinguishes evidence from proof after the clarification interruption, then uses scientific development and the within-frame qualification against Craig’s historical rejoinder.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "equal-frames",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1705,
+        "endEvent": 1711,
+        "startMs": 3788560,
+        "endMs": 3804800,
+        "respondsToIds": [
+          "minkowski-not-entailment"
+        ],
+        "audioAndContext": "After asking Craig what universal means and hearing the plane example, Emily presses equality of perspectives. The selected core ends before the shared caption.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "frame-objectivity",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1717,
+        "endEvent": 1736,
+        "startMs": 3811600,
+        "endMs": 3859080,
+        "respondsToIds": [
+          "equal-frames"
+        ],
+        "audioAndContext": "Craig begins at No following Emily’s last word in the shared event. His length comparison replies to her frame parity argument within a reading he later declines.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "gravity-aging",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1746,
+        "endEvent": 1783,
+        "startMs": 3874960,
+        "endMs": 3949760,
+        "respondsToIds": [],
+        "audioAndContext": "In answer to Justin, Emily adds general relativity and illustrates elapsed differences with the film. Her own example is separate from the host’s retelling.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "cosmic-parameter",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1784,
+        "endEvent": 1812,
+        "startMs": 3947880,
+        "endMs": 4031720,
+        "respondsToIds": [
+          "gravity-aging"
+        ],
+        "audioAndContext": "Craig marks a switch to general relativity in response to Emily’s reunion. His expansion model concerns cosmic duration, explicitly physical in the follow-up.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "experience-not-clock",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 1864,
+        "endEvent": 1880,
+        "startMs": 4134080,
+        "endMs": 4170560,
+        "respondsToIds": [
+          "basic-becoming"
+        ],
+        "audioAndContext": "After Justin’s recap, Emily challenges the initial appeal to experience using unequal elapsed durations. Her argument targets common rates, beyond the film details.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "biological-clock-reply",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1881,
+        "endEvent": 1895,
+        "startMs": 4168960,
+        "endMs": 4208400,
+        "respondsToIds": [
+          "experience-not-clock"
+        ],
+        "audioAndContext": "Craig answers the different durations with bodily clocks under motion or gravity and distinguishes successive experience within the same answer. The later Not as a clock repeats the distinction.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "neolorentz-preference",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 1931,
+        "endEvent": 1962,
+        "startMs": 4281960,
+        "endMs": 4363760,
+        "respondsToIds": [
+          "equal-frames"
+        ],
+        "audioAndContext": "After Emily presses presentism, Craig distinguishes compatibility from personal commitment, invoking a temporal creator’s present acts to answer equal frames conditionally.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "cosmic-imprecision",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2033,
+        "endEvent": 2051,
+        "startMs": 4500760,
+        "endMs": 4539840,
+        "respondsToIds": [
+          "cosmic-parameter"
+        ],
+        "audioAndContext": "Emily resumes after Craig’s acronym aside. Large-scale near symmetry versus a sharp present tests his cosmic parameter. No scholar identification or definitive empirical verdict is needed.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "cosmic-clock-precision",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2059,
+        "endEvent": 2070,
+        "startMs": 4551280,
+        "endMs": 4583920,
+        "respondsToIds": [
+          "cosmic-imprecision"
+        ],
+        "audioAndContext": "Justin requests a quick answer. Craig compares the accuracy of a clock lacking a second hand to its resolution in direct response to Emily’s sharpness objection.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "microwave-background-frame",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2073,
+        "endEvent": 2099,
+        "startMs": 4586440,
+        "endMs": 4656920,
+        "respondsToIds": [
+          "equal-frames"
+        ],
+        "audioAndContext": "Still answering Justin, Craig turns to effective ether, near isotropy and motion through radiation as a candidate frame against parity. Host closes before another response.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "sequential-creation",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2206,
+        "endEvent": 2221,
+        "startMs": 4887280,
+        "endMs": 4932040,
+        "respondsToIds": [],
+        "audioAndContext": "In answer to Justin, Craig marks his second reason. If becoming is real, future things are not yet caused. The first few words finish the prior knowledge point.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "past-fact-persists",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2225,
+        "endEvent": 2232,
+        "startMs": 4934520,
+        "endMs": 4959640,
+        "respondsToIds": [],
+        "audioAndContext": "Justin asks whether God could cease to be temporal. Craig supplies the hypothetical singularity himself and argues the past creation fact remains.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "priority-objection",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2242,
+        "endEvent": 2264,
+        "startMs": 4978640,
+        "endMs": 5026880,
+        "respondsToIds": [
+          "sequential-creation"
+        ],
+        "audioAndContext": "Emily asks how metaphysical priority squares with Craig’s temporal creator from creation onward. This is her reconstruction of a dependence problem, not his admission.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "mental-sequence",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2274,
+        "endEvent": 2289,
+        "startMs": 5041680,
+        "endMs": 5084080,
+        "respondsToIds": [
+          "priority-objection"
+        ],
+        "audioAndContext": "After the host requests clarification, Craig answers the priority challenge with a hypothetical mental countdown. His later angel example also concerns possibility.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "actual-creation-dependence",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2306,
+        "endEvent": 2308,
+        "startMs": 5116880,
+        "endMs": 5123960,
+        "respondsToIds": [
+          "mental-sequence"
+        ],
+        "audioAndContext": "Emily presses that this is not Craig’s actual view immediately after he repeats the possible counting case. His subsequent acknowledgment is separate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "times-parsimony",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2332,
+        "endEvent": 2348,
+        "startMs": 5176960,
+        "endMs": 5209880,
+        "respondsToIds": [
+          "mental-sequence"
+        ],
+        "audioAndContext": "Emily answers Justin’s gap question by accepting the concept and challenging the need for three measures, following the mental sequence reply.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "cosmic-clock-not-third-time",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2349,
+        "endEvent": 2369,
+        "startMs": 5208080,
+        "endMs": 5268040,
+        "respondsToIds": [
+          "times-parsimony"
+        ],
+        "audioAndContext": "Craig answers Emily’s three-times objection by grouping two as physical, calling the universe a clock and pointing to different uses across disciplines.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "no-universal-standard",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2370,
+        "endEvent": 2377,
+        "startMs": 5266640,
+        "endMs": 5284520,
+        "respondsToIds": [
+          "cosmic-clock-not-third-time"
+        ],
+        "audioAndContext": "Emily turns those diverse measures toward the absence of a single observed standard. Ignore the garbled interjection and cut-off conclusion. Craig immediately contests the inference.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "earlier-later-salvation",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2439,
+        "endEvent": 2467,
+        "startMs": 5403240,
+        "endMs": 5466800,
+        "respondsToIds": [
+          "salvation-no-intrinsic-change"
+        ],
+        "audioAndContext": "Emily corrects Justin on before and after, gives saved and unsaved parts against Craig’s earlier objection and allows that earlier sin remains. She later qualifies orthodoxy.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "cross-tomb-regeneration",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2493,
+        "endEvent": 2514,
+        "startMs": 5512040,
+        "endMs": 5576320,
+        "respondsToIds": [
+          "earlier-later-salvation"
+        ],
+        "audioAndContext": "Craig answers the orthodoxy prompt and Emily’s ordered account by contrasting the crucified, buried and risen body and invoking new creation. Judgment starts a distinct objection.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "judgment-personhood",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2515,
+        "endEvent": 2522,
+        "startMs": 5574080,
+        "endMs": 5593480,
+        "respondsToIds": [
+          "earlier-later-salvation"
+        ],
+        "audioAndContext": "Continuing that answer, Craig asks about judgment of one part for another’s deeds. This targets responsibility on Emily’s temporal-parts account.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "spatial-parts-analogy",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2523,
+        "endEvent": 2532,
+        "startMs": 5592280,
+        "endMs": 5616040,
+        "respondsToIds": [
+          "judgment-personhood"
+        ],
+        "audioAndContext": "Emily directly disagrees with Craig’s judgment inference, pointing to different spatial parts of one body and identifying herself with the whole.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "whole-person-continuity",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2549,
+        "endEvent": 2570,
+        "startMs": 5640680,
+        "endMs": 5688600,
+        "respondsToIds": [
+          "judgment-personhood"
+        ],
+        "audioAndContext": "After Craig reiterates the intrinsic change challenge and Justin asks about fairness, Emily distinguishes theories and appeals to unbroken continuity to answer the identity issue.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "scriptural-qualification",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2580,
+        "endEvent": 2601,
+        "startMs": 5703960,
+        "endMs": 5753520,
+        "respondsToIds": [],
+        "audioAndContext": "Emily answers the host on retaining Christian belief. She allows a less literal approach because of temporal depictions, later noting the distance from modern categories.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "evil-indelible",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2636,
+        "endEvent": 2645,
+        "startMs": 5830960,
+        "endMs": 5860960,
+        "respondsToIds": [
+          "scriptural-qualification"
+        ],
+        "audioAndContext": "Craig answers Justin about costs of reinterpretation by identifying earlier evil as indelible. His preference for a Christian holding B is distinct from consistency.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "whole-block-redemption",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2661,
+        "endEvent": 2673,
+        "startMs": 5888040,
+        "endMs": 5917080,
+        "respondsToIds": [
+          "evil-indelible"
+        ],
+        "audioAndContext": "Emily grants persistence in this eon and proposes whole-block reconciliation as a possible Christian response to Craig. Stop at Christ before his interjection.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "hypertime-cost",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2682,
+        "endEvent": 2692,
+        "startMs": 5930600,
+        "endMs": 5958680,
+        "respondsToIds": [
+          "whole-block-redemption"
+        ],
+        "audioAndContext": "After Emily restates whole-block redemption, Craig raises the extra time dimension needed for that change. The host’s later speculation about physics is separate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "resurrection-bodies",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2740,
+        "endEvent": 2756,
+        "startMs": 6064160,
+        "endMs": 6103600,
+        "respondsToIds": [],
+        "audioAndContext": "Emily shifts to the presentist’s problem after the evil exchange. She asks how God could access decayed bodies in a nonexistent past.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "soul-continuity",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2758,
+        "endEvent": 2780,
+        "startMs": 6103600,
+        "endMs": 6165240,
+        "respondsToIds": [
+          "resurrection-bodies"
+        ],
+        "audioAndContext": "Craig answers the access challenge by contrasting a material replica with identity through a continuing soul. His answer concerns personal persistence.",
+        "disposition": "verified"
+      },
+      {
+        "moveId": "body-scars-challenge",
+        "speaker": "Emily Qureshi-Hurst",
+        "side": "con",
+        "startEvent": 2781,
+        "endEvent": 2803,
+        "startMs": 6163840,
+        "endMs": 6212560,
+        "respondsToIds": [
+          "soul-continuity"
+        ],
+        "audioAndContext": "Emily grants the soul for discussion and presses bodily continuity through dispersed atoms and the marks of crucifixion. Her own disbelief is separate.",
+        "disposition": "narrowed"
+      },
+      {
+        "moveId": "bones-resurrection",
+        "speaker": "William Lane Craig",
+        "side": "pro",
+        "startEvent": 2804,
+        "endEvent": 2836,
+        "startMs": 6208560,
+        "endMs": 6291040,
+        "respondsToIds": [
+          "body-scars-challenge"
+        ],
+        "audioAndContext": "Craig responds about the material body through burial practice, the dry bones image and durability. No uncertain fossil particulars. Emily’s later decay point and Justin’s closure constrain reply opportunity.",
+        "disposition": "narrowed"
+      }
+    ],
+    "allRestrictionsShared": true,
+    "unresolved": []
+  }
+}

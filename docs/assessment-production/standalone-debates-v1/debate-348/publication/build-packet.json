@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "348",
+  "debateId": "craig-qureshi-hurst-god-time-2026",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/inventory/inventory.json",
+      "sha256": "995700d4b719aab60ccfeec68ec4d3f53c4820559b727c54ce7d0a6f2a957e9d",
+      "bytes": 191743
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/score-pass/output.json",
+      "sha256": "3d66ed1d93695fbce78fcecc74cf2369e3efeed75f4883f306ad1f1b0d058fec",
+      "bytes": 23269
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/publication/skeleton.json",
+      "sha256": "bea802625b76d8345fdd007b678cf288cbe50235d1dfb9f31e4d7c7202b29dbc",
+      "bytes": 16404
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "1.0-standalone-score-blind-judgment-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-identical-evidence-packet",
+  "frozenAt": "2026-12-30T17:48:48.132Z",
+  "debateNumber": "348",
+  "debateId": "craig-qureshi-hurst-god-time-2026",
+  "assessmentModel": "6 Sol",
+  "reasoningEffort": "medium",
+  "authentication": "ChatGPT subscription",
+  "motion": "Does time have an objective present in which things really come into being?",
+  "sides": {
+    "pro": {
+      "speaker": "William Lane Craig",
+      "position": "Only the present exists and events really come into being"
+    },
+    "con": {
+      "speaker": "Emily Qureshi-Hurst",
+      "position": "Past, present and future events are equally real and ordered in time"
+    }
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-348/inventory/inventory.json",
+      "sha256": "995700d4b719aab60ccfeec68ec4d3f53c4820559b727c54ce7d0a6f2a957e9d",
+      "bytes": 191743
+    },
+    "events": {
+      "path": ".assessment-cache/captions/QSDxd9RpBQw/events.json",
+      "sha256": "7d0adceabdec9aaab219bc22e8e2baacfcb2b2e473b1b8af90b26f84d949358e",
+      "bytes": 307891
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/QSDxd9RpBQw/transcript.txt",
+      "sha256": "eb54e797eb7d28f0f615285a86d04fa2d90ba1ef3e83c0b6b2d9c9dbe116f057",
+      "bytes": 125664
+    },
+    "workflow": {
+      "path": "docs/assessment-production-workflow.md",
+      "sha256": "42ee2eb7084f21d37c50554c6003bb3b979b8f374fdd64c50d6cfaac78d6f2af",
+      "bytes": 7400
+    },
+    "rubric": {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+      "bytes": 6634
+    },
+    "validator": {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "sha256": "85378cf13d5bd96e9662a82ba07459ca6acc6eea48feb18f00ecf3e60dc8d319",
+      "bytes": 51418
+    }
+  },
+  "isolationBoundary": {
+    "legacyAssessmentsUnavailable": true,
+    "calculatedTotalsUnavailable": true,
+    "winnerLabelsUnavailable": true,
+    "otherJudgmentUnavailable": true,
+    "publicationProseUnavailable": true,
+    "otherDebatesUnavailable": true,
+    "aggregateRankingsUnavailable": true,
+    "priorScoresUnavailable": true,
+    "aiExtensionsUnavailable": true
+  },
+  "instructions": {
+    "reviewCompleteLockedInventory": true,
+    "judgeEveryMoveExactlyOnce": true,
+    "preserveInventoryStructure": true,
+    "doNotAddDropMergeOrSplitMoves": true,
+    "doNotChangeSourceSpansSpeakersSectionsWeightsImportanceOrBurdenLinks": true,
+    "scoreTranscriptPerformanceNotWorldviewTruth": true,
+    "supplyRatingsAndRationalesOnly": true,
+    "calculatedMoveSectionAndOverallScoresForbidden": true,
+    "winnerForbidden": true,
+    "publicationProseForbidden": true
+  },
+  "dimensionKeys": [
+    "logicalCoherence",
+    "evidenceWarrant",
+    "responsiveness",
+    "relevanceBurden",
+    "precisionClarity",
+    "calibrationCharity"
+  ],
+  "ratingControls": {
+    "minimum": 0,
+    "maximum": 100,
+    "integerOnly": true,
+    "rationaleMinimumCharacters": 40,
+    "bands": {
+      "95-100": "Exceptional and unusually complete",
+      "85-94": "Very strong",
+      "75-84": "Strong or competent",
+      "65-74": "Mixed",
+      "50-64": "Weak",
+      "25-49": "Very weak",
+      "0-24": "Non-performance"
+    }
+  },
+  "burdenAdjustmentControls": {
+    "minimum": -5,
+    "maximum": 5,
+    "integerOnly": true,
+    "nonzeroRequiresDistinctDebateWideConsequence": true,
+    "nonzeroRequiresBurdenCompletionEffect": true,
+    "nonzeroRequiresNotAlreadyScored": true,
+    "duplicateCaptureForcesZero": true
+  },
+  "outputContract": {
+    "schemaVersion": "1.0-standalone-primary-judgment",
+    "protocolId": "assessment-production-standalone-debate-v1",
+    "status": "complete-and-schema-valid",
+    "reviewerRole": "isolated-score-blind-primary-judge",
+    "assessmentModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "inventorySha256": "995700d4b719aab60ccfeec68ec4d3f53c4820559b727c54ce7d0a6f2a957e9d",
+    "judgmentFields": {
+      "moveId": "exact locked move ID in inventory order",
+      "assessmentConfidence": "high, medium, or low",
+      "dimensions": "exactly the six named dimension objects, each with integer value and rationale"
+    },
+    "burdenCompletionAdjustmentFields": {
+      "value": "integer -5 through 5",
+      "rationale": "source-grounded explanation",
+      "eligibility": [
+        "distinctDebateWideConsequence",
+        "affectsBurdenCompletion",
+        "notAlreadyScored",
+        "affectedBurdenIds",
+        "completionCriterion",
+        "relatedMoveIds",
+        "distinctConsequence",
+        "alreadyCapturedBy",
+        "counterfactual"
+      ]
+    },
+    "requiredAuditBooleans": [
+      "completeLockedInventoryReviewed",
+      "allMovesJudgedOnce",
+      "ratingsOnlyNoCalculatedScores",
+      "publicationBlind",
+      "scoreBlind"
+    ]
+  }
+}

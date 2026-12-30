@@ -16763,5 +16763,58 @@ export const debateSummaries = [
         "title": "Legal status, peaceful origins, and numbers"
       }
     ]
+  },
+  {
+    "id": "craig-qureshi-hurst-god-time-2026",
+    "number": "348",
+    "title": "William Lane Craig vs Emily Qureshi-Hurst — The God & Time Debate",
+    "year": 2026,
+    "label": "God and the reality of the present",
+    "date": "2026-12-30",
+    "duration": "1 hr 4 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=QSDxd9RpBQw",
+    "motion": "Does time have an objective present in which things really come into being?",
+    "summary": "Craig argues that events enter and leave existence in an objective present, while Qureshi-Hurst defends equally real, ordered times. Her physical and identity replies narrowly outscore his challenges.",
+    "topicCategory": "divine-nature-attributes",
+    "sides": {
+      "pro": {
+        "name": "Only the present exists and events really come into being",
+        "speaker": "William Lane Craig",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Past, present and future events are equally real and ordered in time",
+        "speaker": "Emily Qureshi-Hurst",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 81,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Experience, becoming, and McTaggart"
+      },
+      {
+        "title": "Divine knowledge and freedom"
+      },
+      {
+        "title": "Relativity and a privileged present"
+      },
+      {
+        "title": "Gravity, cosmic time, and measurement"
+      },
+      {
+        "title": "God and metaphysical time"
+      },
+      {
+        "title": "Salvation and personal identity"
+      },
+      {
+        "title": "Redemption and resurrection"
+      }
+    ]
   }
 ];

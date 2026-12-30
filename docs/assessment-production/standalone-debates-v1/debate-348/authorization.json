@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-6-sol",
+    "recordedDisplayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-30T07:20:42Z",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=QSDxd9RpBQw under the standing instruction to assess and publish through live verification. The two principal speakers and their own replies are eligible.",
+  "repositoryBaseline": {
+    "head": "2e63cec09e493235df2bef15ad8fb628f9db7335",
+    "originMain": "2e63cec09e493235df2bef15ad8fb628f9db7335",
+    "initialHead": "2e63cec09e493235df2bef15ad8fb628f9db7335",
+    "branch": "codex/debate-QSDxd9RpBQw",
+    "workingCopyRoot": "/private/tmp/slugfester-QSDxd9RpBQw.pIBE6bRn",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate verified clean checkout. Original project contents preserved."
+  },
+  "identity": {
+    "debateNumber": "348",
+    "debateId": "craig-qureshi-hurst-god-time-2026",
+    "videoId": "QSDxd9RpBQw",
+    "title": "William Lane Craig vs Emily Qureshi-Hurst — The God & Time Debate (2026)",
+    "label": "God and the reality of the present",
+    "motion": "Does time have an objective present in which things really come into being?",
+    "pro": {
+      "speaker": "William Lane Craig",
+      "position": "Only the present exists and events really come into being"
+    },
+    "con": {
+      "speaker": "Emily Qureshi-Hurst",
+      "position": "Past, present and future events are equally real and ordered in time"
+    },
+    "eventYear": 2026,
+    "yearBasis": "YouTube publication on June 3, 2026. Recording date not independently established.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=QSDxd9RpBQw",
+    "sourceTitle": "William Lane Craig vs atheist thinker Emily Qureshi-Hurst: The God & Time DEBATE | Uncommon Ground",
+    "topicCategory": "divine-nature-attributes",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "QSDxd9RpBQw",
+      "contextOnlyParticipants": [
+        "Justin Brierley"
+      ],
+      "assessedWindow": {
+        "startMs": 1287360,
+        "endMs": 6487040,
+        "durationMs": 5199680
+      },
+      "requiredReaderDisclosure": "We score only William Lane Craig and Emily Qureshi-Hurst, including their replies to host Justin Brierley. His arguments and the guests’ summaries of each other are context only. We checked automatic captions against the recording and excluded unclear passages. Neither guest loses credit for a reply the host cut short.",
+      "scopeInterpretation": "Craig defends objective becoming and presentism. Qureshi-Hurst defends an ordered block with no privileged present. Assess the theological consequences on the terms each speaker offers. Neither has to establish or refute the existence of God."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-348",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/craig-qureshi-hurst-god-time-2026.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/craig-qureshi-hurst-god-time-2026.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}
