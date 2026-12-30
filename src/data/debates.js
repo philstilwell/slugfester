@@ -164516,6 +164516,731 @@ export const debates = [
         ]
       }
     }
+  },
+  {
+    "number": "348",
+    "id": "craig-qureshi-hurst-god-time-2026",
+    "date": "2026-12-30",
+    "title": "William Lane Craig vs Emily Qureshi-Hurst — The God & Time Debate (2026)",
+    "label": "God and the reality of the present",
+    "topicCategory": "divine-nature-attributes",
+    "youtubeUrl": "https://www.youtube.com/watch?v=QSDxd9RpBQw",
+    "duration": "1 hr 4 min",
+    "motion": "Does time have an objective present in which things really come into being?",
+    "assessmentModel": "6 Sol",
+    "assessmentRubric": "Slugfester Reassessment Rubric v2",
+    "sourceNote": "We score only William Lane Craig and Emily Qureshi-Hurst, including their replies to host Justin Brierley. His arguments and the guests’ summaries of each other are context only. We checked automatic captions against the recording and excluded unclear passages. Neither guest loses credit for a reply the host cut short. We assessed the guests’ own arguments in the YouTube discussion from about 21:27 to 1:48:07. The displayed duration counts the included portions. Introductions, promotional breaks and speech we could not attribute reliably earn neither credit nor penalty. Quotations preserve the speakers’ words. The argument cards summarize their reasoning.",
+    "scoringNote": "Scores are AI-generated estimates of argumentative performance, rather than judgments about worldview truth; the separate AI Contribution does not affect these scores.",
+    "sides": {
+      "pro": {
+        "name": "Only the present exists and events really come into being",
+        "speaker": "William Lane Craig",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Past, present and future events are equally real and ordered in time",
+        "speaker": "Emily Qureshi-Hurst",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 81,
+      "winner": "con"
+    },
+    "summary": "Craig argues that events enter and leave existence in an objective present, while Qureshi-Hurst defends equally real, ordered times. Her physical and identity replies narrowly outscore his challenges.",
+    "quotes": {
+      "pro": {
+        "text": "things really do come into being and go out of being",
+        "context": "Craig uses this formulation to clarify that flow is a metaphor and to state the objective becoming his presentist account must defend."
+      },
+      "con": {
+        "text": "all moments of time are equally real",
+        "context": "Qureshi-Hurst uses this claim to describe an ordered block, where earlier and later relations remain even though no moment has exclusive existence."
+      }
+    },
+    "sections": [
+      {
+        "sectionId": "experienced-becoming",
+        "title": "Experience, becoming, and McTaggart",
+        "timebox": "21:27–55:18",
+        "score": {
+          "pro": 77,
+          "con": 83
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "basic-becoming",
+              "time": "21:27",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Craig calls flow a metaphor for events entering and leaving existence, then treats our experience of a present moment as initial evidence for that view.",
+              "critique": "Main strength: Craig presents immediate experience of events becoming present as initial evidence, while explaining that flowing time is a metaphor for events entering and leaving existence rather than a literal current. Main limitation: A succession of conscious states within an ordered history could produce the same felt immediacy, so experience alone cannot identify an objectively privileged present across distant locations. What remains to be shown: His account needs independent justification for treating the apparent present as a feature of reality, especially given physical disagreement about which separated events are simultaneous. Why this score: 81/100 credits an intelligible experiential starting point and an important clarification of his claim, but the inference from personal awareness to universe-wide becoming remains the argument's central unproved step.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "mctaggart-regress",
+              "time": "40:47",
+              "score": 81,
+              "role": "Reply",
+              "words": "Qureshi-Hurst argues that assigning one event future, present, and past at different times starts a regress because those further times may themselves need tensed descriptions.",
+              "critique": "Main strength: Qureshi-Hurst illustrates McTaggart's regress with an event called future at one time and present at another, then asks whether those further times need their own shifting tense assignments. Main limitation: This recursive step is necessary only if time-indexed descriptions themselves acquire changing tense properties, which Craig can dispute by giving each moment a complete description without one unindexed inventory, a reply whose tense commitments become the focus of her challenge. What remains to be shown: She needs to explain why that indexing cannot terminate the regress without assuming a second passage, rather than simply repeating the initial worry at another descriptive level. Why this score: 81/100 reflects a concrete logical challenge and the clear example of one iteration, while the necessity of indefinite repetition remains a contested premise.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "zeno-experience",
+              "time": "38:38",
+              "score": 77,
+              "role": "Argument for this side",
+              "words": "Deep experience of becoming outweighs McTaggart's premises, as motion outweighs Zeno's paradoxes. Inner consciousness and outer events both present succession despite a difficult paradox.",
+              "critique": "Main strength: Craig uses Zeno's motion paradoxes to remind listeners that an initially forceful contradiction need not immediately overturn the extensive experience of moving objects or successive conscious events. Main limitation: Trusting motion need not settle a tense contradiction like Qureshi-Hurst's later objection, since motion is describable within either rival theory and the tense puzzle asks how apparently incompatible properties can apply, an objection directed at consistency rather than the mere presence of movement. What remains to be shown: The analogy leaves the regress open and needs independent evidence that consciousness reveals objective becoming rather than only experiences occurring in an earlier-later sequence. Why this score: 77/100 rewards a proportionate warning about trusting a philosophical paradox over experience, but the analogy cannot identify which premise of the temporal objection fails.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "experience-defeasible",
+              "time": "42:45",
+              "score": 82,
+              "role": "Reply",
+              "words": "Qureshi-Hurst grants the force of Craig's childbirth example but says a strong experience can be outweighed by independent physical evidence.",
+              "critique": "Main strength: Qureshi-Hurst concedes Craig's childbirth example has experiential force, because anticipation before the birth and relief afterward are familiar reactions whose importance should not be dismissed, and ordinary experience deserves consideration until the competing physical explanation is established. Main limitation: Her principle that independent evidence can defeat experience is reasonable but still needs application, since she has not established that relativity favors equal reality over other interpretations. What remains to be shown: She must connect physical measurements of duration and simultaneity to the existence of events, and compare that evidence with the conscious sequence Craig invokes. Why this score: 82/100 acknowledges a fair concession and a disciplined method of comparison, while her proposed physical challenge has not yet completed the metaphysical inference at this point.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "anticipation-relief",
+              "time": "42:19",
+              "score": 69,
+              "role": "Argument for this side",
+              "words": "Anticipation and relief around childbirth press the reality of temporal becoming. If every stage is equally real, Craig asks why one anticipates an approaching birth and feels relief afterward.",
+              "critique": "Main strength: Craig's childbirth example gives presentism a recognizable human setting because anticipation concerns a birth that has not happened for the parent, while relief follows the actual outcome. Main limitation: An ordered block can also contain anxious earlier stages and relieved later ones, because the earlier person lacks information that the later person possesses about the same birth, a familiar difference in concern and knowledge as childbirth unfolds within either temporal ontology. What remains to be shown: Craig needs to explain why that emotional contrast requires the event itself to enter existence, rather than simply marking different positions and knowledge states within a life. Why this score: 69/100 credits an effective illustration of the dispute, with limited independent evidential force because both ontologies accommodate the described psychology.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "ordered-block",
+              "time": "53:29",
+              "score": 86,
+              "role": "Argument for this side",
+              "words": "Qureshi-Hurst's block gives all times equal reality while retaining earlier and later order. It does not claim every event happens at once.",
+              "critique": "Main strength: Qureshi-Hurst's ice analogy describes an ordered block whose moments are equally real, so temporal relations remain intelligible without a moving frontier of existence, preserving chronology instead of collapsing all moments into a single simultaneous instant. Main limitation: The analogy makes a four-dimensional history easier to picture, but it cannot independently establish that all events exist or explain why observers experience their own moment as present. What remains to be shown: Her constructive account needs physical and philosophical support for equal reality beyond a coherent picture of ordered events, along with an account of local temporal awareness. Why this score: 86/100 reflects a clear alternative to objective passage and avoids the mistake of treating the block as unordered, while the ice image itself remains an illustration rather than evidence.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "indexed-description",
+              "time": "43:21",
+              "score": 78,
+              "role": "Reply",
+              "words": "Craig says McTaggart's regress rules out one complete description with incompatible tense claims together, while descriptions indexed to different times could avoid that conflict.",
+              "critique": "Main strength: Craig says McTaggart's contradiction rules out one complete unindexed description assigning incompatible tenses together, then offers complete descriptions indexed separately to successive times. Main limitation: Separating descriptions avoids the immediate clash, but Qureshi-Hurst's recursive question can return when we ask how one description becomes current and another ceases to be, such as whether a further description must itself become present before the earlier one loses that status. What remains to be shown: Craig needs to explain that changing relation without silently introducing another tensed series, as well as why the indexed account has more than descriptive convenience. Why this score: 78/100 rewards a specific answer to the alleged contradiction, with the transition among indexed descriptions still requiring a defensible metaphysical explanation.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "knowledge-and-freedom",
+        "title": "Divine knowledge and freedom",
+        "timebox": "44:16–52:08",
+        "score": {
+          "pro": 86,
+          "con": 77
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "changing-divine-knowledge",
+              "time": "44:45",
+              "score": 84,
+              "role": "Reply",
+              "words": "Craig argues that divine knowledge changes with genuinely tensed truths about an event, moving from future to present to past without any surprise or ignorance.",
+              "critique": "Main strength: Craig's Columbus example explains a conditional claim that if future, present, and past truths change objectively, omniscient knowledge changes with them without ignorance or surprise, distinguishing a change in known truth from learning. Main limitation: The voyage can also be described as one dated event within a complete history, so the example does not independently establish the changing truth it presupposes, since timeless understanding also describes that same historically ordered voyage without changing knowledge. What remains to be shown: A reason favoring genuinely tensed facts over timeless knowledge of ordered events is necessary before this example can settle the theological comparison. Why this score: 84/100 acknowledges a clear account of how God's knowledge could track objective becoming, while distinguishing that conditional mechanism from evidence that becoming occurs.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "omniscience-question",
+              "time": "44:16",
+              "score": 81,
+              "role": "Reply",
+              "words": "Qureshi-Hurst asks whether God can know a maximal, fully complete description if Craig allows only separate descriptions at each time.",
+              "critique": "Main strength: Qureshi-Hurst asks whether God can know a maximal description, meaning a fully complete account, when Craig denies one timeless description but permits complete descriptions at successive moments, a distinction that places changing truth at the heart of the knowledge question. Main limitation: The question exposes a possible tension in divine omniscience without demonstrating inconsistency, because a temporal knower could know every presently true fact as its content changes. What remains to be shown: The question's force depends on whether perfection requires one unchanging inventory instead of complete knowledge at every time, taking seriously Craig's distinction between changing truths and learning. Why this score: 81/100 credits a focused examination of the theological consequence of Craig's indexed descriptions, with the proposed inadequacy of temporal knowledge still requiring argument.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "modal-fatalism-answer",
+              "time": "50:26",
+              "score": 87,
+              "role": "Reply",
+              "words": "Craig says certainty does not imply necessity. God would have known differently if a person freely made another choice, so theological fatalism does not follow.",
+              "critique": "Main strength: Craig answers the fatalist inference by distinguishing God's infallible foreknowledge that a person will choose X from a necessity to choose X, since a different choice would accompany correspondingly different foreknowledge. Main limitation: This conditional answer shows why certainty alone does not force the action, but it does not settle whether the decision-maker has genuine alternatives under every account of freedom. What remains to be shown: A broader defense would explain how a counterfactual alternative remains possible without treating divine knowledge as a cause, while keeping the possibility claim separate from the original logical distinction. Why this score: 87/100 reflects a logically precise reply to the specific modal inference and its useful counterfactual about what God would know differently, with the wider freedom question still open.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "libertarian-objection",
+              "time": "47:32",
+              "score": 74,
+              "role": "Reply",
+              "words": "If a theist requires libertarian alternatives, infallible prior knowledge appears to rule out other choices. The cereal example illustrates why a known future choice seems fixed when freedom is defined by genuinely available alternatives.",
+              "critique": "Main strength: Qureshi-Hurst uses an ordinary cereal decision to explain why advance infallible knowledge seems troubling to anyone who defines free choice as access to genuine alternatives, since God's infallible knowledge of cereal makes choosing fruit seem unavailable despite the apparent alternative. Main limitation: Her objection is conditional on that account of freedom, which she need not necessarily endorse, and Craig can distinguish knowledge of the choice from control over it. What remains to be shown: The argument requires an explanation of how God's temporally earlier, infallible belief removes a genuinely available option, rather than simply noting that an infallible belief cannot turn out false. Why this score: 74/100 rewards a lucid challenge aimed at the temporal foreknowledge view, with its crucial inference from certainty to inability still disputed.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "timeless-knowing",
+              "time": "48:59",
+              "score": 77,
+              "role": "Reply",
+              "words": "Qureshi-Hurst uses a completed book to illustrate God's access to choices at their places in history, rather than knowledge of them from an earlier time.",
+              "critique": "Main strength: Qureshi-Hurst's completed-book illustration locates divine knowledge at every event in one ordered history, removing the problem of God's belief occurring before a person's action. Main limitation: Seeing an unchanging plot explains access to choices but does not establish freedom within the story, an issue the host raises and that her illustration leaves open within timeless omniscience, because a character's place in a complete narrative does not explain whether other actions were possible from that character's standpoint. What remains to be shown: Her account must distinguish God's timeless awareness of a choice from any claim that the awareness fixes it, while describing what alternatives the actor retains. Why this score: 77/100 acknowledges a concrete response to temporal foreknowledge without treating a literary picture as a complete theory of agency.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "relativity-of-present",
+        "title": "Relativity and a privileged present",
+        "timebox": "55:16–1:12:43",
+        "score": {
+          "pro": 77,
+          "con": 83
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "minkowski-not-entailment",
+              "time": "59:34",
+              "score": 79,
+              "role": "Reply",
+              "words": "Craig says Einstein's earlier account of enduring objects was compatible with becoming and distinguishes it from Minkowski's later block interpretation of relativity.",
+              "critique": "Main strength: Craig distinguishes Einstein's earlier account of enduring objects from Minkowski's later four-dimensional interpretation and argues that relativity itself does not force the equal reality of every event. Main limitation: This historical account remains Craig's interpretation of Einstein's work, and even if it permits becoming and respects relativity's clock measurements, it cannot select one universal present among the incompatible simultaneity assignments of moving observers. What remains to be shown: Craig must justify choosing a simultaneity frame when physically legitimate observers moving relative to each other disagree about which distant events occur together, rather than relying only on interpretive possibility. Why this score: 79/100 credits a useful limit on claims of logical entailment, while leaving the positive evidential case for his preferred present largely separate.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "relative-simultaneity",
+              "time": "55:16",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Qureshi-Hurst notes that observers moving differently can disagree about which distant events are simultaneous, challenging one present shared across the universe.",
+              "critique": "Main strength: Qureshi-Hurst asks how one universe-wide present can survive when two frames, meaning different states of motion, assign different distant events to the present. Main limitation: The disagreement concerns physical simultaneity rather than private feeling, yet it does not logically entail that all moments exist equally, since Craig could posit a hidden preferred frame that singles out one actual simultaneity plane despite the observational parity of the frames described by relativity, an extra metaphysical commitment beyond observed relativity. What remains to be shown: She must compare that added frame with the block's interpretation of the same observations, explaining why equal frame status favors one account. Why this score: 81/100 reflects a direct pressure on presentism's global boundary, while separating relativity's measurements from the further claim about which events exist.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Begging the question",
+                  "url": "https://logfall.com/fallacies/begging-the-question/",
+                  "context": "Qureshi-Hurst treats each frame's present as deciding what exists, then calls their different existence assignments contradictory."
+                }
+              ]
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "frame-objectivity",
+              "time": "1:03:31",
+              "score": 74,
+              "role": "Reply",
+              "words": "Craig argues that a length or simultaneity judgment can depend on a reference frame, meaning an observer's state of motion, while remaining objective.",
+              "critique": "Main strength: Craig argues that a length or simultaneity judgment can be objective even when it varies with a frame, because different observers can check the relevant physical conditions, so the dependence is on a specified state of motion rather than anyone's changing opinion. Main limitation: Independence from personal opinion does not identify the frame whose simultaneous events alone exist, so objectivity in this sense does not select presentism's required boundary, the indispensable feature of this temporal account. What remains to be shown: His account needs a principle connecting a physically defined frame with the uniquely real present, rather than the weaker claim that frame-dependent measures are legitimate. Why this score: 74/100 rewards a useful clarification of objective versus absolute quantities, with the central question of universal selection unanswered.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Red herring",
+                  "url": "https://logfall.com/fallacies/red-herring/",
+                  "context": "Craig's immediate reply addresses objective frame-dependent measurements while leaving frame selection open until his later preferred-frame proposal."
+                }
+              ]
+            },
+            "con": {
+              "ledgerMoveId": "spacetime-dilation",
+              "time": "57:07",
+              "score": 80,
+              "role": "Argument for this side",
+              "words": "Qureshi-Hurst connects time dilation, different clock readings under motion, with Minkowski's spacetime model and its invariant interval between events.",
+              "critique": "Main strength: Qureshi-Hurst relates motion-dependent clock readings to Minkowski's four-dimensional spacetime, where the interval is an invariant relation between specified events despite different coordinate descriptions, so changing an observer's state of motion changes the coordinates without changing that relation. Main limitation: This event-to-event interval is not spacetime itself, and its invariance does not directly establish whether future events already exist or only come into being. What remains to be shown: Her physical case must explain why the geometric account favors equal reality over other interpretations consistent with the measured durations and the same invariant relations. Why this score: 80/100 acknowledges a substantial challenge to Newton's uniformly flowing time, while the inference from physical structure to a privileged present or a completed block remains philosophical.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "neolorentz-preference",
+              "time": "1:11:21",
+              "score": 77,
+              "role": "Reply",
+              "words": "Craig proposes a preferred frame under a neo-Lorentzian reading. If God is temporal, divine knowledge of which events are now created could select one class of simultaneous events.",
+              "critique": "Main strength: Craig's neo-Lorentzian proposal starts from a temporal God who knows which events God is now creating, and uses that divine present to identify one privileged class of simultaneous events, despite relativity's ordinary measurements assigning different distant events to the present for observers in relative motion. Main limitation: The frame remains unobserved in ordinary comparisons, and the argument is conditional on divine temporality rather than a measurement that identifies one physically preferred observer. What remains to be shown: Its independent evidential force depends on support for the temporal-God premise and a defensible connection between divine knowledge and one physical simultaneity frame. Why this score: 77/100 credits a coherent conditional response to frame parity, with the privileged frame's physical status and the theological premise still contested.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "cumulative-science",
+              "time": "1:01:20",
+              "score": 85,
+              "role": "Reply",
+              "words": "Qureshi-Hurst accepts the sequence of Einstein's and Minkowski's work but says the developed theory can still support a block, although a present within one frame does not settle the global issue.",
+              "critique": "Main strength: Qureshi-Hurst accepts the historical order of Einstein and Minkowski's work yet argues that later theoretical development can give the block evidential support even if Einstein's earlier formulation permitted becoming. Main limitation: Historical development alone does not compare the block with every physically compatible account of objective passage, so it cannot settle the interpretation by itself. What remains to be shown: The mature physical theory must be compared with alternative explanations that fit the same observations, while her frame-parity point supplies more direct pressure on a universal present, because one frame's present cannot be projected unchanged onto every other equally valid frame. Why this score: 85/100 reflects a careful distinction between evidence and proof and a direct answer to Craig's history point, with the comparative argument still incomplete.",
+              "tags": []
+            }
+          },
+          {
+            "con": {
+              "ledgerMoveId": "equal-frames",
+              "time": "1:03:08",
+              "score": 84,
+              "role": "Reply",
+              "words": "Qureshi-Hurst argues that relativity treats frames in different states of motion alike, even though they assign different distant events to the present.",
+              "critique": "Main strength: Qureshi-Hurst finds frame parity when observers in different equally legitimate reference frames assign distant events to the present, with no frame preferred by relativity alone, challenging any observer's assumption that personal coordinates identify the uniquely existent events across the universe. Main limitation: That leaves a serious selection problem for Craig, though an additional hidden frame remains a logically available proposal, because hidden privilege remains a separate hypothesis rather than something shown by the equal-frame equations. What remains to be shown: Her case gains force from explaining why a frame added without new measurements is less credible than equal reality, rather than simply dismissing it. Why this score: 84/100 rewards a sharp physical challenge to one global present and a fair account of what the existing theory establishes.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "cosmic-time",
+        "title": "Gravity, cosmic time, and measurement",
+        "timebox": "1:04:34–1:17:36",
+        "score": {
+          "pro": 79,
+          "con": 82
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "cosmic-parameter",
+              "time": "1:05:47",
+              "score": 80,
+              "role": "Reply",
+              "words": "Craig proposes cosmic time, a common age assigned to broad slices of an expanding universe, despite differences among local clocks.",
+              "critique": "Main strength: Craig treats the expanding universe itself as a clock, using broad spatial slices to define a cosmic age despite unequal durations on local clocks, thereby separating universe-scale dating from any one traveler's elapsed time without requiring identical rates everywhere. Main limitation: A shared age parameter is informative for describing the expanding cosmos, but it cannot establish that only one slice exists, because an approximately uniform universe may not supply the perfectly sharp global slice his presentism needs. What remains to be shown: He needs to connect that cosmological measure to an exact boundary between existing and future events, given the approximate symmetry of the observed universe. Why this score: 80/100 acknowledges a concrete way to describe cosmic age despite variable local rates, with presentism's stronger claim still unsupported.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "gravity-aging",
+              "time": "1:04:34",
+              "score": 79,
+              "role": "Argument for this side",
+              "words": "Qureshi-Hurst describes observers reuniting after unequal elapsed times under gravity, challenging the idea that everyone experiences one uniform temporal rate.",
+              "critique": "Main strength: Qureshi-Hurst describes two observers who register significantly unequal biological aging after physically divergent journeys through substantially different gravitational environments, showing that different durations can be measured at their eventual physical reunion event. Main limitation: Different elapsed durations refute a simple uniform clock for everyone, but they do not alone show that the observers lacked an objective present at reunion, because a shared reunion is distinct from the question of which distant events different frames judge simultaneous. What remains to be shown: Her argument needs to connect unequal aging to the existence of events, rather than treating a difference in duration as the whole metaphysical answer. Why this score: 79/100 credits a strong check on naive experience-based timing and a clear extension of the issue to gravity.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "biological-clock-reply",
+              "time": "1:09:28",
+              "score": 84,
+              "role": "Reply",
+              "words": "Craig accepts that motion and gravity affect biological clocks, but argues that unequal rates do not undermine our experience of events succeeding one another.",
+              "critique": "Main strength: Craig accepts that gravity and motion affect bodies as well as instruments, so biological clocks can tick at different rates while experiences still occur in sequence, which keeps his narrower defense of experienced succession consistent with time-dilation evidence Qureshi-Hurst cites. Main limitation: An ordered block contains successive mental events, so experiencing succession does not alone show that new events enter existence, because the question is whether those successive experiences require objective passage, not whether their durations match. What remains to be shown: He needs to identify an aspect of lived succession that the ordered account cannot explain, even after conceding unequal biological rates. Why this score: 84/100 reflects a direct answer to the clock comparison, while keeping the separate inference from sequence to objective becoming open.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "experience-not-clock",
+              "time": "1:08:54",
+              "score": 80,
+              "role": "Reply",
+              "words": "Qureshi-Hurst argues that reunited observers with unequal elapsed durations cannot use their experiences as one uniform clock for passage.",
+              "critique": "Main strength: Qureshi-Hurst asks whether experienced duration is reliable when reunited observers report an hour for one person and years for the other, testing the difference between a universal passage rate and the genuine succession each observer experienced. Main limitation: Unequal durations weaken the presumed universal rate of subjective experience, but they do not make the succession each experienced a subjective illusion, because each observer can report a genuinely chronological sequence even though the sequences span different amounts of proper time. What remains to be shown: She needs to explain why the variation challenges experience as evidence for becoming itself, beyond challenging its use to measure a universal rate. Why this score: 80/100 rewards a useful limit on Craig's appeal to experience and preserves the narrower conclusion her example warrants.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "cosmic-clock-precision",
+              "time": "1:15:51",
+              "score": 80,
+              "role": "Reply",
+              "words": "Craig compares cosmic time to an accurate clock lacking a second hand, arguing that limited measurement precision does not rule out a sharply defined present.",
+              "critique": "Main strength: Craig's clock without a second hand distinguishes an accurate cosmic age from an exact reading of the current instant, because the missing second hand limits visible precision without making longer-span readings inaccurate or the unshown seconds nonexistent. Main limitation: This analogy rebuts an argument from observational imprecision, but it cannot establish that the expanding-universe model's mathematically defined cosmological slices correspond to a sharply defined boundary of existence. What remains to be shown: Craig needs independent grounds for connecting the common dating supplied by expansion with one uniquely real present, particularly when cosmic uniformity is only approximate. Why this score: 80/100 acknowledges a precise answer to an objection about measurement while reserving judgment on the separate ontological claim that one instant alone exists.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "cosmic-imprecision",
+              "time": "1:15:00",
+              "score": 85,
+              "role": "Reply",
+              "words": "Qureshi-Hurst asks whether a universe that is only approximately uniform on large scales can supply the exact present required by Craig's presentism.",
+              "critique": "Main strength: Qureshi-Hurst distinguishes exact symmetry in a cosmological model from the universe's approximate large-scale symmetry, questioning whether the model supplies Craig's exact present, so the concern is about its correspondence to actual cosmic structure, not just instrument accuracy. Main limitation: Whether the universe actually has exact symmetry remains an open physical question, not merely an issue of poor measurement, yet an independent principle might still select a precise boundary, because approximate symmetry might not identify an exact simultaneity surface even with better observations. What remains to be shown: Her objection calls for explaining how Craig derives one exact slice from an only approximate cosmic structure. Why this score: 85/100 credits a focused limit on the proposed cosmic clock without making her conditional challenge bear the burden of disproving presentism.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "microwave-background-frame",
+              "time": "1:16:26",
+              "score": 73,
+              "role": "Reply",
+              "words": "Craig cites nearly isotropic microwave background radiation as a physical reference for measuring cosmic motion, and proposes it as a candidate privileged frame.",
+              "critique": "Main strength: Craig invokes the cosmic microwave background, primordial electromagnetic radiation, as a way to identify motion relative to a cosmological rest-frame, providing a measurable reference for cosmic motion rather than only a coordinate convention invented for calculation. Main limitation: A frame in which that radiation looks nearly even in all directions is not automatically the privileged frame of existence proposed by Lorentzian presentism, because choosing a rest frame for radiation does not itself reveal which distant events begin to exist together. What remains to be shown: Craig needs to connect the measured radiation pattern to absolute simultaneity, a stronger claim than the physical usefulness of a cosmic reference frame. Why this score: 73/100 reflects a concrete proposal while respecting that the host ends the exchange before Qureshi-Hurst answers.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Equivocation",
+                  "url": "https://logfall.com/fallacies/equivocation/",
+                  "context": "Craig moves from a measurable radiation rest frame to a privileged frame deciding which distant events exist now."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "divine-time",
+        "title": "God and metaphysical time",
+        "timebox": "1:21:27–1:28:04",
+        "score": {
+          "pro": 78,
+          "con": 79
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "sequential-creation",
+              "time": "1:21:27",
+              "score": 80,
+              "role": "Argument for this side",
+              "words": "God brings future things into being in sequence if they do not yet exist. A future thing cannot already have been caused as an existing item on presentism.",
+              "critique": "Main strength: Craig links presentism with divine creation conditionally, arguing that God brings future things into being successively if they do not yet exist, so divine action follows the presentist account of future nonexistence. Main limitation: The argument does not establish its premise about the future, and Qureshi-Hurst's ordered block could instead place all created events within one complete history containing distinct earlier and later moments, because an atemporal cause could still explain an ordered world if every stage exists equally. What remains to be shown: Its independent force turns on evidence for future entities' ontological nonexistence, since the rival block allows timeless divine causation of ordered events. Why this score: 80/100 rewards a coherent theological consequence of Craig's presentism, with its factual premise still contested in this exchange.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "priority-objection",
+              "time": "1:22:58",
+              "score": 82,
+              "role": "Reply",
+              "words": "Qureshi-Hurst asks how metaphysical time is prior to physical time if, on Craig's actual view, God becomes temporal when physical creation begins.",
+              "critique": "Main strength: Qureshi-Hurst asks what it means for metaphysical time to be prior to physical time when Craig's actual God becomes temporal at the moment creation begins, probing explanatory independence rather than an earlier interval before creation. Main limitation: Prior can mean explanatory independence rather than an earlier instant, so the apparent reversal depends on which kind of priority Craig intends, because the actual starting point Craig names could allow logical independence without providing a physically earlier divine clock. What remains to be shown: Her challenge is sharpened by distinguishing his possible precreation countdown from his actual account, where the start of physical creation and divine temporality coincide. Why this score: 82/100 acknowledges a precise question about dependence, with the ambiguity in priority still available for Craig to clarify.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "past-fact-persists",
+              "time": "1:22:14",
+              "score": 69,
+              "role": "Argument for this side",
+              "words": "Prompted by the host's question about an end to physical time, Craig says the past fact of creation remains and infers that metaphysical time would continue.",
+              "critique": "Main strength: Prompted by the host to consider an end of physical time, Craig says the past fact of God's creation would remain true and infers continuing metaphysical time. Main limitation: In Craig's end-of-time scenario, a statement about God's earlier creation might stay true without subsequent temporal experience, because a completed history can retain its facts without succession, and the thought experiment does not explain why that conditional truth entails additional metaphysical time. What remains to be shown: Craig needs a connection between enduring truth and ongoing temporality, beyond noting that a terminal physical boundary could not erase the record of creation. Why this score: 69/100 credits a distinctive thought experiment testing dependence on physical events, but its central inference from a persistent past fact to later moments remains unsupported.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "actual-creation-dependence",
+              "time": "1:25:16",
+              "score": 84,
+              "role": "Reply",
+              "words": "Qureshi-Hurst contrasts Craig's actual view that God becomes temporal at creation with his hypothetical divine countdown before any physical creation.",
+              "critique": "Main strength: Qureshi-Hurst distinguishes Craig's actual view, where God becomes temporal with creation, from his hypothetical example of a divine countdown before any physical universe, testing whether imagining a different creation story shows that metaphysical time is independent when his stated view starts it with physical creation. Main limitation: Her distinction leaves hypothetical mental succession possible and challenges only its relevance to Craig's actual account, in which divine temporal life begins with physical creation. What remains to be shown: Her objection needs to explain why the simultaneity between creation and divine temporality weakens the claimed independence of metaphysical time from physical phenomena. Why this score: 84/100 reflects a fair focus on the position Craig says he holds, while leaving his narrower point about the possibility of nonphysical succession available.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "mental-sequence",
+              "time": "1:24:01",
+              "score": 79,
+              "role": "Reply",
+              "words": "A succession of thoughts would constitute time without physical events. Even a hypothetical divine countdown would occur in sequence before any physical creation.",
+              "critique": "Main strength: Craig's imagined countdown supplies an understandable case of thoughts occurring one after another without any physical clock or world in existence, illustrating a possible succession rather than relying on a material pendulum, planetary orbit, or other physical process. Main limitation: Calling that series time is plausible if genuine mental succession is granted, but the example does not show that Craig's actual God underwent it, because a hypothetical sequence tests conceptual independence without establishing a precreation episode in the actual account. What remains to be shown: He needs to connect the possible countdown with his claim about the relationship between physical and metaphysical time in the actual creation story. Why this score: 79/100 rewards the example's value for conceivability while limiting what a stipulated case proves about reality.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "times-parsimony",
+              "time": "1:26:16",
+              "score": 78,
+              "role": "Reply",
+              "words": "Qureshi-Hurst grants that nonphysical succession is conceivable and asks why Craig needs several measures of time to explain clocks and thought.",
+              "critique": "Main strength: Qureshi-Hurst grants the possibility of nonphysical time and questions the necessity of Craig's multiple temporal measures rather than a simpler explanation of what minds and clocks register, so her objection concerns the explanatory burden of multiplying categories, even after she grants Craig's imagined case. Main limitation: Cosmic time is itself a physical measure, as Craig clarifies, so counting it as a third category exaggerates the apparent cost, because the correction changes the count but leaves a choice between physical measures and another metaphysical category. What remains to be shown: Her simpler account needs to explain the data Craig cites without presupposing that any real nonphysical succession already exists. Why this score: 78/100 acknowledges a legitimate question about explanatory economy, even after the number of alleged kinds is corrected.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Equivocation",
+                  "url": "https://logfall.com/fallacies/equivocation/",
+                  "context": "Qureshi-Hurst counts cosmic dating as another kind of time after treating ordinary clocks as physical measures."
+                }
+              ]
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "cosmic-clock-not-third-time",
+              "time": "1:26:48",
+              "score": 84,
+              "role": "Reply",
+              "words": "Cosmic time is one physical clock, not a third kind of time. Craig treats the universe as a clock and notes that scientific fields employ different physical measures.",
+              "critique": "Main strength: Craig uses the expanding universe as a cosmic clock and places it alongside local clocks within physical measurement, directly correcting Qureshi-Hurst's apparent count of three different kinds of time. Main limitation: Reclassifying cosmic time removes one extra category but cannot establish that metaphysical time exists independently of physical processes or that cosmic dating marks objective becoming. What remains to be shown: His distinction needs a reason for the remaining nonphysical category, since an imagined sequence of thoughts and a universe-scale age parameter do different explanatory jobs. Why this score: 84/100 credits a substantial correction of the counting objection and a clearer account of what the cosmic clock measures, while the reality of metaphysical time and the existence of a uniquely present cosmic slice remain separate questions.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "no-universal-standard",
+              "time": "1:27:46",
+              "score": 73,
+              "role": "Reply",
+              "words": "Qureshi-Hurst observes that varied physical time measures do not reveal one universal standard. Craig interrupts her inference, then Justin redirects the discussion.",
+              "critique": "Main strength: Qureshi-Hurst observes that different scientific clocks and descriptions give no observed universal standard, pressing Craig's appeal to one objective present, leaving her immediate point as a challenge to what the available observations identify, rather than a completed disproof. Main limitation: Craig interrupts her unfinished inference before Justin redirects, while varied measurements alone cannot establish that no underlying standard exists, because a preferred present could be posited even when none of the listed physical clocks selects it. What remains to be shown: Her observational point raises a question about access to Craig's preferred standard, but it does not have to rule out every possible hidden measure. Why this score: 73/100 reflects the relevant challenge that is actually spoken, while limiting the conclusion to what the interrupted exchange supports.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "salvation-and-identity",
+        "title": "Salvation and personal identity",
+        "timebox": "35:14–1:34:48",
+        "score": {
+          "pro": 74,
+          "con": 83
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "salvation-no-intrinsic-change",
+              "time": "35:14",
+              "score": 72,
+              "role": "Argument for this side",
+              "words": "Craig argues that fixed stages in a block cannot undergo intrinsic change and infers that salvation becomes merely subjective.",
+              "critique": "Main strength: Craig asks whether salvation can be an objective transformation when an earlier unsaved stage and a later saved stage both remain equally real within a four-dimensional account of one person. Main limitation: His conclusion that salvation becomes merely subjective requires another argument, since a later saved condition could be a real feature of a temporally extended individual rather than an imagined improvement. What remains to be shown: Craig needs to justify the theological requirement that the earlier unsaved condition cease existing, and explain why ordered differences within one life cannot constitute genuine regeneration. Why this score: 72/100 rewards a consequential challenge to block-compatible Christianity and his clear concern about intrinsic change, while leaving Qureshi-Hurst's alternative account of personal continuity and its theological adequacy open.",
+              "tags": [
+                {
+                  "type": "fallacy",
+                  "label": "Equivocation",
+                  "url": "https://logfall.com/fallacies/equivocation/",
+                  "context": "Craig treats fixed stages lacking intrinsic change as proof that saved and unsaved stages in one life differ only subjectively."
+                }
+              ]
+            },
+            "con": {
+              "ledgerMoveId": "earlier-later-salvation",
+              "time": "1:30:03",
+              "score": 85,
+              "role": "Reply",
+              "words": "Qureshi-Hurst says unsaved and saved stages can belong to one life in earlier and later order, even when both stages are equally real.",
+              "critique": "Main strength: Qureshi-Hurst distinguishes equal reality from chronology because earlier unsaved and later saved stages can belong to one life, directly correcting the host's claim that before and after disappear in a four-dimensional block. Main limitation: This temporal-parts account preserves genuine objective differences across one person's life, but it cannot give Craig the newly present, intrinsically transformed subject he wants, and Qureshi-Hurst accepts that this stronger sense of becoming is absent from her theory. What remains to be shown: She needs to explain which features of salvation require temporal order alone and which descriptions of becoming require reinterpretation. Why this score: 85/100 reflects a direct correction that preserves chronological difference and admits its limit, while avoiding the stronger contention that all traditional language survives unchanged.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "cross-tomb-regeneration",
+              "time": "1:31:52",
+              "score": 72,
+              "role": "Reply",
+              "words": "Craig argues that equally real cross, tomb and risen stages threaten objective resurrection and regeneration, since earlier dead stages remain as real as later ones.",
+              "critique": "Main strength: Craig presses the block interpretation with the cross, tomb and later risen Christ, asking whether equally real stages allow the objective transformation central to resurrection and regeneration. Main limitation: The earlier cross and tomb stages remain fixed on Qureshi-Hurst's account, but a later risen stage can still belong to the numerically identical four-dimensional person, and Craig does not establish that resurrection requires dead stages to disappear or their persistence to create another individual. What remains to be shown: He needs to establish why ordered parts of one history cannot constitute a resurrection, rather than assuming that an earlier dead stage must disappear. Why this score: 72/100 reflects the theological pressure of his example, with the unproved inference from unchanging earlier stages to failed personal identity limiting its force.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "spatial-parts-analogy",
+              "time": "1:33:12",
+              "score": 80,
+              "role": "Reply",
+              "words": "Qureshi-Hurst compares distinct temporal parts of a person with spatial parts such as hands and feet to explain how parts may belong to one individual.",
+              "critique": "Main strength: Qureshi-Hurst compares distinct temporal stages with hands and feet, showing how different parts can belong to one individual without being identical to each other, so the analogy addresses Craig's specific identity claim that distinct temporal parts must be numerically different people. Main limitation: The analogy gives a possible structure for an extended person but does not settle how actions at one stage are attributed to that person, because spatial membership illustrates unity but does not automatically explain how responsibility spans different stages. What remains to be shown: She needs an account of moral ownership across the life that explains judgment without presupposing that every stage is a separate person. Why this score: 80/100 reflects an accessible answer to Craig's identity worry, with moral responsibility left for fuller explanation.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "judgment-personhood",
+              "time": "1:32:54",
+              "score": 78,
+              "role": "Reply",
+              "words": "Craig asks whether a person can justly be judged when the stage at judgment differs from the stage that committed the wrongdoing.",
+              "critique": "Main strength: Craig asks whether judgment remains just when one temporal stage answers for sins committed by another stage of the same life, making personal responsibility a theological test of Qureshi-Hurst's view. Main limitation: Numerical difference between those stages does not establish that they are different persons, since Qureshi-Hurst's four-dimensional whole may own both the earlier act and later judgment, and Craig has yet to challenge that proposed relation of accountability. What remains to be shown: He needs to explain why the complete person cannot bear responsibility across distinct stages, rather than treating difference between its parts as difference between people. Why this score: 78/100 rewards a serious question about judgment that stands apart from the resurrection dispute, with the inference from stage difference to unjust punishment left insufficiently supported.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "whole-person-continuity",
+              "time": "1:34:00",
+              "score": 84,
+              "role": "Reply",
+              "words": "Qureshi-Hurst says a person can persist as one extended life composed of different temporal parts, just as one body contains spatially distinct parts.",
+              "critique": "Main strength: Qureshi-Hurst contrasts endurance with four-dimensional temporal extension, then argues that different stages can belong to one individual as spatially distinct hands and feet belong to one body. Main limitation: The comparison gives a philosophically plausible structure for one life but does not explain how a later judged stage answers for earlier wrongdoing, because membership in the same whole needs a defensible relation to intertemporal accountability. What remains to be shown: She needs to connect identity of the complete four-dimensional person with actions attributed to particular stages, so that the whole can own what each stage does. Why this score: 84/100 acknowledges a direct account of continuity and a useful answer to Craig's suggestion that distinct stages constitute separate people, while the specific justification for final judgment remains underdeveloped.",
+              "tags": []
+            }
+          }
+        ]
+      },
+      {
+        "sectionId": "final-redemption",
+        "title": "Redemption and resurrection",
+        "timebox": "1:35:03–1:44:51",
+        "score": {
+          "pro": 80,
+          "con": 80
+        },
+        "exchanges": [
+          {
+            "pro": {
+              "ledgerMoveId": "evil-indelible",
+              "time": "1:37:10",
+              "score": 78,
+              "role": "Reply",
+              "words": "Craig argues that earlier evil remains equally real in a block, raising his question of what final triumph over evil could mean.",
+              "critique": "Main strength: Craig identifies the continued objective reality of sinful stages and the question of whether final victory requires evil to cease being real, thereby pressing a concrete consequence for final redemption. Main limitation: His conclusion depends on understanding victory as erasing earlier states rather than bringing a later, decisive outcome, and he does not establish that traditional Christian teaching requires such erasure. What remains to be shown: He needs to defend this standard of redemption and show why an ordered history containing earlier wrongdoing cannot nevertheless end in triumph. Why this score: His 78/100 reflects a serious theological question about final victory in an equally real history, alongside a limitation, since neither the continued reality of earlier evil nor Craig's preferred meaning of triumph proves that later redemption fails.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "scriptural-qualification",
+              "time": "1:35:03",
+              "score": 81,
+              "role": "Argument for this side",
+              "words": "Qureshi-Hurst concedes that a Christian block view may call for less literal readings of biblical depictions of God acting successively.",
+              "critique": "Main strength: Qureshi-Hurst acknowledges that a Christian account of equally real times may require less literal readings of scriptural language in which God acts successively, making the interpretive cost visible. Main limitation: Conceding a possible reinterpretation does not establish how the resurrection, salvation, and divine action retain their intended meaning within one complete history, particularly where scripture depicts God responding to unfolding human events. What remains to be shown: She needs examples of particular teachings that survive straightforwardly and others that require revision, so the audience can assess the cost rather than merely hear that reinterpretation is possible. Why this score: 81/100 reflects intellectual candor and an opening for compatibility, while the proposed reading remains insufficiently detailed to answer Craig's specific theological objections.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "hypertime-cost",
+              "time": "1:38:50",
+              "score": 84,
+              "role": "Reply",
+              "words": "Craig argues that changing a fixed block itself would require another ordering in which one version of the whole block precedes another.",
+              "critique": "Main strength: Craig carefully differentiates adding redeemed later stages from changing every stage in an unchanging block, then argues that transformation of the whole block would require another temporal dimension. Main limitation: The added dimension follows only if Qureshi-Hurst's whole-block redemption specifically changes earlier events themselves, and her brief suggestion does not establish that requirement, although a different relation to a completed history would be another proposal. What remains to be shown: The discussion needs clarification of whether new creation modifies the whole fixed history or changes its relation to another outcome without altering past events. Why this score: 84/100 rewards a clear conditional account of what changing a fixed history would require, with the unresolved meaning of her proposed redemption limiting the objection's direct force.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "whole-block-redemption",
+              "time": "1:38:08",
+              "score": 73,
+              "role": "Reply",
+              "words": "Qureshi-Hurst proposes that new creation might reconcile the entire block, while conceding that the evil of the present eon remains in it.",
+              "critique": "Main strength: Qureshi-Hurst suggests that new creation might reconcile the entire block, directly addressing Craig's worry that earlier evil remains equally real in the present eon, rather than merely proposing that saved stages follow suffering within the same unchanged sequence. Main limitation: This concerns the whole history rather than simply a later redeemed stage, yet she leaves unclear whether reconciliation changes earlier events, changes their relation to a completed whole, or changes interpretation. What remains to be shown: She needs to explain the precise mechanism and theological meaning of comprehensive reconciliation of that complete history, including the cost of any further ordering required for the whole block itself to change. Why this score: 73/100 acknowledges a relevant possibility without claiming that its compatibility with an unchanging block has been established.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "soul-continuity",
+              "time": "1:41:43",
+              "score": 81,
+              "role": "Reply",
+              "words": "Craig says an intermediate soul could preserve the person's identity through bodily death and later reunion with a resurrected body.",
+              "critique": "Main strength: Craig proposes an intermediate soul that survives bodily death and rejoins a resurrected body, supplying a continuous person rather than a physically indistinguishable replica lacking the deceased person's identity. Main limitation: The intermediate soul can answer who survives the disembodied interval, but it does not establish whether the later body is the same body when the original material has decomposed or dispersed, a question Qureshi-Hurst develops in a later reply. What remains to be shown: His soul answer leaves bodily continuity open under decomposition, while that later question about reuse presents another difficulty for any material criterion of sameness. Why this score: 81/100 credits a direct and intelligible answer to the replica problem, while the unanswered relation between original and resurrected bodies limits what his theological premise establishes.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "resurrection-bodies",
+              "time": "1:41:04",
+              "score": 79,
+              "role": "Argument for this side",
+              "words": "Qureshi-Hurst asks how presentism can support bodily resurrection when earlier bodies no longer exist and their remains may have vanished.",
+              "critique": "Main strength: Qureshi-Hurst's initial resurrection question turns Craig's presentism against him by asking how God could restore bodies that have vanished from existence, with their former organized bodily structure absent from the only time his view calls real, while questioning what divine omnipotence could physically restore. Main limitation: The past body's nonexistence does not mean its matter was annihilated, and her question does not yet fix how much original material resurrection requires. What remains to be shown: Her challenge raises the unresolved standard for bodily identity when the earlier body has entirely vanished, leaving open whether a reconstituted body would count as the original body in Craig's account. Why this score: 79/100 reflects a pointed test of Craig's presentism, with the metaphysical possibility of restoration still underdetermined by the example.",
+              "tags": []
+            }
+          },
+          {
+            "pro": {
+              "ledgerMoveId": "bones-resurrection",
+              "time": "1:43:28",
+              "score": 74,
+              "role": "Reply",
+              "words": "Craig appeals to some Jewish bone-preservation practices and dry-bones imagery as examples of restoring bodies from surviving remains.",
+              "critique": "Main strength: Craig cites some Jewish bone-preservation practices and dry-bones imagery to illustrate material continuity, describing flesh and breath restored around surviving bones and noting their relative durability. Main limitation: These examples make restoration from remaining bones conceivable, but they do not show that every ancient body leaves recoverable bones or that surviving bones alone establish bodily identity after complete decay, since a burial custom cannot ensure the survival of every person's skeletal material. What remains to be shown: He needs to explain continuity when no recoverable bones remain and why preserved bones, where present, are sufficient for the same body. Why this score: 74/100 rewards a concrete material reply to Qureshi-Hurst's vanished-body challenge, with its restricted historical scope and unanswered cases of completely lost remains limiting its reach.",
+              "tags": []
+            },
+            "con": {
+              "ledgerMoveId": "body-scars-challenge",
+              "time": "1:42:43",
+              "score": 84,
+              "role": "Reply",
+              "words": "Qureshi-Hurst provisionally grants a soul but says bodily continuity remains open. Christ's scars sharpen her question about bodies that vanish and atoms that disperse or may be reused.",
+              "critique": "Main strength: Qureshi-Hurst provisionally grants Craig's soul premise, then distinguishes personal survival from bodily resurrection using Christ's scar-bearing body and ancient bodies that vanish while their atoms disperse or may be reused. Main limitation: Christ's scarred body does not specify a universal material criterion for resurrection, and an enduring soul could ground personal identity without settling bodily identity, since the distinctive visible signs of injury need not specify the composition of every resurrected ancient body. What remains to be shown: The discussion needs criteria for when renewed embodiment counts as the same body, amid atom reuse. Why this score: 84/100 acknowledges a direct test of what Craig's soul reply explains, while her appeal to Christ's scars raises a real bodily question without specifying one universal rule for material continuity.",
+              "tags": []
+            }
+          }
+        ]
+      }
+    ],
+    "overall": {
+      "pro": {
+        "score": 79,
+        "strengths": [
+          "Craig separates the felt order of events from a literal flowing substance, giving his experiential case a clear claim about events entering and leaving existence.",
+          "His modal reply distinguishes an action that will occur from an action that must occur, directly challenging the fatalist inference even under a fixed block.",
+          "He supplies physical and theological alternatives to a simple entailment from relativity, including cosmic time, a preferred frame and divine knowledge of the present."
+        ],
+        "blunders": [
+          {
+            "text": "He treats frame-dependent objectivity as if it answered the demand for one universe-wide present, then relies on a preferred frame whose privilege remains unproved.",
+            "links": []
+          },
+          {
+            "text": "His objections to salvation and judgment assume that distinct temporal parts cannot belong to one accountable person, an assumption Qureshi-Hurst directly disputes.",
+            "links": []
+          }
+        ]
+      },
+      "con": {
+        "score": 81,
+        "strengths": [
+          "Qureshi-Hurst explains that equal reality can preserve earlier and later order, preventing the block from being mistaken for a view without temporal direction.",
+          "She distinguishes scientific evidence from proof and keeps the exactness of a cosmic present open, which makes her relativity challenge appropriately measured.",
+          "Her account of a whole person with different temporal parts answers the claim that fixed stages automatically destroy identity or the ordering of salvation."
+        ],
+        "blunders": [
+          {
+            "text": "Her argument from relative simultaneity to a block has comparative force, but she does not fully explain why it is better supported than a hidden preferred frame.",
+            "links": []
+          },
+          {
+            "text": "Her suggestion that a new creation could redeem the whole fixed block lacks an account of how earlier evil changes without adding another time dimension.",
+            "links": []
+          }
+        ]
+      }
+    },
+    "logicalExtension": {
+      "pro": {
+        "finalArgument": {
+          "thesis": "An objective present is credible if practical agency and divine action require more than ordered descriptions of events.",
+          "premises": [
+            "The evidence of succession is not only a clock reading, because thought and deliberation also present actions as open or completed.",
+            "A geometric account can list each deliberative stage without explaining why a decision should be treated as an opportunity for change.",
+            "If creating the world involves sustaining what exists at each moment, divine action has a changing object rather than one completed history.",
+            "Relativity permits physical descriptions in multiple frames, but those descriptions alone do not settle whether existence itself has a privileged frontier."
+          ],
+          "conclusion": "Objective becoming remains a defensible interpretation if its distinctive account of agency and creation can be justified independently of the experience that first suggests it."
+        },
+        "newArguments": [
+          {
+            "title": "Deliberative authority",
+            "text": "A person deciding whether to apologize treats the next conversation as answerable to a choice being made, while treating yesterday's insult as beyond repair except through its consequences. This practical asymmetry might reveal more than ignorance about later events. It could express the conditions under which agency is possible, since an action must be possible to perform before it can become something for which the person is responsible. A block theorist can represent both the decision and its outcome, so Craig would still need to explain why representation of this practice fails to capture its authority."
+          },
+          {
+            "title": "Creation and causal address",
+            "text": "Suppose a creator answers a request after it is made. The request and answer can be ordered on either theory, but a presentist can ask whether the creator's response is genuinely addressed to an existing petitioner at that stage. If all stages are equally real, the relation might be described as a fixed dependency between two events rather than a newly undertaken action. This does not disprove the block. It identifies a separate test of what divine responsiveness means, beyond merely noting that a timeless God could know the entire sequence."
+          }
+        ]
+      },
+      "con": {
+        "finalArgument": {
+          "thesis": "An ordered block can preserve the distinctions needed for knowledge, agency and personal history without a universal present.",
+          "premises": [
+            "Different observers can give legitimate but incompatible assignments of distant simultaneity while agreeing about their local encounters and their order.",
+            "A claim that one assignment marks existence adds a selection rule whose effects require justification beyond the ordinary physical measurements.",
+            "The same life can contain earlier and later stages with different properties without making those stages separate complete persons.",
+            "Knowledge of a choice at its location in the ordered history does not by itself cause the choice or change the agent's reasons."
+          ],
+          "conclusion": "The block is the stronger account unless a privileged present supplies explanatory gains that outweigh its additional selection rule and its costs for physical symmetry."
+        },
+        "newArguments": [
+          {
+            "title": "Local index without privilege",
+            "text": "Two observers who meet can agree that the meeting is happening here while disagreeing about distant events assigned to their present slices. Their shared practical language needs only a local index tied to each encounter, not a universal slice of existence. This offers a way to explain why ordinary speech and action use now without promoting every use of now into a claim about the entire cosmos. The remaining challenge is to explain why conscious succession feels singular and moving, even though the local index changes along each observer's history."
+          },
+          {
+            "title": "Responsibility across a life",
+            "text": "A later person can answer for an earlier wrong because the relevant bearer of responsibility is the extended life, not an isolated instant. This proposal gains force when the same continuing pattern of memory, intention and relationships connects the injury to the apology. It also sets a limit. If those connections fail, merely placing two slices in one geometric object may not justify blame. The account therefore turns Craig's judgment objection into a question about the morally important connections among stages, rather than a demand that earlier stages vanish."
+          }
+        ]
+      }
+    }
   }
 ];
 
