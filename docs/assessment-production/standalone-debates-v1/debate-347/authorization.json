@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-6-sol",
+    "recordedDisplayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Public English captions, original English recording, local checks and ChatGPT subscription. No incremental cost. Estimate before any paid transcription. No paid retries."
+  },
+  "authorizedAt": "2026-12-30T03:55:53.091734+00:00",
+  "userAuthorization": "Phil supplied https://www.youtube.com/watch?v=T_S2yE6L1DU under the project instruction to assess and publish through verified release. Use the standing two-principal scope and subscription reviewers.",
+  "repositoryBaseline": {
+    "head": "78861087086248831f1cc3e8aea78db276a79785",
+    "originMain": "78861087086248831f1cc3e8aea78db276a79785",
+    "initialHead": "78861087086248831f1cc3e8aea78db276a79785",
+    "branch": "codex/debate-T_S2yE6L1DU",
+    "workingCopyRoot": "/Users/philstilwell/Library/Application Support/Slugfester/T_S2yE6L1DU",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate clean checkout from verified main. The earlier active job reserves the preceding number. Reconcile before integration."
+  },
+  "identity": {
+    "debateNumber": "347",
+    "debateId": "thomason-paulogia-christianity-2019",
+    "videoId": "T_S2yE6L1DU",
+    "title": "SJ Thomason vs Paulogia — The “Facts” of Christianity (2019)",
+    "label": "Eight claims about early Christianity",
+    "motion": "Are the eight claims in SJ Thomason’s graphic established historical facts as worded?",
+    "pro": {
+      "speaker": "SJ Thomason",
+      "position": "The eight claims are well supported, with qualifications to their wording"
+    },
+    "con": {
+      "speaker": "Paulogia",
+      "position": "Several claims as written go beyond what the historical evidence establishes"
+    },
+    "eventYear": 2019,
+    "yearBasis": "The NonSequitur Show live broadcast uploaded January 8, 2019 UTC. The hosts discuss the January schedule and the new year.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=T_S2yE6L1DU",
+    "sourceTitle": "The “Facts” of Christianity | Paulogia vs SJ Thomason",
+    "topicCategory": "resurrection-miracles",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "T_S2yE6L1DU",
+      "contextOnlyParticipants": [
+        "Kyle",
+        "Steve"
+      ],
+      "assessedWindow": {
+        "startMs": 509340,
+        "endMs": 5633190,
+        "durationMs": 5123850
+      },
+      "requiredReaderDisclosure": "We assess only SJ Thomason and Paulogia, including their own replies to questions. Hosts Kyle and Steve provide context only. Kyle reads the eight claims aloud from Thomason’s graphic. Neither debater loses credit for a reply they had no chance to give.",
+      "scopeInterpretation": "Thomason defends the historical basis of her graphic and allows revisions. Paulogia challenges the warrant and wording of particular claims while granting others. He need not disprove the resurrection or offer an alternative history. Keep the broader explanation distinct from the eight premises."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-347",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/thomason-paulogia-christianity-2019.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/thomason-paulogia-christianity-2019.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}
