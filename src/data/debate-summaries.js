@@ -16710,5 +16710,58 @@ export const debateSummaries = [
         "title": "Moral formation and practical consequences"
       }
     ]
+  },
+  {
+    "id": "thomason-paulogia-christianity-2019",
+    "number": "347",
+    "title": "SJ Thomason vs Paulogia — The “Facts” of Christianity",
+    "year": 2019,
+    "label": "Eight claims about early Christianity",
+    "date": "2026-12-30",
+    "duration": "1 hr 20 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=T_S2yE6L1DU",
+    "motion": "Are the eight claims in SJ Thomason’s graphic established historical facts as worded?",
+    "summary": "Thomason defends eight historical claims and accepts several wording changes. Paulogia grants some points and argues that others outrun their cited evidence.",
+    "topicCategory": "resurrection-miracles",
+    "sides": {
+      "pro": {
+        "name": "The eight claims are well supported, with qualifications to their wording",
+        "speaker": "SJ Thomason",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Several claims as written go beyond what the historical evidence establishes",
+        "speaker": "Paulogia",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 79,
+      "con": 87,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Historical standards and foundational sources"
+      },
+      {
+        "title": "Gospel wording and the women"
+      },
+      {
+        "title": "Burial, retrieval, and the missing body"
+      },
+      {
+        "title": "Paul's reported appearance"
+      },
+      {
+        "title": "Checking the appearance list"
+      },
+      {
+        "title": "Persecution, eyewitness preaching, and final prophecy reply"
+      },
+      {
+        "title": "Legal status, peaceful origins, and numbers"
+      }
+    ]
   }
 ];

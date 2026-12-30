@@ -1,0 +1,698 @@
+{
+  "schemaVersion": "1.0-standalone-disagreement-extraction",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "complete-and-frozen",
+  "debateNumber": "347",
+  "debateId": "thomason-paulogia-christianity-2019",
+  "assessmentModel": "6 Sol",
+  "reasoningEffort": "medium",
+  "deterministic": true,
+  "thresholds": {
+    "dimensionDeltaGreaterThan": 8,
+    "moveScoreDeltaGreaterThan": 4,
+    "burdenAdjustmentDeltaGreaterThan": 2
+  },
+  "disputes": [
+    {
+      "disputeId": "women-attestation:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "women-attestation",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 9,
+        "moveScoreDelta": 1,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 77,
+          "rationale": "She presents social status as a reason the account would be less readily invented, without claiming that reason alone proves it."
+        },
+        "option-b": {
+          "value": 68,
+          "rationale": "Independence and embarrassment receive more confidence than demonstrated."
+        }
+      }
+    },
+    {
+      "disputeId": "women-attestation:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "women-attestation",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "body-unavailable:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "body-unavailable",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "arimathea-exception:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "arimathea-exception",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "theft-report:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "theft-report",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "parallel-appearances:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "parallel-appearances",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "paul-stakes-contacts:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "paul-stakes-contacts",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "transformation-cost:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "transformation-cost",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 11,
+        "moveScoreDelta": 1,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 63,
+          "rationale": "She states her own sense of what would convince him without supporting the likelihood comparison."
+        },
+        "option-b": {
+          "value": 74,
+          "rationale": "She says a mere vision seems less persuasive to her given Paul's endurance; that comparison is measured, though its psychological basis remains unshown."
+        }
+      }
+    },
+    {
+      "disputeId": "transformation-cost:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "transformation-cost",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "early-creed:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "early-creed",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "living-witnesses:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "living-witnesses",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "family-networks:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "family-networks",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "named-leaders:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "named-leaders",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "often-challenge:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "often-challenge",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "first-fifty-years:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "first-fifty-years",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 7,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 85,
+          "rationale": "A shorter intended window could make a frequency assertion more testable, but does not itself show often was true."
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "A shorter period could alter frequency, but no rate is established for it."
+        }
+      }
+    },
+    {
+      "disputeId": "first-fifty-years:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "first-fifty-years",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 13,
+        "moveScoreDelta": 7,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 75,
+          "rationale": "She proposes a time boundary rather than offering new event counts within it."
+        },
+        "option-b": {
+          "value": 62,
+          "rationale": "She proposes the window without showing incidents relative to that interval."
+        }
+      }
+    },
+    {
+      "disputeId": "first-fifty-years:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "first-fifty-years",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 4,
+        "moveScoreDelta": 7,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 87,
+          "rationale": "She responds directly to the period ambiguity raised by Paulogia's objection."
+        },
+        "option-b": {
+          "value": 83,
+          "rationale": "She answers that she meant the first generation rather than centuries."
+        }
+      }
+    },
+    {
+      "disputeId": "first-fifty-years:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "first-fifty-years",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 7,
+        "moveScoreDelta": 7,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 78,
+          "rationale": "The proposed qualification changes the original graphic and leaves the shorter period's frequency unproved."
+        },
+        "option-b": {
+          "value": 71,
+          "rationale": "The qualification clarifies intent but yields the original missing scope."
+        }
+      }
+    },
+    {
+      "disputeId": "first-fifty-years:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "first-fifty-years",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 7,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 88,
+          "rationale": "She specifies roughly fifty years and separates it from the later three-century pattern."
+        },
+        "option-b": {
+          "value": 83,
+          "rationale": "The intended roughly fifty-year horizon is stated plainly."
+        }
+      }
+    },
+    {
+      "disputeId": "first-fifty-years:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "first-fifty-years",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 5,
+        "moveScoreDelta": 7,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 83,
+          "rationale": "She acknowledges the graphic lacked the intended period instead of retroactively treating it as printed."
+        },
+        "option-b": {
+          "value": 78,
+          "rationale": "She suggests adding her intended first-generation time frame for clarity, without claiming that the shorter window itself proves the word often."
+        }
+      }
+    },
+    {
+      "disputeId": "prophecy-fit:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "prophecy-fit",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "temple-timing-reply:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "temple-timing-reply",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "illegal-implication:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "illegal-implication",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "legal-protection-revision:logicalCoherence",
+      "kind": "move-dimension",
+      "moveId": "legal-protection-revision",
+      "field": "logicalCoherence",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 89,
+          "rationale": "An unpublished revised sentence cannot alter what the displayed graphic said during the debate."
+        },
+        "option-b": {
+          "value": 86,
+          "rationale": "An unpublished protection sentence cannot change the displayed legalization clause."
+        }
+      }
+    },
+    {
+      "disputeId": "legal-protection-revision:evidenceWarrant",
+      "kind": "move-dimension",
+      "moveId": "legal-protection-revision",
+      "field": "evidenceWarrant",
+      "trigger": {
+        "dimensionDelta": 15,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 86,
+          "rationale": "She describes the draft wording and explicitly recognizes the meme had not been changed."
+        },
+        "option-b": {
+          "value": 71,
+          "rationale": "She describes her draft and explicitly notes the graphic was not edited."
+        }
+      }
+    },
+    {
+      "disputeId": "legal-protection-revision:responsiveness",
+      "kind": "move-dimension",
+      "moveId": "legal-protection-revision",
+      "field": "responsiveness",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 94,
+          "rationale": "She directly answers the implication objection by clarifying her intended legal-protection claim."
+        },
+        "option-b": {
+          "value": 91,
+          "rationale": "She answers the long-illegality objection with a narrower intended meaning."
+        }
+      }
+    },
+    {
+      "disputeId": "legal-protection-revision:relevanceBurden",
+      "kind": "move-dimension",
+      "moveId": "legal-protection-revision",
+      "field": "relevanceBurden",
+      "trigger": {
+        "dimensionDelta": 6,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 82,
+          "rationale": "Her proposed edit narrows point six but leaves the original wording under the motion still contested."
+        },
+        "option-b": {
+          "value": 76,
+          "rationale": "The revision improves future wording but concedes the tested graphic differs."
+        }
+      }
+    },
+    {
+      "disputeId": "legal-protection-revision:precisionClarity",
+      "kind": "move-dimension",
+      "moveId": "legal-protection-revision",
+      "field": "precisionClarity",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 91,
+          "rationale": "She separates legal protection from legalization and distinguishes draft from displayed graphic."
+        },
+        "option-b": {
+          "value": 88,
+          "rationale": "She distinguishes blog text from the meme under debate."
+        }
+      }
+    },
+    {
+      "disputeId": "legal-protection-revision:calibrationCharity",
+      "kind": "move-dimension",
+      "moveId": "legal-protection-revision",
+      "field": "calibrationCharity",
+      "trigger": {
+        "dimensionDelta": 3,
+        "moveScoreDelta": 6,
+        "dimensionThreshold": 8,
+        "moveScoreThreshold": 4
+      },
+      "options": {
+        "option-a": {
+          "value": 91,
+          "rationale": "She acknowledges the oversight and does not claim the planned revision had already appeared publicly."
+        },
+        "option-b": {
+          "value": 88,
+          "rationale": "She acknowledges the mismatch instead of claiming the graphic already said it."
+        }
+      }
+    },
+    {
+      "disputeId": "religions-equal:assessmentConfidence",
+      "kind": "move-categorical",
+      "moveId": "religions-equal",
+      "field": "assessmentConfidence",
+      "trigger": {
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": "medium",
+        "option-b": "high"
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:pro",
+      "kind": "burden-adjustment",
+      "side": "pro",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "Her revisions to the fact, burial, appeared, legal, and population wording change the motion-level conclusion, but each concession and remaining source gap is already reflected in the relevant move ratings.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "pro-motion",
+              "pro-source",
+              "pro-growth"
+            ],
+            "completionCriterion": "Completion of the eight displayed claims at their original wording",
+            "relatedMoveIds": [
+              "remove-fact",
+              "burial-revision",
+              "appeared-edit",
+              "legal-protection-revision",
+              "atlas-and-millions"
+            ],
+            "distinctConsequence": "Several revised clauses preserve narrower claims while conceding displayed wording.",
+            "alreadyCapturedBy": [
+              "remove-fact",
+              "burial-revision",
+              "appeared-edit",
+              "legal-protection-revision",
+              "atlas-and-millions"
+            ],
+            "counterfactual": "Without these concessions the original wording burden would have a different outcome."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "The concessions about fact, appeared, burial wording, legal status, and population already affect the corresponding move ratings and burden links; no further independent completion effect remains.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Completion of all eight claims at displayed strength is assessed through the selected source and revision moves.",
+            "relatedMoveIds": [
+              "remove-fact",
+              "burial-revision",
+              "appeared-edit",
+              "legal-protection-revision",
+              "atlas-and-millions"
+            ],
+            "distinctConsequence": "No separate debate-wide consequence remains outside the specific judged moves and their linked burdens.",
+            "alreadyCapturedBy": [
+              "remove-fact",
+              "burial-revision",
+              "appeared-edit",
+              "legal-protection-revision",
+              "atlas-and-millions"
+            ],
+            "counterfactual": "Removing these specific moves would remove the identified burden effects; there is no residual effect to adjust."
+          }
+        }
+      }
+    },
+    {
+      "disputeId": "burdenCompletionAdjustment:con",
+      "kind": "burden-adjustment",
+      "side": "con",
+      "field": "burdenCompletionAdjustment",
+      "trigger": {
+        "valueDelta": 0,
+        "threshold": 2,
+        "categoricalDifference": true
+      },
+      "options": {
+        "option-a": {
+          "value": 0,
+          "rationale": "His challenges to unqualified wording and source verification, together with his explicit grants of crucifixion and early peaceful growth, are already captured in the individual judgments.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [
+              "con-motion",
+              "con-source",
+              "con-wording",
+              "con-growth"
+            ],
+            "completionCriterion": "Completion of the critical burden against the eight original graphic claims",
+            "relatedMoveIds": [
+              "pilate-grant",
+              "gospel-fact-word",
+              "absolute-burial",
+              "use-appeared",
+              "peaceful-origin-grant",
+              "rival-populations"
+            ],
+            "distinctConsequence": "The decisive wording objections and fair grants appear directly in scored exchanges.",
+            "alreadyCapturedBy": [
+              "pilate-grant",
+              "gospel-fact-word",
+              "absolute-burial",
+              "use-appeared",
+              "peaceful-origin-grant",
+              "rival-populations"
+            ],
+            "counterfactual": "Without those objections or grants the critical burden would look different."
+          }
+        },
+        "option-b": {
+          "value": 0,
+          "rationale": "The wording objections and source distinctions are already reflected in the corresponding moves, while the explicit grants on crucifixion and peaceful origins are likewise captured.",
+          "eligibility": {
+            "distinctDebateWideConsequence": false,
+            "affectsBurdenCompletion": false,
+            "notAlreadyScored": false,
+            "affectedBurdenIds": [],
+            "completionCriterion": "Demonstrating overstatement in particular displayed claims is assessed through the selected wording and source moves.",
+            "relatedMoveIds": [
+              "gospel-fact-word",
+              "absolute-burial",
+              "use-appeared",
+              "illegal-implication",
+              "rival-populations"
+            ],
+            "distinctConsequence": "No separate debate-wide consequence remains outside the specific judged moves and their linked burdens.",
+            "alreadyCapturedBy": [
+              "gospel-fact-word",
+              "absolute-burial",
+              "use-appeared",
+              "illegal-implication",
+              "rival-populations"
+            ],
+            "counterfactual": "Removing these specific moves would remove the identified burden effects; there is no residual effect to adjust."
+          }
+        }
+      }
+    }
+  ],
+  "audit": {
+    "movesCompared": 48,
+    "disputesExtracted": 32,
+    "passIdentitiesRemovedFromAdjudicationOptions": true,
+    "calculatedTotalsUnavailableToAdjudicator": true
+  },
+  "evidenceLocks": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-347/inventory/inventory.json",
+      "sha256": "f1f6672c684d3a9fe9ddac428827363cfcd15651c6fb487eaa9927173eb32b4e"
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-347/judgments/pass-a/output.json",
+      "sha256": "1c35fd3b8f00c92c764a0bead84259ba3e006d5235814e808c958accfd494584"
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-347/judgments/pass-b/output.json",
+      "sha256": "e370cb76e0d2e46bc88b8c0e6e8b398645a98c193da84fd7a7dc70c7d81fcf5f"
+    }
+  }
+}
