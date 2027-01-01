@@ -140,6 +140,8 @@ const absolute = (relative) => path.join(ROOT, relative);
 const bytes = (relative) => readFileSync(absolute(relative));
 const json = (relative) => JSON.parse(readFileSync(absolute(relative), "utf8"));
 const VERSIONED_CONTROL_SNAPSHOTS = new Map([
+  ["scripts/lib/standalone-publication-check.mjs\u00006449be058d46438ab6b6e01530727ebcdce0df2ada4b23d3639e7d05bae71025", "docs/assessment-production/standalone-debates-v1/control-snapshots/6449be058d46438ab6b6e01530727ebcdce0df2ada4b23d3639e7d05bae71025/standalone-publication-check.mjs"],
+  ["scripts/audit-assessment-production-standalone-v1.mjs\u000084cdfae27d97ad3426529d1e17f5f4484883856a8148ed430e7d7dd2278cbf81", "docs/assessment-production/standalone-debates-v1/control-snapshots/84cdfae27d97ad3426529d1e17f5f4484883856a8148ed430e7d7dd2278cbf81/audit-assessment-production-standalone-v1.mjs"],
   ["package.json\u0000b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1", "docs/assessment-production/standalone-debates-v1/control-snapshots/b58b0ead67ad7fcde729d4dde90f290a125b4b4f9821a6855ad7c672996d02b1/package.json"],
   ["scripts/audit-assessment-production-standalone-v1.mjs\u00008f5161f9839a10995ff31a614c47387f69ad9b716f090114cf8148e84e6f5d21", "docs/assessment-production/standalone-debates-v1/control-snapshots/8f5161f9839a10995ff31a614c47387f69ad9b716f090114cf8148e84e6f5d21/audit-assessment-production-standalone-v1.mjs"],
   ["scripts/lib/standalone-publication-check.mjs\u0000eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec", "docs/assessment-production/standalone-debates-v1/control-snapshots/eb80affa5d3436a2ea5c1d70cd767bc588d179b02259629482d87118459510ec/standalone-publication-check.mjs"],
