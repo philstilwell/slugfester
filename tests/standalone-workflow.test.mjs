@@ -1,3 +1,6 @@
+import "./standalone-source-review.test.mjs";
+import "../skills/add-slugfester-youtube-debate/scripts/audio-review.test.mjs";
+import "../skills/add-slugfester-youtube-debate/scripts/review-efficiency.test.mjs";
 import "./publication-source-language.test.mjs";
 import "./standing-principal-replies.test.mjs";
 import "./featured-quote-correction.test.mjs";
