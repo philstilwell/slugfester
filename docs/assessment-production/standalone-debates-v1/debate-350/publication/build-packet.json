@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "350",
+  "debateId": "dyer-molyneux-god-existence-2026",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/inventory/inventory.json",
+      "sha256": "e027129e4896b3131fc0582f432f18709da4578c59a3a999f492260dbf2e2e49",
+      "bytes": 175652
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/score-pass/output.json",
+      "sha256": "88ad96598f8e52b79a7a7a8034b35034b80ba9d906cd6637d5bc4c1f722c1d87",
+      "bytes": 23224
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/publication/skeleton.json",
+      "sha256": "909bbdbb837d101b62650f13b0c350d3f408c4b7a6d59fb65197f6ba26742c02",
+      "bytes": 16238
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

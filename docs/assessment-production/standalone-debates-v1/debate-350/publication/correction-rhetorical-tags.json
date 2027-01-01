@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0-rhetorical-tag-application",
+  "status": "applied-once-and-frozen",
+  "debateNumber": "350",
+  "debateId": "dyer-molyneux-god-existence-2026",
+  "originalPublicationPath": "docs/assessment-production/standalone-debates-v1/debate-350/publication/output.json",
+  "preservedPriorOutput": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-350/publication/rhetorical-tag-review-1/preserved-prior-output.json",
+    "sha256": "b9aba92cbda3db6efff35406eb8713521dd622d1c419a35e3524b9b696f1c970",
+    "bytes": 80798
+  },
+  "evidence": {
+    "after": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/publication/output.json",
+      "sha256": "4c3750d4a8d0eebbadfda094a9ffe9bdfefa39381495a0988e5711b6439450e0",
+      "bytes": 81970
+    },
+    "rhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "de04de94ab520e3f1f6644236c35bbeedd523f3d88523382a81a0945150d9a13",
+      "bytes": 51967
+    },
+    "rhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "c7940207c0e1806df81386bd107ce1399d30d31b817a5f81529fa1b41e9c5dab",
+      "bytes": 5756
+    }
+  },
+  "writableShards": [
+    {
+      "shard": 1,
+      "fields": [
+        {
+          "path": "candidate.sections.0.exchanges.0.con.tags",
+          "moveId": "existence-test",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Begging the question",
+              "url": "https://logfall.com/fallacies/begging-the-question/",
+              "context": "Molyneux treats sensory evidence as a necessary test for whether an immaterial God exists, without first establishing that this test applies to such a being."
+            }
+          ]
+        },
+        {
+          "path": "candidate.sections.3.exchanges.2.con.tags",
+          "moveId": "nonmoral-harms",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Red herring",
+              "url": "https://logfall.com/fallacies/red-herring/",
+              "context": "Molyneux directs his childhood cancer objection at a free will defense he supplies for Dyer, while Dyer had appealed to the Fall."
+            }
+          ]
+        }
+      ],
+      "writableFieldCount": 2,
+      "attempts": 1,
+      "retries": 0,
+      "method": "Deterministic exact metadata application from authenticated adjudication; no model rewrite."
+    },
+    {
+      "shard": 2,
+      "fields": [
+        {
+          "path": "candidate.sections.6.exchanges.0.pro.tags",
+          "moveId": "objective-good-standard",
+          "before": [],
+          "after": [
+            {
+              "type": "fallacy",
+              "label": "Begging the question",
+              "url": "https://logfall.com/fallacies/begging-the-question/",
+              "context": "Dyer denies that Molyneux can condemn suffering objectively by assuming materialism has no moral basis, the point his challenge was meant to establish."
+            }
+          ]
+        }
+      ],
+      "writableFieldCount": 1,
+      "attempts": 1,
+      "retries": 0,
+      "method": "Deterministic exact metadata application from authenticated adjudication; no model rewrite."
+    }
+  ],
+  "audit": {
+    "judgmentChanges": 0,
+    "scoreChanges": 0,
+    "moveChanges": 0,
+    "critiqueChanges": 0,
+    "descriptionChanges": 0,
+    "tagChanges": 3,
+    "acceptedTagCount": 3,
+    "maximumWritableFieldsPerShard": 2
+  }
+}

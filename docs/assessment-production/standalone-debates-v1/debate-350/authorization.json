@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-6-sol",
+    "recordedDisplayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 1,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Original recording, public captions, local tools and subscription reviewers. No paid calls."
+  },
+  "authorizedAt": "2027-01-01T05:52:07.837Z",
+  "userAuthorization": "Phil requested https://www.youtube.com/watch?v=_WksjUa2mIo instead under the project instructions for assessment and verified publication. Debate 349 is reserved separately.",
+  "repositoryBaseline": {
+    "head": "a50c1945ba7e1e31fb2b0e622764b164eecb169e",
+    "originMain": "a50c1945ba7e1e31fb2b0e622764b164eecb169e",
+    "initialHead": "e9373dfdd3b1b232650ebe5b708d38b8831d4b73",
+    "branch": "codex/debate-_WksjUa2mIo",
+    "workingCopyRoot": "/Users/philstilwell/Library/Application Support/Slugfester/_WksjUa2mIo",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate checkout. Incorporated the existing speaker profile update before source lock."
+  },
+  "identity": {
+    "debateNumber": "350",
+    "debateId": "dyer-molyneux-god-existence-2026",
+    "videoId": "_WksjUa2mIo",
+    "title": "Jay Dyer vs Stefan Molyneux — Does God Exist? (2026)",
+    "label": "God, reason and matter",
+    "motion": "Does God exist?",
+    "pro": {
+      "speaker": "Jay Dyer",
+      "position": "God exists and grounds our ability to reason"
+    },
+    "con": {
+      "speaker": "Stefan Molyneux",
+      "position": "Reason rests on the physical world and the case for God fails"
+    },
+    "eventYear": 2026,
+    "yearBasis": "Word War Debate II in Nashville, official broadcast mBsUENOg70g dated September 12, 2026. Jay Dyer Archive published this debate on September 13, 2026.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=_WksjUa2mIo",
+    "sourceTitle": "Does God Exist? | Jay Dyer vs Stefan Molyneux",
+    "topicCategory": "theism-naturalism-ultimate-reality",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "_WksjUa2mIo",
+      "contextOnlyParticipants": [
+        "Moderator",
+        "Audience questioners",
+        "Post-debate panel"
+      ],
+      "assessedWindow": {
+        "startMs": 265760,
+        "endMs": 4015960,
+        "durationMs": 3750200
+      },
+      "requiredReaderDisclosure": "We score only Jay Dyer and Stefan Molyneux, including their own replies to the moderator and audience questions. We exclude the preview, introductions, other speakers and post-debate panel. We checked the automatic captions against the recording and excluded unclear speech. Neither speaker loses credit for a reply he had no chance to give.",
+      "scopeInterpretation": "Dyer defends the existence of the God of Orthodox Christianity. Molyneux contests the case for God and offers a material account of reason. Assess each claim at the strength actually advanced. Do not impose a separate obligation to establish or disprove every possible deity."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-350",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/dyer-molyneux-god-existence-2026.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/dyer-molyneux-god-existence-2026.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ]
+}
