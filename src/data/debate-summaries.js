@@ -16869,5 +16869,58 @@ export const debateSummaries = [
         "title": "Evidence and disagreement"
       }
     ]
+  },
+  {
+    "id": "dyer-molyneux-god-existence-2026",
+    "number": "350",
+    "title": "Jay Dyer vs Stefan Molyneux — Does God Exist?",
+    "year": 2026,
+    "label": "God, reason and matter",
+    "date": "2027-01-01",
+    "duration": "56 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=_WksjUa2mIo",
+    "motion": "Does God exist?",
+    "summary": "Dyer's case for divine grounding of reason pressed Molyneux's physical account, while Molyneux raised strong questions about suffering and evidence. Dyer narrowly led on argumentative performance.",
+    "topicCategory": "theism-naturalism-ultimate-reality",
+    "sides": {
+      "pro": {
+        "name": "God exists and grounds our ability to reason",
+        "speaker": "Jay Dyer",
+        "color": "teal"
+      },
+      "con": {
+        "name": "Reason rests on the physical world and the case for God fails",
+        "speaker": "Stefan Molyneux",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 78,
+      "con": 74,
+      "winner": "pro"
+    },
+    "sections": [
+      {
+        "title": "Starting points for reason and reality"
+      },
+      {
+        "title": "Common objects across different minds"
+      },
+      {
+        "title": "What concepts are and how they arise"
+      },
+      {
+        "title": "Divine attributes and suffering"
+      },
+      {
+        "title": "Observation, truth and universal claims"
+      },
+      {
+        "title": "Meaning and public evidence"
+      },
+      {
+        "title": "Moral standards and the closings"
+      }
+    ]
   }
 ];

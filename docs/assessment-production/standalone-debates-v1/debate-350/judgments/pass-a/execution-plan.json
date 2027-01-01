@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "2.0-isolated-worker-execution-plan",
+  "status": "frozen-before-execution",
+  "phase": "primary",
+  "debateNumber": "350",
+  "debateId": "dyer-molyneux-god-existence-2026",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "allowedInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/workflow/primary/reader.txt",
+      "sha256": "27ded7dc4d3946c3e07858f0a648aec447bcf6cd7e6c5cc25b3598784ec6b543",
+      "bytes": 394604
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/judgments/contract.md",
+      "sha256": "7c320e5b135c67bb3e72caf443b443f4d65e755abb916cd9768218632bec8867",
+      "bytes": 5856
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/judgments/judgment-packet.json",
+      "sha256": "155312fe3e64c61b2c75f6614f63f03d193c83592b1f607c2bed0c9c1806c19b",
+      "bytes": 4928
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/inventory/inventory.json",
+      "sha256": "e027129e4896b3131fc0582f432f18709da4578c59a3a999f492260dbf2e2e49",
+      "bytes": 175652
+    },
+    {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+      "bytes": 6634
+    },
+    {
+      "path": ".assessment-cache/intake-_WksjUa2mIo/events.txt",
+      "sha256": "a002bcc6aa9df9b3357c46da77810f40a8808d2f7f4afe5bfe8cc76eb18fd898",
+      "bytes": 108426
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/source/assessment-source-notes.md",
+      "sha256": "f68084a5a4408af4d96b27e693b1b8b4417c1764497623f810bccc9f63078f46",
+      "bytes": 9673
+    },
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/source/source-lock.json",
+      "sha256": "13f9f1ab0fcec6f272a8d441ebb808b7f7daa23b1296ac62ee55380971bac912",
+      "bytes": 83530
+    }
+  ],
+  "toolInputs": [
+    {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-350/judgments/check-judgment.mjs",
+      "sha256": "773018c248191eb3c5acf46e9467080284c184877e753d8a6b0809be7c8a47ad",
+      "bytes": 35072
+    },
+    {
+      "path": "scripts/standalone-workflow.mjs",
+      "bytes": 5880,
+      "sha256": "f9bebb3157c0227e20f396240411af838138b4520c7a48bec411725896f841cc"
+    },
+    {
+      "path": "scripts/lib/standalone-workflow.mjs",
+      "bytes": 21425,
+      "sha256": "7aa340de5d9c496be28dc6d69ee3fd40d449e843e778802f5e7bab0f93ba43cd"
+    },
+    {
+      "path": "scripts/lib/standalone-handoff.mjs",
+      "bytes": 6020,
+      "sha256": "939461c747837553ff5d65a83d9af0ad51c576c314959d2c59e6773bf236b42f"
+    },
+    {
+      "path": "scripts/authenticate-standalone-worker.py",
+      "bytes": 6247,
+      "sha256": "98c8186c703818d1eaf5270d26adbfaaf7f7284180cf3482d3ec7a64e5e9219e"
+    },
+    {
+      "path": "docs/assessment-production-workflow.md",
+      "bytes": 7400,
+      "sha256": "42ee2eb7084f21d37c50554c6003bb3b979b8f374fdd64c50d6cfaac78d6f2af"
+    },
+    {
+      "path": "docs/reassessment-rubric-v2.1.md",
+      "bytes": 6634,
+      "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c"
+    },
+    {
+      "path": "docs/assessment-workflow-v4.2.21.17.41.md",
+      "bytes": 2669,
+      "sha256": "234907ae007a0c36603d497bd6064a6d080501cd2c6c413746793462ae570315"
+    },
+    {
+      "path": "docs/assessment-workflow-v2.1.md",
+      "bytes": 8857,
+      "sha256": "68d3e5ed9be0cb91f06fdbafc50d1da8b7de4308d339cf161a7aea0b8198d10f"
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-promotion.json",
+      "bytes": 4896,
+      "sha256": "2a018107434edb8a31020e441a2088e2d259596d49bedd8ccc89eaee0880f666"
+    },
+    {
+      "path": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "bytes": 51418,
+      "sha256": "85378cf13d5bd96e9662a82ba07459ca6acc6eea48feb18f00ecf3e60dc8d319"
+    },
+    {
+      "path": "scripts/lib/reassessment-scoring.mjs",
+      "bytes": 44028,
+      "sha256": "21734003747461cc9ff4efb2aca00e95cc1d1d9a1fe75448bf0350ab941ae60d"
+    },
+    {
+      "path": "scripts/lib/v4220-source-span-rendering.mjs",
+      "bytes": 13666,
+      "sha256": "edfe8b1f3bd6e69794c5be116406f2fa52082fbb31529da77093f47f498feaf6"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-v1.mjs",
+      "bytes": 91840,
+      "sha256": "84cdfae27d97ad3426529d1e17f5f4484883856a8148ed430e7d7dd2278cbf81"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-content-parity.mjs",
+      "bytes": 13277,
+      "sha256": "fe0126a1c9a34462106115f711b9abbca28939d2c37e89799225c8a4b356d8c7"
+    },
+    {
+      "path": "scripts/audit-assessment-production-standalone-rhetorical-tags.mjs",
+      "bytes": 16005,
+      "sha256": "70c4775e88258511060d7017048f09660ca659507cb9db8a1b52c94864e83505"
+    },
+    {
+      "path": "scripts/validate-debates.mjs",
+      "bytes": 91737,
+      "sha256": "47f34b9e25aaf96b706731033da9c270dc84413126345ba68e1abd232bbe3e38"
+    },
+    {
+      "path": "package.json",
+      "bytes": 65623,
+      "sha256": "11fd9d9ffe39cfcb2b64db41a0ed0e287414e68949c48ed49dd51acf25ddb1b2"
+    },
+    {
+      "path": "scripts/lib/assessment-production-score-stability-policy-active.mjs",
+      "bytes": 1331,
+      "sha256": "5a402e4b1f4aadf95e64381699949b878e299a015bf6c59f76e3d4990267beba"
+    },
+    {
+      "path": "scripts/test-assessment-production-score-stability-policy-active.mjs",
+      "bytes": 3037,
+      "sha256": "bf8ad48345be917a3226612da4b228c166794d0478d38d4790b5396c4d36bef1"
+    },
+    {
+      "path": "scripts/standalone/lock-inventory.mjs",
+      "bytes": 5778,
+      "sha256": "dd2fba288eaab30c2af64c097abcde4f93d1f383b24f4c2a833f9f6866ab2a70"
+    },
+    {
+      "path": "scripts/lib/standalone-publication-check.mjs",
+      "bytes": 8385,
+      "sha256": "6449be058d46438ab6b6e01530727ebcdce0df2ada4b23d3639e7d05bae71025"
+    },
+    {
+      "path": "docs/assessment-production/score-stability-policy-v2.2-proposal.md",
+      "bytes": 3702,
+      "sha256": "629c22081fb5ebffc0c39ab247ba3c82ee10f86a43931a2b577eefef2d0ac7d2"
+    },
+    {
+      "path": "scripts/standalone/prepare-publication.mjs",
+      "bytes": 6973,
+      "sha256": "4191e3e0f2934d01817d47407f2a7d6d01f4b5e4fdc2e696076ab3f6014bdcf5"
+    },
+    {
+      "path": "scripts/lib/assessment-editor-scoped-source.mjs",
+      "bytes": 8154,
+      "sha256": "fe3b8d7dd085e428c342b847ab569a14569a9e4756657e4460702cdb36030b07"
+    }
+  ],
+  "packet": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-350/workflow/primary/packet.json",
+    "sha256": "664d8af41ec72c03661508db524e3736bd4a03aa48e9cfab312dc8b80a885731",
+    "bytes": 440643
+  },
+  "fullReadRequiredForAllAllowedInputs": true,
+  "toolSourceReadRequired": false,
+  "outputPath": "/Users/philstilwell/Library/Application Support/Slugfester/_WksjUa2mIo/docs/assessment-production/standalone-debates-v1/debate-350/judgments/pass-a/output.json",
+  "portableOutputPath": "docs/assessment-production/standalone-debates-v1/debate-350/judgments/pass-a/output.json",
+  "allowedOutputPaths": [
+    "/Users/philstilwell/Library/Application Support/Slugfester/_WksjUa2mIo/docs/assessment-production/standalone-debates-v1/debate-350/judgments/pass-a/output.json"
+  ],
+  "checker": [
+    "/opt/homebrew/Cellar/node/25.9.0_3/bin/node",
+    "docs/assessment-production/standalone-debates-v1/debate-350/judgments/check-judgment.mjs",
+    "pass-a",
+    "--debate",
+    "350"
+  ],
+  "attempts": 1,
+  "retries": 0,
+  "directIncrementalCostUsd": 0,
+  "pass": "pass-a",
+  "instructions": "Read this plan and the entire reader.txt including shared blocks. Never open peer outputs. Run the pinned checker without rereading its implementation. Authenticate reading before authoring. Keep candidates in memory; handoff holds approved candidate bytes in memory until the controller supplies authenticated source/editorial release. Only that release writes the first submission. A saved failure consumes its attempt. No autonomous retry.",
+  "isolation": "Fresh fork-none subscription context; protocol isolation, not an operating-system sandbox.",
+  "packetMetrics": {
+    "originalBytes": 394699,
+    "readerBytes": 394604,
+    "sharedBlocks": 3,
+    "completeDocuments": 7,
+    "losslessRoundTrip": true
+  }
+}
