@@ -16816,5 +16816,58 @@ export const debateSummaries = [
         "title": "Redemption and resurrection"
       }
     ]
+  },
+  {
+    "id": "jones-bonnell-god-existence-2019",
+    "number": "349",
+    "title": "Michael Jones vs Steven Bonnell (Destiny) — Does God Exist?",
+    "year": 2019,
+    "label": "Does the universe emerge from a mind?",
+    "date": "2027-01-01",
+    "duration": "39 min",
+    "youtubeUrl": "https://www.youtube.com/watch?v=YrUUBNgoroM",
+    "motion": "Does God exist?",
+    "summary": "Jones argues that a mind best explains an emergent universe and consciousness. Bonnell challenges the inference and its consequences. His narrower objections score higher.",
+    "topicCategory": "god-theism-atheism",
+    "sides": {
+      "pro": {
+        "name": "A mind behind the universe best explains the evidence",
+        "speaker": "Michael Jones",
+        "color": "teal"
+      },
+      "con": {
+        "name": "The step from emergence to a divine mind needs justification",
+        "speaker": "Steven Bonnell",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 74,
+      "con": 81,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Physical reality and design"
+      },
+      {
+        "title": "Consciousness and observer"
+      },
+      {
+        "title": "Idealism and mind"
+      },
+      {
+        "title": "Simulation and the leap to mind"
+      },
+      {
+        "title": "Cosmic network analogy"
+      },
+      {
+        "title": "Scope and implications of God"
+      },
+      {
+        "title": "Evidence and disagreement"
+      }
+    ]
   }
 ];
