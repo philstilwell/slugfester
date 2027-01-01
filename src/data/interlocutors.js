@@ -1082,6 +1082,11 @@ export const interlocutorAvatars = [
     name: "Hugh Ross",
     src: `${avatarBasePath}/hugh-ross.webp`,
     aliases: ["Hugh Ross"]
+  },
+  {
+    name: "Stefan Molyneux",
+    src: `${avatarBasePath}/stefan-molyneux.webp`,
+    aliases: ["Stefan Molyneux"]
   }
 ];
 
