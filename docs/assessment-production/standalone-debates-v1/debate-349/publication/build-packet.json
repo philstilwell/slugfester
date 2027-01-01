@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "349",
+  "debateId": "jones-bonnell-god-existence-2019",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-349/inventory/inventory.json",
+      "sha256": "87756e0bdf37c188816e06a9659f735b1e47c33c3525d3a0d41ac79fd00b56ed",
+      "bytes": 190864
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-349/score-pass/output.json",
+      "sha256": "b3ffa64ebf7a098660de144c74a9729de1b20093ee26753d6818d5bb3d4ada21",
+      "bytes": 22394
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-349/publication/skeleton.json",
+      "sha256": "c74dddaebde72388264354cb1c27157e6ecac61bbe10b7d4992fb6cbe63731a7",
+      "bytes": 15972
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-349/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

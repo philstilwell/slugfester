@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0-standalone-debate-authorization",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "authorized-and-frozen",
+  "execution": {
+    "assessmentModel": "gpt-6-sol",
+    "recordedDisplayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "primaryJudgments": 2,
+    "primaryContextsFreshAndIsolated": true,
+    "adjudicationContextFreshAndIsolated": true,
+    "publicationContextFreshAndIsolated": true,
+    "oneDeterministicScorePass": true,
+    "modelAuthoredTotalsPermitted": false,
+    "manualScoreChangesPermitted": false
+  },
+  "historicalBoundary": {
+    "standalonePostCampaignAddition": true,
+    "campaignBatch": null,
+    "batch18Permitted": false,
+    "frozenCampaignEvidenceWritable": false,
+    "frozenCalibrationEvidenceWritable": false,
+    "frozenClosureEvidenceWritable": false
+  },
+  "repairPolicy": {
+    "judgmentSubstanceMutableAfterAcceptance": false,
+    "resolvedLedgerMutableAfterScorePass": false,
+    "calculatedScoresMutable": false,
+    "publicationRepairMaximumWritableFields": 2,
+    "attemptsPerPublicationRepairPacket": 1,
+    "recursiveAutomaticRetryPermitted": false
+  },
+  "cost": {
+    "publicCaptionAcquisitionCostUsd": 0,
+    "localAndSubscriptionIncrementalCostUsd": 0,
+    "paidTranscriptionUsedAtAuthorization": false,
+    "currentPlanEstimateUsd": 0,
+    "maximumCumulativeCostUsd": 0,
+    "standingPaidTranscriptionMaximumUsd": 1,
+    "fullEstimateRequiredBeforePaidCall": true,
+    "otherPaidServicesPermitted": false,
+    "approvedRetryCount": 0,
+    "consumedRetryCount": 0,
+    "estimateBasis": "Caption-only review on subscription. No paid calls or retries."
+  },
+  "authorizedAt": "2027-01-01T05:00:53.232163+00:00",
+  "userAuthorization": "Assess the quality of the captions. If they're sufficient, go ahead with the caption-only assessment and publication. Disclose the limitation and exclude any ambiguous passages.",
+  "repositoryBaseline": {
+    "head": "e9373dfdd3b1b232650ebe5b708d38b8831d4b73",
+    "originMain": "e9373dfdd3b1b232650ebe5b708d38b8831d4b73",
+    "initialHead": "e9373dfdd3b1b232650ebe5b708d38b8831d4b73",
+    "branch": "codex/debate-YrUUBNgoroM",
+    "workingCopyRoot": "/private/tmp/slugfester-YrUUBNgoroM.ay3B1TlG",
+    "cleanBeforeBranch": true,
+    "preservationNote": "Separate checkout at verified main. Original project untouched."
+  },
+  "identity": {
+    "debateNumber": "349",
+    "debateId": "jones-bonnell-god-existence-2019",
+    "videoId": "YrUUBNgoroM",
+    "title": "Michael Jones vs Steven Bonnell (Destiny) — Does God Exist? (2019)",
+    "label": "Does the universe emerge from a mind?",
+    "motion": "Does God exist?",
+    "pro": {
+      "speaker": "Michael Jones",
+      "position": "A mind behind the universe best explains the evidence"
+    },
+    "con": {
+      "speaker": "Steven Bonnell",
+      "position": "The step from emergence to a divine mind needs justification"
+    },
+    "eventYear": 2019,
+    "yearBasis": "Modern-Day Debate released the recording on October 6, 2019. Jones dates research to this year, 2019, during his opening.",
+    "canonicalUrl": "https://www.youtube.com/watch?v=YrUUBNgoroM",
+    "sourceTitle": "Destiny Vs Michael Jones (Inspiring Philosophy) || Does God Exist?",
+    "topicCategory": "god-theism-atheism",
+    "dyadic": true,
+    "originalRecordingDyadic": false,
+    "editorApprovedScope": {
+      "protocolId": "editor-standing-principal-replies-v1",
+      "explicitDebateSpecificApproval": false,
+      "standingInstructionDate": "2026-12-18",
+      "twoPrincipalDebatersConfirmed": true,
+      "userApproval": "Score only the two principal debaters, including their replies to third parties, and disclose the exclusions.",
+      "originalRecordingIsStrictlyDyadic": false,
+      "automaticPrimarySpeakerExceptionClaimed": false,
+      "primaryRepliesRemainEligible": true,
+      "moderatorArgumentsAssignableToPrimarySpeakers": false,
+      "moderatorScored": false,
+      "readerDisclosureRequired": true,
+      "videoId": "YrUUBNgoroM",
+      "contextOnlyParticipants": [
+        "Moderator",
+        "Audience members"
+      ],
+      "assessedWindow": {
+        "startMs": 440800,
+        "endMs": 3923880,
+        "durationMs": 3483080
+      },
+      "requiredReaderDisclosure": "We scored only Michael Jones and Steven Bonnell (Destiny), including their replies to questions. The moderator and audience supplied context only. We relied on automatic English captions without audio verification. The editor confirmed who gave each final answer on fine-tuning. We excluded unclear wording, uncertain speaker changes and any conclusions that depended on them. Neither speaker lost credit for those gaps.",
+      "scopeInterpretation": "Jones argues that a mind behind the universe best explains the evidence. He argues for generic theism or deism, not Christianity. Bonnell tests the inference, its terminology and its consequences. He conditionally accepts possibilities and acknowledges limits, without taking on a proof of atheism."
+    }
+  },
+  "allowedTrackedPaths": [
+    "docs/assessment-production/standalone-debates-v1/debate-349",
+    "docs/assessment-production/standalone-debates-v1/registry.json",
+    "docs/assessment-ledgers/jones-bonnell-god-existence-2019.json",
+    "docs/calibration/v2.1/corpus-transcript-audit.json",
+    "src/data/debates.js",
+    "src/data/debate-details/jones-bonnell-god-existence-2019.js",
+    "src/data/topic-assignments.js",
+    "generated site output for this addition"
+  ],
+  "scopeAmendment": {
+    "path": "docs/assessment-production/standalone-debates-v1/debate-349/source-amendment/approval.json",
+    "bytes": 2372,
+    "sha256": "806eec38062c1c1aa4fbec32611a805404a819067af00dd30977be00a58bec4a"
+  }
+}

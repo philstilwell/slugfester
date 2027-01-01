@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "1.0-standalone-judgment-execution",
+  "status": "complete-and-schema-valid",
+  "debateNumber": 349,
+  "debateId": "jones-bonnell-god-existence-2019",
+  "execution": {
+    "model": "gpt-6-sol",
+    "displayModel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription",
+    "freshContextPerPass": true,
+    "forkTurns": "none",
+    "inventorySha256": "87756e0bdf37c188816e06a9659f735b1e47c33c3525d3a0d41ac79fd00b56ed",
+    "sharedReader": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-349/workflow/primary/reader.txt",
+      "sha256": "84c275173c56efcdd8e8f779ca1d5e5fbe2f3ae994a9cb560f412528ee5ca8a2",
+      "bytes": 342974
+    },
+    "sourceInputs": [
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/contract.md",
+        "sha256": "365945869c12929cc9923d2b485774e05d1a3aa14e99f55578d31c05db98dfa8",
+        "bytes": 5759
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/judgment-packet.json",
+        "sha256": "c67bc33f8088da75d54385b87e55429bfd835d7d4aa18ffa3191d29cb9b2da70",
+        "bytes": 4940
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/inventory/inventory.json",
+        "sha256": "87756e0bdf37c188816e06a9659f735b1e47c33c3525d3a0d41ac79fd00b56ed",
+        "bytes": 190864
+      },
+      {
+        "path": "docs/reassessment-rubric-v2.1.md",
+        "sha256": "9b5ae4e0b8b0be9cb6bbdccd7cf37fe441c44110d1696ffb86aa55cf3714692c",
+        "bytes": 6634
+      },
+      {
+        "path": ".assessment-cache/intake-YrUUBNgoroM/full-indexed-transcript.txt",
+        "sha256": "26957672a5d1caf8f40c6c3d9a2e44648e503d1da80837f4b3b0a5bbc4388e4a",
+        "bytes": 88699
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/source/assessment-source-notes.md",
+        "sha256": "80eb51dc1d2444a02f6364267f8d9af02a81cbd829a202bc56e17af22376be3b",
+        "bytes": 9014
+      },
+      {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/source/source-lock.json",
+        "sha256": "9fbece9d5d344dd6c6abb1dd7f90a514fa1f727dee095198596bd03fa79c7daa",
+        "bytes": 38768
+      }
+    ],
+    "identicalEvidence": true,
+    "isolation": "Fresh workers in parallel. Separate authenticated destinations and complete reads of the same blind packet. No access to peer judgments.",
+    "completionVerifiedAt": "2027-01-01T05:19:39.810383+00:00"
+  },
+  "passes": [
+    {
+      "agent": "/root/judge349a",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-a/execution-plan.json",
+        "bytes": 8452,
+        "sha256": "0dac95841ab31583b8f2fbd1a2f3b0d478ecfaf9fc1cec0a6dfbb71d3160f2d7"
+      },
+      "reading": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-a/reading-release.json",
+        "bytes": 8840,
+        "sha256": "f0e1e5fe7617f5ca811a330fcacd87a68f01f12c1d562b4abce3866274feb8e1"
+      },
+      "execution": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-a/execution.json",
+        "bytes": 11650,
+        "sha256": "a68ac43352cb12a44691cd4ba68cb3288b44ab2981da00eb27aab33159159b43"
+      },
+      "isolation": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-a/execution-isolation-review.json",
+        "bytes": 1272,
+        "sha256": "4cbfb27e79501ee4cb7d761557e25b7c3166d1f9b86558ec557972dcdd08723a"
+      },
+      "sourceReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-a/source-eligibility-review.json",
+        "bytes": 2735,
+        "sha256": "8473659ac0f9f0cefa84676f756b7294fcd03f896e0a1e20937c4eb890d44f70"
+      },
+      "firstSavedAt": "2027-01-01T05:19:00.205Z",
+      "outputSha256": "4f3cbb616645c748c160997eec63973e0c6873d93d31167c8a751a773170f273",
+      "outputBytes": 58107,
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-a/output.json",
+      "judgmentCount": 46,
+      "attempts": 1,
+      "retries": 0,
+      "directIncrementalCostUsd": 0,
+      "validationStatus": "passed",
+      "allowedOutputPaths": [
+        "/private/tmp/slugfester-YrUUBNgoroM.ay3B1TlG/docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-a/output.json"
+      ],
+      "pass": "pass-a"
+    },
+    {
+      "agent": "/root/judge349b",
+      "plan": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-b/execution-plan.json",
+        "bytes": 8452,
+        "sha256": "2086a432a6643b09f973b0d492a3918062bf7c55c17a99d908d4f9a8fcc22f5c"
+      },
+      "reading": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-b/reading-release.json",
+        "bytes": 8840,
+        "sha256": "58e7ec55309c3ee0ad7f49fc2ad3c782d3320a280f6b330a3d32d75d714d877a"
+      },
+      "execution": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-b/execution.json",
+        "bytes": 12570,
+        "sha256": "eac8fd09a846e59712b8efd82efb0603c28d02745f24dc033ab749b374c81cdb"
+      },
+      "isolation": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-b/execution-isolation-review.json",
+        "bytes": 1272,
+        "sha256": "b887c80e44c73e9c674313bdbd7c5df0f6d015c8bc7f8934e52ce763f830d3ee"
+      },
+      "sourceReview": {
+        "path": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-b/source-eligibility-review.json",
+        "bytes": 2754,
+        "sha256": "fcd7352290cb5731c954efcb386bb10b0a94b9adbde29a2402c1b035a35a5728"
+      },
+      "firstSavedAt": "2027-01-01T05:19:39.380Z",
+      "outputSha256": "f036cf07860b3c6a89b6c144bb735e958e62ee87f6fae88d8e0affcb0c756f1b",
+      "outputBytes": 63125,
+      "outputPath": "docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-b/output.json",
+      "judgmentCount": 46,
+      "attempts": 1,
+      "retries": 0,
+      "directIncrementalCostUsd": 0,
+      "validationStatus": "passed",
+      "allowedOutputPaths": [
+        "/private/tmp/slugfester-YrUUBNgoroM.ay3B1TlG/docs/assessment-production/standalone-debates-v1/debate-349/judgments/pass-b/output.json"
+      ],
+      "pass": "pass-b"
+    }
+  ],
+  "directIncrementalCostUsd": 0
+}
