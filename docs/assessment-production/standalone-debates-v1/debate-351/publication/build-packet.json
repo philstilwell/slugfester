@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0-publication-assembly-packet",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "debateNumber": "351",
+  "debateId": "sheldrake-blackmore-science-spiritual-practices-2017",
+  "model": {
+    "model": "gpt-6-sol",
+    "displayLabel": "6 Sol",
+    "reasoningEffort": "medium",
+    "authentication": "ChatGPT subscription"
+  },
+  "buildInputs": {
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/inventory/inventory.json",
+      "sha256": "9e1fc4f767416cb45b473ad86112d0a32f238413d7d65b697c79f0f8b4c2ef44",
+      "bytes": 170136
+    },
+    "scores": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/score-pass/output.json",
+      "sha256": "366de4c9e1b8b74f92282ae4403d64da8c5233f22f40a70b254c7b54df382fc9",
+      "bytes": 20408
+    },
+    "skeleton": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/publication/skeleton.json",
+      "sha256": "15e07e32c01175e9d61ca174f384f63147e2a685c195ea81fc2cefb65b69988a",
+      "bytes": 15250
+    },
+    "referenceMetrics": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/publication/reference-metrics.json",
+      "sha256": "2aa53d7118225f16a8914e471f3658949aeb984ce16ec7b03da616b32086bc9d",
+      "bytes": 170495
+    }
+  },
+  "validatorPath": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+  "permittedAuthorFields": [
+    "summary",
+    "quotes",
+    "moves",
+    "overall",
+    "logicalExtension",
+    "noveltyMap",
+    "editorialReview"
+  ]
+}

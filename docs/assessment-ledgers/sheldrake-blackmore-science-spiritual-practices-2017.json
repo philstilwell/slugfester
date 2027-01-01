@@ -1,0 +1,963 @@
+{
+  "schemaVersion": "1.0-assessment-production-standalone-debate-site-ledger-adapter",
+  "protocolId": "assessment-production-standalone-debate-v1",
+  "status": "frozen-standalone-site-ledger-adapter",
+  "productionCanary": false,
+  "standalonePostCampaign": true,
+  "campaignBatch": null,
+  "debateNumber": "351",
+  "debateId": "sheldrake-blackmore-science-spiritual-practices-2017",
+  "model": "6 Sol",
+  "rubric": "Slugfester Reassessment Rubric v2",
+  "scoreProtocolId": "standalone-v1-single-deterministic-score-pass",
+  "sourceLocks": {
+    "captionManifest": {
+      "path": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/manifest.json",
+      "bytes": 1790,
+      "sha256": "179c651bbc4d71091b51bff82c541de46f10b15bbfb5e6e703af30e699791569"
+    },
+    "events": {
+      "path": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/events.json",
+      "bytes": 239805,
+      "sha256": "3a4ec4761bf3fc1eeb3c1446060d40fd4273c5855fa140dcfd50b6d0f542893b"
+    },
+    "rawCaptions": {
+      "path": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/openai-diarized-chunks.json",
+      "bytes": 1202802,
+      "sha256": "7552c0cd47cc08c57a7fa4288c515e6bcb3aadd7747de4215eff94b6e976abc6"
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/transcript.txt",
+      "bytes": 129853,
+      "sha256": "96007562561feeafca5c8a31489251e7ca7df37edeecd302e425d628f6e525a8"
+    },
+    "intake": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/intake.json",
+      "bytes": 342,
+      "sha256": "884d6760601ac5f2a9347abfd6715e179c7f99094dec7b0f987d032204fb2349"
+    },
+    "baseline": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/baseline/run.json",
+      "bytes": 3941,
+      "sha256": "3b3ad2b085a5d6aca984de015f2e66c606a02f07de4ab6a2c9acca711b361d09"
+    },
+    "readiness": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/ready.json",
+      "bytes": 1274,
+      "sha256": "c02735ed1d63cd826face7d2000c22c19a003c629023bef3aa603e3950605087"
+    },
+    "recordingProvenance": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/recording.json",
+      "bytes": 473,
+      "sha256": "7032a84fbb8416d23af93cfd883aac972abc19ead31b522d330127ac9e766cc4"
+    },
+    "publisher": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/premier.json",
+      "bytes": 1236,
+      "sha256": "dc3d13d2dbffeabd1069b375a3f8e67ce04af5fca974723cdbb95285f624bee0"
+    },
+    "transcription": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/transcription.json",
+      "bytes": 7362,
+      "sha256": "b00ab448aaa24b11a94b04e693db5a8420d3cb1d21353064e03412e7590b10f5"
+    },
+    "pilotPlan": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/transcription-plan.json",
+      "bytes": 5665,
+      "sha256": "98c2c3600bb007e3ed3b3cb96d2ad64e26e483371a0208085da817928f2edcc6"
+    },
+    "remainingPlan": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/timed-plan.json",
+      "bytes": 5621,
+      "sha256": "8eba3fb1f8f6cc1854a1aeb28cf4af1b37c3bfab99b4399c745c20d37c96e559"
+    },
+    "omissions": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/normalization-omissions.json",
+      "bytes": 1765,
+      "sha256": "86db6caac72ec43684baef96986ad7cbdc7ac746fef78da3e6a64dd61c239275"
+    },
+    "indexedTranscript": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/events.txt",
+      "bytes": 131298,
+      "sha256": "f3a0ef60808e868c993aeda327f87c48bfcf941877b76a7d5f9fc417f49ce14c"
+    },
+    "listeningPlan": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/listening-plan.json",
+      "bytes": 3202,
+      "sha256": "89dd513b93028f6d98d3a8b06affa29402bbf7c83578c3c51a7b5e253b2f8083"
+    },
+    "recording": {
+      "path": ".assessment-cache/intake-premier-d41ebe16b5a0c351c2198573/original.mp3",
+      "bytes": 39501552,
+      "sha256": "21d9c4d7741c992659288e6e87d4d401fdf23b6145078fa4a82e5b03b26708c0"
+    },
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/authorization.json",
+      "bytes": 6626,
+      "sha256": "5aeb9f5a4d87c716a5c83ed6df753e35384d46413de4c0fd6a45d2dbc550ddad"
+    },
+    "editorScope": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/editor-scope.json",
+      "bytes": 1610,
+      "sha256": "49165d0b5c20d52fc456eb0c4f535b6c0c6dbaf71296befac1603614dedf1e9e"
+    },
+    "readerScopeDisclosure": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/reader-scope-disclosure.json",
+      "bytes": 18249,
+      "sha256": "69809833a83fb44d5c413851f2b61d2278457af2a446e0176298a715232930ed"
+    },
+    "committedSourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/source-lock.json",
+      "bytes": 40579,
+      "sha256": "a8cd9702238a53590c26f5d9346893b3aadbd58ffe87bb072c39c0ab321a110b"
+    },
+    "sourceNotes": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/assessment-source-notes.md",
+      "bytes": 12762,
+      "sha256": "2e7abbf81d8e4c822e053e9d52889c2f17f7b523e5b3e371c92514be65ad07be"
+    },
+    "verification": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/verification.json",
+      "bytes": 597,
+      "sha256": "ff66170b1308a1cc237b5aa8f160da6eed840f6fe4a5b4f888f871cc606ef6c4"
+    },
+    "listeningCoverage": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/listening-coverage.json",
+      "bytes": 20930,
+      "sha256": "89fd46fec71e2a7409947567e817b5c853881a1b62741ab12cd3126eadacef52"
+    },
+    "listeningEvidence": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/listening-evidence.json",
+      "bytes": 13832,
+      "sha256": "afe001c2a287e4fa855f7f566fbc06d9ed7fd527c8d6af78345c0abef42eb813"
+    },
+    "captionIntegrity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/caption-integrity-review.json",
+      "bytes": 1640,
+      "sha256": "f84e263d600160be1e3ed8f04191b9e76fcdad54b085c3ae29163961bd2656b3"
+    },
+    "guardIdentity": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/source-review-tool.json",
+      "bytes": 114,
+      "sha256": "062ac18ae8e91514b3e803fc655da29df19ef6a02f35e4583aa819689675fafa"
+    }
+  },
+  "evidenceLocks": {
+    "authorization": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/authorization.json",
+      "sha256": "5aeb9f5a4d87c716a5c83ed6df753e35384d46413de4c0fd6a45d2dbc550ddad",
+      "bytes": 6626
+    },
+    "manifest": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/manifest.json",
+      "sha256": "6ff2a3463e15910251f488c6c2a938df5c57668f8e4d21d8cd1995cafcfedc2f",
+      "bytes": 13306
+    },
+    "sourceLock": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/source/source-lock.json",
+      "sha256": "a8cd9702238a53590c26f5d9346893b3aadbd58ffe87bb072c39c0ab321a110b",
+      "bytes": 40579
+    },
+    "inventory": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/inventory/inventory.json",
+      "sha256": "9e1fc4f767416cb45b473ad86112d0a32f238413d7d65b697c79f0f8b4c2ef44",
+      "bytes": 170136
+    },
+    "judgmentPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/judgments/judgment-packet.json",
+      "sha256": "ba2e9ffccc7f51e6d266333fc184a42b9d161a81227a586e9420929a4640434f",
+      "bytes": 5223
+    },
+    "judgmentExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/judgments/execution.json",
+      "sha256": "b4bb1ecf8c8f2705d25fda96f2097fd755fc1249642c5958213a431b357987cc",
+      "bytes": 6698
+    },
+    "passA": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/judgments/pass-a/output.json",
+      "sha256": "86c027b78a99a208cca36a6b4bb533e2e455a09620f6c9115d6b86b63f470e02",
+      "bytes": 58484
+    },
+    "passB": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/judgments/pass-b/output.json",
+      "sha256": "236b47607076f863054de5a33d0b1ee73ecc1ed9b772a7c0bc0d9043eb9dc9ff",
+      "bytes": 56399
+    },
+    "disagreements": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/disagreements/disagreements.json",
+      "sha256": "005578ae94c73910b7d1be21a07f2a60fae5665e4e49195bd27f91c102862e4c",
+      "bytes": 12900
+    },
+    "audio": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/audio/audio-verification.json",
+      "sha256": "021427f1fcba3bab9fc26b94c2c2fe01e2539aa3b9f2aa9656131e73cf3c9d4e",
+      "bytes": 2356
+    },
+    "adjudicationPacket": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/adjudication/packet.json",
+      "sha256": "befc11f4f4f4e6e2812044d0a6ff290642e102345a590c8b730ea2f9f9c6afa3",
+      "bytes": 61039
+    },
+    "adjudication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/adjudication/output.json",
+      "sha256": "e841c612d63d24a56c95373ab8c91d1203d216e4587d6d2b29d96797776acd38",
+      "bytes": 7891
+    },
+    "finalLedger": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/final-ledger/final-ledger.json",
+      "sha256": "f5de8ff7f403e7deece62b8fda9228efce73d843969bb28bc636a3755ce56ff9",
+      "bytes": 300569
+    },
+    "scoreInput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/score-pass/input.json",
+      "sha256": "fc62f1110b68d6d89b309e251e273bf44498927f15fe52a6fb05083e47e55bc3",
+      "bytes": 971
+    },
+    "scoreOutput": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/score-pass/output.json",
+      "sha256": "366de4c9e1b8b74f92282ae4403d64da8c5233f22f40a70b254c7b54df382fc9",
+      "bytes": 20408
+    },
+    "scoreAttestation": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/score-pass/attestation.json",
+      "sha256": "b79f860db0395561cd78a76ffb41306e42e74567782668b4a19a075342263fe8",
+      "bytes": 839
+    },
+    "publication": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/publication/output.json",
+      "sha256": "43736fc11f101a4aaf1a5c1864e4ef442d8fef32fc134da71d86849db0c5b2e6",
+      "bytes": 75473
+    },
+    "events": {
+      "path": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/events.json",
+      "sha256": "3a4ec4761bf3fc1eeb3c1446060d40fd4273c5855fa140dcfd50b6d0f542893b",
+      "bytes": 239805
+    },
+    "transcript": {
+      "path": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/transcript.txt",
+      "sha256": "96007562561feeafca5c8a31489251e7ca7df37edeecd302e425d628f6e525a8",
+      "bytes": 129853
+    },
+    "publicationContentParityAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/publication/content-parity-audit.json",
+      "sha256": "9314e90b5a76a66192335e28e10c7c66562453f732aba5b8be345807b1c17c11",
+      "bytes": 7074
+    },
+    "publicationRhetoricalTagCorrection": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/publication/correction-rhetorical-tags.json",
+      "sha256": "c3bbc067a74100d8bd08bc2aebbf60327008678e96e86d7186b51f2a0cd048c4",
+      "bytes": 2928
+    },
+    "publicationRhetoricalTagAudit": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/publication/rhetorical-tag-review-1/audit.json",
+      "sha256": "a1b299557a0400d0eba761439952bc8642f557081c78709a7f5f906b308c0349",
+      "bytes": 25284
+    },
+    "publicationRhetoricalTagExecution": {
+      "path": "docs/assessment-production/standalone-debates-v1/debate-351/publication/rhetorical-tag-review-1/execution.json",
+      "sha256": "dca682fb03c47cb9b47200c14f539e20a31f60df2b66ee9f0512870381ca0ca6",
+      "bytes": 5795
+    }
+  },
+  "calculated": {
+    "schemaVersion": "1.0-standalone-score-output",
+    "protocolId": "standalone-v1-single-deterministic-score-pass",
+    "status": "single-deterministic-score-pass-complete",
+    "debateNumber": "351",
+    "debateId": "sheldrake-blackmore-science-spiritual-practices-2017",
+    "sections": [
+      {
+        "sectionId": "foundations",
+        "title": "Memory proposal and the scientific dispute",
+        "weightPercent": 12,
+        "sides": {
+          "pro": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "habits-memory",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 58,
+                  "responsiveness": 82,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 79
+                },
+                "score": 76
+              },
+              {
+                "moveId": "dogmatism",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 73,
+                  "evidenceWarrant": 61,
+                  "responsiveness": 75,
+                  "relevanceBurden": 60,
+                  "precisionClarity": 79,
+                  "calibrationCharity": 66
+                },
+                "score": 69
+              },
+              {
+                "moveId": "meditation-benefits",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 80,
+                  "responsiveness": 86,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 82
+                },
+                "score": 84
+              },
+              {
+                "moveId": "gratitude-exercises",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 87,
+                  "evidenceWarrant": 79,
+                  "responsiveness": 88,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 84
+                },
+                "score": 84
+              }
+            ]
+          },
+          "con": {
+            "score": 84,
+            "moves": [
+              {
+                "moveId": "open-science-and-benefits",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 87,
+                  "relevanceBurden": 91,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 90
+                },
+                "score": 86
+              },
+              {
+                "moveId": "open-research",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 88,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 87
+                },
+                "score": 81
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "gratitude",
+        "title": "Benefits, gratitude and prayer",
+        "weightPercent": 16,
+        "sides": {
+          "pro": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "shared-presence",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 78,
+                  "evidenceWarrant": 63,
+                  "responsiveness": 85,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 74,
+                  "calibrationCharity": 85
+                },
+                "score": 76
+              },
+              {
+                "moveId": "greater-consciousness-possibility",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 55,
+                  "responsiveness": 78,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 86
+                },
+                "score": 77
+              },
+              {
+                "moveId": "prayer-other-consciousness",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 68,
+                  "responsiveness": 79,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 70
+                },
+                "score": 77
+              },
+              {
+                "moveId": "pilgrimage-ordinary-benefits",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 75,
+                  "responsiveness": 86,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 91
+                },
+                "score": 84
+              }
+            ]
+          },
+          "con": {
+            "score": 85,
+            "moves": [
+              {
+                "moveId": "atheist-gratitude",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 90,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 86,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 88
+                },
+                "score": 85
+              },
+              {
+                "moveId": "present-moment-gratitude",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 76,
+                  "responsiveness": 90,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 88
+                },
+                "score": 86
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "mind-models",
+        "title": "Monism and mental aspects of nature",
+        "weightPercent": 17,
+        "sides": {
+          "pro": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "panpsychist-agreement",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 63,
+                  "responsiveness": 84,
+                  "relevanceBurden": 72,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 85
+                },
+                "score": 77
+              },
+              {
+                "moveId": "panpsychism-range",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 56,
+                  "responsiveness": 85,
+                  "relevanceBurden": 76,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 81
+                },
+                "score": 77
+              },
+              {
+                "moveId": "not-external-engineer",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 84,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 88
+                },
+                "score": 80
+              }
+            ]
+          },
+          "con": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "monism-not-dualism",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 83,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 77,
+                  "calibrationCharity": 88
+                },
+                "score": 80
+              },
+              {
+                "moveId": "embodied-open-inquiry",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 77,
+                  "responsiveness": 85,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 84
+                },
+                "score": 82
+              },
+              {
+                "moveId": "blackmore-monism",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 91,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 93,
+                  "calibrationCharity": 90
+                },
+                "score": 84
+              },
+              {
+                "moveId": "inner-director",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 82,
+                  "evidenceWarrant": 65,
+                  "responsiveness": 84,
+                  "relevanceBurden": 73,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 82
+                },
+                "score": 78
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "god-inference",
+        "title": "From cosmic mind to God and psychic claims",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "cosmic-mind-not-god",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 54,
+                  "responsiveness": 84,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 76
+                },
+                "score": 78
+              },
+              {
+                "moveId": "transcendence-beyond-cosmos",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 53,
+                  "responsiveness": 82,
+                  "relevanceBurden": 81,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 82
+                },
+                "score": 77
+              },
+              {
+                "moveId": "no-deduction-from-god",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 91,
+                  "evidenceWarrant": 70,
+                  "responsiveness": 59,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 90,
+                  "calibrationCharity": 87
+                },
+                "score": 79
+              }
+            ]
+          },
+          "con": {
+            "score": 81,
+            "moves": [
+              {
+                "moveId": "one-stuff-question",
+                "importance": 1,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 80,
+                  "relevanceBurden": 73,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 91
+                },
+                "score": 78
+              },
+              {
+                "moveId": "unity-does-not-imply-psi",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 64,
+                  "responsiveness": 88,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 78
+                },
+                "score": 82
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "memory",
+        "title": "Psychic claims, survival and memory storage",
+        "weightPercent": 22,
+        "sides": {
+          "pro": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "distant-intentions-test",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 80,
+                  "evidenceWarrant": 56,
+                  "responsiveness": 80,
+                  "relevanceBurden": 77,
+                  "precisionClarity": 82,
+                  "calibrationCharity": 82
+                },
+                "score": 75
+              },
+              {
+                "moveId": "practice-independent-of-psi",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 88,
+                  "evidenceWarrant": 72,
+                  "responsiveness": 65,
+                  "relevanceBurden": 80,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 81
+                },
+                "score": 78
+              },
+              {
+                "moveId": "memory-survival-conditional",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 88,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 86
+                },
+                "score": 80
+              },
+              {
+                "moveId": "neuronal-change-not-storage",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 60,
+                  "responsiveness": 85,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 68
+                },
+                "score": 77
+              }
+            ]
+          },
+          "con": {
+            "score": 83,
+            "moves": [
+              {
+                "moveId": "former-parapsychology-reversal",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 79,
+                  "relevanceBurden": 74,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 88
+                },
+                "score": 79
+              },
+              {
+                "moveId": "survival-needs-more",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 86,
+                  "evidenceWarrant": 67,
+                  "responsiveness": 88,
+                  "relevanceBurden": 82,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 84
+                },
+                "score": 82
+              },
+              {
+                "moveId": "former-external-memory-theory",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 84,
+                  "evidenceWarrant": 71,
+                  "responsiveness": 87,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 87,
+                  "calibrationCharity": 87
+                },
+                "score": 83
+              },
+              {
+                "moveId": "synaptic-memory-account",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 88,
+                  "relevanceBurden": 88,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 77
+                },
+                "score": 85
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "places",
+        "title": "Sacred settings and tests",
+        "weightPercent": 14,
+        "sides": {
+          "pro": {
+            "score": 74,
+            "moves": [
+              {
+                "moveId": "place-ritual-resonance",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 54,
+                  "responsiveness": 83,
+                  "relevanceBurden": 85,
+                  "precisionClarity": 83,
+                  "calibrationCharity": 82
+                },
+                "score": 76
+              },
+              {
+                "moveId": "ritual-repetition",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 81,
+                  "evidenceWarrant": 55,
+                  "responsiveness": 83,
+                  "relevanceBurden": 84,
+                  "precisionClarity": 81,
+                  "calibrationCharity": 80
+                },
+                "score": 77
+              },
+              {
+                "moveId": "claimed-evidence-dispute",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 79,
+                  "evidenceWarrant": 57,
+                  "responsiveness": 80,
+                  "relevanceBurden": 79,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 69
+                },
+                "score": 74
+              },
+              {
+                "moveId": "meme-mechanism",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 69,
+                  "evidenceWarrant": 48,
+                  "responsiveness": 73,
+                  "relevanceBurden": 71,
+                  "precisionClarity": 78,
+                  "calibrationCharity": 69
+                },
+                "score": 67
+              }
+            ]
+          },
+          "con": {
+            "score": 86,
+            "moves": [
+              {
+                "moveId": "cultural-sensory-place",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 78,
+                  "responsiveness": 89,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 88,
+                  "calibrationCharity": 86
+                },
+                "score": 85
+              },
+              {
+                "moveId": "place-discrimination-test",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 89,
+                  "evidenceWarrant": 81,
+                  "responsiveness": 92,
+                  "relevanceBurden": 92,
+                  "precisionClarity": 89,
+                  "calibrationCharity": 90
+                },
+                "score": 89
+              },
+              {
+                "moveId": "light-assumptions",
+                "importance": 2,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 74,
+                  "responsiveness": 88,
+                  "relevanceBurden": 78,
+                  "precisionClarity": 84,
+                  "calibrationCharity": 90
+                },
+                "score": 83
+              }
+            ]
+          }
+        }
+      },
+      {
+        "sectionId": "proof-limits",
+        "title": "Final evidential limits",
+        "weightPercent": 5,
+        "sides": {
+          "pro": {
+            "score": 78,
+            "moves": [
+              {
+                "moveId": "worldview-proof-limit",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 83,
+                  "evidenceWarrant": 62,
+                  "responsiveness": 83,
+                  "relevanceBurden": 83,
+                  "precisionClarity": 85,
+                  "calibrationCharity": 76
+                },
+                "score": 78
+              }
+            ]
+          },
+          "con": {
+            "score": 82,
+            "moves": [
+              {
+                "moveId": "closing-evidence-and-benefit",
+                "importance": 3,
+                "dimensions": {
+                  "logicalCoherence": 85,
+                  "evidenceWarrant": 69,
+                  "responsiveness": 86,
+                  "relevanceBurden": 87,
+                  "precisionClarity": 86,
+                  "calibrationCharity": 81
+                },
+                "score": 82
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overall": {
+      "pro": {
+        "weightedSectionMean": 77.44,
+        "burdenCompletionAdjustment": 0,
+        "score": 77
+      },
+      "con": {
+        "weightedSectionMean": 83.19,
+        "burdenCompletionAdjustment": 0,
+        "score": 83
+      }
+    },
+    "winner": "con",
+    "winningMargin": 6,
+    "audit": {
+      "calculator": "scripts/lib/assessment-production-standalone-debate-v1.mjs",
+      "dimensionCalculator": "scripts/lib/reassessment-scoring.mjs#scoreDimensions",
+      "modelAuthoredTotals": 0,
+      "manualScoreOverrides": 0,
+      "scorePassOrdinal": 1
+    },
+    "scoreStability": {
+      "status": "passed",
+      "meanAbsoluteDistance": 0,
+      "maximumDistance": 0,
+      "maximumExcursion": 0,
+      "directionPassed": true
+    }
+  },
+  "audit": {
+    "sections": 7,
+    "moves": 41,
+    "repositoryDerivedScores": true,
+    "modelAuthoredTotals": 0,
+    "manualScoreOverrides": 0,
+    "scorePasses": 1,
+    "batch18Selected": false,
+    "campaignEvidenceChanges": 0,
+    "calibrationEvidenceChanges": 0,
+    "closureEvidenceChanges": 0
+  }
+}

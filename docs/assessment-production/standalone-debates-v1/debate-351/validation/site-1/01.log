@@ -1,0 +1,66 @@
+
+> slugfester@0.1.0 site:standalone:check
+> npx playwright test tests/site-quality/standalone-publication.spec.mjs tests/site-quality/standalone-team-publication.spec.mjs
+
+
+Running 2 tests using 2 workers
+
+(node:46384) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+(node:46385) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/2] tests/site-quality/standalone-publication.spec.mjs:7:1 › checks standalone publication before deployment, including static scope and every graph bucket
+[2/2] tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion
+  1) tests/site-quality/standalone-publication.spec.mjs:7:1 › checks standalone publication before deployment, including static scope and every graph bucket 
+
+    Error: browserType.launch: Executable doesn't exist at /Users/philstilwell/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: .playwright-results/standalone-publication-che-e1df9-cope-and-every-graph-bucket/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .playwright-results/standalone-publication-che-e1df9-cope-and-every-graph-bucket/trace.zip
+    Usage:
+
+        npx playwright show-trace .playwright-results/standalone-publication-che-e1df9-cope-and-every-graph-bucket/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2) tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion 
+
+    Error: browserType.launch: Executable doesn't exist at /Users/philstilwell/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: .playwright-results/standalone-team-publicatio-1eb87-ember-and-ranking-exclusion/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .playwright-results/standalone-team-publicatio-1eb87-ember-and-ranking-exclusion/trace.zip
+    Usage:
+
+        npx playwright show-trace .playwright-results/standalone-team-publicatio-1eb87-ember-and-ranking-exclusion/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2 failed
+    tests/site-quality/standalone-publication.spec.mjs:7:1 › checks standalone publication before deployment, including static scope and every graph bucket 
+    tests/site-quality/standalone-team-publication.spec.mjs:9:1 › checks new-team publication, scope, every member and ranking exclusion 
