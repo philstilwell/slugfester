@@ -165276,7 +165276,7 @@ export const debates = [
     "summary": "Jones argues that a mind best explains an emergent universe and consciousness. Bonnell challenges the inference and its consequences. His narrower objections score higher.",
     "quotes": {
       "pro": {
-        "text": "given the data the best inference is there is a mind behind the universe we call God",
+        "text": "Given the data, the best inference is there is a mind behind the universe we call God.",
         "context": "Jones closes his opening by presenting a broad inference to a cosmic mind, without claiming that the evidence identifies a particular religious tradition or establishes every familiar divine attribute."
       },
       "con": {
