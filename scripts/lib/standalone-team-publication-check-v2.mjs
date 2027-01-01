@@ -1,3 +1,4 @@
+import { readerQuotes } from './featured-quote-punctuation.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {pathToFileURL} from 'node:url';
@@ -20,6 +21,6 @@ export async function teamV2BrowserConfig(run,{origin,prefix=`debate-${run.entry
     .sort((left, right) => Number(right.number) - Number(left.number))
     .slice(0, 8)
     .map(debate => '/debate/' + debate.id + '/');
-  return {recentRoutes,candidate,readerSections,expectedDocumentTitle:debateSeo(candidate).title,critiqueLabels:Object.values(critiqueLabels),origin:origin.replace(/\/$/,''),prefix,screenshots,screenshotDirectory,requiredReaderDisclosure:cases.find(c=>c.id===candidate.id).notice,scopeCases:cases,year:candidate.title.match(/\((\d{4})\)\s*$/)?.[1]||'',videoId:run.entry.videoId,modelLabel:run.manifest.modelSettings.modelLabel,tagCount:candidate.sections.flatMap(s=>s.exchanges.flatMap(r=>[r.pro,r.con].filter(Boolean))).reduce((n,c)=>n+c.tags.length,0),people,graph:await reconcileGraph(run)};
+  return {recentRoutes,candidate:{...candidate,quotes:readerQuotes(candidate)},readerSections,expectedDocumentTitle:debateSeo(candidate).title,critiqueLabels:Object.values(critiqueLabels),origin:origin.replace(/\/$/,''),prefix,screenshots,screenshotDirectory,requiredReaderDisclosure:cases.find(c=>c.id===candidate.id).notice,scopeCases:cases,year:candidate.title.match(/\((\d{4})\)\s*$/)?.[1]||'',videoId:run.entry.videoId,modelLabel:run.manifest.modelSettings.modelLabel,tagCount:candidate.sections.flatMap(s=>s.exchanges.flatMap(r=>[r.pro,r.con].filter(Boolean))).reduce((n,c)=>n+c.tags.length,0),people,graph:await reconcileGraph(run)};
 }
 export async function prepareTeamV2BrowserReplay(run,args){assert(args.output?.startsWith('.assessment-cache/'));const cfg=await teamV2BrowserConfig(run,args);fs.mkdirSync(inside(run.root,cfg.screenshotDirectory),{recursive:true});const source=`async (page) => {\nconst cfg=${JSON.stringify(cfg)};\nconst staticReplay=${replayStaticScope.toString()};\nconst replay=${replayTeamPublication.toString()};\nreturn {static:await staticReplay(page,cfg),interactive:await replay(page,cfg)};\n}\n`;return {status:'prepared-identical-local-and-live-team-replay',adapter:writeOnce(run.root,args.output,source),graph:cfg.graph,profiles:cfg.people};}

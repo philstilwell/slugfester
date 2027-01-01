@@ -1,3 +1,4 @@
+import { readerQuotes, quoteEdits } from '../scripts/lib/featured-quote-punctuation.mjs';
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { hasInternalDebateMetadata } from "../scripts/lib/publication-source-language.mjs";
@@ -73,7 +74,7 @@ test("reader copy preserves every numeric fact and all quoted critique passages 
   assert.equal(JSON.stringify(publishedDebates), before, "Presentation must not mutate the assessment records");
 });
 
-test("browser data retains every assessment field apart from the reader-facing notes", async () => {
+test("browser data retains every assessment field apart from reviewed punctuation and reader-facing notes", async () => {
   for (const original of publishedDebates) {
     const { debate } = await import(`../src/data/debate-details/${original.id}.js`);
     const { assessmentScopeDisclosure, ...record } = debate;
@@ -81,6 +82,7 @@ test("browser data retains every assessment field apart from the reader-facing n
     if (originalDisclosure) assert.equal(assessmentScopeDisclosure, readerScopeLanguage(originalDisclosure));
     assert.deepEqual(record, {
       ...originalRecord,
+      quotes: readerQuotes(original),
       sourceNote: readerScopeLanguage(original.sourceNote),
       scoringNote: readerScopeLanguage(original.scoringNote)
     }, original.id);
@@ -149,4 +151,20 @@ test("source disclosure does not exempt internal metadata or other fields", () =
   assert.equal(hasInternalDebateMetadata(equivalentDisclosure.replace("not direct human listening", "direct human listening"), "sourceNote"), true);
   assert.equal(hasInternalDebateMetadata(publicCaptionDisclosure.replace("not direct human listening", "direct human listening"), "sourceNote"), true);
   assert.equal(hasInternalDebateMetadata(supplementaryDisclosure.replace("no direct human listening", "direct human listening"), "sourceNote"), true);
+});
+
+test("featured quotes preserve the complete word sequence and both speakers", async () => {
+  const ids = new Set(publishedDebates.map(d => d.id));
+  for (const id of Object.keys(quoteEdits)) assert(ids.has(id), id);
+  for (const d of publishedDebates) {
+    const {debate} = await import(`../src/data/debate-details/${d.id}.js`);
+    for (const side of ["pro", "con"]) {
+      const source = d.quotes[side];
+      const {text, ...rest} = debate.quotes[side];
+      const tokens = s => s.toLowerCase().match(/[\p{Letter}\p{Number}]+(?:['’][\p{Letter}\p{Number}]+)*/gu);
+      assert.deepEqual(tokens(text), tokens(source.text), d.id);
+      assert.deepEqual({...rest, text: source.text}, source, d.id);
+      if (quoteEdits[d.id]?.[side]) assert.match(text, /[.!?…][’”]?$/u, d.id);
+    }
+  }
 });

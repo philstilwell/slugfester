@@ -1,3 +1,4 @@
+import { readerQuotes } from './featured-quote-punctuation.mjs';
 import { sourceId } from './debate-source.mjs';
 import { reviewedTopicCategoryCandidate } from './topic-category-correction.mjs';
 import assert from 'node:assert/strict';
@@ -74,7 +75,7 @@ export async function browserConfig(run,{origin,prefix=`debate-${run.entry.debat
         score: argument.score, role: readerArgumentRole(argument.role), tags: argument.tags.map(tag => ({label: tag.label, context: tag.context}))};
     }))
   }));
-  return {candidate,readerSections,critiqueLabels:Object.values(critiqueLabels),origin:origin.replace(/\/$/,''),prefix,screenshots,screenshotDirectory,requiredReaderDisclosure:scope?.notice||null,scopeCases:cases,
+  return {candidate:{...candidate,quotes:readerQuotes(candidate)},readerSections,critiqueLabels:Object.values(critiqueLabels),origin:origin.replace(/\/$/,''),prefix,screenshots,screenshotDirectory,requiredReaderDisclosure:scope?.notice||null,scopeCases:cases,
     year:candidate.title.match(/\((\d{4})\)\s*$/)?.[1]||'',videoId:run.entry.videoId,modelLabel:run.manifest.modelSettings.displayLabel,
     tagCount:candidate.sections.flatMap(s=>s.exchanges.flatMap(e=>[e.pro,e.con].filter(Boolean))).reduce((n,c)=>n+c.tags.length,0),
     people,graph:await reconcileGraph(run)};
