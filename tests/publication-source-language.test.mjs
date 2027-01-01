@@ -1,4 +1,4 @@
-import { readerQuotes, quoteEdits } from '../scripts/lib/featured-quote-punctuation.mjs';
+import { readerQuotes, quoteEdits, quoteExcerpts } from '../scripts/lib/featured-quote-punctuation.mjs';
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { hasInternalDebateMetadata } from "../scripts/lib/publication-source-language.mjs";
@@ -74,7 +74,7 @@ test("reader copy preserves every numeric fact and all quoted critique passages 
   assert.equal(JSON.stringify(publishedDebates), before, "Presentation must not mutate the assessment records");
 });
 
-test("browser data retains every assessment field apart from reviewed punctuation and reader-facing notes", async () => {
+test("browser data retains every assessment field apart from reviewed quote displays and reader-facing notes", async () => {
   for (const original of publishedDebates) {
     const { debate } = await import(`../src/data/debate-details/${original.id}.js`);
     const { assessmentScopeDisclosure, ...record } = debate;
@@ -153,18 +153,30 @@ test("source disclosure does not exempt internal metadata or other fields", () =
   assert.equal(hasInternalDebateMetadata(supplementaryDisclosure.replace("no direct human listening", "direct human listening"), "sourceNote"), true);
 });
 
-test("featured quotes preserve the complete word sequence and both speakers", async () => {
+test("featured quotes preserve their source word sequence and both speakers", async () => {
   const ids = new Set(publishedDebates.map(d => d.id));
-  for (const id of Object.keys(quoteEdits)) assert(ids.has(id), id);
+  for (const id of Object.keys({...quoteEdits, ...quoteExcerpts})) assert(ids.has(id), id);
   for (const d of publishedDebates) {
     const {debate} = await import(`../src/data/debate-details/${d.id}.js`);
     for (const side of ["pro", "con"]) {
       const source = d.quotes[side];
       const {text, ...rest} = debate.quotes[side];
       const tokens = s => s.toLowerCase().match(/[\p{Letter}\p{Number}]+(?:['’][\p{Letter}\p{Number}]+)*/gu);
-      assert.deepEqual(tokens(text), tokens(source.text), d.id);
-      assert.deepEqual({...rest, text: source.text}, source, d.id);
-      if (quoteEdits[d.id]?.[side]) assert.match(text, /[.!?…][’”]?$/u, d.id);
+      const selection = quoteExcerpts[d.id]?.[side];
+      if (selection) {
+        assert.equal(selection.speaker, d.sides[side].speaker);
+        assert.equal(selection.before, quoteEdits[d.id]?.[side]?.[1] ?? source.text);
+        assert(selection.startMs >= 0 && selection.endMs > selection.startMs);
+        assert(selection.startEvent <= selection.endEvent);
+        assert(selection.moveId || selection.attribution);
+        assert.equal(text, selection.text);
+        assert.doesNotMatch(text, /…|\.\.\./u);
+        assert.match(text, /[.!?][’”]?$/u);
+        assert(text.split(/\s+/u).length >= 3);
+      }
+      assert.deepEqual(tokens(text), tokens(selection?.excerpt ?? source.text), d.id);
+      assert.deepEqual({...rest, text: source.text}, {...source, context: selection?.context ?? source.context}, d.id);
+      if (quoteEdits[d.id]?.[side]) assert.match(text, /[.!?][’”]?$/u, d.id);
     }
   }
 });
