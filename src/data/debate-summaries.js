@@ -16922,5 +16922,61 @@ export const debateSummaries = [
         "title": "Moral standards and the closings"
       }
     ]
+  },
+  {
+    "id": "sheldrake-blackmore-science-spiritual-practices-2017",
+    "number": "351",
+    "title": "Rupert Sheldrake vs Susan Blackmore — Science and Spiritual Practices",
+    "year": 2017,
+    "label": "Spiritual practices and memory",
+    "date": "2027-01-01",
+    "duration": "37 min",
+    "podcast": {
+      "episodeUrl": "https://www.premier.plus/unbelievable/podcasts/episodes/debating-science-and-spiritual-practices-rupert-sheldrake-vs-susan-blackmore",
+      "audioUrl": "https://pcr-od.streamguys1.com/the-unbelievable/20230302095158-unbelievable_full_show_rupert_sheldrake_susan_blackmore.mp3?awCollectionId=Unbelievable&awGenre=Religion+and+Spirituality&awEpisodeId=20230302095158-unbelievable_full_show_rupert_sheldrake_susan_blackmore"
+    },
+    "motion": "Do spiritual practices and the evidence about consciousness and memory give us reason to believe in a greater mind or a shared memory in nature?",
+    "summary": "Sheldrake links spiritual practices to a greater mind and shared memory in nature. Blackmore values the practices but makes the stronger case for withholding belief in those explanations.",
+    "topicCategory": "mind-consciousness-free-will",
+    "sides": {
+      "pro": {
+        "name": "Spiritual practices can connect us to a greater consciousness and a shared memory across time",
+        "speaker": "Rupert Sheldrake",
+        "color": "teal"
+      },
+      "con": {
+        "name": "These experiences need no divine explanation and the evidence falls short of establishing morphic resonance",
+        "speaker": "Susan Blackmore",
+        "color": "coral"
+      }
+    },
+    "score": {
+      "pro": 77,
+      "con": 83,
+      "winner": "con"
+    },
+    "sections": [
+      {
+        "title": "Memory proposal and the scientific dispute"
+      },
+      {
+        "title": "Benefits, gratitude and prayer"
+      },
+      {
+        "title": "Monism and mental aspects of nature"
+      },
+      {
+        "title": "From cosmic mind to God and psychic claims"
+      },
+      {
+        "title": "Psychic claims, survival and memory storage"
+      },
+      {
+        "title": "Sacred settings and tests"
+      },
+      {
+        "title": "Final evidential limits"
+      }
+    ]
   }
 ];

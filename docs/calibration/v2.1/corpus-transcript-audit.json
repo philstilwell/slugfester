@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "workflowVersion": "Slugfester Reassessment Workflow v2.1",
   "auditAsOf": "2027-01-01",
-  "corpusDebates": 350,
-  "locallySavedTranscripts": 350,
+  "corpusDebates": 351,
+  "locallySavedTranscripts": 351,
   "unavailableTranscripts": 0,
   "acquisitionRate": 1.0,
   "storagePolicy": "Full transcripts and timestamped events remain in ignored local cache. This committed audit retains paths, metadata, and hashes but no full transcript text.",
@@ -7846,6 +7846,29 @@
       "audioSourceUrl": null,
       "model": null,
       "scope": "We score only Jay Dyer and Stefan Molyneux, including their own replies to the moderator and audience questions. We exclude the preview, introductions, other speakers and post-debate panel. We checked the automatic captions against the recording and excluded unclear speech. Neither speaker loses credit for a reply he had no chance to give."
+    },
+    {
+      "videoId": "premier-d41ebe16b5a0c351c2198573",
+      "track": {
+        "languageCode": "en",
+        "name": "English (OpenAI diarized transcription)",
+        "kind": "api-diarized",
+        "isTranslatable": false
+      },
+      "extractionMethod": "OpenAI Audio API transcription of consecutive audio segments. The five-minute pilot has anonymous speaker labels. The remaining segments use timed Whisper. Speaker assignments were reviewed against the original audio.",
+      "wordCount": 20256,
+      "eventCount": 1573,
+      "retrievedAt": "2027-01-01T17:34:40.641Z",
+      "transcriptSha256": "96007562561feeafca5c8a31489251e7ca7df37edeecd302e425d628f6e525a8",
+      "normalizedEventsSha256": "3a4ec4761bf3fc1eeb3c1446060d40fd4273c5855fa140dcfd50b6d0f542893b",
+      "audioSourceUrl": "https://pcr-od.streamguys1.com/the-unbelievable/20230302095158-unbelievable_full_show_rupert_sheldrake_susan_blackmore.mp3?awCollectionId=Unbelievable&awGenre=Religion+and+Spirituality&awEpisodeId=20230302095158-unbelievable_full_show_rupert_sheldrake_susan_blackmore",
+      "model": "gpt-4o-transcribe-diarize (part 000), whisper-1 (parts 001-016)",
+      "debateNumber": "351",
+      "debateId": "sheldrake-blackmore-science-spiritual-practices-2017",
+      "status": "available",
+      "transcriptStorage": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/transcript.txt",
+      "eventsStorage": ".assessment-cache/captions/premier-d41ebe16b5a0c351c2198573/events.json",
+      "scope": "We score only Rupert Sheldrake and Susan Blackmore, including their replies to host Justin Brierley. We exclude the host’s arguments, promotions and listener feedback. We checked the guest discussion against the audio. Times are approximate and may shift if ads change."
     }
   ]
 }
